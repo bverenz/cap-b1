@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Carry-forward A5 #1: Chrome's auto-translate rewrote the French exercise
+     text during testing, silently turning the exercises into English. This
+     line is what stops it. Do not remove. -->
+<meta name="google" content="notranslate">
+<title>Cap B1</title>
+<!-- Empty data: icon — suppresses the automatic /favicon.ico request (and
+     the 404 it logs) without shipping an icon file. -->
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Spline+Sans+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="app/ui.css">
+</head>
+<body class="notranslate">
+<a class="skip-link" href="#app" data-i18n="nav.skipToContent">Aller au contenu</a>
+<header class="site-header">
+  <div class="header-band">
+    <div class="header-row">
+      <span class="app-name" data-i18n="app.name">Cap B1</span>
+      <button type="button" id="lang-toggle" class="btn btn-secondary lang-toggle" aria-pressed="false">
+        <span id="lang-toggle-label" class="lang-toggle-abbrev" aria-hidden="true">EN</span>
+        <span class="sr-only" data-i18n="header.langToggleLabel">Switch language</span>
+      </button>
+    </div>
+  </div>
+  <nav class="site-nav" id="site-nav">
+    <a class="nav-link" href="#/home" data-route="home" data-i18n="nav.home">Accueil</a>
+    <a class="nav-link" href="#/session" data-route="session" data-i18n="nav.session">Séance</a>
+    <a class="nav-link" href="#/map" data-route="map" data-i18n="nav.map">Carte</a>
+    <a class="nav-link" href="#/journal" data-route="journal" data-i18n="nav.journal">Journal</a>
+    <a class="nav-link" href="#/settings" data-route="settings" data-i18n="nav.settings">Réglages</a>
+  </nav>
+</header>
+
+<main id="app" tabindex="-1"></main>
+
+<script type="module">
+  import { t, getLang, setLang, onChange } from './app/i18n.js';
+
+  // The document stays lang="fr" whatever the toggle says: the page is a
+  // French course, and the EN toggle only ADDS English glosses (which carry
+  // their own lang="en"). Flipping the root language would mislabel every
+  // French sentence on the page for a screen reader.
+  function applyI18n() {
+    document.querySelectorAll('[data-i18n]').forEach((el) => {
+      el.textContent = t(el.getAttribute('data-i18n'));
+    });
+    const abbrev = document.getElementById('lang-toggle-label');
+    if (abbrev) abbrev.textContent = getLang() === 'fr' ? 'EN' : 'FR';
+    const toggle = document.getElementById('lang-toggle');
+    if (toggle) toggle.setAttribute('aria-pressed', getLang() === 'en' ? 'true' : 'false');
+    const nav = document.getElementById('site-nav');
+    if (nav) nav.setAttribute('aria-label', t('nav.ariaMain'));
+  }
+
+  // Nav highlight. engine.js owns routing; this only mirrors the current
+  // hash onto the header links so the active tab is visible and announced.
+  const NAV_OF = {
+    home: 'home', session: 'session', map: 'map', journal: 'journal',
+    settings: 'settings', module: 'home', exam: 'home', rem: 'home',
+  };
+  function applyNav() {
+    const seg = (location.hash || '#/home').replace(/^#\/?/, '').split(/[/?]/)[0] || 'home';
+    const active = NAV_OF[seg] || 'home';
+    document.querySelectorAll('#site-nav .nav-link').forEach((a) => {
+      const on = a.dataset.route === active;
+      a.classList.toggle('nav-link-on', on);
+      if (on) a.setAttribute('aria-current', 'page');
+      else a.removeAttribute('aria-current');
+    });
+  }
+
+  const toggleBtn = document.getElementById('lang-toggle');
+  if (toggleBtn) {
+    toggleBtn.addEventListener('click', () => {
+      setLang(getLang() === 'fr' ? 'en' : 'fr');
+    });
+  }
+
+  window.addEventListener('hashchange', applyNav);
+  onChange(applyI18n);
+  applyI18n();
+  applyNav();
+</script>
+<script type="module" src="app/engine.js"></script>
+</body>
+</html>

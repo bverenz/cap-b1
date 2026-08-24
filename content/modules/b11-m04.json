@@ -1,0 +1,3106 @@
+{
+  "id": "b11-m04",
+  "tier": "b11",
+  "titleFr": "Le conditionnel présent",
+  "titleEn": "The present conditional",
+  "grammarPoints": [
+    "conditionnel"
+  ],
+  "spiralPoints": [
+    "fut-simple",
+    "pc-vs-imp"
+  ],
+  "canDoFr": "Je peux faire des demandes polies, donner des conseils et parler de situations imaginaires quand j'organise un voyage.",
+  "canDoEn": "I can make polite requests, give advice and talk about imaginary situations when I'm organising a trip.",
+  "domain": "voyages",
+  "lesson": [
+    {
+      "kind": "pretest",
+      "titleFr": "Avant de commencer",
+      "titleEn": "Before you start",
+      "itemIds": [
+        "b11-m04-i01",
+        "b11-m04-i02",
+        "b11-m04-i03",
+        "b11-m04-i04"
+      ]
+    },
+    {
+      "kind": "rule",
+      "titleFr": "Former le conditionnel présent",
+      "titleEn": "Building the present conditional",
+      "bodyEn": "The present conditional is made of two pieces you already own: the FUTURE stem (it always ends in -r) plus the IMPARFAIT endings -ais, -ais, -ait, -ions, -iez, -aient. So the futur « je partirai » and the conditional « je partirais » share the same stem partir-; only the ending changes. Every irregular future stem stays irregular here too: aller → j'irais, avoir → j'aurais, être → je serais, faire → je ferais, pouvoir → je pourrais, vouloir → je voudrais, devoir → je devrais, venir → je viendrais, voir → je verrais, savoir → je saurais. Watch the traps. Only the je form differs by a silent final -s: je partirai → je partirais. Elsewhere a written -i- slips in and the sound changes too: tu partiras → tu partirais, nous partirons → nous partirions. The first states a fact, the second an idea.",
+      "bodyFr": "Le conditionnel présent se forme avec le radical du futur (il finit toujours par -r) et les terminaisons de l'imparfait : -ais, -ais, -ait, -ions, -iez, -aient. « Je partirai » (futur) et « je partirais » (conditionnel) ont donc le même radical : seule la fin change. Les radicaux irréguliers du futur restent identiques : aller → j'irais, avoir → j'aurais, être → je serais, faire → je ferais, pouvoir → je pourrais, vouloir → je voudrais. Attention : seul « je » ajoute un -s muet (partirai / partirais). Ailleurs, un -i- s'ajoute à l'écrit et cela s'entend : « tu partiras » devient « tu partirais », « nous partirons » devient « nous partirions ».",
+      "examples": [
+        {
+          "fr": "Lundi, je partirai à six heures.",
+          "en": "On Monday I will leave at six.",
+          "highlight": "partirai"
+        },
+        {
+          "fr": "Je partirais bien à six heures, mais le métro ne roule pas encore.",
+          "en": "I'd happily leave at six, but the metro isn't running yet.",
+          "highlight": "partirais"
+        },
+        {
+          "fr": "Nous prendrons le train de midi, c'est réservé.",
+          "en": "We will take the midday train, it's booked.",
+          "highlight": "prendrons"
+        },
+        {
+          "fr": "Nous prendrions volontiers le train de midi, s'il restait des places.",
+          "en": "We would gladly take the midday train, if there were seats left.",
+          "highlight": "prendrions"
+        },
+        {
+          "fr": "Avec un billet moins cher, ils viendraient avec nous.",
+          "en": "With a cheaper ticket, they would come with us.",
+          "highlight": "viendraient"
+        }
+      ],
+      "visual": "table"
+    },
+    {
+      "kind": "practice",
+      "titleFr": "Pratique 1 — la forme",
+      "titleEn": "Practice 1 — the form",
+      "itemIds": [
+        "b11-m04-i05",
+        "b11-m04-i06",
+        "b11-m04-i07",
+        "b11-m04-i08",
+        "b11-m04-i09",
+        "b11-m04-i10",
+        "b11-m04-i11",
+        "b11-m04-i12"
+      ]
+    },
+    {
+      "kind": "rule",
+      "titleFr": "Demander poliment, conseiller, proposer",
+      "titleEn": "Asking politely, advising, suggesting",
+      "bodyEn": "In French, the present tense makes a request sound blunt: « Je veux un billet » is what you say to a machine, not to a person. The conditional is the politeness gear. To say what you want: « je voudrais », « j'aimerais », « je souhaiterais ». To ask someone for something: « Pourriez-vous… ? », « Auriez-vous… ? », « Sauriez-vous… ? », « Est-ce que vous auriez… ? ». To give advice: « tu devrais » or « vous devriez » + infinitive, and the stronger « tu ferais mieux de » + infinitive. To suggest doing something together: « on pourrait », « ce serait bien de ». Note that « il faudrait » softens an obligation in the same way: « Il faudrait réserver » is a recommendation, « il faut réserver » is an order.",
+      "bodyFr": "Au présent, une demande peut sembler brutale : « Je veux un billet » convient à une machine, pas à une personne. Le conditionnel sert alors à adoucir. Pour dire ce qu'on veut : « je voudrais », « j'aimerais ». Pour demander quelque chose : « Pourriez-vous… ? », « Auriez-vous… ? », « Sauriez-vous… ? ». Pour conseiller : « tu devrais » ou « vous devriez » + infinitif, et, plus fort, « tu ferais mieux de » + infinitif. Pour proposer : « on pourrait », « ce serait bien de ». Enfin, « il faudrait » adoucit l'obligation de « il faut ».",
+      "examples": [
+        {
+          "fr": "Je voudrais un aller-retour pour Nantes, s'il vous plaît.",
+          "en": "I'd like a return ticket to Nantes, please.",
+          "highlight": "voudrais"
+        },
+        {
+          "fr": "Auriez-vous une carte de la ville, s'il vous plaît ?",
+          "en": "Would you have a map of the city, please?",
+          "highlight": "Auriez-vous"
+        },
+        {
+          "fr": "Tu devrais confirmer ta réservation avant vendredi.",
+          "en": "You should confirm your booking before Friday.",
+          "highlight": "devrais"
+        },
+        {
+          "fr": "On pourrait dormir à l'auberge : ce serait moins cher.",
+          "en": "We could sleep at the hostel: it would be cheaper.",
+          "highlight": "pourrait / serait"
+        }
+      ],
+      "visual": "none"
+    },
+    {
+      "kind": "practice",
+      "titleFr": "Pratique 2 — politesse et conseil",
+      "titleEn": "Practice 2 — politeness and advice",
+      "itemIds": [
+        "b11-m04-i13",
+        "b11-m04-i14",
+        "b11-m04-i15",
+        "b11-m04-i16",
+        "b11-m04-i17",
+        "b11-m04-i18",
+        "b11-m04-i19",
+        "b11-m04-i20"
+      ]
+    },
+    {
+      "kind": "rule",
+      "titleFr": "Si + imparfait → conditionnel : l'hypothèse",
+      "titleEn": "Si + imparfait → conditional: the hypothesis",
+      "bodyEn": "To imagine a situation that is not real now, French uses a fixed pair: si + IMPARFAIT in the condition, CONDITIONAL in the result. « Si j'avais plus de vacances, je partirais en Grèce. » The two halves can swap places without changing anything: « Je partirais en Grèce si j'avais plus de vacances. » One absolute rule: never put a conditional straight after si — « si j'aurais » does not exist in French, and it is the single most recognisable learner error. Compare with the real plan, which uses si + PRÉSENT and the futur: « Si j'ai des vacances, je partirai en Grèce. » Finally, the conditional also works as a future seen from the past: « Il a dit qu'il arriverait dimanche » — from Monday's point of view, Sunday was still ahead.",
+      "bodyFr": "Pour imaginer une situation qui n'est pas réelle, le français utilise un couple fixe : si + IMPARFAIT dans la condition, CONDITIONNEL dans le résultat. « Si j'avais plus de vacances, je partirais en Grèce. » On peut inverser les deux parties, le sens ne change pas. Règle absolue : jamais de conditionnel juste après « si » — « si j'aurais » n'existe pas. Quand le projet est réel, on emploie si + présent et le futur : « Si j'ai des vacances, je partirai en Grèce. » Le conditionnel sert aussi de futur dans le passé : « Il a dit qu'il arriverait dimanche. »",
+      "examples": [
+        {
+          "fr": "Si nous partions plus tôt, nous éviterions les embouteillages.",
+          "en": "If we left earlier, we would avoid the traffic jams.",
+          "highlight": "partions → éviterions"
+        },
+        {
+          "fr": "Nous éviterions les embouteillages si nous partions plus tôt.",
+          "en": "We would avoid the traffic jams if we left earlier.",
+          "highlight": "éviterions … partions"
+        },
+        {
+          "fr": "Si j'ai le temps demain, je passerai à l'agence.",
+          "en": "If I have time tomorrow, I'll drop by the agency.",
+          "highlight": "ai → passerai"
+        },
+        {
+          "fr": "Elle a dit qu'elle arriverait dimanche.",
+          "en": "She said she would arrive on Sunday.",
+          "highlight": "arriverait"
+        }
+      ],
+      "visual": "timeline"
+    },
+    {
+      "kind": "practice",
+      "titleFr": "Pratique 3 — hypothèses et transfert",
+      "titleEn": "Practice 3 — hypotheses and transfer",
+      "itemIds": [
+        "b11-m04-i21",
+        "b11-m04-i22",
+        "b11-m04-i23",
+        "b11-m04-i24"
+      ]
+    },
+    {
+      "kind": "practice",
+      "titleFr": "Compréhension orale",
+      "titleEn": "Listening comprehension",
+      "itemIds": [
+        "b11-m04-i25",
+        "b11-m04-i26",
+        "b11-m04-i27",
+        "b11-m04-i28",
+        "b11-m04-i29",
+        "b11-m04-i30"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "b11-m04-i01",
+      "type": "clozeLemma",
+      "point": "conditionnel",
+      "difficulty": 1,
+      "instructionFr": "Complète avec le verbe entre parenthèses au conditionnel présent.",
+      "instructionEn": "Fill in the verb in brackets in the present conditional.",
+      "promptFr": "Si j'avais plus de vacances, je ___ (partir) en Italie au mois de mai.",
+      "answer": "partirais",
+      "accepted": [
+        "je partirais"
+      ],
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "Si + imparfait → conditionnel dans le résultat",
+        "tagEn": "Si + imparfait → conditional in the result",
+        "whyEn": "The condition « Si j'avais plus de vacances » is imaginary, not a real plan, so the result must be in the conditional. The form is the future stem partir- plus the imparfait ending -ais: partirais. Writing « je partirai » would announce a real departure, which contradicts the imaginary condition.",
+        "whyFr": "La condition « Si j'avais plus de vacances » est imaginaire : ce n'est pas un projet réel. Le résultat se met donc au conditionnel. On prend le radical du futur partir- et la terminaison de l'imparfait -ais : partirais. Avec « je partirai », on annoncerait un vrai départ, ce qui ne va pas avec cette condition.",
+        "moreExamples": [
+          {
+            "fr": "Si j'avais plus de vacances, je partirais en Italie.",
+            "noteEn": "imaginary → conditional",
+            "noteFr": "situation imaginaire → conditionnel"
+          },
+          {
+            "fr": "Si j'ai des vacances en mai, je partirai en Italie.",
+            "noteEn": "real plan → si + présent + futur",
+            "noteFr": "projet réel → si + présent + futur"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m04-i02",
+      "type": "cloze",
+      "point": "conditionnel",
+      "difficulty": 1,
+      "instructionFr": "Complète la demande polie avec le verbe « vouloir » au conditionnel présent.",
+      "instructionEn": "Complete the polite request with the verb « vouloir » in the present conditional.",
+      "promptFr": "Bonjour, je ___ réserver une chambre pour deux nuits, s'il vous plaît.",
+      "answer": "voudrais",
+      "accepted": [
+        "je voudrais"
+      ],
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "« Je voudrais » : la demande polie",
+        "tagEn": "« Je voudrais »: the polite request",
+        "whyEn": "At a reception desk, « je veux » sounds like an order. French softens the request with the conditional: « je voudrais ». The stem is the irregular future stem voudr-, plus the imparfait ending -ais. This is one of the most frequent conditionals in everyday travel French.",
+        "whyFr": "À la réception d'un hôtel, « je veux » sonne comme un ordre. Le français adoucit la demande avec le conditionnel : « je voudrais ». Le radical est celui du futur, voudr-, plus la terminaison -ais de l'imparfait. C'est un des conditionnels les plus fréquents quand on voyage.",
+        "moreExamples": [
+          {
+            "fr": "Je voudrais un aller-retour pour Lille.",
+            "noteEn": "polite → conditional",
+            "noteFr": "poli → conditionnel"
+          },
+          {
+            "fr": "Je veux un aller-retour pour Lille.",
+            "noteEn": "blunt, almost rude at a counter",
+            "noteFr": "brutal, presque impoli au guichet"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m04-i03",
+      "type": "transform",
+      "point": "conditionnel",
+      "difficulty": 2,
+      "instructionFr": "Transforme la demande pour qu'elle soit plus polie. Utilise le verbe « pouvoir » au conditionnel présent.",
+      "instructionEn": "Rewrite the request so that it sounds more polite. Use the verb « pouvoir » in the present conditional.",
+      "promptFr": "Transforme : « Vous pouvez m'aider ? »",
+      "keyword": "pourriez",
+      "answer": "Pourriez-vous m'aider ?",
+      "accepted": [
+        "Vous pourriez m'aider ?",
+        "Est-ce que vous pourriez m'aider ?"
+      ],
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "« Pourriez-vous… ? » adoucit la demande",
+        "tagEn": "« Pourriez-vous… ? » softens the request",
+        "whyEn": "« Vous pouvez… ? » asks whether someone is physically able; « Pourriez-vous… ? » asks whether they are willing, and that distance is exactly what makes it polite. The stem is the irregular future stem pourr-, plus the imparfait ending -iez. Inversion (Pourriez-vous) is the most formal version, but « Vous pourriez… ? » works too.",
+        "whyFr": "« Vous pouvez… ? » demande si la personne en est capable ; « Pourriez-vous… ? » demande si elle veut bien, et c'est cette distance qui rend la phrase polie. Le radical est celui du futur, pourr-, avec la terminaison -iez de l'imparfait. L'inversion est la forme la plus formelle, mais « Vous pourriez… ? » est correct aussi.",
+        "moreExamples": [
+          {
+            "fr": "Pourriez-vous fermer la fenêtre ?",
+            "noteEn": "polite request → conditional",
+            "noteFr": "demande polie → conditionnel"
+          },
+          {
+            "fr": "Vous pouvez fermer la fenêtre ?",
+            "noteEn": "direct, fine between friends only",
+            "noteFr": "direct, acceptable seulement entre amis"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m04-i04",
+      "type": "clozeLemma",
+      "point": "conditionnel",
+      "difficulty": 2,
+      "instructionFr": "Complète le conseil avec le verbe entre parenthèses au conditionnel présent.",
+      "instructionEn": "Complete the piece of advice with the verb in brackets in the present conditional.",
+      "promptFr": "Ton trajet dure sept heures : tu ___ (devoir) partir très tôt le matin.",
+      "answer": "devrais",
+      "accepted": [
+        "tu devrais"
+      ],
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "Conseil : « tu devrais » + infinitif",
+        "tagEn": "Advice: « tu devrais » + infinitive",
+        "whyEn": "« Tu dois partir » states an obligation someone imposes; « tu devrais partir » offers advice the other person is free to refuse. Advice between friends almost always takes the conditional. The form comes from the irregular future stem devr- plus -ais.",
+        "whyFr": "« Tu dois partir » exprime une obligation imposée ; « tu devrais partir » donne un conseil que l'autre reste libre de refuser. Entre amis, le conseil se met presque toujours au conditionnel. La forme vient du radical du futur devr- avec la terminaison -ais.",
+        "moreExamples": [
+          {
+            "fr": "Tu devrais vérifier l'horaire avant de partir.",
+            "noteEn": "advice → conditional",
+            "noteFr": "conseil → conditionnel"
+          },
+          {
+            "fr": "Tu dois présenter ton passeport à la douane.",
+            "noteEn": "real obligation → présent",
+            "noteFr": "obligation réelle → présent"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m04-i05",
+      "type": "clozeLemma",
+      "point": "conditionnel",
+      "difficulty": 1,
+      "instructionFr": "Complète avec le verbe entre parenthèses au conditionnel présent.",
+      "instructionEn": "Fill in the verb in brackets in the present conditional.",
+      "promptFr": "Nous ___ (prendre) volontiers un guide, mais le tarif est vraiment trop élevé.",
+      "answer": "prendrions",
+      "accepted": [
+        "nous prendrions"
+      ],
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "Radical du futur prendr- + terminaison -ions",
+        "tagEn": "Future stem prendr- + ending -ions",
+        "whyEn": "« Volontiers » plus the objection « mais le tarif est trop élevé » shows the hiring is not happening: it is a wish, not a plan, so the conditional is required. Build it from the future stem prendr- and the imparfait ending -ions. « Nous prendrons » would announce a real decision and contradict the second half of the sentence.",
+        "whyFr": "« Volontiers » et l'objection « mais le tarif est trop élevé » montrent que l'action ne se réalise pas : c'est un souhait, pas un projet. Il faut donc le conditionnel : radical du futur prendr- et terminaison -ions de l'imparfait. « Nous prendrons » annoncerait une vraie décision, ce qui contredirait la deuxième partie de la phrase.",
+        "moreExamples": [
+          {
+            "fr": "Nous prendrions bien un taxi, mais il n'y en a aucun.",
+            "noteEn": "wish blocked by reality → conditional",
+            "noteFr": "souhait bloqué par la réalité → conditionnel"
+          },
+          {
+            "fr": "Nous prendrons le bus de dix heures, c'est décidé.",
+            "noteEn": "settled plan → futur simple",
+            "noteFr": "décision prise → futur simple"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m04-i06",
+      "type": "clozeLemma",
+      "point": "conditionnel",
+      "difficulty": 1,
+      "instructionFr": "Complète avec le verbe entre parenthèses au conditionnel présent.",
+      "instructionEn": "Fill in the verb in brackets in the present conditional.",
+      "promptFr": "À ta place, j'___ (aller) à la gare bien en avance.",
+      "answer": "irais",
+      "accepted": [
+        "j'irais"
+      ],
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "« À ta place… » impose le conditionnel",
+        "tagEn": "« À ta place… » forces the conditional",
+        "whyEn": "« À ta place » means « if I were you » — an imaginary situation, since the speaker is not the other person. Everything that follows is therefore conditional. Aller keeps its irregular future stem ir-, giving j'irais, never « j'allerais ».",
+        "whyFr": "« À ta place » signifie « si j'étais toi » : c'est une situation imaginaire, puisque la personne qui parle n'est pas l'autre. Tout ce qui suit se met donc au conditionnel. Aller garde son radical irrégulier ir- : j'irais, et jamais « j'allerais ».",
+        "moreExamples": [
+          {
+            "fr": "À ta place, j'irais dormir tout de suite.",
+            "noteEn": "imaginary swap → conditional",
+            "noteFr": "situation imaginaire → conditionnel"
+          },
+          {
+            "fr": "Demain, j'irai à la gare à sept heures.",
+            "noteEn": "real plan → futur simple",
+            "noteFr": "projet réel → futur simple"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m04-i07",
+      "type": "clozeLemma",
+      "point": "fut-simple",
+      "difficulty": 2,
+      "instructionFr": "Le projet est décidé et certain. Complète avec le verbe entre parenthèses au futur simple.",
+      "instructionEn": "The plan is settled and certain. Fill in the verb in brackets in the simple future.",
+      "promptFr": "C'est décidé : l'été prochain, nous ___ (visiter) la Corse avec les enfants.",
+      "answer": "visiterons",
+      "accepted": [
+        "nous visiterons"
+      ],
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "Projet certain → futur simple (-ons), pas conditionnel (-ions)",
+        "tagEn": "Certain plan → futur simple (-ons), not conditional (-ions)",
+        "whyEn": "« C'est décidé » marks the trip as real and settled, so the futur simple is the right tense: visiterons. The conditional « visiterions » would turn the same sentence into an imaginary project and clash with « c'est décidé ». Both forms share the stem visiter-; only the ending tells the learner and the listener which world we are in.",
+        "whyFr": "« C'est décidé » montre que le voyage est réel : on emploie donc le futur simple, visiterons. Le conditionnel « visiterions » transformerait la phrase en projet imaginaire et contredirait « c'est décidé ». Les deux formes partagent le radical visiter- : seule la terminaison indique de quel monde on parle.",
+        "moreExamples": [
+          {
+            "fr": "L'été prochain, nous visiterons la Corse.",
+            "noteEn": "certain → futur simple",
+            "noteFr": "certain → futur simple"
+          },
+          {
+            "fr": "Avec plus de temps, nous visiterions aussi la Sardaigne.",
+            "noteEn": "hypothetical → conditional",
+            "noteFr": "hypothétique → conditionnel"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m04-i08",
+      "type": "clozeLemma",
+      "point": "conditionnel",
+      "difficulty": 2,
+      "instructionFr": "Complète avec le verbe entre parenthèses au conditionnel présent.",
+      "instructionEn": "Fill in the verb in brackets in the present conditional.",
+      "promptFr": "Si nous avions deux semaines, nous ___ (visiter) aussi la Sardaigne.",
+      "answer": "visiterions",
+      "accepted": [
+        "nous visiterions"
+      ],
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "Hypothèse : si + imparfait → conditionnel en -ions",
+        "tagEn": "Hypothesis: si + imparfait → conditional in -ions",
+        "whyEn": "« Si nous avions deux semaines » is imaginary — we do not have them — so the result goes into the conditional: visiterions. Compare with the previous sentence: visiterons (futur, a real plan) against visiterions (conditional, an idea). The extra [i] is the only signal, and it carries the whole meaning.",
+        "whyFr": "« Si nous avions deux semaines » est imaginaire : nous ne les avons pas. Le résultat se met donc au conditionnel : visiterions. Compare avec la phrase précédente : visiterons (futur, projet réel) et visiterions (conditionnel, idée). Ce petit [i] est le seul signal, mais il porte tout le sens.",
+        "moreExamples": [
+          {
+            "fr": "Si nous avions deux semaines, nous irions jusqu'en Sicile.",
+            "noteEn": "si + imparfait → conditional",
+            "noteFr": "si + imparfait → conditionnel"
+          },
+          {
+            "fr": "Nous irons jusqu'en Sicile, les billets sont pris.",
+            "noteEn": "tickets bought → futur simple",
+            "noteFr": "billets achetés → futur simple"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m04-i09",
+      "type": "errorCorrect",
+      "point": "conditionnel",
+      "difficulty": 2,
+      "instructionFr": "Trouve le verbe mal conjugué et corrige-le.",
+      "instructionEn": "Find the wrongly conjugated verb and correct it.",
+      "promptFr": "« Si j'avais le choix, je voyagerai toujours en train. »",
+      "errorSpan": "voyagerai",
+      "fix": "voyagerais",
+      "fixAccepted": [
+        "je voyagerais"
+      ],
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "Après si + imparfait, le résultat est au conditionnel",
+        "tagEn": "After si + imparfait, the result is conditional",
+        "whyEn": "The si-clause is in the imparfait (« si j'avais »), which sets up an imaginary world; the main clause must then be conditional, so voyagerai (futur) becomes voyagerais. In speech the two are near-identical, which is why this slip survives so long — but on paper the final -s is the only thing telling the reader that the trip is hypothetical.",
+        "whyFr": "La proposition avec si est à l'imparfait (« si j'avais »), ce qui installe un monde imaginaire ; la proposition principale doit alors être au conditionnel : voyagerai (futur) devient voyagerais. À l'oral, les deux formes se ressemblent beaucoup, et c'est pour cela que l'erreur dure longtemps. À l'écrit, ce -s final est le seul indice que le voyage est hypothétique.",
+        "moreExamples": [
+          {
+            "fr": "Si j'avais le choix, je voyagerais toujours en train.",
+            "noteEn": "imaginary → conditional",
+            "noteFr": "imaginaire → conditionnel"
+          },
+          {
+            "fr": "Si j'ai le choix demain, je voyagerai en train.",
+            "noteEn": "real option → si + présent + futur",
+            "noteFr": "possibilité réelle → si + présent + futur"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m04-i10",
+      "type": "clozeLemma",
+      "point": "conditionnel",
+      "difficulty": 1,
+      "instructionFr": "Complète la question polie avec le verbe entre parenthèses au conditionnel présent.",
+      "instructionEn": "Complete the polite question with the verb in brackets in the present conditional.",
+      "promptFr": "Excusez-moi, vous ___ (pouvoir) me dire à quelle heure part le prochain bus ?",
+      "answer": "pourriez",
+      "accepted": [
+        "vous pourriez"
+      ],
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "Demande polie à un inconnu → « vous pourriez »",
+        "tagEn": "Polite request to a stranger → « vous pourriez »",
+        "whyEn": "You are stopping a stranger, so the request needs the softening the conditional provides: « vous pourriez » instead of the flat « vous pouvez ». Pouvoir uses the irregular future stem pourr-, and the vous ending of the imparfait is -iez: pourriez.",
+        "whyFr": "On s'adresse à un inconnu : la demande a besoin de la douceur du conditionnel, « vous pourriez » plutôt que « vous pouvez ». Pouvoir utilise le radical irrégulier du futur pourr-, et la terminaison de l'imparfait pour vous est -iez : pourriez.",
+        "moreExamples": [
+          {
+            "fr": "Vous pourriez me dire où se trouve le guichet ?",
+            "noteEn": "stranger → conditional",
+            "noteFr": "inconnu → conditionnel"
+          },
+          {
+            "fr": "Tu peux me dire l'heure ?",
+            "noteEn": "close friend → présent is fine",
+            "noteFr": "ami proche → le présent suffit"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m04-i11",
+      "type": "transform",
+      "point": "conditionnel",
+      "difficulty": 2,
+      "instructionFr": "Mets la phrase au conditionnel présent.",
+      "instructionEn": "Put the sentence into the present conditional.",
+      "promptFr": "Transforme : « Ils font le tour de la Bretagne à vélo. »",
+      "keyword": "feraient",
+      "answer": "Ils feraient le tour de la Bretagne à vélo.",
+      "accepted": [],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "Faire → radical fer- + terminaison -aient",
+        "tagEn": "Faire → stem fer- + ending -aient",
+        "whyEn": "Faire has the irregular future stem fer-, and the ils ending of the imparfait is -aient, so the conditional is feraient. Do not confuse it with the futur feront: feraient describes something imagined, feront something planned. The written ending is long but completely silent.",
+        "whyFr": "Faire a un radical de futur irrégulier, fer-, et la terminaison de l'imparfait pour ils est -aient : cela donne feraient. Ne le confonds pas avec le futur feront : feraient décrit une chose imaginée, feront une chose prévue. La terminaison écrite est longue, mais elle ne s'entend pas.",
+        "moreExamples": [
+          {
+            "fr": "Ils feraient le tour de la Corse s'ils avaient un mois.",
+            "noteEn": "imagined → feraient",
+            "noteFr": "imaginé → feraient"
+          },
+          {
+            "fr": "Ils feront le tour de la Corse en juillet, c'est réservé.",
+            "noteEn": "booked → feront",
+            "noteFr": "réservé → feront"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m04-i12",
+      "type": "reorder",
+      "point": "conditionnel",
+      "difficulty": 2,
+      "instructionFr": "Remets les mots dans l'ordre pour former une question polie. La ponctuation est déjà placée.",
+      "instructionEn": "Put the words in order to build a polite question. The punctuation is already in place.",
+      "promptFr": "une / chambre / auriez / libre / vous / est-ce que",
+      "tokens": [
+        "une",
+        "chambre",
+        "auriez",
+        "libre",
+        "vous",
+        "est-ce que"
+      ],
+      "order": [
+        "est-ce que",
+        "vous",
+        "auriez",
+        "une",
+        "chambre",
+        "libre"
+      ],
+      "feedback": {
+        "errorClass": "word-order",
+        "tagFr": "« Est-ce que » + sujet + verbe au conditionnel",
+        "tagEn": "« Est-ce que » + subject + conditional verb",
+        "whyEn": "« Est-ce que » opens the question and is immediately followed by the normal subject-verb order, so nothing is inverted: est-ce que vous auriez. The conditional auriez turns a plain availability check into a discreet request, which is why hotel guests use it at the desk. The adjective libre follows the noun chambre, as classifying adjectives normally do.",
+        "whyFr": "« Est-ce que » ouvre la question et se construit ensuite avec l'ordre normal sujet + verbe : est-ce que vous auriez. Il n'y a donc pas d'inversion. Le conditionnel auriez transforme une simple vérification en demande discrète, très utile à la réception d'un hôtel. L'adjectif libre se place après le nom chambre, comme la plupart des adjectifs qui classent.",
+        "moreExamples": [
+          {
+            "fr": "Est-ce que vous auriez une table près de la fenêtre ?",
+            "noteEn": "est-ce que + subject + conditional",
+            "noteFr": "est-ce que + sujet + conditionnel"
+          },
+          {
+            "fr": "Auriez-vous une table près de la fenêtre ?",
+            "noteEn": "inversion: the more formal variant",
+            "noteFr": "inversion : variante plus formelle"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m04-i13",
+      "type": "cloze",
+      "point": "conditionnel",
+      "difficulty": 1,
+      "instructionFr": "Complète avec le verbe « pouvoir » au conditionnel présent (question polie avec inversion).",
+      "instructionEn": "Fill in the verb « pouvoir » in the present conditional (polite question with inversion).",
+      "promptFr": "Excusez-moi, ___-vous m'indiquer le quai numéro cinq ?",
+      "answer": "pourriez",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "« Pourriez-vous… ? » : la formule de service",
+        "tagEn": "« Pourriez-vous… ? »: the service formula",
+        "whyEn": "In a station, « Pourriez-vous m'indiquer… ? » is the standard way to ask a stranger for directions. The inversion pourriez-vous adds formality, and the conditional adds politeness; together they make the request comfortable for both people. « Pouvez-vous » is not wrong, but it sounds noticeably drier.",
+        "whyFr": "Dans une gare, « Pourriez-vous m'indiquer… ? » est la formule habituelle pour demander son chemin à un inconnu. L'inversion pourriez-vous ajoute de la formalité et le conditionnel ajoute de la politesse : ensemble, ils rendent la demande agréable pour les deux personnes. « Pouvez-vous » n'est pas faux, mais c'est nettement plus sec.",
+        "moreExamples": [
+          {
+            "fr": "Pourriez-vous répéter, s'il vous plaît ?",
+            "noteEn": "polite request → conditional",
+            "noteFr": "demande polie → conditionnel"
+          },
+          {
+            "fr": "Sauriez-vous où se trouve la consigne ?",
+            "noteEn": "same softening, with savoir",
+            "noteFr": "même adoucissement, avec savoir"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m04-i14",
+      "type": "translate",
+      "point": "conditionnel",
+      "difficulty": 2,
+      "instructionFr": "Traduis la phrase en français. Utilise le conditionnel présent.",
+      "instructionEn": "Translate the sentence into French. Use the present conditional.",
+      "promptFr": "Traduis : “We would like to change seats.”",
+      "answer": "Nous voudrions changer de place.",
+      "accepted": [
+        "Nous aimerions changer de place.",
+        "On voudrait changer de place.",
+        "On aimerait changer de place.",
+        "Nous souhaiterions changer de place.",
+        "Nous voudrions changer de siège.",
+        "Nous aimerions changer de siège.",
+        "On voudrait changer de siège.",
+        "On aimerait changer de siège."
+      ],
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "« Nous voudrions » : vouloir au conditionnel, nous",
+        "tagEn": "« Nous voudrions »: vouloir in the conditional, nous",
+        "whyEn": "English « would like » is the everyday polite want, and French renders it with the conditional of vouloir or aimer: nous voudrions, nous aimerions. The stem is the irregular voudr-, the nous ending is -ions. In spoken French « on voudrait » is just as common, and « changer de place » or « changer de siège » both work on board.",
+        "whyFr": "L'anglais « would like » correspond à une demande polie ordinaire ; en français, on utilise le conditionnel de vouloir ou d'aimer : nous voudrions, nous aimerions. Le radical est voudr-, irrégulier, et la terminaison pour nous est -ions. À l'oral, « on voudrait » est tout aussi courant, et l'on dit aussi bien « changer de place » que « changer de siège » à bord.",
+        "moreExamples": [
+          {
+            "fr": "Nous voudrions changer de place, s'il vous plaît.",
+            "noteEn": "polite request on board",
+            "noteFr": "demande polie à bord"
+          },
+          {
+            "fr": "Nous voulons changer de place.",
+            "noteEn": "présent: a demand, not a request",
+            "noteFr": "présent : une exigence, pas une demande"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m04-i15",
+      "type": "transform",
+      "point": "conditionnel",
+      "difficulty": 2,
+      "instructionFr": "Transforme l'ordre en conseil. Utilise « devoir » au conditionnel présent.",
+      "instructionEn": "Turn the order into advice. Use « devoir » in the present conditional.",
+      "promptFr": "Transforme : « Tu dois arriver deux heures avant le vol. »",
+      "keyword": "devrais",
+      "answer": "Tu devrais arriver deux heures avant le vol.",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "Ordre → conseil : dois → devrais",
+        "tagEn": "Order → advice: dois → devrais",
+        "whyEn": "« Tu dois » presents the two hours as a rule imposed on the listener; « tu devrais » presents them as the speaker's recommendation, which the listener may weigh up. Only the verb changes: the future stem devr- takes the imparfait ending -ais. Nothing else in the sentence moves.",
+        "whyFr": "« Tu dois » présente les deux heures comme une règle imposée ; « tu devrais » les présente comme une recommandation que l'autre reste libre d'évaluer. Seul le verbe change : le radical du futur devr- reçoit la terminaison -ais de l'imparfait. Le reste de la phrase ne bouge pas.",
+        "moreExamples": [
+          {
+            "fr": "Tu devrais enregistrer ta valise en ligne.",
+            "noteEn": "advice → conditional",
+            "noteFr": "conseil → conditionnel"
+          },
+          {
+            "fr": "Tu dois montrer ta carte d'embarquement.",
+            "noteEn": "rule of the airport → présent",
+            "noteFr": "règle de l'aéroport → présent"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m04-i16",
+      "type": "clozeLemma",
+      "point": "conditionnel",
+      "difficulty": 2,
+      "instructionFr": "Complète avec le verbe entre parenthèses au conditionnel présent.",
+      "instructionEn": "Fill in the verb in brackets in the present conditional.",
+      "promptFr": "Vous êtes épuisés : vous ___ (faire) mieux de dormir une nuit sur place.",
+      "answer": "feriez",
+      "accepted": [
+        "vous feriez"
+      ],
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "« Vous feriez mieux de » + infinitif : conseil ferme",
+        "tagEn": "« Vous feriez mieux de » + infinitive: firm advice",
+        "whyEn": "« Faire mieux de » only exists in the conditional: the expression itself compares the real situation with a better imaginary one, so a présent form would break it. Faire uses the future stem fer-, and the vous ending is -iez: feriez. It is stronger than « vous devriez » — closer to « you'd be better off ».",
+        "whyFr": "L'expression « faire mieux de » n'existe qu'au conditionnel : elle compare la situation réelle à une meilleure situation imaginaire, et le présent la rendrait impossible. Faire prend le radical du futur fer- et la terminaison -iez : feriez. C'est plus fort que « vous devriez ».",
+        "moreExamples": [
+          {
+            "fr": "Tu ferais mieux de réserver tout de suite.",
+            "noteEn": "firm advice → ferais mieux de",
+            "noteFr": "conseil ferme → ferais mieux de"
+          },
+          {
+            "fr": "Tu devrais réserver tout de suite.",
+            "noteEn": "softer version of the same advice",
+            "noteFr": "version plus douce du même conseil"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m04-i17",
+      "type": "errorCorrect",
+      "point": "conditionnel",
+      "difficulty": 2,
+      "instructionFr": "Trouve le verbe mal conjugué dans cette demande au guichet et corrige-le.",
+      "instructionEn": "Find the wrongly conjugated verb in this request at the ticket desk and correct it.",
+      "promptFr": "« Bonjour, je voudrai un aller-retour pour Lille, s'il vous plaît. »",
+      "errorSpan": "voudrai",
+      "fix": "voudrais",
+      "fixAccepted": [
+        "je voudrais"
+      ],
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "« Je voudrais », jamais « je voudrai », pour demander",
+        "tagEn": "« Je voudrais », never « je voudrai », to ask for something",
+        "whyEn": "« Je voudrai » is the futur simple and would mean « I will want », which makes no sense in a request happening right now. The polite formula is fixed: je voudrais, with the final -s of the conditional. Since the two forms sound the same, the mistake is invisible in speech but very visible on a written form.",
+        "whyFr": "« Je voudrai » est un futur simple et signifierait « je voudrai plus tard », ce qui n'a aucun sens pour une demande faite maintenant. La formule polie est figée : je voudrais, avec le -s final du conditionnel. Comme les deux formes se prononcent de la même façon, l'erreur ne s'entend pas, mais elle se voit tout de suite à l'écrit.",
+        "moreExamples": [
+          {
+            "fr": "Je voudrais réserver une place côté couloir.",
+            "noteEn": "request now → conditional",
+            "noteFr": "demande maintenant → conditionnel"
+          },
+          {
+            "fr": "Je réserverai ma place demain matin.",
+            "noteEn": "real future action → futur simple",
+            "noteFr": "action future réelle → futur simple"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m04-i18",
+      "type": "dictation",
+      "point": "conditionnel",
+      "difficulty": 2,
+      "instructionFr": "Écoute et écris la phrase exactement.",
+      "instructionEn": "Listen and write the sentence exactly.",
+      "promptFr": "Écoute la phrase et écris-la (une demande à la réception d'un hôtel).",
+      "answer": "Nous aimerions réserver deux chambres pour la nuit de samedi.",
+      "accepted": [],
+      "strictAccents": true,
+      "homophoneStrict": true,
+      "audio": "audio/b11-m04/b11-m04-i18.mp3",
+      "audioSlow": "audio/b11-m04/b11-m04-i18-slow.mp3",
+      "tts": {
+        "text": "Nous aimerions réserver deux chambres pour la nuit de samedi.",
+        "voice": "denise",
+        "slow": true
+      },
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "aimerions (conditionnel) ≠ aimerons (futur)",
+        "tagEn": "aimerions (conditional) ≠ aimerons (futur)",
+        "whyEn": "The audible difference between aimerons and aimerions is the small [i] before the ending, and it is the whole grammar of the sentence: aimerions makes this a polite request, aimerons would announce a future feeling. Also listen for the infinitive réserver: after aimerions, the second verb stays in the infinitive, spelled -er, never -é.",
+        "whyFr": "Entre aimerons et aimerions, la seule différence audible est le petit [i] devant la terminaison, et c'est là que se joue toute la grammaire : aimerions fait une demande polie, aimerons annoncerait un sentiment futur. Écoute aussi l'infinitif réserver : après aimerions, le deuxième verbe reste à l'infinitif, écrit -er et jamais -é.",
+        "moreExamples": [
+          {
+            "fr": "Nous aimerions réserver deux chambres.",
+            "noteEn": "polite request → conditional + infinitive",
+            "noteFr": "demande polie → conditionnel + infinitif"
+          },
+          {
+            "fr": "Nous avons réservé deux chambres.",
+            "noteEn": "past participle -é, a completed booking",
+            "noteFr": "participe passé -é, réservation faite"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m04-i19",
+      "type": "clozeLemma",
+      "point": "pc-vs-imp",
+      "difficulty": 2,
+      "instructionFr": "Complète la proposition avec « si » : le verbe entre parenthèses se met à l'imparfait.",
+      "instructionEn": "Complete the si-clause: the verb in brackets goes into the imparfait.",
+      "promptFr": "Si tu ___ (avoir) un peu plus de temps, tu pourrais visiter le Mont-Saint-Michel.",
+      "answer": "avais",
+      "accepted": [
+        "tu avais"
+      ],
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "Jamais de conditionnel après « si » : si + imparfait",
+        "tagEn": "Never a conditional after « si »: si + imparfait",
+        "whyEn": "In a hypothesis, the two halves split the work: si takes the imparfait (avais), and the result takes the conditional (pourrais). « Si tu aurais » is the classic error and is simply not French. Notice that the conditional pourrais is already there in the second half, which is what tells you the first half must be imaginary.",
+        "whyFr": "Dans une hypothèse, les deux parties se partagent le travail : après « si », on met l'imparfait (avais), et le résultat prend le conditionnel (pourrais). « Si tu aurais » est l'erreur classique et n'existe pas en français. Le conditionnel pourrais est déjà présent dans la deuxième partie : c'est lui qui indique que la première est imaginaire.",
+        "moreExamples": [
+          {
+            "fr": "Si tu avais le temps, tu visiterais Saint-Malo aussi.",
+            "noteEn": "si + imparfait → conditional",
+            "noteFr": "si + imparfait → conditionnel"
+          },
+          {
+            "fr": "Si tu as le temps demain, visite Saint-Malo.",
+            "noteEn": "real possibility → si + présent",
+            "noteFr": "possibilité réelle → si + présent"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m04-i20",
+      "type": "clozeLemma",
+      "point": "conditionnel",
+      "difficulty": 2,
+      "instructionFr": "Complète avec le verbe entre parenthèses au conditionnel présent.",
+      "instructionEn": "Fill in the verb in brackets in the present conditional.",
+      "promptFr": "Ce ___ (être) plus simple de réserver en ligne que de faire la queue au guichet.",
+      "answer": "serait",
+      "accepted": [
+        "ce serait"
+      ],
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "« Ce serait » : donner un avis avec prudence",
+        "tagEn": "« Ce serait »: giving an opinion carefully",
+        "whyEn": "« C'est plus simple » states a fact; « ce serait plus simple » presents the same idea as a suggestion the other person can still refuse. Être has the irregular future stem ser-, and the il/elle/ce ending is -ait: serait. This is one of the most useful conditionals for making a proposal sound open.",
+        "whyFr": "« C'est plus simple » énonce un fait ; « ce serait plus simple » présente la même idée comme une suggestion que l'autre peut encore refuser. Être a un radical de futur irrégulier, ser-, et la terminaison pour il, elle ou ce est -ait : serait. C'est un des conditionnels les plus utiles pour proposer sans imposer.",
+        "moreExamples": [
+          {
+            "fr": "Ce serait plus simple de se retrouver à la gare.",
+            "noteEn": "suggestion → conditional",
+            "noteFr": "suggestion → conditionnel"
+          },
+          {
+            "fr": "C'est plus simple de se retrouver à la gare.",
+            "noteEn": "flat statement of fact",
+            "noteFr": "constat direct"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m04-i21",
+      "type": "cloze",
+      "point": "conditionnel",
+      "difficulty": 3,
+      "instructionFr": "Complète avec le verbe « faire » au conditionnel présent.",
+      "instructionEn": "Fill in the verb « faire » in the present conditional.",
+      "promptFr": "Si je gagnais au loto, je ___ le tour du monde en bateau avec mon frère.",
+      "answer": "ferais",
+      "accepted": [
+        "je ferais"
+      ],
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "Rêve : si + imparfait → conditionnel (fer- + -ais)",
+        "tagEn": "Daydream: si + imparfait → conditional (fer- + -ais)",
+        "whyEn": "« Si je gagnais au loto » is the classic unreal hypothesis — winning is not expected — so the result belongs in the conditional: ferais. The stem is the irregular fer-, not « faire- ». Compare with the everyday plan « Si je gagne assez d'argent cette année, je ferai un grand voyage », where the futur simple is used because the condition is realistic.",
+        "whyFr": "« Si je gagnais au loto » est l'hypothèse irréelle par excellence : on ne s'attend pas à gagner. Le résultat se met donc au conditionnel : ferais, avec le radical irrégulier fer-, jamais « faire- ». Compare avec un projet réaliste : « Si je gagne assez d'argent cette année, je ferai un grand voyage », où le futur simple convient.",
+        "moreExamples": [
+          {
+            "fr": "Si je gagnais au loto, je ferais le tour du monde.",
+            "noteEn": "unreal → conditional",
+            "noteFr": "irréel → conditionnel"
+          },
+          {
+            "fr": "Si je gagne assez cette année, je ferai un grand voyage.",
+            "noteEn": "realistic → si + présent + futur",
+            "noteFr": "réaliste → si + présent + futur"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m04-i22",
+      "type": "clozeLemma",
+      "point": "pc-vs-imp",
+      "difficulty": 3,
+      "instructionFr": "Complète la proposition avec « si » : le verbe entre parenthèses se met à l'imparfait.",
+      "instructionEn": "Complete the si-clause: the verb in brackets goes into the imparfait.",
+      "promptFr": "Si vous ___ (être) à ma place, est-ce que vous accepteriez une escale de huit heures ?",
+      "answer": "étiez",
+      "accepted": [
+        "vous étiez"
+      ],
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "si + imparfait (étiez) → conditionnel (accepteriez)",
+        "tagEn": "si + imparfait (étiez) → conditional (accepteriez)",
+        "whyEn": "The speaker asks the listener to imagine being someone else, which cannot be true, so si takes the imparfait: étiez. The main clause already carries the conditional accepteriez. « Si vous seriez » would put two conditionals in the same hypothesis, and French allows only one — in the result.",
+        "whyFr": "On demande à l'autre d'imaginer qu'il est quelqu'un d'autre : c'est impossible dans la réalité, donc « si » prend l'imparfait, étiez. La principale porte déjà le conditionnel accepteriez. « Si vous seriez » mettrait deux conditionnels dans la même hypothèse : le français n'en accepte qu'un, celui du résultat.",
+        "moreExamples": [
+          {
+            "fr": "Si vous étiez à ma place, vous refuseriez aussi.",
+            "noteEn": "imparfait after si, conditional in the result",
+            "noteFr": "imparfait après si, conditionnel dans le résultat"
+          },
+          {
+            "fr": "Vous étiez à Lyon quand le train est parti.",
+            "noteEn": "plain imparfait: a past background",
+            "noteFr": "imparfait simple : décor du passé"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m04-i23",
+      "type": "translate",
+      "point": "conditionnel",
+      "difficulty": 3,
+      "instructionFr": "Traduis la phrase en français. Utilise le conditionnel présent.",
+      "instructionEn": "Translate the sentence into French. Use the present conditional.",
+      "promptFr": "Traduis : “She said that she would arrive on Sunday.”",
+      "answer": "Elle a dit qu'elle arriverait dimanche.",
+      "accepted": [
+        "Elle a dit qu'elle arriverait le dimanche suivant."
+      ],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "Futur dans le passé : « a dit qu'elle arriverait »",
+        "tagEn": "Future in the past: « a dit qu'elle arriverait »",
+        "whyEn": "Here the conditional is not a hypothesis at all: it is the future seen from a past moment. When she spoke, Sunday was still ahead of her, so French replaces the futur arrivera by the conditional arriverait. This is exactly what English does with « would ». A common trap is writing « elle a dit qu'elle arrivera », which mixes a past report with a present-day future.",
+        "whyFr": "Ici, le conditionnel n'exprime pas une hypothèse : c'est le futur vu depuis un moment passé. Au moment où elle parle, dimanche est encore devant elle : le français remplace donc le futur arrivera par le conditionnel arriverait. L'anglais fait la même chose avec « would ». Attention à l'erreur fréquente « elle a dit qu'elle arrivera », qui mélange un récit passé et un futur d'aujourd'hui.",
+        "moreExamples": [
+          {
+            "fr": "Il a promis qu'il nous attendrait à la gare.",
+            "noteEn": "future seen from the past → conditional",
+            "noteFr": "futur vu du passé → conditionnel"
+          },
+          {
+            "fr": "Il promet qu'il nous attendra à la gare.",
+            "noteEn": "promise made now → futur simple",
+            "noteFr": "promesse faite maintenant → futur simple"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m04-i24",
+      "type": "errorCorrect",
+      "point": "fut-simple",
+      "difficulty": 3,
+      "instructionFr": "Trouve le verbe mal conjugué et corrige-le.",
+      "instructionEn": "Find the wrongly conjugated verb and correct it.",
+      "promptFr": "« Quand nous serions à Lyon, nous t'enverrons une photo du vieux quartier. »",
+      "errorSpan": "serions",
+      "fix": "serons",
+      "fixAccepted": [
+        "nous serons"
+      ],
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "Après « quand », projet certain → futur simple",
+        "tagEn": "After « quand », a certain plan → futur simple",
+        "whyEn": "The second half, nous t'enverrons, is a plain futur simple: the trip is really happening. French keeps both verbs in the same real future after quand, so serions (conditional) must become serons. Only si + imparfait opens an imaginary world; quand does not.",
+        "whyFr": "La deuxième partie, nous t'enverrons, est un futur simple : le voyage est bien prévu. Après « quand », le français garde les deux verbes dans le même futur réel : serions (conditionnel) doit donc devenir serons. Seul « si » + imparfait ouvre un monde imaginaire ; « quand » ne le fait pas.",
+        "moreExamples": [
+          {
+            "fr": "Quand nous serons à Lyon, nous t'enverrons une photo.",
+            "noteEn": "quand + futur, certain",
+            "noteFr": "quand + futur, certain"
+          },
+          {
+            "fr": "Si nous étions à Lyon, nous t'enverrions une photo.",
+            "noteEn": "si + imparfait → conditional",
+            "noteFr": "si + imparfait → conditionnel"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m04-i25",
+      "type": "cloze",
+      "point": "conditionnel",
+      "difficulty": 2,
+      "instructionFr": "Écoute le dialogue, puis complète la phrase de l'employé avec le verbe « être » au conditionnel présent.",
+      "instructionEn": "Listen to the dialogue, then complete the clerk's sentence with the verb « être » in the present conditional.",
+      "promptFr": "L'employé explique : « Si vous preniez le direct, vous ___ à Marseille à midi. »",
+      "answer": "seriez",
+      "accepted": [
+        "vous seriez"
+      ],
+      "feedback": {
+        "errorClass": "comprehension",
+        "tagFr": "si + imparfait (preniez) → conditionnel (seriez)",
+        "tagEn": "si + imparfait (preniez) → conditional (seriez)",
+        "whyEn": "The clerk is describing an option the traveller has not chosen yet, so he builds a hypothesis: si + preniez (imparfait) in the condition, seriez (conditional) in the result. The stem is ser-, the vous ending is -iez. Hearing seriez rather than serez is what tells you this is still an offer, not a confirmed itinerary.",
+        "whyFr": "L'employé décrit une possibilité que la voyageuse n'a pas encore choisie : il construit donc une hypothèse, si + preniez (imparfait) dans la condition et seriez (conditionnel) dans le résultat. Le radical est ser-, la terminaison pour vous est -iez. C'est le fait d'entendre seriez et non serez qui montre qu'il s'agit encore d'une proposition.",
+        "moreExamples": [
+          {
+            "fr": "Si vous partiez maintenant, vous seriez à l'heure.",
+            "noteEn": "offer/hypothesis → conditional",
+            "noteFr": "proposition/hypothèse → conditionnel"
+          },
+          {
+            "fr": "Vous serez à Marseille à midi, c'est réservé.",
+            "noteEn": "confirmed → futur simple",
+            "noteFr": "confirmé → futur simple"
+          }
+        ]
+      },
+      "listeningId": "b11-m04-l1"
+    },
+    {
+      "id": "b11-m04-i26",
+      "type": "translate",
+      "point": "conditionnel",
+      "difficulty": 3,
+      "instructionFr": "Écoute le début du dialogue, puis traduis en français la première demande de la voyageuse.",
+      "instructionEn": "Listen to the beginning of the dialogue, then translate the traveller's first request into French.",
+      "promptFr": "Traduis : “I would like a ticket for Marseille, please.”",
+      "answer": "Je voudrais un billet pour Marseille, s'il vous plaît.",
+      "accepted": [
+        "J'aimerais un billet pour Marseille, s'il vous plaît."
+      ],
+      "feedback": {
+        "errorClass": "comprehension",
+        "tagFr": "« Je voudrais » + nom : la formule du guichet",
+        "tagEn": "« Je voudrais » + noun: the ticket-desk formula",
+        "whyEn": "The traveller opens with the standard counter formula: « je voudrais » followed directly by the thing she wants, then « s'il vous plaît ». No preposition is needed between voudrais and un billet. « Je veux un billet » would be understood but sounds abrupt, and French speakers rarely use it with a stranger who is serving them.",
+        "whyFr": "La voyageuse commence par la formule habituelle du guichet : « je voudrais » suivi directement de l'objet demandé, puis « s'il vous plaît ». Il n'y a pas de préposition entre voudrais et un billet. « Je veux un billet » se comprend, mais reste brusque : on l'emploie rarement avec une personne qui nous rend service.",
+        "moreExamples": [
+          {
+            "fr": "Je voudrais deux places pour le train de midi.",
+            "noteEn": "counter formula → je voudrais + noun",
+            "noteFr": "formule du guichet → je voudrais + nom"
+          },
+          {
+            "fr": "J'aimerais un renseignement, s'il vous plaît.",
+            "noteEn": "same politeness, with aimer",
+            "noteFr": "même politesse, avec aimer"
+          }
+        ]
+      },
+      "listeningId": "b11-m04-l1"
+    },
+    {
+      "id": "b11-m04-i27",
+      "type": "errorCorrect",
+      "point": "conditionnel",
+      "difficulty": 3,
+      "instructionFr": "Voici un résumé du dialogue. Trouve le verbe mal conjugué et corrige-le.",
+      "instructionEn": "Here is a summary of the dialogue. Find the wrongly conjugated verb and correct it.",
+      "promptFr": "« L'employé dit que la voyageuse pourra aussi prendre le train de neuf heures. »",
+      "errorSpan": "pourra",
+      "fix": "pourrait",
+      "fixAccepted": [
+        "elle pourrait"
+      ],
+      "feedback": {
+        "errorClass": "comprehension",
+        "tagFr": "L'employé propose (pourrait), il n'annonce pas (pourra)",
+        "tagEn": "The clerk suggests (pourrait), he doesn't announce (pourra)",
+        "whyEn": "In the recording the clerk says « Vous pourriez aussi prendre celui de neuf heures » — a suggestion among several options. A summary must keep that nuance, so the reported verb stays conditional: pourrait. « Pourra » would state that the nine o'clock train is settled, which the dialogue never says.",
+        "whyFr": "Dans l'enregistrement, l'employé dit : « Vous pourriez aussi prendre celui de neuf heures. » C'est une proposition parmi d'autres. Le résumé doit garder cette nuance : le verbe rapporté reste au conditionnel, pourrait. « Pourra » affirmerait que le train de neuf heures est décidé, ce que le dialogue ne dit jamais.",
+        "moreExamples": [
+          {
+            "fr": "Il dit qu'elle pourrait aussi voyager de nuit.",
+            "noteEn": "reported suggestion → conditional",
+            "noteFr": "proposition rapportée → conditionnel"
+          },
+          {
+            "fr": "Il dit qu'elle pourra monter dès l'ouverture des portes.",
+            "noteEn": "reported certainty → futur simple",
+            "noteFr": "certitude rapportée → futur simple"
+          }
+        ]
+      },
+      "listeningId": "b11-m04-l1"
+    },
+    {
+      "id": "b11-m04-i28",
+      "type": "cloze",
+      "point": "fut-simple",
+      "difficulty": 2,
+      "instructionFr": "Écoute l'annonce, puis complète avec le verbe « partir » au temps employé dans l'enregistrement.",
+      "instructionEn": "Listen to the announcement, then fill in the verb « partir » in the tense used in the recording.",
+      "promptFr": "L'annonce précise que le train à destination de Bordeaux ___ avec quarante minutes de retard.",
+      "answer": "partira",
+      "accepted": [
+        "il partira"
+      ],
+      "feedback": {
+        "errorClass": "comprehension",
+        "tagFr": "Information certaine → futur simple (partira)",
+        "tagEn": "Certain information → futur simple (partira)",
+        "whyEn": "The delay is a fact the company is confirming, not a possibility, so the announcement uses the futur simple partira. The conditional partirait would suggest the departure is only one option among several, which would be strange in an official announcement. Later in the same recording the conditional does appear — but only for suggestions and hypotheses.",
+        "whyFr": "Le retard est un fait que la compagnie confirme, pas une possibilité : l'annonce emploie donc le futur simple partira. Le conditionnel partirait laisserait entendre que le départ n'est qu'une option parmi d'autres, ce qui serait étrange dans une annonce officielle. Le conditionnel apparaît plus loin dans le même enregistrement, mais seulement pour des propositions et des hypothèses.",
+        "moreExamples": [
+          {
+            "fr": "Le train partira du quai numéro deux.",
+            "noteEn": "official fact → futur simple",
+            "noteFr": "fait officiel → futur simple"
+          },
+          {
+            "fr": "Le train partirait plus tôt si l'incident était réglé.",
+            "noteEn": "hypothesis → conditional",
+            "noteFr": "hypothèse → conditionnel"
+          }
+        ]
+      },
+      "listeningId": "b11-m04-l2"
+    },
+    {
+      "id": "b11-m04-i29",
+      "type": "cloze",
+      "point": "conditionnel",
+      "difficulty": 2,
+      "instructionFr": "Écoute l'annonce, puis complète avec le verbe « avoir » au conditionnel présent.",
+      "instructionEn": "Listen to the announcement, then fill in the verb « avoir » in the present conditional.",
+      "promptFr": "Les voyageurs qui ___ une correspondance à Poitiers doivent aller au guichet numéro trois.",
+      "answer": "auraient",
+      "accepted": [
+        "qui auraient"
+      ],
+      "feedback": {
+        "errorClass": "comprehension",
+        "tagFr": "Cas possible, non vérifié → conditionnel (auraient)",
+        "tagEn": "Possible, unverified case → conditional (auraient)",
+        "whyEn": "The company does not know who actually has a connection, so it describes a possible case rather than a fact: « les voyageurs qui auraient une correspondance ». This cautious conditional is very frequent in public announcements and administrative French. The stem is the irregular aur-, and the ils ending is -aient.",
+        "whyFr": "La compagnie ignore qui a réellement une correspondance : elle décrit donc un cas possible, pas un fait, avec « les voyageurs qui auraient une correspondance ». Ce conditionnel de prudence est très fréquent dans les annonces publiques et le français administratif. Le radical est aur-, irrégulier, et la terminaison pour ils est -aient.",
+        "moreExamples": [
+          {
+            "fr": "Les personnes qui auraient perdu un bagage sont priées de se présenter à l'accueil.",
+            "noteEn": "unverified case → conditional",
+            "noteFr": "cas non vérifié → conditionnel"
+          },
+          {
+            "fr": "Les voyageurs qui ont une correspondance descendent ici.",
+            "noteEn": "verified fact → présent",
+            "noteFr": "fait vérifié → présent"
+          }
+        ]
+      },
+      "listeningId": "b11-m04-l2"
+    },
+    {
+      "id": "b11-m04-i30",
+      "type": "translate",
+      "point": "conditionnel",
+      "difficulty": 3,
+      "instructionFr": "Écoute l'annonce, puis traduis en français le conseil donné aux voyageurs. Utilise « devoir ».",
+      "instructionEn": "Listen to the announcement, then translate the advice given to travellers into French. Use « devoir ».",
+      "promptFr": "Traduis : “You should do it before departure.”",
+      "answer": "Vous devriez le faire avant le départ.",
+      "accepted": [
+        "Vous devriez le faire avant le départ du train."
+      ],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "comprehension",
+        "tagFr": "« Vous devriez » + infinitif, avec le pronom le devant",
+        "tagEn": "« Vous devriez » + infinitive, with the pronoun le in front",
+        "whyEn": "English « should » corresponds to devoir in the conditional: vous devriez. The object pronoun le replaces « annuler votre trajet » and stands immediately before the infinitive faire, not before devriez. « Vous devrez » would be a future obligation, which is not what the announcement advises.",
+        "whyFr": "L'anglais « should » correspond à devoir au conditionnel : vous devriez. Le pronom le remplace « annuler votre trajet » et se place juste devant l'infinitif faire, pas devant devriez. « Vous devrez » exprimerait une obligation future, ce qui n'est pas le conseil donné dans l'annonce.",
+        "moreExamples": [
+          {
+            "fr": "Vous devriez le confirmer avant midi.",
+            "noteEn": "advice → devriez + pronoun + infinitive",
+            "noteFr": "conseil → devriez + pronom + infinitif"
+          },
+          {
+            "fr": "Vous devrez présenter votre billet à bord.",
+            "noteEn": "future obligation → futur simple",
+            "noteFr": "obligation future → futur simple"
+          }
+        ]
+      },
+      "listeningId": "b11-m04-l2"
+    },
+    {
+      "id": "b11-m04-x01",
+      "type": "mcq",
+      "point": "conditionnel",
+      "difficulty": 2,
+      "instructionFr": "Choisis la forme qui convient.",
+      "instructionEn": "Choose the right form.",
+      "promptFr": "Si j'avais deux jours de plus, je ___ une nuit à Strasbourg.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "resterai"
+        },
+        {
+          "id": "b",
+          "textFr": "resterais"
+        },
+        {
+          "id": "c",
+          "textFr": "restais"
+        }
+      ],
+      "correctOption": "b",
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "si + imparfait → conditionnel dans le résultat",
+        "tagEn": "si + imparfait → conditional in the result",
+        "whyEn": "« Si j'avais deux jours de plus » says the opposite of reality — those two days do not exist — so the result takes the conditional resterais. The futur resterai would announce a real extra night, which the condition rules out, and the imparfait restais would describe a past habit rather than a hypothesis about now.",
+        "whyFr": "« Si j'avais deux jours de plus » dit le contraire de la réalité : ces deux jours n'existent pas. Le résultat prend donc le conditionnel resterais. Le futur resterai annoncerait une nuit supplémentaire bien réelle, ce que la condition exclut, et l'imparfait restais décrirait une habitude passée, pas une hypothèse sur le présent.",
+        "optionWhy": {
+          "a": {
+            "en": "« Resterai » is the futur simple: it announces a real extra night, which contradicts the imaginary condition « si j'avais deux jours de plus ».",
+            "fr": "« Resterai » est un futur simple : il annonce une nuit supplémentaire bien réelle, ce qui contredit la condition imaginaire « si j'avais deux jours de plus »."
+          },
+          "c": {
+            "en": "« Restais » is the imparfait — no -r- before the ending — so it would describe a past habit, not an imagined situation in the present.",
+            "fr": "« Restais » est un imparfait — pas de -r- devant la terminaison — il décrirait donc une habitude passée, pas une situation imaginée au présent."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Si le musée était ouvert le lundi, je resterais un jour de plus.",
+            "noteEn": "hypothesis → conditional",
+            "noteFr": "hypothèse → conditionnel"
+          },
+          {
+            "fr": "Chaque été, je restais une semaine chez ma tante à Annecy.",
+            "noteEn": "past habit → imparfait",
+            "noteFr": "habitude passée → imparfait"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m04-x02",
+      "type": "mcq",
+      "point": "conditionnel",
+      "difficulty": 2,
+      "instructionFr": "Choisis la forme qui convient à une demande polie.",
+      "instructionEn": "Choose the form that fits a polite request.",
+      "promptFr": "Bonsoir, ___-vous me réserver une table pour deux personnes ?",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "pourrez"
+        },
+        {
+          "id": "b",
+          "textFr": "pouviez"
+        },
+        {
+          "id": "c",
+          "textFr": "pourriez"
+        }
+      ],
+      "correctOption": "c",
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "Demande polie → conditionnel « pourriez-vous »",
+        "tagEn": "Polite request → conditional « pourriez-vous »",
+        "whyEn": "The speaker is asking a stranger for a service right now, and French softens that with the conditional: pourriez-vous. The futur pourrez would ask about a future ability, and the imparfait pouviez would refer to the past; neither can make a request in the present.",
+        "whyFr": "On demande un service à un inconnu, maintenant : le français adoucit cette demande avec le conditionnel, pourriez-vous. Le futur pourrez interrogerait sur une capacité future et l'imparfait pouviez renverrait au passé : ni l'un ni l'autre ne peut formuler une demande au présent.",
+        "optionWhy": {
+          "a": {
+            "en": "« Pourrez-vous » is the futur simple: it asks whether the person will be able to later, not whether they are willing to do it now.",
+            "fr": "« Pourrez-vous » est un futur simple : il demande si la personne pourra plus tard, pas si elle veut bien le faire maintenant."
+          },
+          "b": {
+            "en": "« Pouviez-vous » is the imparfait: it points to the past and cannot open a request made at this moment.",
+            "fr": "« Pouviez-vous » est un imparfait : il renvoie au passé et ne peut pas ouvrir une demande faite à cet instant."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Pourriez-vous m'appeler un taxi ?",
+            "noteEn": "request now → conditional",
+            "noteFr": "demande maintenant → conditionnel"
+          },
+          {
+            "fr": "Pourrez-vous nous rejoindre demain soir ?",
+            "noteEn": "genuine question about the future",
+            "noteFr": "vraie question sur l'avenir"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m04-x03",
+      "type": "mcq",
+      "point": "conditionnel",
+      "difficulty": 3,
+      "instructionFr": "Choisis la forme qui convient.",
+      "instructionEn": "Choose the right form.",
+      "promptFr": "Vous avez huit heures de route : vous ___ mieux de prendre le train de nuit.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "feriez"
+        },
+        {
+          "id": "b",
+          "textFr": "ferez"
+        },
+        {
+          "id": "c",
+          "textFr": "faisiez"
+        }
+      ],
+      "correctOption": "a",
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "« Faire mieux de » n'existe qu'au conditionnel",
+        "tagEn": "« Faire mieux de » only exists in the conditional",
+        "whyEn": "The expression « faire mieux de » compares the real situation with a better imaginary one, so it is locked into the conditional: vous feriez mieux de. « Vous ferez mieux de » and « vous faisiez mieux de » are not used in French for advice, because neither the futur nor the imparfait can carry that comparison with an unreal alternative.",
+        "whyFr": "L'expression « faire mieux de » compare la situation réelle à une meilleure situation imaginaire : elle est donc figée au conditionnel, vous feriez mieux de. « Vous ferez mieux de » et « vous faisiez mieux de » ne s'emploient pas pour conseiller, car ni le futur ni l'imparfait ne peuvent porter cette comparaison avec une solution irréelle.",
+        "optionWhy": {
+          "b": {
+            "en": "« Ferez » is the futur simple; « vous ferez mieux de » is not the French formula for advice and sounds like a prediction about a future action.",
+            "fr": "« Ferez » est un futur simple : « vous ferez mieux de » n'est pas la formule française du conseil et ressemble à une prédiction."
+          },
+          "c": {
+            "en": "« Faisiez » is the imparfait: it would place the advice in the past, which makes no sense for a decision the person has not yet taken.",
+            "fr": "« Faisiez » est un imparfait : il placerait le conseil dans le passé, ce qui n'a pas de sens pour une décision encore à prendre."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Tu ferais mieux de dormir avant de conduire.",
+            "noteEn": "firm advice → conditional",
+            "noteFr": "conseil ferme → conditionnel"
+          },
+          {
+            "fr": "Tu devrais dormir avant de conduire.",
+            "noteEn": "softer advice, same tense",
+            "noteFr": "conseil plus doux, même temps"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m04-x04",
+      "type": "mcq",
+      "point": "fut-simple",
+      "difficulty": 2,
+      "instructionFr": "Choisis la forme qui convient.",
+      "instructionEn": "Choose the right form.",
+      "promptFr": "Les billets sont achetés : dimanche prochain, ils ___ à Toulouse vers midi.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "arriveraient"
+        },
+        {
+          "id": "b",
+          "textFr": "arrivaient"
+        },
+        {
+          "id": "c",
+          "textFr": "arriveront"
+        }
+      ],
+      "correctOption": "c",
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "Fait certain → futur simple (-ront), pas conditionnel (-raient)",
+        "tagEn": "Certain fact → futur simple (-ront), not conditional (-raient)",
+        "whyEn": "« Les billets sont achetés » makes the arrival a settled fact, so the futur simple arriveront is required. The conditional arriveraient would present it as an unverified possibility, and the imparfait arrivaient would send the sentence into the past, which « dimanche prochain » forbids.",
+        "whyFr": "« Les billets sont achetés » présente l'arrivée comme un fait certain : il faut donc le futur simple arriveront. Le conditionnel arriveraient en ferait une possibilité non vérifiée, et l'imparfait arrivaient renverrait au passé, ce que « dimanche prochain » interdit.",
+        "optionWhy": {
+          "a": {
+            "en": "« Arriveraient » is the conditional: it would suggest the arrival is only possible, which contradicts tickets that are already bought.",
+            "fr": "« Arriveraient » est un conditionnel : il suggérerait une arrivée seulement possible, ce qui contredit des billets déjà achetés."
+          },
+          "b": {
+            "en": "« Arrivaient » is the imparfait and refers to the past; it cannot be combined with « dimanche prochain ».",
+            "fr": "« Arrivaient » est un imparfait et renvoie au passé : il ne peut pas se combiner avec « dimanche prochain »."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Ils arriveront à Toulouse vers midi, c'est confirmé.",
+            "noteEn": "confirmed → futur simple",
+            "noteFr": "confirmé → futur simple"
+          },
+          {
+            "fr": "Sans grève, ils arriveraient vers midi.",
+            "noteEn": "condition attached → conditional",
+            "noteFr": "condition attachée → conditionnel"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m04-x05",
+      "type": "mcq",
+      "point": "pc-vs-imp",
+      "difficulty": 2,
+      "instructionFr": "Choisis la forme qui convient après « si ».",
+      "instructionEn": "Choose the right form after « si ».",
+      "promptFr": "Si tu ___ moins de bagages, tu paierais beaucoup moins cher.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "aurais"
+        },
+        {
+          "id": "b",
+          "textFr": "avais"
+        },
+        {
+          "id": "c",
+          "textFr": "auras"
+        }
+      ],
+      "correctOption": "b",
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "Après « si », imparfait — jamais de conditionnel",
+        "tagEn": "After « si », imparfait — never a conditional",
+        "whyEn": "The result clause already carries the conditional paierais, which means the condition must be in the imparfait: si tu avais. French never allows a conditional immediately after si, so « si tu aurais » is impossible. « Si tu auras » is equally impossible: si never introduces a futur in a hypothesis of this kind.",
+        "whyFr": "Le résultat porte déjà le conditionnel paierais : la condition doit donc être à l'imparfait, si tu avais. Le français n'accepte jamais de conditionnel juste après « si » : « si tu aurais » est impossible. « Si tu auras » l'est tout autant, car « si » n'introduit pas de futur dans ce type d'hypothèse.",
+        "optionWhy": {
+          "a": {
+            "en": "« Si tu aurais » is the classic error: French never puts a conditional directly after si — the condition takes the imparfait.",
+            "fr": "« Si tu aurais » est l'erreur classique : le français ne met jamais de conditionnel juste après « si », la condition prend l'imparfait."
+          },
+          "c": {
+            "en": "« Si tu auras » is impossible too: after si, a hypothesis uses the présent (real) or the imparfait (imaginary), never the futur.",
+            "fr": "« Si tu auras » est également impossible : après « si », l'hypothèse emploie le présent (réel) ou l'imparfait (imaginaire), jamais le futur."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Si tu avais moins de bagages, tu voyagerais plus vite.",
+            "noteEn": "si + imparfait → conditional",
+            "noteFr": "si + imparfait → conditionnel"
+          },
+          {
+            "fr": "Si tu as moins de bagages, tu paieras moins cher.",
+            "noteEn": "real case → si + présent + futur",
+            "noteFr": "cas réel → si + présent + futur"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m04-x06",
+      "type": "vfn",
+      "point": "conditionnel",
+      "difficulty": 1,
+      "instructionFr": "Vrai ou faux ?",
+      "instructionEn": "True or false?",
+      "promptFr": "Dans « Si j'avais le temps, je viendrais avec toi », le verbe qui suit « si » est au conditionnel.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "Vrai"
+        },
+        {
+          "id": "b",
+          "textFr": "Faux"
+        }
+      ],
+      "correctOption": "b",
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "Après « si » : imparfait (avais), pas conditionnel",
+        "tagEn": "After « si »: imparfait (avais), not conditional",
+        "whyEn": "The verb after si is « avais », an imparfait. The conditional in this sentence is « viendrais », and it belongs to the result clause. The division of labour is fixed: si + imparfait on one side, conditional on the other.",
+        "whyFr": "Le verbe qui suit « si » est « avais », un imparfait. Le conditionnel de la phrase est « viendrais », et il appartient à la proposition résultat. Le partage est fixe : si + imparfait d'un côté, conditionnel de l'autre.",
+        "optionWhy": {
+          "a": {
+            "en": "Answering « Vrai » confuses the two halves: « avais » is an imparfait, and only « viendrais » is a conditional.",
+            "fr": "Répondre « Vrai » confond les deux parties : « avais » est un imparfait, et seul « viendrais » est un conditionnel."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Si j'avais le temps, je viendrais avec toi.",
+            "noteEn": "avais = imparfait, viendrais = conditional",
+            "noteFr": "avais = imparfait, viendrais = conditionnel"
+          },
+          {
+            "fr": "Si j'ai le temps, je viendrai avec toi.",
+            "noteEn": "real version: présent + futur",
+            "noteFr": "version réelle : présent + futur"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m04-x07",
+      "type": "vfn",
+      "point": "conditionnel",
+      "difficulty": 2,
+      "instructionFr": "Vrai ou faux ?",
+      "instructionEn": "True or false?",
+      "promptFr": "« Nous partirions à l'aube » présente le départ comme une idée, pas comme une décision prise.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "Vrai"
+        },
+        {
+          "id": "b",
+          "textFr": "Faux"
+        }
+      ],
+      "correctOption": "a",
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "partirions = idée ; partirons = décision",
+        "tagEn": "partirions = idea; partirons = decision",
+        "whyEn": "The ending -ions marks the conditional, which presents the departure as imagined or dependent on something else. The futur « nous partirons » is what announces a decision that has been taken. One [i] separates the two worlds.",
+        "whyFr": "La terminaison -ions marque le conditionnel : le départ est présenté comme imaginé ou dépendant d'autre chose. C'est le futur « nous partirons » qui annonce une décision prise. Un seul [i] sépare les deux mondes.",
+        "optionWhy": {
+          "b": {
+            "en": "Answering « Faux » treats partirions as a futur; but the futur is partirons, and only it announces a settled decision.",
+            "fr": "Répondre « Faux » traite partirions comme un futur ; or le futur est partirons, et lui seul annonce une décision prise."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Nous partirions à l'aube si la route était dégagée.",
+            "noteEn": "idea, conditional",
+            "noteFr": "idée, conditionnel"
+          },
+          {
+            "fr": "Nous partirons à l'aube, le réveil est réglé.",
+            "noteEn": "decision, futur simple",
+            "noteFr": "décision, futur simple"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m04-x08",
+      "type": "cloze",
+      "point": "conditionnel",
+      "difficulty": 2,
+      "instructionFr": "Complète avec le verbe « être » au conditionnel présent.",
+      "instructionEn": "Fill in the verb « être » in the present conditional.",
+      "promptFr": "Excusez-moi, ___-il possible de changer de wagon ?",
+      "answer": "serait",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "« Serait-il possible… ? » : demande très polie",
+        "tagEn": "« Serait-il possible… ? »: a very polite request",
+        "whyEn": "« Serait-il possible de… ? » is a fixed polite formula: the conditional makes the request indirect, as if the speaker were only checking whether the world allows it. Être takes the irregular future stem ser- and the il ending -ait. « Est-il possible » is correct but noticeably more direct.",
+        "whyFr": "« Serait-il possible de… ? » est une formule polie figée : le conditionnel rend la demande indirecte, comme si l'on vérifiait simplement que la chose est envisageable. Être prend le radical irrégulier ser- et la terminaison -ait pour il. « Est-il possible » est correct, mais nettement plus direct.",
+        "moreExamples": [
+          {
+            "fr": "Serait-il possible d'avancer notre départ ?",
+            "noteEn": "very polite → conditional",
+            "noteFr": "très poli → conditionnel"
+          },
+          {
+            "fr": "Est-il possible d'avancer notre départ ?",
+            "noteEn": "correct but more direct",
+            "noteFr": "correct mais plus direct"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m04-x09",
+      "type": "cloze",
+      "point": "conditionnel",
+      "difficulty": 2,
+      "instructionFr": "Complète avec un verbe de déplacement au conditionnel présent (nous).",
+      "instructionEn": "Fill in a verb of movement in the present conditional (nous).",
+      "promptFr": "Si les billets n'étaient pas si chers, nous ___ en Grèce chaque été.",
+      "answer": "irions",
+      "accepted": [
+        "nous irions",
+        "partirions",
+        "nous partirions",
+        "voyagerions",
+        "nous voyagerions",
+        "retournerions",
+        "nous retournerions"
+      ],
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "Aller au conditionnel : radical ir- + -ions",
+        "tagEn": "Aller in the conditional: stem ir- + -ions",
+        "whyEn": "The si-clause is in the imparfait and describes something untrue (the tickets are expensive), so the result must be conditional. Aller keeps its irregular future stem ir-, giving nous irions. Any other verb of travel is fine — nous partirions, nous voyagerions, nous retournerions — as long as it is in the conditional; the futur « nous irons » would claim a real yearly trip and contradict the condition.",
+        "whyFr": "La proposition avec « si » est à l'imparfait et décrit une situation fausse (les billets sont chers) : le résultat doit donc être au conditionnel. Aller garde son radical irrégulier ir- : nous irions. Un autre verbe de voyage convient aussi — nous partirions, nous voyagerions, nous retournerions — à condition qu'il soit au conditionnel ; le futur « nous irons » affirmerait un vrai voyage annuel et contredirait la condition.",
+        "moreExamples": [
+          {
+            "fr": "Si les vols étaient moins chers, nous irions en Grèce chaque été.",
+            "noteEn": "si + imparfait → conditional",
+            "noteFr": "si + imparfait → conditionnel"
+          },
+          {
+            "fr": "Cet été, nous irons en Grèce : tout est réservé.",
+            "noteEn": "booked → futur simple",
+            "noteFr": "réservé → futur simple"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m04-x10",
+      "type": "cloze",
+      "point": "pc-vs-imp",
+      "difficulty": 3,
+      "instructionFr": "Complète la proposition avec « si » : le verbe « être » se met à l'imparfait.",
+      "instructionEn": "Complete the si-clause: the verb « être » goes into the imparfait.",
+      "promptFr": "Si vous ___ moins pressés, vous profiteriez beaucoup plus du voyage.",
+      "answer": "étiez",
+      "accepted": [
+        "vous étiez"
+      ],
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "si + imparfait (étiez) → conditionnel (profiteriez)",
+        "tagEn": "si + imparfait (étiez) → conditional (profiteriez)",
+        "whyEn": "The adjective « pressés » requires être, and the presence of the conditional profiteriez in the main clause fixes the tense of the si-clause as imparfait: étiez. « Si vous seriez » would place two conditionals in the same hypothesis, which French does not allow.",
+        "whyFr": "L'adjectif « pressés » impose le verbe être, et le conditionnel profiteriez dans la principale fixe le temps de la proposition avec « si » : ce sera l'imparfait, étiez. « Si vous seriez » mettrait deux conditionnels dans la même hypothèse, ce que le français refuse.",
+        "moreExamples": [
+          {
+            "fr": "Si vous étiez moins pressés, vous verriez plus de choses.",
+            "noteEn": "si + imparfait → conditional",
+            "noteFr": "si + imparfait → conditionnel"
+          },
+          {
+            "fr": "Vous étiez pressés, alors vous avez pris un taxi.",
+            "noteEn": "plain past description → imparfait",
+            "noteFr": "description du passé → imparfait"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m04-x11",
+      "type": "clozeLemma",
+      "point": "conditionnel",
+      "difficulty": 1,
+      "instructionFr": "Complète le conseil avec le verbe entre parenthèses au conditionnel présent.",
+      "instructionEn": "Complete the piece of advice with the verb in brackets in the present conditional.",
+      "promptFr": "Tu ___ (devoir) vérifier l'horaire du dernier bus avant de sortir.",
+      "answer": "devrais",
+      "accepted": [
+        "tu devrais"
+      ],
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "Conseil amical → « tu devrais » (devr- + -ais)",
+        "tagEn": "Friendly advice → « tu devrais » (devr- + -ais)",
+        "whyEn": "The sentence gives friendly advice, not an order, so devoir goes into the conditional: tu devrais. The stem is the irregular devr- and the tu ending of the imparfait is -ais. « Tu dois » would turn the suggestion into an obligation imposed on the listener.",
+        "whyFr": "La phrase donne un conseil amical, pas un ordre : devoir se met donc au conditionnel, tu devrais. Le radical est devr-, irrégulier, et la terminaison de l'imparfait pour tu est -ais. « Tu dois » transformerait la suggestion en obligation imposée.",
+        "moreExamples": [
+          {
+            "fr": "Tu devrais noter le numéro de ton hôtel.",
+            "noteEn": "advice → conditional",
+            "noteFr": "conseil → conditionnel"
+          },
+          {
+            "fr": "Tu dois composter ton billet avant de monter.",
+            "noteEn": "rule → présent",
+            "noteFr": "règle → présent"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m04-x12",
+      "type": "clozeLemma",
+      "point": "conditionnel",
+      "difficulty": 2,
+      "instructionFr": "Complète avec le verbe entre parenthèses au conditionnel présent.",
+      "instructionEn": "Fill in the verb in brackets in the present conditional.",
+      "promptFr": "Ils ___ (venir) avec nous s'ils n'avaient pas de travail ce week-end.",
+      "answer": "viendraient",
+      "accepted": [
+        "ils viendraient"
+      ],
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "Venir → radical viendr- + terminaison -aient",
+        "tagEn": "Venir → stem viendr- + ending -aient",
+        "whyEn": "The condition « s'ils n'avaient pas de travail » is in the imparfait and is untrue, so the result is conditional: viendraient. Venir has the irregular future stem viendr-, and the ils ending of the imparfait is -aient. Note that the result can come before the si-clause without changing the tenses.",
+        "whyFr": "La condition « s'ils n'avaient pas de travail » est à l'imparfait et ne correspond pas à la réalité : le résultat est donc au conditionnel, viendraient. Venir a un radical de futur irrégulier, viendr-, et la terminaison de l'imparfait pour ils est -aient. Le résultat peut précéder la proposition avec « si » : les temps ne changent pas.",
+        "moreExamples": [
+          {
+            "fr": "Ils viendraient volontiers s'ils étaient libres.",
+            "noteEn": "result first, tenses unchanged",
+            "noteFr": "résultat d'abord, temps inchangés"
+          },
+          {
+            "fr": "Ils viendront samedi, ils ont réservé leurs billets.",
+            "noteEn": "settled plan → futur simple",
+            "noteFr": "projet arrêté → futur simple"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m04-x13",
+      "type": "transform",
+      "point": "conditionnel",
+      "difficulty": 2,
+      "instructionFr": "Rends la demande plus polie avec le verbe « vouloir » au conditionnel présent.",
+      "instructionEn": "Make the request more polite using « vouloir » in the present conditional.",
+      "promptFr": "Transforme : « Je veux une chambre avec vue sur mer. »",
+      "keyword": "voudrais",
+      "answer": "Je voudrais une chambre avec vue sur mer.",
+      "accepted": [],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "veux → voudrais : la demande devient acceptable",
+        "tagEn": "veux → voudrais: the request becomes acceptable",
+        "whyEn": "At a hotel desk, « je veux » states a demand and sounds aggressive to a French ear. The conditional voudrais turns the same content into a request the other person can answer freely. Only the verb changes; the rest of the sentence stays exactly as it is.",
+        "whyFr": "À la réception d'un hôtel, « je veux » énonce une exigence et paraît agressif à une oreille française. Le conditionnel voudrais transforme le même contenu en demande à laquelle l'autre peut répondre librement. Seul le verbe change : le reste de la phrase ne bouge pas.",
+        "moreExamples": [
+          {
+            "fr": "Je voudrais une chambre calme, s'il vous plaît.",
+            "noteEn": "polite request",
+            "noteFr": "demande polie"
+          },
+          {
+            "fr": "Je veux une chambre calme.",
+            "noteEn": "sounds like a demand",
+            "noteFr": "sonne comme une exigence"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m04-x14",
+      "type": "transform",
+      "point": "conditionnel",
+      "difficulty": 3,
+      "instructionFr": "Mets la question au conditionnel présent pour l'adoucir.",
+      "instructionEn": "Put the question into the present conditional to soften it.",
+      "promptFr": "Transforme : « Vous savez où se trouve la douane ? »",
+      "keyword": "sauriez",
+      "answer": "Vous sauriez où se trouve la douane ?",
+      "accepted": [
+        "Sauriez-vous où se trouve la douane ?"
+      ],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "Savoir → radical saur- + -iez",
+        "tagEn": "Savoir → stem saur- + -iez",
+        "whyEn": "Savoir has the irregular future stem saur-, which gives the conditional sauriez. « Vous savez… ? » can sound like a test of the other person's knowledge, while « Vous sauriez… ? » or « Sauriez-vous… ? » simply asks for help. Keep the accent on où: without it, « ou » would mean « or » and the question would collapse.",
+        "whyFr": "Savoir a un radical de futur irrégulier, saur-, qui donne le conditionnel sauriez. « Vous savez… ? » peut ressembler à un test des connaissances de l'autre, alors que « Vous sauriez… ? » ou « Sauriez-vous… ? » demande simplement de l'aide. Garde l'accent sur « où » : sans accent, « ou » signifierait « or » et la question n'aurait plus de sens.",
+        "moreExamples": [
+          {
+            "fr": "Sauriez-vous où se trouve la consigne à bagages ?",
+            "noteEn": "polite question → conditional + où",
+            "noteFr": "question polie → conditionnel + où"
+          },
+          {
+            "fr": "Tu préfères le train ou l'avion ?",
+            "noteEn": "choice → ou, no accent",
+            "noteFr": "choix → ou, sans accent"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m04-x15",
+      "type": "translate",
+      "point": "conditionnel",
+      "difficulty": 2,
+      "instructionFr": "Traduis la phrase en français. Vouvoie la personne.",
+      "instructionEn": "Translate the sentence into French. Use the vous form.",
+      "promptFr": "Traduis : “Could you help me carry my suitcase?”",
+      "answer": "Pourriez-vous m'aider à porter ma valise ?",
+      "accepted": [
+        "Est-ce que vous pourriez m'aider à porter ma valise ?",
+        "Vous pourriez m'aider à porter ma valise ?",
+        "M'aideriez-vous à porter ma valise ?",
+        "Est-ce que vous m'aideriez à porter ma valise ?"
+      ],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "aider quelqu'un À faire quelque chose",
+        "tagEn": "aider quelqu'un À faire quelque chose",
+        "whyEn": "English « could you » becomes the conditional pourriez-vous. Then remember the construction: aider takes the preposition à before the following infinitive — aider quelqu'un à faire quelque chose — so « m'aider à porter » and never « m'aider porter » or « m'aider de porter ». The accent on à is obligatory: « a » without it is the verb avoir.",
+        "whyFr": "L'anglais « could you » devient le conditionnel pourriez-vous. Attention ensuite à la construction : aider se construit avec la préposition « à » devant l'infinitif — aider quelqu'un à faire quelque chose. On écrit donc « m'aider à porter », jamais « m'aider porter » ni « m'aider de porter ». L'accent sur « à » est obligatoire : sans accent, « a » est le verbe avoir.",
+        "moreExamples": [
+          {
+            "fr": "Pourriez-vous m'aider à trouver le quai ?",
+            "noteEn": "aider + à + infinitive",
+            "noteFr": "aider + à + infinitif"
+          },
+          {
+            "fr": "Il a une valise très lourde.",
+            "noteEn": "« a » without accent = verb avoir",
+            "noteFr": "« a » sans accent = verbe avoir"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m04-x16",
+      "type": "translate",
+      "point": "fut-simple",
+      "difficulty": 3,
+      "instructionFr": "Traduis la phrase en français. Le projet est certain.",
+      "instructionEn": "Translate the sentence into French. The plan is certain.",
+      "promptFr": "Traduis : “Next summer we will travel to Portugal.”",
+      "answer": "L'été prochain, nous voyagerons au Portugal.",
+      "accepted": [
+        "Nous voyagerons au Portugal l'été prochain.",
+        "L'été prochain, on voyagera au Portugal."
+      ],
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "« will travel » → futur simple (voyagerons), pas -erions",
+        "tagEn": "« will travel » → futur simple (voyagerons), not -erions",
+        "whyEn": "English « will » corresponds to the futur simple, so the nous ending is -ons: voyagerons. Writing voyagerions would translate « would travel » and turn a firm plan into a hypothesis. Note also the preposition: masculine countries take au — au Portugal, au Maroc — while feminine ones take en.",
+        "whyFr": "L'anglais « will » correspond au futur simple : la terminaison pour nous est donc -ons, voyagerons. Écrire voyagerions traduirait « would travel » et transformerait un projet ferme en hypothèse. Attention aussi à la préposition : les pays masculins prennent « au » — au Portugal, au Maroc — et les pays féminins « en ».",
+        "moreExamples": [
+          {
+            "fr": "L'été prochain, nous voyagerons au Portugal.",
+            "noteEn": "will travel → futur simple",
+            "noteFr": "will travel → futur simple"
+          },
+          {
+            "fr": "Avec plus de congés, nous voyagerions au Portugal.",
+            "noteEn": "would travel → conditional",
+            "noteFr": "would travel → conditionnel"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m04-x17",
+      "type": "errorCorrect",
+      "point": "conditionnel",
+      "difficulty": 2,
+      "instructionFr": "Trouve le verbe mal conjugué et corrige-le.",
+      "instructionEn": "Find the wrongly conjugated verb and correct it.",
+      "promptFr": "« À ta place, je prendrai l'avion : le train met neuf heures. »",
+      "errorSpan": "prendrai",
+      "fix": "prendrais",
+      "fixAccepted": [
+        "je prendrais"
+      ],
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "« À ta place » = « si j'étais toi » → conditionnel",
+        "tagEn": "« À ta place » = « si j'étais toi » → conditional",
+        "whyEn": "« À ta place » is a compressed hypothesis: it means « if I were you », a situation that cannot be real. Everything that follows must therefore be conditional: prendrais, not the futur prendrai. The two forms are pronounced almost identically, so only the final -s shows the reader that this is advice.",
+        "whyFr": "« À ta place » est une hypothèse condensée : cela signifie « si j'étais toi », une situation impossible dans la réalité. Ce qui suit doit donc être au conditionnel : prendrais, et non le futur prendrai. Les deux formes se prononcent presque de la même façon : seul le -s final montre au lecteur qu'il s'agit d'un conseil.",
+        "moreExamples": [
+          {
+            "fr": "À ta place, je prendrais l'avion.",
+            "noteEn": "advice → conditional",
+            "noteFr": "conseil → conditionnel"
+          },
+          {
+            "fr": "Demain, je prendrai l'avion de sept heures.",
+            "noteEn": "my real plan → futur simple",
+            "noteFr": "mon projet réel → futur simple"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m04-x18",
+      "type": "dictation",
+      "point": "conditionnel",
+      "difficulty": 3,
+      "instructionFr": "Écoute et écris la phrase exactement.",
+      "instructionEn": "Listen and write the sentence exactly.",
+      "promptFr": "Écoute la phrase et écris-la (un conseil sur les réservations).",
+      "answer": "Si vous réserviez plus tôt, vous paieriez beaucoup moins cher.",
+      "accepted": [
+        "Si vous réserviez plus tôt, vous payeriez beaucoup moins cher."
+      ],
+      "strictAccents": true,
+      "homophoneStrict": true,
+      "audio": "audio/b11-m04/b11-m04-x18.mp3",
+      "audioSlow": "audio/b11-m04/b11-m04-x18-slow.mp3",
+      "tts": {
+        "text": "Si vous réserviez plus tôt, vous paieriez beaucoup moins cher.",
+        "voice": "henri",
+        "slow": true
+      },
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "réserviez (imparfait) → paieriez (conditionnel)",
+        "tagEn": "réserviez (imparfait) → paieriez (conditional)",
+        "whyEn": "Two -iez endings sound the same but do different jobs: réserviez is the imparfait required after si, and paieriez is the conditional of the result, recognisable by the -r- before the ending. Writing « si vous réserveriez » would put a conditional after si, which French forbids. Payer has two standard spellings in this tense, paieriez and payeriez, and both are accepted.",
+        "whyFr": "Deux terminaisons en -iez se prononcent de la même façon mais n'ont pas le même rôle : réserviez est l'imparfait exigé après « si », et paieriez est le conditionnel du résultat, reconnaissable au -r- devant la terminaison. Écrire « si vous réserveriez » mettrait un conditionnel après « si », ce que le français interdit. Le verbe payer a deux orthographes correctes à ce temps, paieriez et payeriez : les deux sont acceptées.",
+        "moreExamples": [
+          {
+            "fr": "Si vous réserviez plus tôt, vous paieriez moins cher.",
+            "noteEn": "imparfait after si, conditional in the result",
+            "noteFr": "imparfait après si, conditionnel dans le résultat"
+          },
+          {
+            "fr": "Vous réserviez toujours à la dernière minute.",
+            "noteEn": "plain imparfait: a past habit",
+            "noteFr": "imparfait simple : habitude passée"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m04-x19",
+      "type": "cloze",
+      "point": "conditionnel",
+      "difficulty": 2,
+      "instructionFr": "Écoute de nouveau le dialogue à la gare, puis complète la question de l'employé avec le verbe « partir » au conditionnel présent.",
+      "instructionEn": "Listen to the station dialogue again, then complete the clerk's question with the verb « partir » in the present conditional.",
+      "promptFr": "« Vous ___ quel jour ? »",
+      "answer": "partiriez",
+      "accepted": [
+        "vous partiriez"
+      ],
+      "feedback": {
+        "errorClass": "comprehension",
+        "tagFr": "Question prudente au guichet → « vous partiriez »",
+        "tagEn": "A cautious question at the desk → « vous partiriez »",
+        "whyEn": "Nothing is booked yet, and the clerk does not know when the traveller wants to leave, so he asks with the conditional: « Vous partiriez quel jour ? ». « Vous partez quel jour ? » would presuppose that the departure is already decided. The form is the future stem partir- plus the vous ending -iez of the imparfait.",
+        "whyFr": "Rien n'est encore réservé et l'employé ignore quand la voyageuse veut partir : il pose donc sa question au conditionnel, « Vous partiriez quel jour ? ». « Vous partez quel jour ? » supposerait que le départ est déjà décidé. La forme se construit sur le radical du futur partir- et la terminaison -iez de l'imparfait.",
+        "moreExamples": [
+          {
+            "fr": "Vous rentreriez quel jour, plutôt ?",
+            "noteEn": "nothing booked yet → conditional",
+            "noteFr": "rien n'est encore réservé → conditionnel"
+          },
+          {
+            "fr": "Vous partez quel jour ? Votre billet est déjà pris.",
+            "noteEn": "departure settled → présent",
+            "noteFr": "départ décidé → présent"
+          }
+        ]
+      },
+      "listeningId": "b11-m04-l1"
+    },
+    {
+      "id": "b11-m04-x20",
+      "type": "translate",
+      "point": "conditionnel",
+      "difficulty": 3,
+      "instructionFr": "Écoute de nouveau l'annonce, puis traduis la phrase en français.",
+      "instructionEn": "Listen to the announcement again, then translate the sentence into French.",
+      "promptFr": "Traduis : “Our agents could offer them another solution.”",
+      "answer": "Nos agents pourraient leur proposer une autre solution.",
+      "accepted": [
+        "Nos agents pourraient leur offrir une autre solution."
+      ],
+      "feedback": {
+        "errorClass": "comprehension",
+        "tagFr": "pourraient + COI « leur » devant l'infinitif",
+        "tagEn": "pourraient + indirect object « leur » before the infinitive",
+        "whyEn": "English « could » is rendered by the conditional of pouvoir: pourraient, built on the irregular stem pourr-. « Proposer quelque chose à quelqu'un » governs an indirect object, so the pronoun is leur, not les, and it stands directly before the infinitive proposer. The conditional keeps the announcement cautious: the solution is possible, not promised.",
+        "whyFr": "L'anglais « could » se rend par le conditionnel de pouvoir : pourraient, formé sur le radical irrégulier pourr-. « Proposer quelque chose à quelqu'un » demande un complément indirect : le pronom est donc « leur » et non « les », et il se place juste devant l'infinitif proposer. Le conditionnel garde la prudence de l'annonce : la solution est possible, pas promise.",
+        "moreExamples": [
+          {
+            "fr": "Nos agents pourraient leur proposer un autre train.",
+            "noteEn": "proposer à quelqu'un → leur",
+            "noteFr": "proposer à quelqu'un → leur"
+          },
+          {
+            "fr": "Nos agents pourraient les accompagner jusqu'au quai.",
+            "noteEn": "accompagner quelqu'un → les (direct)",
+            "noteFr": "accompagner quelqu'un → les (direct)"
+          }
+        ]
+      },
+      "listeningId": "b11-m04-l2"
+    },
+    {
+      "id": "b11-m04-x21",
+      "type": "mcq",
+      "point": "conditionnel",
+      "difficulty": 2,
+      "instructionFr": "Choisis la forme qui convient.",
+      "instructionEn": "Choose the right form.",
+      "promptFr": "Si nous avions trois semaines, nous ___ jusqu'en Grèce.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "descendrons"
+        },
+        {
+          "id": "b",
+          "textFr": "descendions"
+        },
+        {
+          "id": "c",
+          "textFr": "descendrions"
+        }
+      ],
+      "correctOption": "c",
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "si + imparfait → conditionnel dans le résultat",
+        "tagEn": "si + imparfait → conditional in the result",
+        "whyEn": "« Si nous avions trois semaines » is untrue, so the result must be conditional: descendrions, with the -r- of the future stem before the ending -ions. The futur descendrons would announce a real trip, and the imparfait descendions would describe a past habit.",
+        "whyFr": "« Si nous avions trois semaines » ne correspond pas à la réalité : le résultat doit donc être au conditionnel, descendrions, avec le -r- du radical du futur devant la terminaison -ions. Le futur descendrons annoncerait un vrai voyage, et l'imparfait descendions décrirait une habitude passée.",
+        "optionWhy": {
+          "a": {
+            "en": "« Descendrons » is the futur simple: it states a real journey, which contradicts the imaginary condition.",
+            "fr": "« Descendrons » est un futur simple : il affirme un voyage réel, ce qui contredit la condition imaginaire."
+          },
+          "b": {
+            "en": "« Descendions » is the imparfait — no -r- before the ending — so it describes the past, not a hypothesis about now.",
+            "fr": "« Descendions » est un imparfait — pas de -r- devant la terminaison — donc il décrit le passé, pas une hypothèse actuelle."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Si nous avions trois semaines, nous descendrions jusqu'en Grèce.",
+            "noteEn": "hypothesis → conditional",
+            "noteFr": "hypothèse → conditionnel"
+          },
+          {
+            "fr": "Chaque été, nous descendions jusqu'en Espagne en voiture.",
+            "noteEn": "past habit → imparfait",
+            "noteFr": "habitude passée → imparfait"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m04-x22",
+      "type": "mcq",
+      "point": "conditionnel",
+      "difficulty": 2,
+      "instructionFr": "Choisis la forme qui convient à une demande polie.",
+      "instructionEn": "Choose the form that fits a polite request.",
+      "promptFr": "Excusez-moi, ___-vous me montrer le chemin jusqu'au quai ?",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "sauriez"
+        },
+        {
+          "id": "b",
+          "textFr": "saurez"
+        },
+        {
+          "id": "c",
+          "textFr": "saviez"
+        }
+      ],
+      "correctOption": "a",
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "« Sauriez-vous… ? » : demander de l'aide poliment",
+        "tagEn": "« Sauriez-vous… ? »: asking for help politely",
+        "whyEn": "Stopping a stranger calls for the conditional: sauriez-vous, built on the irregular future stem saur-. The futur saurez would ask about future knowledge, and the imparfait saviez would ask about the past; neither can make a request happening right now.",
+        "whyFr": "Aborder un inconnu demande le conditionnel : sauriez-vous, formé sur le radical irrégulier saur-. Le futur saurez interrogerait sur un savoir futur et l'imparfait saviez sur le passé : aucun des deux ne peut formuler une demande faite maintenant.",
+        "optionWhy": {
+          "b": {
+            "en": "« Saurez-vous » is the futur simple: it asks whether the person will know later, which is not the point of asking for directions now.",
+            "fr": "« Saurez-vous » est un futur simple : il demande si la personne saura plus tard, ce qui n'a pas de sens pour demander son chemin maintenant."
+          },
+          "c": {
+            "en": "« Saviez-vous » is the imparfait and looks back at the past — it introduces information the person already had, not a request.",
+            "fr": "« Saviez-vous » est un imparfait et renvoie au passé : il introduit une information déjà connue, pas une demande."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Sauriez-vous où se trouve l'arrêt de bus ?",
+            "noteEn": "polite request → conditional",
+            "noteFr": "demande polie → conditionnel"
+          },
+          {
+            "fr": "Saviez-vous que le musée ferme le mardi ?",
+            "noteEn": "giving information about the past",
+            "noteFr": "donner une information sur le passé"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m04-x23",
+      "type": "mcq",
+      "point": "conditionnel",
+      "difficulty": 3,
+      "instructionFr": "Choisis la forme qui convient.",
+      "instructionEn": "Choose the right form.",
+      "promptFr": "À ta place, je ne ___ pas une escale de huit heures.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "prendrai"
+        },
+        {
+          "id": "b",
+          "textFr": "prendrais"
+        },
+        {
+          "id": "c",
+          "textFr": "prenais"
+        }
+      ],
+      "correctOption": "b",
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "« À ta place » = « si j'étais toi » → conditionnel",
+        "tagEn": "« À ta place » = « si j'étais toi » → conditional",
+        "whyEn": "« À ta place » compresses the hypothesis « si j'étais toi », which can never be true, so the verb must be conditional: prendrais. The futur prendrai would describe the speaker's own real plan, and the imparfait prenais would describe a past habit.",
+        "whyFr": "« À ta place » condense l'hypothèse « si j'étais toi », impossible dans la réalité : le verbe doit donc être au conditionnel, prendrais. Le futur prendrai décrirait le projet réel de la personne qui parle, et l'imparfait prenais une habitude passée.",
+        "optionWhy": {
+          "a": {
+            "en": "« Prendrai » is the futur simple: it announces what the speaker will really do, not what he advises the other person.",
+            "fr": "« Prendrai » est un futur simple : il annonce ce que la personne fera vraiment, pas ce qu'elle conseille à l'autre."
+          },
+          "c": {
+            "en": "« Prenais » is the imparfait: it belongs to a past narrative and cannot express advice about a future choice.",
+            "fr": "« Prenais » est un imparfait : il appartient à un récit passé et ne peut pas exprimer un conseil sur un choix à venir."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "À ta place, je ne prendrais pas ce vol.",
+            "noteEn": "advice → conditional",
+            "noteFr": "conseil → conditionnel"
+          },
+          {
+            "fr": "Avant, je prenais toujours le vol de nuit.",
+            "noteEn": "past habit → imparfait",
+            "noteFr": "habitude passée → imparfait"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m04-x24",
+      "type": "mcq",
+      "point": "fut-simple",
+      "difficulty": 2,
+      "instructionFr": "Choisis la forme qui convient.",
+      "instructionEn": "Choose the right form.",
+      "promptFr": "Le train pour Nantes ___ du quai numéro deux dans dix minutes.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "partira"
+        },
+        {
+          "id": "b",
+          "textFr": "partirait"
+        },
+        {
+          "id": "c",
+          "textFr": "partait"
+        }
+      ],
+      "correctOption": "a",
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "Information certaine → futur simple (partira)",
+        "tagEn": "Certain information → futur simple (partira)",
+        "whyEn": "« Dans dix minutes » announces a scheduled, certain departure, which calls for the futur simple partira. The conditional partirait would make it a mere possibility, strange for a station announcement, and the imparfait partait would place the departure in the past.",
+        "whyFr": "« Dans dix minutes » annonce un départ programmé et certain : il faut donc le futur simple partira. Le conditionnel partirait en ferait une simple possibilité, ce qui serait étrange dans une annonce de gare, et l'imparfait partait situerait le départ dans le passé.",
+        "optionWhy": {
+          "b": {
+            "en": "« Partirait » is the conditional: it suggests the departure depends on something else, but the timetable is certain here.",
+            "fr": "« Partirait » est un conditionnel : il laisse entendre que le départ dépend d'autre chose, alors que l'horaire est certain ici."
+          },
+          "c": {
+            "en": "« Partait » is the imparfait and refers to the past; it clashes with « dans dix minutes », which points forward.",
+            "fr": "« Partait » est un imparfait et renvoie au passé : il ne va pas avec « dans dix minutes », qui regarde vers l'avenir."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Le train partira du quai numéro deux.",
+            "noteEn": "timetable → futur simple",
+            "noteFr": "horaire → futur simple"
+          },
+          {
+            "fr": "Le train partirait plus tôt si tout le monde montait vite.",
+            "noteEn": "condition attached → conditional",
+            "noteFr": "condition attachée → conditionnel"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m04-x25",
+      "type": "mcq",
+      "point": "pc-vs-imp",
+      "difficulty": 2,
+      "instructionFr": "Choisis la forme qui convient après « si ».",
+      "instructionEn": "Choose the right form after « si ».",
+      "promptFr": "Si j'___ le temps, je passerais te voir avant mon vol.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "aurais"
+        },
+        {
+          "id": "b",
+          "textFr": "aurai"
+        },
+        {
+          "id": "c",
+          "textFr": "avais"
+        }
+      ],
+      "correctOption": "c",
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "Après « si », imparfait — jamais de conditionnel",
+        "tagEn": "After « si », imparfait — never a conditional",
+        "whyEn": "The main clause is in the conditional (passerais), which fixes the si-clause in the imparfait: si j'avais. « Si j'aurais » is the single most recognisable French error and simply does not exist. « Si j'aurai » is impossible as well, because si never introduces a futur in this pattern.",
+        "whyFr": "La principale est au conditionnel (passerais), ce qui impose l'imparfait après « si » : si j'avais. « Si j'aurais » est l'erreur la plus reconnaissable en français et n'existe tout simplement pas. « Si j'aurai » est impossible également, car « si » n'introduit jamais de futur dans cette structure.",
+        "optionWhy": {
+          "a": {
+            "en": "« Si j'aurais » puts a conditional directly after si, which French forbids: the condition takes the imparfait.",
+            "fr": "« Si j'aurais » met un conditionnel juste après « si », ce que le français interdit : la condition prend l'imparfait."
+          },
+          "b": {
+            "en": "« Si j'aurai » uses the futur after si, which is not possible; only the présent or the imparfait can follow si here.",
+            "fr": "« Si j'aurai » emploie le futur après « si », ce qui est impossible : seuls le présent ou l'imparfait peuvent suivre « si » ici."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Si j'avais le temps, je passerais te voir.",
+            "noteEn": "si + imparfait → conditional",
+            "noteFr": "si + imparfait → conditionnel"
+          },
+          {
+            "fr": "Si j'ai le temps, je passerai te voir.",
+            "noteEn": "real case → si + présent + futur",
+            "noteFr": "cas réel → si + présent + futur"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m04-x26",
+      "type": "vfn",
+      "point": "conditionnel",
+      "difficulty": 1,
+      "instructionFr": "Vrai ou faux ?",
+      "instructionEn": "True or false?",
+      "promptFr": "Le conditionnel présent se forme avec le radical du futur et les terminaisons de l'imparfait.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "Vrai"
+        },
+        {
+          "id": "b",
+          "textFr": "Faux"
+        }
+      ],
+      "correctOption": "a",
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "Radical du futur + terminaisons de l'imparfait",
+        "tagEn": "Future stem + imparfait endings",
+        "whyEn": "That is exactly the recipe: take the future stem, which always ends in -r (partir-, aur-, ser-, fer-, pourr-), and add -ais, -ais, -ait, -ions, -iez, -aient. This is why every irregular futur stem is irregular in the conditional too.",
+        "whyFr": "C'est exactement la recette : on prend le radical du futur, qui finit toujours par -r (partir-, aur-, ser-, fer-, pourr-), et on ajoute -ais, -ais, -ait, -ions, -iez, -aient. C'est pour cela que tous les radicaux irréguliers du futur le restent au conditionnel.",
+        "optionWhy": {
+          "b": {
+            "en": "Answering « Faux » misses the rule: the -r- of the sentence comes from the future stem, and the endings are borrowed from the imparfait.",
+            "fr": "Répondre « Faux » revient à ignorer la règle : le -r- vient du radical du futur, et les terminaisons sont empruntées à l'imparfait."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "pouvoir : je pourrai (futur) → je pourrais (conditionnel)",
+            "noteEn": "same stem, imparfait ending",
+            "noteFr": "même radical, terminaison d'imparfait"
+          },
+          {
+            "fr": "venir : nous viendrons (futur) → nous viendrions (conditionnel)",
+            "noteEn": "the extra [i] marks the conditional",
+            "noteFr": "le [i] supplémentaire marque le conditionnel"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m04-x27",
+      "type": "vfn",
+      "point": "conditionnel",
+      "difficulty": 2,
+      "instructionFr": "Vrai ou faux ?",
+      "instructionEn": "True or false?",
+      "promptFr": "« Nous arriverons vers midi » et « nous arriverions vers midi » ont exactement le même sens.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "Vrai"
+        },
+        {
+          "id": "b",
+          "textFr": "Faux"
+        }
+      ],
+      "correctOption": "b",
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "arriverons = certitude ; arriverions = hypothèse",
+        "tagEn": "arriverons = certainty; arriverions = hypothesis",
+        "whyEn": "The two forms differ by a single [i], but they belong to different worlds: arriverons is a futur that states a real arrival, while arriverions is a conditional that depends on a condition, spoken or unspoken. Treating them as identical is exactly the confusion this module works on.",
+        "whyFr": "Les deux formes ne diffèrent que par un [i], mais elles appartiennent à deux mondes : arriverons est un futur qui affirme une arrivée réelle, alors que arriverions est un conditionnel qui dépend d'une condition, exprimée ou non. Les confondre, c'est précisément l'erreur que ce module travaille.",
+        "optionWhy": {
+          "a": {
+            "en": "Answering « Vrai » ignores the [i]: one form announces a fact, the other imagines a result that depends on a condition.",
+            "fr": "Répondre « Vrai » revient à ignorer le [i] : une forme annonce un fait, l'autre imagine un résultat qui dépend d'une condition."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Nous arriverons vers midi, le train est à l'heure.",
+            "noteEn": "certainty → futur simple",
+            "noteFr": "certitude → futur simple"
+          },
+          {
+            "fr": "Sans les travaux, nous arriverions vers midi.",
+            "noteEn": "hypothesis → conditional",
+            "noteFr": "hypothèse → conditionnel"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m04-x28",
+      "type": "cloze",
+      "point": "conditionnel",
+      "difficulty": 2,
+      "instructionFr": "Complète avec le verbe « être » au conditionnel présent.",
+      "instructionEn": "Fill in the verb « être » in the present conditional.",
+      "promptFr": "Bonjour, ___-il possible d'avancer notre départ d'une journée ?",
+      "answer": "serait",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "« Serait-il possible… ? » : formule polie figée",
+        "tagEn": "« Serait-il possible… ? »: a fixed polite formula",
+        "whyEn": "« Serait-il possible de… ? » is the standard way to ask an agency or a hotel for a change without pressing them. The conditional serait (stem ser-, ending -ait) makes the question indirect and easy to refuse, which is what politeness needs here.",
+        "whyFr": "« Serait-il possible de… ? » est la formule habituelle pour demander une modification à une agence ou à un hôtel sans insister. Le conditionnel serait (radical ser-, terminaison -ait) rend la question indirecte et facile à refuser : c'est exactement ce qu'exige la politesse ici.",
+        "moreExamples": [
+          {
+            "fr": "Serait-il possible de changer la date du retour ?",
+            "noteEn": "polite formula → conditional",
+            "noteFr": "formule polie → conditionnel"
+          },
+          {
+            "fr": "C'est possible de changer la date ?",
+            "noteEn": "informal, spoken register",
+            "noteFr": "registre familier, oral"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m04-x29",
+      "type": "cloze",
+      "point": "conditionnel",
+      "difficulty": 2,
+      "instructionFr": "Complète avec le verbe « dormir » au conditionnel présent (nous).",
+      "instructionEn": "Fill in the verb « dormir » in the present conditional (nous).",
+      "promptFr": "Si l'hôtel était complet, nous ___ dans une auberge de jeunesse.",
+      "answer": "dormirions",
+      "accepted": [
+        "nous dormirions"
+      ],
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "si + imparfait (était) → conditionnel (dormirions)",
+        "tagEn": "si + imparfait (était) → conditional (dormirions)",
+        "whyEn": "« Si l'hôtel était complet » imagines a problem that has not occurred, so the solution goes into the conditional: dormirions, the future stem dormir- plus -ions. The futur « nous dormirons » would announce that the hostel is already the plan, which the condition contradicts.",
+        "whyFr": "« Si l'hôtel était complet » imagine un problème qui n'est pas arrivé : la solution se met donc au conditionnel, dormirions, radical du futur dormir- plus -ions. Le futur « nous dormirons » annoncerait que l'auberge est déjà prévue, ce que la condition contredit.",
+        "moreExamples": [
+          {
+            "fr": "Si l'hôtel était complet, nous dormirions à l'auberge.",
+            "noteEn": "imagined problem → conditional",
+            "noteFr": "problème imaginé → conditionnel"
+          },
+          {
+            "fr": "Ce soir, nous dormirons à l'auberge : c'est réservé.",
+            "noteEn": "booked → futur simple",
+            "noteFr": "réservé → futur simple"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m04-x30",
+      "type": "cloze",
+      "point": "pc-vs-imp",
+      "difficulty": 3,
+      "instructionFr": "Complète la proposition avec « si » : le verbe « être » se met à l'imparfait.",
+      "instructionEn": "Complete the si-clause: the verb « être » goes into the imparfait.",
+      "promptFr": "Si le vol ___ moins cher, je partirais dès jeudi soir.",
+      "answer": "était",
+      "accepted": [
+        "il était"
+      ],
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "si + imparfait (était) → conditionnel (partirais)",
+        "tagEn": "si + imparfait (était) → conditional (partirais)",
+        "whyEn": "The result clause carries the conditional partirais, so the condition must be in the imparfait: si le vol était. « Si le vol serait » would place a conditional after si, which is impossible in French, and « si le vol sera » is impossible too.",
+        "whyFr": "La proposition résultat porte le conditionnel partirais : la condition doit donc être à l'imparfait, si le vol était. « Si le vol serait » mettrait un conditionnel après « si », ce qui est impossible en français, et « si le vol sera » l'est tout autant.",
+        "moreExamples": [
+          {
+            "fr": "Si le vol était moins cher, je partirais jeudi.",
+            "noteEn": "si + imparfait → conditional",
+            "noteFr": "si + imparfait → conditionnel"
+          },
+          {
+            "fr": "Si le vol est moins cher jeudi, je partirai jeudi.",
+            "noteEn": "real check → si + présent + futur",
+            "noteFr": "vérification réelle → si + présent + futur"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m04-x31",
+      "type": "clozeLemma",
+      "point": "conditionnel",
+      "difficulty": 1,
+      "instructionFr": "Complète le conseil avec le verbe entre parenthèses au conditionnel présent.",
+      "instructionEn": "Complete the piece of advice with the verb in brackets in the present conditional.",
+      "promptFr": "Vous ___ (devoir) confirmer votre réservation avant vendredi soir.",
+      "answer": "devriez",
+      "accepted": [
+        "vous devriez"
+      ],
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "Conseil poli → « vous devriez » (devr- + -iez)",
+        "tagEn": "Polite advice → « vous devriez » (devr- + -iez)",
+        "whyEn": "The sentence recommends something rather than imposing it, so devoir goes into the conditional: vous devriez, built on the irregular stem devr- with the vous ending -iez. « Vous devez » would state an obligation the agency imposes, which changes the tone completely.",
+        "whyFr": "La phrase recommande sans imposer : devoir se met donc au conditionnel, vous devriez, formé sur le radical irrégulier devr- avec la terminaison -iez. « Vous devez » exprimerait une obligation imposée par l'agence, ce qui change complètement le ton.",
+        "moreExamples": [
+          {
+            "fr": "Vous devriez confirmer votre réservation.",
+            "noteEn": "recommendation → conditional",
+            "noteFr": "recommandation → conditionnel"
+          },
+          {
+            "fr": "Vous devez présenter une pièce d'identité.",
+            "noteEn": "real obligation → présent",
+            "noteFr": "obligation réelle → présent"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m04-x32",
+      "type": "clozeLemma",
+      "point": "conditionnel",
+      "difficulty": 2,
+      "instructionFr": "Complète avec le verbe entre parenthèses au conditionnel présent.",
+      "instructionEn": "Fill in the verb in brackets in the present conditional.",
+      "promptFr": "Nous ___ (savoir) quoi faire si l'agence répondait à nos messages.",
+      "answer": "saurions",
+      "accepted": [
+        "nous saurions"
+      ],
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "Savoir → radical saur- + terminaison -ions",
+        "tagEn": "Savoir → stem saur- + ending -ions",
+        "whyEn": "The condition « si l'agence répondait » is in the imparfait and is not happening, so the result is conditional: saurions. Savoir has the irregular future stem saur-, never « savoir- ». Here the result comes first, which does not change the tenses at all.",
+        "whyFr": "La condition « si l'agence répondait » est à l'imparfait et ne se réalise pas : le résultat est donc au conditionnel, saurions. Savoir a un radical de futur irrégulier, saur-, jamais « savoir- ». Ici, le résultat vient en premier, ce qui ne change rien aux temps employés.",
+        "moreExamples": [
+          {
+            "fr": "Nous saurions quoi faire si l'agence nous répondait.",
+            "noteEn": "si + imparfait → conditional",
+            "noteFr": "si + imparfait → conditionnel"
+          },
+          {
+            "fr": "Nous saurons quoi faire dès qu'ils répondront.",
+            "noteEn": "certain future → futur simple",
+            "noteFr": "futur certain → futur simple"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m04-x33",
+      "type": "transform",
+      "point": "conditionnel",
+      "difficulty": 2,
+      "instructionFr": "Rends la demande plus polie avec le verbe « avoir » au conditionnel présent.",
+      "instructionEn": "Make the request more polite using « avoir » in the present conditional.",
+      "promptFr": "Transforme : « Vous avez une carte de la région ? »",
+      "keyword": "auriez",
+      "answer": "Vous auriez une carte de la région ?",
+      "accepted": [
+        "Auriez-vous une carte de la région ?",
+        "Est-ce que vous auriez une carte de la région ?"
+      ],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "avez → auriez : on demande sans insister",
+        "tagEn": "avez → auriez: asking without pressing",
+        "whyEn": "« Vous avez une carte ? » checks a fact; « Vous auriez une carte ? » quietly asks for one, leaving the other person free to say no. Avoir uses the irregular future stem aur- and the vous ending -iez. Inversion (Auriez-vous…) is the more formal option and is equally correct.",
+        "whyFr": "« Vous avez une carte ? » vérifie un fait ; « Vous auriez une carte ? » demande discrètement qu'on vous en donne une, tout en laissant l'autre libre de refuser. Avoir utilise le radical irrégulier aur- et la terminaison -iez. L'inversion (Auriez-vous…) est plus formelle et tout aussi correcte.",
+        "moreExamples": [
+          {
+            "fr": "Auriez-vous un plan du quartier ?",
+            "noteEn": "polite request → conditional",
+            "noteFr": "demande polie → conditionnel"
+          },
+          {
+            "fr": "Vous avez un plan du quartier ?",
+            "noteEn": "plain check, more direct",
+            "noteFr": "simple vérification, plus direct"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m04-x34",
+      "type": "transform",
+      "point": "conditionnel",
+      "difficulty": 3,
+      "instructionFr": "Mets la phrase au conditionnel présent.",
+      "instructionEn": "Put the sentence into the present conditional.",
+      "promptFr": "Transforme : « Ils font une escale à Lisbonne. »",
+      "keyword": "feraient",
+      "answer": "Ils feraient une escale à Lisbonne.",
+      "accepted": [],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "Faire → radical fer- + terminaison -aient",
+        "tagEn": "Faire → stem fer- + ending -aient",
+        "whyEn": "Faire is irregular in the future, with the stem fer-, and the ils ending of the imparfait is -aient: feraient. The written ending is long but silent, so only spelling distinguishes it from feront. Keep the accent on à, which marks the place: « a » without the accent is the verb avoir.",
+        "whyFr": "Faire est irrégulier au futur, avec le radical fer-, et la terminaison de l'imparfait pour ils est -aient : cela donne feraient. La terminaison écrite est longue mais muette : seule l'orthographe la distingue de feront. Garde l'accent sur « à », qui marque le lieu : sans accent, « a » est le verbe avoir.",
+        "moreExamples": [
+          {
+            "fr": "Ils feraient une escale à Lisbonne si le vol direct était complet.",
+            "noteEn": "hypothesis → feraient",
+            "noteFr": "hypothèse → feraient"
+          },
+          {
+            "fr": "Ils feront une escale à Lisbonne, c'est sur le billet.",
+            "noteEn": "printed on the ticket → feront",
+            "noteFr": "écrit sur le billet → feront"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m04-x35",
+      "type": "translate",
+      "point": "conditionnel",
+      "difficulty": 2,
+      "instructionFr": "Traduis la phrase en français.",
+      "instructionEn": "Translate the sentence into French.",
+      "promptFr": "Traduis : “I would like to cancel my reservation.”",
+      "answer": "Je voudrais annuler ma réservation.",
+      "accepted": [
+        "J'aimerais annuler ma réservation.",
+        "Je souhaiterais annuler ma réservation."
+      ],
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "« I would like » → « je voudrais » + infinitif",
+        "tagEn": "« I would like » → « je voudrais » + infinitive",
+        "whyEn": "« Would like » is the polite want, rendered by the conditional of vouloir or aimer. The second verb stays in the infinitive with no preposition: je voudrais annuler, never « je voudrais à annuler ». « Je veux annuler » is grammatically fine but sounds like a complaint rather than a request.",
+        "whyFr": "« Would like » exprime un désir poli : on le rend par le conditionnel de vouloir ou d'aimer. Le deuxième verbe reste à l'infinitif, sans préposition : je voudrais annuler, jamais « je voudrais à annuler ». « Je veux annuler » est correct grammaticalement, mais sonne comme une réclamation plutôt qu'une demande.",
+        "moreExamples": [
+          {
+            "fr": "Je voudrais annuler ma réservation, s'il vous plaît.",
+            "noteEn": "polite request → conditional + infinitive",
+            "noteFr": "demande polie → conditionnel + infinitif"
+          },
+          {
+            "fr": "J'aimerais modifier la date de mon vol.",
+            "noteEn": "same politeness, with aimer",
+            "noteFr": "même politesse, avec aimer"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m04-x36",
+      "type": "translate",
+      "point": "fut-simple",
+      "difficulty": 3,
+      "instructionFr": "Traduis la phrase en français. L'horaire est certain.",
+      "instructionEn": "Translate the sentence into French. The timetable is certain.",
+      "promptFr": "Traduis : “They will arrive at the station at eight o'clock.”",
+      "answer": "Ils arriveront à la gare à huit heures.",
+      "accepted": [
+        "Elles arriveront à la gare à huit heures."
+      ],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "« will arrive » → futur simple (-ront), pas -raient",
+        "tagEn": "« will arrive » → futur simple (-ront), not -raient",
+        "whyEn": "English « will » corresponds to the futur simple, so the ils ending is -ont: arriveront. Arriveraient would translate « would arrive » and turn the timetable into a guess. Watch the two accented à: « à la gare » and « à huit heures » both mark place and time, and « a » without an accent is the verb avoir.",
+        "whyFr": "L'anglais « will » correspond au futur simple : la terminaison pour ils est donc -ont, arriveront. Arriveraient traduirait « would arrive » et transformerait un horaire en supposition. Attention aux deux « à » accentués : « à la gare » et « à huit heures » marquent le lieu et l'heure, alors que « a » sans accent est le verbe avoir.",
+        "moreExamples": [
+          {
+            "fr": "Ils arriveront à la gare à huit heures.",
+            "noteEn": "timetable → futur simple",
+            "noteFr": "horaire → futur simple"
+          },
+          {
+            "fr": "Sans les travaux, ils arriveraient à huit heures.",
+            "noteEn": "condition attached → conditional",
+            "noteFr": "condition attachée → conditionnel"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m04-x37",
+      "type": "errorCorrect",
+      "point": "conditionnel",
+      "difficulty": 2,
+      "instructionFr": "Trouve le verbe mal conjugué et corrige-le.",
+      "instructionEn": "Find the wrongly conjugated verb and correct it.",
+      "promptFr": "« Nous aimerons bien visiter Bordeaux, mais nous n'avons que deux jours. »",
+      "errorSpan": "aimerons",
+      "fix": "aimerions",
+      "fixAccepted": [
+        "nous aimerions"
+      ],
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "Souhait contrarié → aimerions, pas aimerons",
+        "tagEn": "Blocked wish → aimerions, not aimerons",
+        "whyEn": "« Mais nous n'avons que deux jours » shows the visit is a wish the speakers cannot carry out, so the verb must be conditional: aimerions. The futur aimerons would announce a real future feeling and would make the second half of the sentence contradictory. One [i] carries the whole difference.",
+        "whyFr": "« Mais nous n'avons que deux jours » montre que la visite est un souhait que les personnes ne peuvent pas réaliser : le verbe doit donc être au conditionnel, aimerions. Le futur aimerons annoncerait un sentiment futur réel et rendrait la deuxième partie de la phrase contradictoire. Un seul [i] fait toute la différence.",
+        "moreExamples": [
+          {
+            "fr": "Nous aimerions bien visiter Bordeaux, mais le temps manque.",
+            "noteEn": "blocked wish → conditional",
+            "noteFr": "souhait contrarié → conditionnel"
+          },
+          {
+            "fr": "Nous aimerons sûrement cette ville, tout le monde en parle bien.",
+            "noteEn": "prediction → futur simple",
+            "noteFr": "prédiction → futur simple"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m04-x38",
+      "type": "dictation",
+      "point": "conditionnel",
+      "difficulty": 3,
+      "instructionFr": "Écoute et écris la phrase exactement.",
+      "instructionEn": "Listen and write the sentence exactly.",
+      "promptFr": "Écoute la phrase et écris-la (un conseil avant un vol).",
+      "answer": "Vous devriez arriver au terminal une heure avant l'embarquement.",
+      "accepted": [],
+      "homophoneStrict": true,
+      "audio": "audio/b11-m04/b11-m04-x38.mp3",
+      "audioSlow": "audio/b11-m04/b11-m04-x38-slow.mp3",
+      "tts": {
+        "text": "Vous devriez arriver au terminal une heure avant l'embarquement.",
+        "voice": "denise",
+        "slow": true
+      },
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "devriez + infinitif arriver (-er, jamais -é)",
+        "tagEn": "devriez + infinitive arriver (-er, never -é)",
+        "whyEn": "After devriez, the second verb must stay in the infinitive, written -er: arriver. The endings -er, -é and -ez all sound alike, so listen to the structure instead: « vous devriez » is followed by an infinitive, never by a past participle. Note also devriez (conditional, advice) against devrez (futur, obligation).",
+        "whyFr": "Après devriez, le deuxième verbe reste à l'infinitif, écrit -er : arriver. Les terminaisons -er, -é et -ez se prononcent de la même façon : il faut donc écouter la structure. « Vous devriez » est suivi d'un infinitif, jamais d'un participe passé. Attention aussi à devriez (conditionnel, conseil) face à devrez (futur, obligation).",
+        "moreExamples": [
+          {
+            "fr": "Vous devriez arriver une heure avant.",
+            "noteEn": "advice → devriez + infinitive",
+            "noteFr": "conseil → devriez + infinitif"
+          },
+          {
+            "fr": "Vous êtes arrivés une heure avant.",
+            "noteEn": "past participle -és, a completed action",
+            "noteFr": "participe passé -és, action accomplie"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m04-x39",
+      "type": "cloze",
+      "point": "conditionnel",
+      "difficulty": 2,
+      "instructionFr": "Écoute de nouveau le dialogue à la gare, puis complète la question de la voyageuse.",
+      "instructionEn": "Listen to the station dialogue again, then complete the traveller's question.",
+      "promptFr": "« Est-ce qu'il y ___ un train avant huit heures ? »",
+      "answer": "aurait",
+      "accepted": [
+        "il y aurait"
+      ],
+      "feedback": {
+        "errorClass": "comprehension",
+        "tagFr": "« Il y aurait… ? » : question prudente",
+        "tagEn": "« Il y aurait… ? »: a cautious question",
+        "whyEn": "The traveller does not know whether such a train exists, so she asks with the conditional: « est-ce qu'il y aurait ». The form is the impersonal il y a in the conditional — stem aur-, ending -ait. « Est-ce qu'il y a » would be correct but blunter; the conditional shows she is prepared for a no.",
+        "whyFr": "La voyageuse ignore si ce train existe : elle pose donc la question au conditionnel, « est-ce qu'il y aurait ». C'est la forme impersonnelle « il y a » au conditionnel : radical aur-, terminaison -ait. « Est-ce qu'il y a » serait correct mais plus sec ; le conditionnel montre qu'elle accepte d'avance une réponse négative.",
+        "moreExamples": [
+          {
+            "fr": "Est-ce qu'il y aurait encore une place ce soir ?",
+            "noteEn": "cautious question → conditional",
+            "noteFr": "question prudente → conditionnel"
+          },
+          {
+            "fr": "Est-ce qu'il y a un train à sept heures ?",
+            "noteEn": "plain question → présent",
+            "noteFr": "question neutre → présent"
+          }
+        ]
+      },
+      "listeningId": "b11-m04-l1"
+    },
+    {
+      "id": "b11-m04-x40",
+      "type": "translate",
+      "point": "conditionnel",
+      "difficulty": 3,
+      "instructionFr": "Écoute de nouveau l'annonce, puis traduis la phrase en français.",
+      "instructionEn": "Listen to the announcement again, then translate the sentence into French.",
+      "promptFr": "Traduis : “If you had a connection, you should go to counter number three.”",
+      "answer": "Si vous aviez une correspondance, vous devriez aller au guichet numéro trois.",
+      "accepted": [
+        "Si vous aviez une correspondance, vous devriez vous présenter au guichet numéro trois.",
+        "Vous devriez aller au guichet numéro trois si vous aviez une correspondance."
+      ],
+      "feedback": {
+        "errorClass": "comprehension",
+        "tagFr": "si + imparfait (aviez) → conditionnel (devriez)",
+        "tagEn": "si + imparfait (aviez) → conditional (devriez)",
+        "whyEn": "The announcement never checks who really has a connection, so the case stays hypothetical: English « if you had » becomes si plus the imparfait aviez, and « should » becomes the conditional devriez. Writing « si vous auriez » would put a conditional straight after si, which French never allows — the conditional belongs in the result clause only. Note also the preposition of destination: on va au guichet, jamais « dans le guichet ».",
+        "whyFr": "L'annonce ne vérifie pas qui a vraiment une correspondance : le cas reste donc hypothétique. « If you had » devient « si » + l'imparfait aviez, et « should » devient le conditionnel devriez. Écrire « si vous auriez » mettrait un conditionnel juste après « si », ce que le français n'accepte jamais : le conditionnel appartient seulement au résultat. Attention aussi à la préposition : on va au guichet, jamais « dans le guichet ».",
+        "moreExamples": [
+          {
+            "fr": "Si vous aviez un bagage en soute, vous devriez passer par l'enregistrement.",
+            "noteEn": "si + imparfait → conditional",
+            "noteFr": "si + imparfait → conditionnel"
+          },
+          {
+            "fr": "Si vous avez un bagage en soute, passez par l'enregistrement.",
+            "noteEn": "real case → si + présent + imperative",
+            "noteFr": "cas réel → si + présent + impératif"
+          }
+        ]
+      },
+      "listeningId": "b11-m04-l2"
+    }
+  ],
+  "production": {
+    "promptFr": "Un ami français t'écrit : il a une semaine de vacances en juin et il ne sait pas quoi en faire. Réponds-lui par un message (80 mots minimum). Propose-lui un voyage, explique ce que vous feriez ensemble, donne-lui deux conseils pratiques et termine par une question polie. Utilise le conditionnel présent.",
+    "promptEn": "A French friend writes to you: he has a week off in June and has no idea what to do with it. Reply with a message (80 words minimum). Suggest a trip, explain what the two of you would do together, give him two practical pieces of advice and finish with a polite question. Use the present conditional.",
+    "minWords": 80,
+    "format": "message",
+    "rubric": [
+      {
+        "criterionFr": "Réalisation de la tâche (proposition, deux conseils, question polie)",
+        "criterionEn": "Task completion (suggestion, two pieces of advice, polite question)",
+        "points": 6
+      },
+      {
+        "criterionFr": "Cohérence et cohésion (message organisé, connecteurs simples)",
+        "criterionEn": "Coherence and cohesion (organised message, simple connectors)",
+        "points": 4
+      },
+      {
+        "criterionFr": "Lexique du voyage",
+        "criterionEn": "Travel vocabulary",
+        "points": 5
+      },
+      {
+        "criterionFr": "Morphosyntaxe (conditionnel présent, si + imparfait)",
+        "criterionEn": "Grammar accuracy (present conditional, si + imparfait)",
+        "points": 5
+      }
+    ],
+    "modelAnswerFr": "Salut Théo ! J'ai enfin quelques jours libres en juin et j'aimerais partir avec toi. Si tu étais d'accord, on prendrait le train jusqu'à Marseille : ce serait moins cher que l'avion et on verrait la mer dès l'arrivée. Je pourrais réserver deux nuits dans une petite auberge près du Vieux-Port. Le matin, on visiterait les calanques, et l'après-midi, on ne ferait rien du tout ! Tu devrais réserver ton billet cette semaine, parce que les prix montent vite, et tu ferais mieux de prendre une petite valise. Est-ce que tu aurais un week-end de libre avant le quinze ? Réponds-moi vite ! Bises, Yasmine",
+    "modelNotes": "Hits every part of the task: a concrete suggestion (le train jusqu'à Marseille), what they would do together, two pieces of advice, and a polite closing question. The conditional is visible in all three of its module functions — hypothesis after « Si tu étais d'accord » (prendrait, serait, verrait), advice (tu devrais, tu ferais mieux de), and softened offers or requests (je pourrais, est-ce que tu aurais). The si-clause correctly keeps the imparfait. Register is consistently informal (salut, on, tu, bises), the connectors stay simple (et, parce que, mais), and travel lexis from the module appears naturally (train, auberge, billet, valise, week-end)."
+  },
+  "listening": [
+    {
+      "id": "b11-m04-l1",
+      "kind": "dialogue",
+      "titleFr": "Au guichet de la gare",
+      "titleEn": "At the station ticket desk",
+      "maxReplays": 3,
+      "audio": "audio/b11-m04/b11-m04-l1.mp3",
+      "audioSlow": "audio/b11-m04/b11-m04-l1-slow.mp3",
+      "transcript": [
+        {
+          "speaker": "La voyageuse",
+          "voice": "denise",
+          "text": "Bonjour, je voudrais un billet pour Marseille, s'il vous plaît."
+        },
+        {
+          "speaker": "L'employé",
+          "voice": "henri",
+          "text": "Bonjour. Vous partiriez quel jour ?"
+        },
+        {
+          "speaker": "La voyageuse",
+          "voice": "denise",
+          "text": "Samedi matin, si c'est possible. Est-ce qu'il y aurait un train avant huit heures ?"
+        },
+        {
+          "speaker": "L'employé",
+          "voice": "henri",
+          "text": "Il y en a un à sept heures vingt, mais il est presque complet. Vous pourriez aussi prendre celui de neuf heures."
+        },
+        {
+          "speaker": "La voyageuse",
+          "voice": "denise",
+          "text": "Neuf heures, ce serait un peu tard. Et avec une correspondance à Lyon, j'arriverais à quelle heure ?"
+        },
+        {
+          "speaker": "L'employé",
+          "voice": "henri",
+          "text": "Vers treize heures. Si vous preniez le direct, vous seriez à Marseille à midi."
+        },
+        {
+          "speaker": "La voyageuse",
+          "voice": "denise",
+          "text": "Alors je prendrais plutôt le direct. Vous auriez encore une place côté fenêtre ?"
+        },
+        {
+          "speaker": "L'employé",
+          "voice": "henri",
+          "text": "Il en reste une seule. Je vous la réserve tout de suite."
+        }
+      ],
+      "itemIds": [
+        "b11-m04-i25",
+        "b11-m04-i26",
+        "b11-m04-i27"
+      ],
+      "tts": {
+        "slow": true,
+        "lines": [
+          {
+            "voice": "denise",
+            "text": "Bonjour, je voudrais un billet pour Marseille, s'il vous plaît."
+          },
+          {
+            "voice": "henri",
+            "text": "Bonjour. Vous partiriez quel jour ?"
+          },
+          {
+            "voice": "denise",
+            "text": "Samedi matin, si c'est possible. Est-ce qu'il y aurait un train avant huit heures ?"
+          },
+          {
+            "voice": "henri",
+            "text": "Il y en a un à sept heures vingt, mais il est presque complet. Vous pourriez aussi prendre celui de neuf heures."
+          },
+          {
+            "voice": "denise",
+            "text": "Neuf heures, ce serait un peu tard. Et avec une correspondance à Lyon, j'arriverais à quelle heure ?"
+          },
+          {
+            "voice": "henri",
+            "text": "Vers treize heures. Si vous preniez le direct, vous seriez à Marseille à midi."
+          },
+          {
+            "voice": "denise",
+            "text": "Alors je prendrais plutôt le direct. Vous auriez encore une place côté fenêtre ?"
+          },
+          {
+            "voice": "henri",
+            "text": "Il en reste une seule. Je vous la réserve tout de suite."
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m04-l2",
+      "kind": "monologue",
+      "titleFr": "Annonce en gare de Poitiers",
+      "titleEn": "Announcement at Poitiers station",
+      "maxReplays": 3,
+      "audio": "audio/b11-m04/b11-m04-l2.mp3",
+      "audioSlow": "audio/b11-m04/b11-m04-l2-slow.mp3",
+      "transcript": [
+        {
+          "speaker": "Annonce",
+          "voice": "denise",
+          "text": "Mesdames et messieurs, votre attention, s'il vous plaît. En raison d'un incident technique, le train à destination de Bordeaux partira avec un retard d'environ quarante minutes. Les voyageurs qui auraient une correspondance à Poitiers sont priés de se présenter au guichet numéro trois : nos agents pourraient leur proposer une autre solution. Si vous souhaitiez annuler votre trajet, vous devriez le faire avant le départ du train. Nous vous remercions de votre compréhension et nous vous souhaitons un bon voyage."
+        }
+      ],
+      "itemIds": [
+        "b11-m04-i28",
+        "b11-m04-i29",
+        "b11-m04-i30"
+      ],
+      "tts": {
+        "slow": true,
+        "lines": [
+          {
+            "voice": "denise",
+            "text": "Mesdames et messieurs, votre attention, s'il vous plaît. En raison d'un incident technique, le train à destination de Bordeaux partira avec un retard d'environ quarante minutes. Les voyageurs qui auraient une correspondance à Poitiers sont priés de se présenter au guichet numéro trois : nos agents pourraient leur proposer une autre solution. Si vous souhaitiez annuler votre trajet, vous devriez le faire avant le départ du train. Nous vous remercions de votre compréhension et nous vous souhaitons un bon voyage."
+          }
+        ]
+      }
+    }
+  ],
+  "vocab": [
+    {
+      "fr": "billet",
+      "en": "ticket",
+      "gender": "m",
+      "exampleFr": "Si je réservais maintenant, mon billet coûterait beaucoup moins cher.",
+      "domain": "train"
+    },
+    {
+      "fr": "gare",
+      "en": "train station",
+      "gender": "f",
+      "exampleFr": "Tu devrais arriver à la gare vingt minutes avant le départ.",
+      "domain": "train"
+    },
+    {
+      "fr": "quai",
+      "en": "platform",
+      "gender": "m",
+      "exampleFr": "Sauriez-vous sur quel quai part le train pour Rennes ?",
+      "domain": "train"
+    },
+    {
+      "fr": "guichet",
+      "en": "ticket counter",
+      "gender": "m",
+      "exampleFr": "Vous pourriez acheter votre billet au guichet numéro deux.",
+      "domain": "train"
+    },
+    {
+      "fr": "horaire",
+      "en": "timetable, schedule",
+      "gender": "m",
+      "exampleFr": "Avec cet horaire, nous arriverions trop tard pour le dîner.",
+      "domain": "train"
+    },
+    {
+      "fr": "correspondance",
+      "en": "connection, transfer",
+      "gender": "f",
+      "exampleFr": "Si le train avait du retard, je raterais ma correspondance à Lyon.",
+      "domain": "train"
+    },
+    {
+      "fr": "retard",
+      "en": "delay",
+      "gender": "m",
+      "exampleFr": "En cas de retard, la compagnie vous rembourserait une partie du billet.",
+      "domain": "train"
+    },
+    {
+      "fr": "trajet",
+      "en": "journey, ride",
+      "gender": "m",
+      "exampleFr": "Le trajet en car serait plus long, mais nettement moins cher.",
+      "domain": "transport"
+    },
+    {
+      "fr": "aller-retour",
+      "en": "return ticket",
+      "gender": "m",
+      "exampleFr": "Je voudrais un aller-retour pour Bordeaux, s'il vous plaît.",
+      "domain": "train"
+    },
+    {
+      "fr": "valise",
+      "en": "suitcase",
+      "gender": "f",
+      "exampleFr": "Tu ferais mieux de prendre une petite valise pour ce week-end.",
+      "domain": "bagages"
+    },
+    {
+      "fr": "vol",
+      "en": "flight",
+      "gender": "m",
+      "exampleFr": "Si notre vol était annulé, nous prendrions le train de nuit.",
+      "domain": "avion"
+    },
+    {
+      "fr": "escale",
+      "en": "stopover",
+      "gender": "f",
+      "exampleFr": "Avec une escale à Amsterdam, le voyage durerait quatre heures de plus.",
+      "domain": "avion"
+    },
+    {
+      "fr": "embarquement",
+      "en": "boarding",
+      "gender": "m",
+      "exampleFr": "L'embarquement commencerait à dix heures si l'avion n'avait pas de retard.",
+      "domain": "avion"
+    },
+    {
+      "fr": "douane",
+      "en": "customs",
+      "gender": "f",
+      "exampleFr": "À la douane, ils pourraient te demander ton passeport.",
+      "domain": "avion"
+    },
+    {
+      "fr": "hébergement",
+      "en": "accommodation",
+      "gender": "m",
+      "exampleFr": "Nous chercherions un hébergement moins cher si nous restions une semaine.",
+      "domain": "logement"
+    },
+    {
+      "fr": "auberge",
+      "en": "inn, hostel",
+      "gender": "f",
+      "exampleFr": "Dans une auberge de jeunesse, la nuit coûterait environ vingt euros.",
+      "domain": "logement"
+    },
+    {
+      "fr": "réception",
+      "en": "reception desk",
+      "gender": "f",
+      "exampleFr": "Tu devrais laisser tes bagages à la réception avant de sortir.",
+      "domain": "logement"
+    },
+    {
+      "fr": "séjour",
+      "en": "stay",
+      "gender": "m",
+      "exampleFr": "Si tu prolongeais ton séjour, tu verrais la fête du village.",
+      "domain": "logement"
+    },
+    {
+      "fr": "itinéraire",
+      "en": "itinerary, route",
+      "gender": "m",
+      "exampleFr": "Est-ce que vous auriez un itinéraire plus direct à me proposer ?",
+      "domain": "organisation"
+    },
+    {
+      "fr": "randonnée",
+      "en": "hike",
+      "gender": "f",
+      "exampleFr": "Nous ferions une randonnée dans les Pyrénées si le temps le permettait.",
+      "domain": "activités"
+    }
+  ],
+  "exam": {
+    "variants": [
+      {
+        "id": "b11-m04-ex-a",
+        "itemIds": [
+          "b11-m04-x01",
+          "b11-m04-x02",
+          "b11-m04-x03",
+          "b11-m04-x04",
+          "b11-m04-x05",
+          "b11-m04-x06",
+          "b11-m04-x07",
+          "b11-m04-x08",
+          "b11-m04-x09",
+          "b11-m04-x10",
+          "b11-m04-x11",
+          "b11-m04-x12",
+          "b11-m04-x13",
+          "b11-m04-x14",
+          "b11-m04-x15",
+          "b11-m04-x16",
+          "b11-m04-x17",
+          "b11-m04-x18",
+          "b11-m04-x19",
+          "b11-m04-x20"
+        ]
+      },
+      {
+        "id": "b11-m04-ex-b",
+        "itemIds": [
+          "b11-m04-x21",
+          "b11-m04-x22",
+          "b11-m04-x23",
+          "b11-m04-x24",
+          "b11-m04-x25",
+          "b11-m04-x26",
+          "b11-m04-x27",
+          "b11-m04-x28",
+          "b11-m04-x29",
+          "b11-m04-x30",
+          "b11-m04-x31",
+          "b11-m04-x32",
+          "b11-m04-x33",
+          "b11-m04-x34",
+          "b11-m04-x35",
+          "b11-m04-x36",
+          "b11-m04-x37",
+          "b11-m04-x38",
+          "b11-m04-x39",
+          "b11-m04-x40"
+        ]
+      }
+    ]
+  }
+}

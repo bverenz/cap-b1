@@ -1,0 +1,1958 @@
+{
+  "id": "b11-m01",
+  "tier": "b11",
+  "titleFr": "Passé composé ou imparfait ?",
+  "titleEn": "Passé composé or imparfait?",
+  "grammarPoints": ["pc-vs-imp"],
+  "canDoFr": "Je peux raconter un souvenir de famille au passé : je décris la situation à l'imparfait et je raconte les événements au passé composé.",
+  "canDoEn": "I can tell a family memory in the past: setting the scene with the imparfait and reporting the events with the passé composé.",
+  "domain": "famille",
+  "lesson": [
+    {
+      "kind": "pretest",
+      "titleFr": "Ce que tu sais déjà",
+      "titleEn": "What you already know",
+      "itemIds": ["b11-m01-i01", "b11-m01-i02", "b11-m01-i03", "b11-m01-i04"]
+    },
+    {
+      "kind": "rule",
+      "titleFr": "La ligne et le point",
+      "titleEn": "The line and the dot",
+      "bodyEn": "French has two ways of looking at the past, and choosing between them is a question of POINT OF VIEW, not of how long something lasted. The imparfait draws a LINE: it shows a situation from the inside, while it is still going on — descriptions, states, feelings, the weather, what things were like. You cannot see its beginning or its end. The passé composé puts a DOT on the timeline: it presents an event from the outside, as one finished whole, and it makes the story move forward. So the useful question is never “how long?” but “am I describing the situation, or reporting something that happened?”. “Il faisait froid” sets the scene; “il a neigé” tells you what happened.",
+      "bodyFr": "Le français regarde le passé de deux façons. L'imparfait trace une LIGNE : il montre une situation de l'intérieur, pendant qu'elle dure. C'est le temps des descriptions, des états, des sentiments, du temps qu'il fait. On ne voit ni le début ni la fin. Le passé composé pose un POINT sur la frise : il présente un événement de l'extérieur, comme un tout terminé, et il fait avancer l'histoire. La bonne question n'est donc pas « combien de temps ? », mais « est-ce que je décris la situation, ou est-ce que je raconte un fait ? ».",
+      "examples": [
+        { "fr": "Ma grand-mère habitait dans une petite maison au bord de la Loire.", "en": "My grandmother lived in a small house by the Loire.", "highlight": "habitait" },
+        { "fr": "En 2018, ma grand-mère a vendu sa maison.", "en": "In 2018, my grandmother sold her house.", "highlight": "a vendu" },
+        { "fr": "Tout le monde riait et la musique était très forte.", "en": "Everyone was laughing and the music was very loud.", "highlight": "était" },
+        { "fr": "Vers minuit, mon oncle a ouvert une bouteille de champagne.", "en": "Around midnight, my uncle opened a bottle of champagne.", "highlight": "a ouvert" }
+      ],
+      "visual": "timeline"
+    },
+    {
+      "kind": "practice",
+      "titleFr": "Pratique 1 — décrire ou raconter",
+      "titleEn": "Practice 1 — describing or reporting",
+      "itemIds": ["b11-m01-i01", "b11-m01-i02", "b11-m01-i03", "b11-m01-i04", "b11-m01-i05", "b11-m01-i06", "b11-m01-i07", "b11-m01-i08"]
+    },
+    {
+      "kind": "rule",
+      "titleFr": "Le décor et l'événement",
+      "titleEn": "The scene and the event",
+      "bodyEn": "Most past stories mix the two tenses inside a single sentence. The imparfait paints the SCENE that was already running; the passé composé drops the EVENT that happens inside it. “Je dormais quand le téléphone a sonné”: the sleeping is the line, the ringing is the dot that cuts it. Two little words tell you where you are: “pendant que” almost always introduces the scene, so it takes the imparfait, while “quand” usually introduces the event, so it takes the passé composé. Watch être and avoir especially: a state (j'étais fatigué, j'avais peur) is a line and needs the imparfait, whereas “j'ai eu peur” means the fear suddenly started — that is a dot.",
+      "bodyFr": "Dans un récit, les deux temps travaillent ensemble. L'imparfait pose le décor, qui est déjà en cours ; le passé composé y ajoute l'événement. « Je dormais quand le téléphone a sonné » : le sommeil est la ligne, la sonnerie est le point qui la coupe. « Pendant que » annonce presque toujours le décor, donc l'imparfait. « Quand » annonce souvent l'événement, donc le passé composé. Attention à être et avoir : un état (j'étais fatigué, j'avais peur) est une ligne, donc imparfait ; « j'ai eu peur » veut dire que la peur est arrivée d'un coup, c'est un point.",
+      "examples": [
+        { "fr": "Pendant que ma mère cousait, mon père a réparé la porte du garage.", "en": "While my mother was sewing, my father fixed the garage door.", "highlight": "Pendant que ma mère cousait" },
+        { "fr": "Je lisais dans le salon quand ma sœur est rentrée.", "en": "I was reading in the living room when my sister came home.", "highlight": "est rentrée" },
+        { "fr": "Mon frère était très calme ce jour-là.", "en": "My brother was very calm that day.", "highlight": "était" },
+        { "fr": "Quand il a vu le gâteau, il a eu les larmes aux yeux.", "en": "When he saw the cake, tears came to his eyes.", "highlight": "a eu" }
+      ],
+      "visual": "timeline"
+    },
+    {
+      "kind": "practice",
+      "titleFr": "Pratique 2 — le décor et ce qui le coupe",
+      "titleEn": "Practice 2 — the scene and what cuts it",
+      "itemIds": ["b11-m01-i09", "b11-m01-i10", "b11-m01-i11", "b11-m01-i12", "b11-m01-i13", "b11-m01-i14", "b11-m01-i15", "b11-m01-i16"]
+    },
+    {
+      "kind": "rule",
+      "titleFr": "L'habitude et le nombre de fois",
+      "titleEn": "Habits and counted times",
+      "bodyEn": "A past habit — something that came back again and again — is a loop on the timeline, and French draws that loop with the imparfait. The usual signals are “tous les dimanches”, “chaque été”, “souvent”, “d'habitude”, “le samedi”. But be careful: as soon as the sentence COUNTS the times or CLOSES the period, the repetition becomes one finished block and the passé composé takes over — “trois fois”, “deux étés de suite”, “pendant vingt ans”, “de 2010 à 2015”. So you say “Nous allions chez ma tante tous les étés” (a loop) but “Nous sommes allés trois fois chez ma tante” (a counted block). The verb has not changed meaning; only the frame around it has.",
+      "bodyFr": "Une habitude passée, quelque chose qui revenait sans cesse, se dessine comme une boucle : on l'exprime à l'imparfait. Les indices sont « tous les dimanches », « chaque été », « souvent », « d'habitude », « le samedi ». Mais attention : dès que la phrase compte les fois ou ferme la période, la répétition devient un bloc terminé et on passe au passé composé : « trois fois », « pendant vingt ans », « de 2010 à 2015 ». On dit donc « Nous allions chez ma tante tous les étés », mais « Nous sommes allés trois fois chez ma tante ».",
+      "examples": [
+        { "fr": "Le samedi, mon père nous emmenait au marché.", "en": "On Saturdays, my father used to take us to the market.", "highlight": "emmenait" },
+        { "fr": "Ce samedi-là, mon père nous a emmenés au marché.", "en": "That Saturday, my father took us to the market.", "highlight": "a emmenés" },
+        { "fr": "À l'époque, mes parents vivaient à Toulouse.", "en": "At that time, my parents were living in Toulouse.", "highlight": "vivaient" },
+        { "fr": "Mes parents ont vécu vingt ans à Toulouse.", "en": "My parents lived in Toulouse for twenty years.", "highlight": "ont vécu" }
+      ],
+      "visual": "table"
+    },
+    {
+      "kind": "practice",
+      "titleFr": "Pratique 3 — habitudes, comptes et pièges",
+      "titleEn": "Practice 3 — habits, counts and traps",
+      "itemIds": ["b11-m01-i17", "b11-m01-i18", "b11-m01-i19", "b11-m01-i20", "b11-m01-i21", "b11-m01-i22", "b11-m01-i23", "b11-m01-i24"]
+    }
+  ],
+  "items": [
+    {
+      "id": "b11-m01-i01",
+      "type": "clozeLemma",
+      "point": "pc-vs-imp",
+      "difficulty": 1,
+      "instructionFr": "Complète avec le verbe entre parenthèses, au passé composé ou à l'imparfait.",
+      "instructionEn": "Fill in the blank with the bracketed verb, in the passé composé or the imparfait.",
+      "promptFr": "Quand j'étais petit, ma grand-mère ___ (habiter) dans la maison d'à côté.",
+      "answer": "habitait",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Aspect : situation qui dure → imparfait",
+        "tagEn": "Aspect: lasting situation → imparfait",
+        "whyEn": "“Quand j'étais petit” opens a whole stretch of childhood, and living next door is the situation that fills it — a line on the timeline, with no beginning and no end in sight. That line is exactly what the imparfait draws. “A habité” would put a dot on the timeline and turn the sentence into one finished episode, which contradicts the open period the first clause sets up.",
+        "whyFr": "« Quand j'étais petit » ouvre toute une période de l'enfance, et habiter à côté, c'est la situation qui remplit cette période : une ligne sur la frise, sans début ni fin visibles. C'est précisément le rôle de l'imparfait. Avec « a habité », on poserait un point sur la frise et la phrase raconterait un épisode fini, ce qui ne va pas avec la période ouverte du début.",
+        "moreExamples": [
+          { "fr": "À cette époque, mes parents travaillaient tous les deux à l'hôpital.", "noteEn": "situation that lasts → imparfait", "noteFr": "situation qui dure → imparfait" },
+          { "fr": "En 2015, mes parents ont travaillé six mois au Canada.", "noteEn": "closed episode with an end → passé composé", "noteFr": "épisode fermé avec une fin → passé composé" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m01-i02",
+      "type": "clozeLemma",
+      "point": "pc-vs-imp",
+      "difficulty": 1,
+      "instructionFr": "Complète avec le verbe entre parenthèses, au passé composé ou à l'imparfait.",
+      "instructionEn": "Fill in the blank with the bracketed verb, in the passé composé or the imparfait.",
+      "promptFr": "Hier soir, mon frère ___ (annoncer) son mariage à toute la famille.",
+      "answer": "a annoncé",
+      "accepted": [],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Aspect : événement unique et terminé → passé composé",
+        "tagEn": "Aspect: single completed event → passé composé",
+        "whyEn": "“Hier soir” points at one precise moment, and the announcement happened once and was then over: a single dot on the timeline. That is what the passé composé is for. “Annonçait” would describe an announcement that was ongoing or repeated, which makes no sense for a piece of news given once to everybody.",
+        "whyFr": "« Hier soir » désigne un moment précis, et l'annonce s'est faite une seule fois, puis c'était fini : un point unique sur la frise. C'est le rôle du passé composé. « Annonçait » décrirait une annonce en cours ou répétée, ce qui n'a pas de sens pour une nouvelle donnée une seule fois à tout le monde.",
+        "moreExamples": [
+          { "fr": "Ce matin, ma sœur a appelé nos parents pour leur dire la nouvelle.", "noteEn": "one finished event → passé composé", "noteFr": "un fait unique et fini → passé composé" },
+          { "fr": "Avant, elle appelait nos parents tous les dimanches.", "noteEn": "repeated habit → imparfait", "noteFr": "habitude répétée → imparfait" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m01-i03",
+      "type": "cloze",
+      "point": "pc-vs-imp",
+      "difficulty": 2,
+      "instructionFr": "Complète avec le verbe qui manque, au temps du passé qui convient.",
+      "instructionEn": "Fill in the missing verb, in whichever past tense fits.",
+      "promptFr": "D'habitude, mon père faisait la vaisselle après le dîner. Mais hier, c'est ma sœur qui ___ la vaisselle.",
+      "answer": "a fait",
+      "accepted": [],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Aspect : habitude → imparfait ; une seule fois → passé composé",
+        "tagEn": "Aspect: habit → imparfait; one single time → passé composé",
+        "whyEn": "The first sentence draws the habit loop with “d'habitude … faisait”. The second sentence breaks that loop: “mais hier” isolates one day and one completed action, so the same verb switches to the passé composé. Keeping “faisait” would say that your sister used to do the dishes regularly, which contradicts the contrast the sentence is built on.",
+        "whyFr": "La première phrase dessine la boucle de l'habitude avec « d'habitude… faisait ». La deuxième casse cette boucle : « mais hier » isole un seul jour et une action terminée, donc le même verbe passe au passé composé. Garder « faisait » voudrait dire que ta sœur faisait la vaisselle régulièrement, ce qui contredit l'opposition sur laquelle la phrase est construite.",
+        "moreExamples": [
+          { "fr": "D'habitude, ma mère préparait le dîner ; ce soir-là, mon père l'a préparé.", "noteEn": "habit line, then a one-off dot", "noteFr": "la ligne de l'habitude, puis un point unique" },
+          { "fr": "Le lundi, je gardais mon neveu ; ce lundi-là, ma cousine l'a gardé.", "noteEn": "same contrast, fresh context", "noteFr": "même opposition, autre contexte" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m01-i04",
+      "type": "cloze",
+      "point": "pc-vs-imp",
+      "difficulty": 2,
+      "instructionFr": "Complète avec le verbe qui manque, au temps du passé qui convient.",
+      "instructionEn": "Fill in the missing verb, in whichever past tense fits.",
+      "promptFr": "Ma sœur voulait devenir infirmière depuis l'âge de dix ans. En juin dernier, elle ___ infirmière.",
+      "answer": "est devenue",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Aspect : le désir dure (imparfait), la réalisation est un point (passé composé)",
+        "tagEn": "Aspect: the wish lasts (imparfait), the achievement is a dot (passé composé)",
+        "whyEn": "“Voulait” draws the long line of a wish she carried for years. “En juin dernier” then names one dated moment when that wish finally came true, and a change that is reached at a precise date is a dot: passé composé. “Devenait” would describe a slow transformation still in progress, which the dated marker rules out.",
+        "whyFr": "« Voulait » trace la longue ligne d'un désir qu'elle a porté pendant des années. « En juin dernier » désigne ensuite un moment daté où ce désir s'est réalisé, et un changement atteint à une date précise est un point : passé composé. « Devenait » décrirait une transformation lente et encore en cours, ce que la date interdit.",
+        "moreExamples": [
+          { "fr": "Mon cousin rêvait d'être pompier ; il est devenu pompier à vingt-deux ans.", "noteEn": "lasting wish → imparfait, dated change → passé composé", "noteFr": "désir qui dure → imparfait, changement daté → passé composé" },
+          { "fr": "Elle voulait apprendre l'espagnol ; l'an dernier, elle a enfin commencé.", "noteEn": "same pattern with another verb", "noteFr": "même schéma avec un autre verbe" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m01-i05",
+      "type": "clozeLemma",
+      "point": "pc-vs-imp",
+      "difficulty": 1,
+      "instructionFr": "Complète avec le verbe entre parenthèses, au passé composé ou à l'imparfait.",
+      "instructionEn": "Fill in the blank with the bracketed verb, in the passé composé or the imparfait.",
+      "promptFr": "Quand nous sommes sortis de la mairie, il ___ (faire) un soleil magnifique.",
+      "answer": "faisait",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Aspect : décor autour d'un événement → imparfait",
+        "tagEn": "Aspect: scene around an event → imparfait",
+        "whyEn": "Coming out of the town hall is the event, the dot. The weather is not another event: it is the scene that was already there when the event happened, so it goes on the line — imparfait. “Il a fait un soleil magnifique” would present the sunshine as a closed block of weather, which no longer works as background to that one moment.",
+        "whyFr": "Sortir de la mairie, c'est l'événement, le point. Le temps qu'il fait n'est pas un deuxième événement : c'est le décor déjà présent au moment où l'événement arrive, donc il se place sur la ligne — imparfait. « Il a fait un soleil magnifique » présenterait le beau temps comme un bloc fermé, qui ne peut plus servir de décor à ce moment précis.",
+        "moreExamples": [
+          { "fr": "Quand je suis arrivée à la gare, il pleuvait très fort.", "noteEn": "weather as background → imparfait", "noteFr": "le temps comme décor → imparfait" },
+          { "fr": "Il a plu toute la journée du baptême.", "noteEn": "weather as a closed block → passé composé", "noteFr": "le temps comme bloc fermé → passé composé" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m01-i06",
+      "type": "clozeLemma",
+      "point": "pc-vs-imp",
+      "difficulty": 1,
+      "instructionFr": "Complète avec le verbe entre parenthèses, au passé composé ou à l'imparfait.",
+      "instructionEn": "Fill in the blank with the bracketed verb, in the passé composé or the imparfait.",
+      "promptFr": "Mes parents ___ (se marier) en 1994, dans un petit village près de Nantes.",
+      "answer": "se sont mariés",
+      "accepted": [],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Aspect : fait daté et unique → passé composé",
+        "tagEn": "Aspect: dated one-off fact → passé composé",
+        "whyEn": "A date such as “en 1994” closes the event: the wedding happened once, on one day, and it is over. That is a dot on the timeline and calls for the passé composé. “Se mariaient” would suggest a repeated or ongoing wedding, which is impossible here. Note the agreement: with a reflexive verb the participle agrees with the subject, hence the -s of “mariés”.",
+        "whyFr": "Une date comme « en 1994 » ferme l'événement : le mariage a eu lieu une fois, un jour précis, et c'est terminé. C'est un point sur la frise, donc le passé composé. « Se mariaient » suggérerait un mariage répété ou en cours, ce qui est impossible ici. Attention à l'accord : avec un verbe pronominal, le participe s'accorde avec le sujet, d'où le -s de « mariés ».",
+        "moreExamples": [
+          { "fr": "Mes grands-parents se sont rencontrés en 1961, à Lyon.", "noteEn": "dated one-off event → passé composé", "noteFr": "fait daté et unique → passé composé" },
+          { "fr": "À l'époque, les jeunes se mariaient très tôt.", "noteEn": "general habit of a period → imparfait", "noteFr": "habitude générale d'une époque → imparfait" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m01-i07",
+      "type": "clozeLemma",
+      "point": "pc-vs-imp",
+      "difficulty": 2,
+      "instructionFr": "Complète avec le verbe entre parenthèses, au passé composé ou à l'imparfait.",
+      "instructionEn": "Fill in the blank with the bracketed verb, in the passé composé or the imparfait.",
+      "promptFr": "Quand j'ai annoncé la nouvelle à mes parents, mon père ___ (être) encore à table avec ma sœur.",
+      "answer": "était",
+      "accepted": [],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Aspect : décor installé au moment de l'événement → imparfait",
+        "tagEn": "Aspect: scene already in place at the moment of the event → imparfait",
+        "whyEn": "Announcing the news is the event, the dot. Where the father was sitting is not a second event: “encore à table” describes the situation that was already in place when the announcement came, so it goes on the line — imparfait. Être + a place does exist in the passé composé (“j'ai été à Paris l'an dernier”, meaning “I went”), but it then reports a closed episode, and a closed episode cannot serve as the background to another event — which is why “a été encore à table” is impossible here.",
+        "whyFr": "Annoncer la nouvelle, c'est l'événement, le point. La place du père n'est pas un deuxième événement : « encore à table » décrit la situation déjà installée au moment de l'annonce, donc elle se place sur la ligne — imparfait. Être + un lieu existe bien au passé composé (« j'ai été à Paris l'an dernier », au sens de « je suis allé »), mais il raconte alors un épisode fermé, et un épisode fermé ne peut pas servir de décor à un autre événement : c'est pourquoi « a été encore à table » est impossible ici.",
+        "moreExamples": [
+          { "fr": "Quand je suis rentré, mes cousins étaient encore dans le jardin.", "noteEn": "place as background → imparfait", "noteFr": "le lieu comme décor → imparfait" },
+          { "fr": "Vers huit heures, tout le monde est passé à table.", "noteEn": "one completed move → passé composé", "noteFr": "un déplacement unique et terminé → passé composé" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m01-i08",
+      "type": "transform",
+      "point": "pc-vs-imp",
+      "difficulty": 2,
+      "instructionFr": "Récris la phrase à l'imparfait pour raconter une habitude du passé.",
+      "instructionEn": "Rewrite the sentence in the imparfait so that it describes a past habit.",
+      "promptFr": "Transforme : « Tous les mercredis, ma tante garde mes enfants. »",
+      "keyword": "gardait",
+      "answer": "Tous les mercredis, ma tante gardait mes enfants.",
+      "accepted": ["Ma tante gardait mes enfants tous les mercredis."],
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Aspect : « tous les… » → boucle d'habitude → imparfait",
+        "tagEn": "Aspect: “tous les…” → habit loop → imparfait",
+        "whyEn": "“Tous les mercredis” marks a repetition with no end in sight — a loop on the timeline. In the past, French draws that loop with the imparfait, never with the passé composé. “Ma tante a gardé mes enfants tous les mercredis” would only work if the sentence closed the period (for example “pendant six mois”), because counting or closing turns the loop into a finished block.",
+        "whyFr": "« Tous les mercredis » marque une répétition sans fin visible : une boucle sur la frise. Au passé, le français dessine cette boucle avec l'imparfait, jamais avec le passé composé. « Ma tante a gardé mes enfants tous les mercredis » ne fonctionnerait que si la phrase fermait la période (par exemple « pendant six mois »), car compter ou fermer transforme la boucle en bloc terminé.",
+        "moreExamples": [
+          { "fr": "Chaque été, nous allions chez ma marraine en Normandie.", "noteEn": "open habit → imparfait", "noteFr": "habitude ouverte → imparfait" },
+          { "fr": "Nous sommes allés deux fois chez ma marraine cet été.", "noteEn": "counted times → passé composé", "noteFr": "fois comptées → passé composé" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m01-i09",
+      "type": "clozeLemma",
+      "point": "pc-vs-imp",
+      "difficulty": 2,
+      "instructionFr": "Complète avec le verbe entre parenthèses, au passé composé ou à l'imparfait.",
+      "instructionEn": "Fill in the blank with the bracketed verb, in the passé composé or the imparfait.",
+      "promptFr": "Pendant que ma mère ___ (préparer) le repas, mon père a mis la table.",
+      "answer": "préparait",
+      "accepted": [],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "« Pendant que » introduit le décor → imparfait",
+        "tagEn": "“Pendant que” introduces the scene → imparfait",
+        "whyEn": "“Pendant que” means that something else was going on at the same time, so the verb after it is the scene, the line: imparfait. The main clause carries the event that fits inside that line — “a mis la table”, a dot. Using “a préparé” after “pendant que” would put two closed blocks side by side and lose the idea that one action framed the other.",
+        "whyFr": "« Pendant que » signifie qu'une action était en cours en même temps : le verbe qui suit est donc le décor, la ligne, donc l'imparfait. La proposition principale porte l'événement qui vient s'y insérer, « a mis la table », un point. Mettre « a préparé » après « pendant que » placerait deux blocs fermés côte à côte et ferait perdre l'idée qu'une action encadre l'autre.",
+        "moreExamples": [
+          { "fr": "Pendant que les enfants dormaient, ma belle-sœur a rangé le salon.", "noteEn": "scene → imparfait, event → passé composé", "noteFr": "décor → imparfait, événement → passé composé" },
+          { "fr": "Pendant que je conduisais, mon fils a posé mille questions.", "noteEn": "same structure, fresh context", "noteFr": "même structure, autre contexte" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m01-i10",
+      "type": "clozeLemma",
+      "point": "pc-vs-imp",
+      "difficulty": 2,
+      "instructionFr": "Complète avec le verbe entre parenthèses, au passé composé ou à l'imparfait.",
+      "instructionEn": "Fill in the blank with the bracketed verb, in the passé composé or the imparfait.",
+      "promptFr": "Je regardais les vieilles photos de famille quand mon cousin ___ (sonner) à la porte.",
+      "answer": "a sonné",
+      "accepted": [],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Aspect : l'action qui coupe le décor → passé composé",
+        "tagEn": "Aspect: the action that cuts the scene → passé composé",
+        "whyEn": "“Je regardais” is the line already running. The doorbell is what interrupts it: a short, complete event, so a dot — passé composé. “Sonnait” would turn the bell into a second background action, as if it had been ringing continuously the whole time, and the sentence would lose the interruption that “quand” announces.",
+        "whyFr": "« Je regardais » est la ligne déjà en cours. La sonnerie, c'est ce qui la coupe : un événement bref et complet, donc un point — passé composé. « Sonnait » ferait de la sonnerie un deuxième décor, comme si elle avait sonné sans arrêt pendant tout ce temps, et la phrase perdrait l'interruption annoncée par « quand ».",
+        "moreExamples": [
+          { "fr": "Nous discutions dans la cuisine quand ma nièce est arrivée.", "noteEn": "background + interrupting event", "noteFr": "décor + événement qui coupe" },
+          { "fr": "Il faisait la sieste quand le facteur a sonné.", "noteEn": "line cut by a dot", "noteFr": "ligne coupée par un point" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m01-i11",
+      "type": "errorCorrect",
+      "point": "pc-vs-imp",
+      "difficulty": 2,
+      "instructionFr": "Trouve le verbe qui n'est pas au bon temps et corrige-le.",
+      "instructionEn": "Find the verb that is in the wrong tense and correct it.",
+      "promptFr": "Quand j'étais enfant, nous sommes allés chez mes grands-parents chaque été.",
+      "errorSpan": "sommes allés",
+      "fix": "allions",
+      "fixAccepted": ["nous allions"],
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Aspect : habitude répétée → imparfait",
+        "tagEn": "Aspect: repeated habit → imparfait",
+        "whyEn": "“Chaque été” marks a repetition that came back year after year, and “quand j'étais enfant” already opens the frame around it, with nothing to close it — a loop, so the imparfait. The passé composé would only be right if the sentence counted or closed the period, as in “nous sommes allés chez eux trois étés de suite”. Note that “j'étais enfant” is already correct: it is the state that frames the whole memory.",
+        "whyFr": "« Chaque été » marque une répétition qui revenait année après année, et « quand j'étais enfant » ouvre déjà le cadre autour, sans rien pour le fermer : c'est une boucle, donc l'imparfait. Le passé composé ne serait juste que si la phrase comptait ou fermait la période, comme dans « nous sommes allés chez eux trois étés de suite ». Remarque que « j'étais enfant » est déjà correct : c'est l'état qui encadre tout le souvenir.",
+        "moreExamples": [
+          { "fr": "Chaque hiver, nous partions à la montagne avec mes cousins.", "noteEn": "open repetition → imparfait", "noteFr": "répétition ouverte → imparfait" },
+          { "fr": "L'hiver dernier, nous sommes partis deux fois à la montagne.", "noteEn": "closed count → passé composé", "noteFr": "compte fermé → passé composé" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m01-i12",
+      "type": "dictation",
+      "point": "pc-vs-imp",
+      "difficulty": 2,
+      "instructionFr": "Écoute et écris la phrase que tu entends.",
+      "instructionEn": "Listen and write down the sentence you hear.",
+      "promptFr": "Écoute l'enregistrement, puis écris la phrase complète.",
+      "answer": "Mes parents ont acheté cette maison quand j'avais six ans.",
+      "accepted": [],
+      "homophoneStrict": true,
+      "strictAccents": true,
+      "audio": "audio/b11-m01/b11-m01-i12.mp3",
+      "audioSlow": "audio/b11-m01/b11-m01-i12-slow.mp3",
+      "tts": { "text": "Mes parents ont acheté cette maison quand j'avais six ans.", "voice": "denise", "slow": true },
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Aspect : achat = point, âge = ligne",
+        "tagEn": "Aspect: the purchase is a dot, the age is a line",
+        "whyEn": "The sentence pairs the two aspects: “ont acheté” is the single completed purchase, a dot, while “j'avais six ans” is the situation that surrounded it, a line. Take care with the spelling: “acheté” is a past participle in -é, not the infinitive “acheter” — the auxiliary “ont” before it tells you which one to write.",
+        "whyFr": "La phrase associe les deux aspects : « ont acheté » est l'achat, unique et terminé, donc un point ; « j'avais six ans » est la situation autour, donc une ligne. Attention à l'orthographe : « acheté » est un participe passé en -é, pas l'infinitif « acheter » — c'est l'auxiliaire « ont » qui te dit lequel écrire.",
+        "moreExamples": [
+          { "fr": "Mon oncle a vendu sa voiture quand il habitait encore à Brest.", "noteEn": "dot inside a line", "noteFr": "un point à l'intérieur d'une ligne" },
+          { "fr": "Nous avons déménagé quand ma sœur avait trois ans.", "noteEn": "same pairing, fresh context", "noteFr": "même association, autre contexte" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m01-i13",
+      "type": "translate",
+      "point": "pc-vs-imp",
+      "difficulty": 2,
+      "instructionFr": "Traduis la phrase en français.",
+      "instructionEn": "Translate the sentence into French.",
+      "promptFr": "Traduis : “When she was young, my aunt used to work in a bakery.”",
+      "promptEn": "When she was young, my aunt used to work in a bakery.",
+      "answer": "Quand elle était jeune, ma tante travaillait dans une boulangerie.",
+      "accepted": ["Ma tante travaillait dans une boulangerie quand elle était jeune.", "Lorsqu'elle était jeune, ma tante travaillait dans une boulangerie.", "Ma tante travaillait dans une boulangerie lorsqu'elle était jeune."],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "« used to » → habitude passée → imparfait",
+        "tagEn": "“used to” → past habit → imparfait",
+        "whyEn": "English “used to work” explicitly marks a habit that no longer holds, and French has no separate form for it: the imparfait alone carries that meaning. “A travaillé” would say she worked there once, for a period now closed, which is not what “used to” means. “Était jeune” is likewise a state, a line, so it stays in the imparfait too.",
+        "whyFr": "En anglais, « used to work » marque clairement une habitude qui n'existe plus, et le français n'a pas de forme spéciale pour cela : l'imparfait suffit à porter ce sens. « A travaillé » dirait qu'elle y a travaillé une fois, pendant une période aujourd'hui fermée, ce qui n'est pas le sens de « used to ». « Était jeune » est aussi un état, donc une ligne, et reste à l'imparfait.",
+        "moreExamples": [
+          { "fr": "Avant, mon grand-père fumait la pipe le soir.", "noteEn": "“used to smoke” → imparfait", "noteFr": "habitude ancienne → imparfait" },
+          { "fr": "L'été dernier, il a fumé une seule cigarette.", "noteEn": "one counted time → passé composé", "noteFr": "une fois comptée → passé composé" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m01-i14",
+      "type": "reorder",
+      "point": "pc-vs-imp",
+      "difficulty": 2,
+      "instructionFr": "Remets les mots dans l'ordre pour former une phrase correcte.",
+      "instructionEn": "Put the words back in order to build a correct sentence.",
+      "promptFr": "Remets dans l'ordre : le pique-nique de famille / il / comme / nous / pleuvait / avons annulé",
+      "tokens": ["le pique-nique de famille", "il", "comme", "nous", "pleuvait", "avons annulé"],
+      "order": ["comme", "il", "pleuvait", "nous", "avons annulé", "le pique-nique de famille"],
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "« Comme » ouvre la cause : le décor à l'imparfait, la décision au passé composé",
+        "tagEn": "“Comme” opens the cause: the scene in the imparfait, the decision in the passé composé",
+        "whyEn": "The finished sentence is “Comme il pleuvait, nous avons annulé le pique-nique de famille.” Causal “comme” always comes first in French: it introduces the situation that explains what follows, so the weather stays on the line — “pleuvait” — and the decision it produced is a dot, “avons annulé”. That clause cannot be moved to the end: “nous avons annulé le pique-nique comme il pleuvait” is not French; only “parce qu'il pleuvait” works in that position.",
+        "whyFr": "La phrase complète est « Comme il pleuvait, nous avons annulé le pique-nique de famille. » En français, le « comme » de cause se place toujours en tête : il présente la situation qui explique la suite, donc le temps qu'il fait reste sur la ligne, « pleuvait », et la décision qui en découle est un point, « avons annulé ». On ne peut pas rejeter cette proposition à la fin : « nous avons annulé le pique-nique comme il pleuvait » ne se dit pas ; à cette place, seul « parce qu'il pleuvait » est possible.",
+        "moreExamples": [
+          { "fr": "Comme ma grand-mère était fatiguée, nous sommes rentrés tôt.", "noteEn": "cause on the line, event on the dot", "noteFr": "la cause sur la ligne, l'événement sur le point" },
+          { "fr": "Comme il n'y avait plus de train, mon frère a dormi chez nous.", "noteEn": "same structure, fresh context", "noteFr": "même structure, autre contexte" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m01-i15",
+      "type": "match",
+      "point": "pc-vs-imp",
+      "difficulty": 2,
+      "instructionFr": "Associe chaque début de phrase à la fin qui convient.",
+      "instructionEn": "Match each sentence opening with the ending that fits it.",
+      "promptFr": "Habitude ou fait unique ? Associe chaque début de phrase à sa fin.",
+      "pairs": {
+        "Tous les étés, nous": "passions un mois chez ma tante.",
+        "L'été dernier, nous": "avons passé un mois chez ma tante.",
+        "Tous les soirs, mon oncle": "fumait une cigarette sur le balcon.",
+        "Le jour de ses soixante ans, mon oncle": "a arrêté de fumer."
+      },
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Le marqueur de temps décide de l'aspect",
+        "tagEn": "The time marker decides the aspect",
+        "whyEn": "Each opening carries a marker that fixes the aspect. “Tous les étés” and “tous les soirs” mark a repetition that keeps coming back, so they need the imparfait — a one-off event is impossible after them. “L'été dernier” and “le jour de ses soixante ans” name one closed moment, so they need the passé composé. Reading the marker before choosing the tense is the fastest reliable strategy at B1.",
+        "whyFr": "Chaque début contient un marqueur qui fixe l'aspect. « Tous les étés » et « tous les soirs » marquent une répétition qui revient sans cesse : il faut l'imparfait, car un fait unique est impossible après eux. « L'été dernier » et « le jour de ses soixante ans » désignent un moment fermé : il faut le passé composé. Lire le marqueur avant de choisir le temps est la stratégie la plus sûre au niveau B1.",
+        "moreExamples": [
+          { "fr": "À l'époque, ma belle-mère nous invitait chaque jeudi.", "noteEn": "open period → imparfait", "noteFr": "période ouverte → imparfait" },
+          { "fr": "Jeudi dernier, ma belle-mère nous a invités au restaurant.", "noteEn": "closed moment → passé composé", "noteFr": "moment fermé → passé composé" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m01-i16",
+      "type": "transform",
+      "point": "pc-vs-imp",
+      "difficulty": 3,
+      "spiralPoints": ["present"],
+      "instructionFr": "Récris la phrase au passé, comme un souvenir d'enfance.",
+      "instructionEn": "Rewrite the sentence in the past, as a childhood memory.",
+      "promptFr": "Transforme : « Chaque année, toute la famille se retrouve pour Noël. » Commence par « Quand j'étais enfant, … »",
+      "keyword": "se retrouvait",
+      "answer": "Quand j'étais enfant, toute la famille se retrouvait pour Noël chaque année.",
+      "accepted": ["Quand j'étais enfant, chaque année, toute la famille se retrouvait pour Noël."],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Du présent d'habitude à l'imparfait d'habitude",
+        "tagEn": "From habitual present to habitual imparfait",
+        "whyEn": "The original sentence uses the present for a habit that still holds. Moving that habit into the past does not make it an event: the loop stays a loop, and its past form is the imparfait. “S'est retrouvée” would announce one single reunion, which contradicts “chaque année”. Notice that the reflexive verb keeps its pronoun: se retrouve → se retrouvait.",
+        "whyFr": "La phrase de départ emploie le présent pour une habitude encore vraie aujourd'hui. Faire passer cette habitude au passé n'en fait pas un événement : la boucle reste une boucle, et sa forme passée est l'imparfait. « S'est retrouvée » annoncerait une seule réunion, ce qui contredit « chaque année ». Remarque que le verbe pronominal garde son pronom : se retrouve → se retrouvait.",
+        "moreExamples": [
+          { "fr": "Aujourd'hui, mes cousins se voient rarement ; avant, ils se voyaient tous les jours.", "noteEn": "present habit vs past habit", "noteFr": "habitude au présent, habitude au passé" },
+          { "fr": "En 2019, ils se sont vus une seule fois.", "noteEn": "counted event → passé composé", "noteFr": "événement compté → passé composé" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m01-i17",
+      "type": "clozeLemma",
+      "point": "pc-vs-imp",
+      "difficulty": 3,
+      "spiralPoints": ["present"],
+      "instructionFr": "Complète avec le verbe entre parenthèses, au passé composé ou à l'imparfait.",
+      "instructionEn": "Fill in the blank with the bracketed verb, in the passé composé or the imparfait.",
+      "promptFr": "Aujourd'hui, mon fils a dix ans et il joue très bien du piano. Il ___ (commencer) à l'âge de cinq ans.",
+      "answer": "a commencé",
+      "accepted": [],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Aspect : le début d'une activité est un point → passé composé",
+        "tagEn": "Aspect: the start of an activity is a dot → passé composé",
+        "whyEn": "The first sentence is in the present because the situation is true today. The second one goes back to a single moment, the day he started, and a beginning fixed at one age is a dot: passé composé. “Commençait” would describe repeated or gradual beginnings, which contradicts the precise “à l'âge de cinq ans”.",
+        "whyFr": "La première phrase est au présent parce que la situation est vraie aujourd'hui. La seconde revient à un moment unique, le jour où il a commencé, et un début fixé à un âge précis est un point : passé composé. « Commençait » décrirait des débuts répétés ou progressifs, ce qui contredit « à l'âge de cinq ans ».",
+        "moreExamples": [
+          { "fr": "Ma nièce parle très bien anglais : elle a commencé à trois ans.", "noteEn": "a dated beginning → passé composé", "noteFr": "un début daté → passé composé" },
+          { "fr": "À l'école, elle commençait toujours ses devoirs après le goûter.", "noteEn": "habitual beginning → imparfait", "noteFr": "début habituel → imparfait" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m01-i18",
+      "type": "cloze",
+      "point": "pc-vs-imp",
+      "difficulty": 3,
+      "spiralPoints": ["futur-proche"],
+      "instructionFr": "Complète avec le verbe qui manque, au temps du passé qui convient.",
+      "instructionEn": "Fill in the missing verb, in whichever past tense fits.",
+      "promptFr": "Mon frère va se marier en juin, à la mairie du village. Nos parents, eux, ___ en hiver, il y a exactement trente ans.",
+      "answer": "se sont mariés",
+      "accepted": [],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Aspect : « il y a trente ans » ferme l'événement → passé composé",
+        "tagEn": "Aspect: “il y a trente ans” closes the event → passé composé",
+        "whyEn": "The first sentence uses the near future (“va se marier”) for something still to come; the second looks back at the parents' own wedding. “Il y a exactement trente ans” dates that wedding precisely, so it is one closed event: passé composé, with the participle agreeing with the subject (mariés). “Se mariaient” would describe a custom of the time, not this particular couple's wedding day.",
+        "whyFr": "La première phrase emploie le futur proche (« va se marier ») pour un fait à venir ; la seconde revient sur le mariage des parents. « Il y a exactement trente ans » date ce mariage avec précision : c'est donc un événement fermé, au passé composé, avec accord du participe avec le sujet (mariés). « Se mariaient » décrirait une coutume de l'époque, pas le jour du mariage de ce couple précis.",
+        "moreExamples": [
+          { "fr": "Ma sœur va accoucher en mars ; moi, j'ai accouché il y a deux ans.", "noteEn": "near future vs closed past event", "noteFr": "futur proche et fait passé fermé" },
+          { "fr": "Dans les années 1950, on se mariait très jeune.", "noteEn": "custom of a period → imparfait", "noteFr": "coutume d'une époque → imparfait" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m01-i19",
+      "type": "errorCorrect",
+      "point": "pc-vs-imp",
+      "difficulty": 3,
+      "instructionFr": "Trouve le verbe qui n'est pas au bon temps et corrige-le.",
+      "instructionEn": "Find the verb that is in the wrong tense and correct it.",
+      "promptFr": "Le mois dernier, ma nièce a eu son bac. Elle était très fière et elle organisait une grande fête chez ses parents.",
+      "errorSpan": "organisait",
+      "fix": "a organisé",
+      "fixAccepted": ["elle a organisé"],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Aspect : un état reste à l'imparfait, une action ponctuelle passe au passé composé",
+        "tagEn": "Aspect: a state stays in the imparfait, a one-off action moves to the passé composé",
+        "whyEn": "“Elle était très fière” is correct: pride is a state, a line. Organising the party, though, is a concrete action carried out once and completed, so it belongs on the dot side — “a organisé”. Learners often keep the imparfait for the whole sentence once they have used it, but each verb is judged separately, on its own aspect.",
+        "whyFr": "« Elle était très fière » est correct : la fierté est un état, donc une ligne. En revanche, organiser la fête est une action concrète, faite une fois et terminée : elle appartient au côté du point, donc « a organisé ». On garde souvent l'imparfait pour toute la phrase une fois qu'on l'a employé, mais chaque verbe se juge séparément, selon son propre aspect.",
+        "moreExamples": [
+          { "fr": "Il était content, alors il a invité toute la famille.", "noteEn": "state → imparfait, action → passé composé", "noteFr": "état → imparfait, action → passé composé" },
+          { "fr": "Elle avait faim, donc elle a préparé une omelette.", "noteEn": "same split inside one sentence", "noteFr": "même partage dans une seule phrase" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m01-i20",
+      "type": "dictation",
+      "point": "pc-vs-imp",
+      "difficulty": 3,
+      "instructionFr": "Écoute et écris la phrase que tu entends.",
+      "instructionEn": "Listen and write down the sentence you hear.",
+      "promptFr": "Écoute l'enregistrement, puis écris la phrase complète.",
+      "answer": "Pendant que mes parents discutaient, mon petit frère a cassé un verre.",
+      "accepted": [],
+      "homophoneStrict": true,
+      "strictAccents": true,
+      "audio": "audio/b11-m01/b11-m01-i20.mp3",
+      "audioSlow": "audio/b11-m01/b11-m01-i20-slow.mp3",
+      "tts": { "text": "Pendant que mes parents discutaient, mon petit frère a cassé un verre.", "voice": "henri", "slow": true },
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Décor à l'imparfait, accident au passé composé",
+        "tagEn": "Scene in the imparfait, accident in the passé composé",
+        "whyEn": "You hear the two aspects side by side: “discutaient” is the conversation already running, the line, and “a cassé” is the accident that cuts into it, the dot. In writing, be careful with the two endings that sound alike: “discutaient” takes -aient because the subject is plural, and “cassé” is the participle after “a”, never “casser”.",
+        "whyFr": "Tu entends les deux aspects côte à côte : « discutaient » est la conversation déjà en cours, la ligne, et « a cassé » est l'accident qui vient la couper, le point. À l'écrit, attention aux deux terminaisons qui se ressemblent : « discutaient » prend -aient parce que le sujet est au pluriel, et « cassé » est le participe après « a », jamais « casser ».",
+        "moreExamples": [
+          { "fr": "Pendant que je téléphonais, les enfants ont renversé le jus d'orange.", "noteEn": "line + dot in one sentence", "noteFr": "ligne et point dans une seule phrase" },
+          { "fr": "Pendant que nous dînions, l'orage a éclaté.", "noteEn": "same structure, fresh context", "noteFr": "même structure, autre contexte" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m01-i21",
+      "type": "translate",
+      "point": "pc-vs-imp",
+      "difficulty": 3,
+      "instructionFr": "Traduis la phrase en français.",
+      "instructionEn": "Translate the sentence into French.",
+      "promptFr": "Traduis : “I was doing my homework when my mother came home from work.”",
+      "promptEn": "I was doing my homework when my mother came home from work.",
+      "answer": "Je faisais mes devoirs quand ma mère est rentrée du travail.",
+      "accepted": ["Je faisais mes devoirs quand ma mère est rentrée de son travail.", "Je faisais mes devoirs lorsque ma mère est rentrée du travail.", "Je faisais mes devoirs quand ma mère est revenue du travail.", "Quand ma mère est rentrée du travail, je faisais mes devoirs.", "Lorsque ma mère est rentrée du travail, je faisais mes devoirs."],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "« I was doing » → décor → imparfait ; « came home » → événement → passé composé",
+        "tagEn": "“I was doing” → scene → imparfait; “came home” → event → passé composé",
+        "whyEn": "English marks the contrast with its own forms: the -ing past is the line, the simple past is the dot, and French copies that split with imparfait and passé composé. “Rentrer” takes être, so the participle agrees with the subject: “ma mère est rentrée”. Do not translate “was doing” with “ai fait”, which would make the homework a finished block instead of a background.",
+        "whyFr": "L'anglais marque le contraste avec ses propres formes : le passé en -ing est la ligne, le passé simple est le point ; le français reprend ce partage avec l'imparfait et le passé composé. « Rentrer » se conjugue avec être, donc le participe s'accorde avec le sujet : « ma mère est rentrée ». Ne traduis pas « was doing » par « ai fait », qui ferait des devoirs un bloc terminé au lieu d'un décor.",
+        "moreExamples": [
+          { "fr": "Mon père bricolait dans le garage quand nous sommes arrivés.", "noteEn": "background + arrival", "noteFr": "décor et arrivée" },
+          { "fr": "Ma sœur est rentrée très tard hier soir.", "noteEn": "single event → passé composé", "noteFr": "événement unique → passé composé" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m01-i22",
+      "type": "cloze",
+      "point": "pc-vs-imp",
+      "difficulty": 3,
+      "spiralPoints": ["present"],
+      "instructionFr": "Complète avec le verbe qui manque, au temps du passé qui convient.",
+      "instructionEn": "Fill in the missing verb, in whichever past tense fits.",
+      "promptFr": "D'habitude, ma fille n'a pas peur du noir. Mais hier soir, quand la lumière s'est éteinte dans le couloir, elle ___ très peur.",
+      "answer": "a eu",
+      "accepted": [],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "« avoir peur » au passé composé = la peur arrive d'un coup",
+        "tagEn": "“avoir peur” in the passé composé = the fear starts suddenly",
+        "whyEn": "“Avoir peur” usually describes a state and takes the imparfait, but here the fear did not exist before: it appeared at the exact moment the light went out. A state that STARTS at a precise moment is a dot, so French uses the passé composé — “elle a eu très peur”. “Elle avait très peur” would say she was already afraid before the light went out, which the first sentence rules out.",
+        "whyFr": "« Avoir peur » décrit d'habitude un état et se met à l'imparfait, mais ici la peur n'existait pas avant : elle apparaît au moment précis où la lumière s'éteint. Un état qui COMMENCE à un moment précis est un point, donc le français emploie le passé composé — « elle a eu très peur ». « Elle avait très peur » dirait qu'elle avait déjà peur avant, ce que la première phrase exclut.",
+        "moreExamples": [
+          { "fr": "Quand il a vu le résultat, il a eu honte.", "noteEn": "state that suddenly starts → passé composé", "noteFr": "état qui commence d'un coup → passé composé" },
+          { "fr": "Pendant tout le trajet, il avait honte de son erreur.", "noteEn": "state that lasts → imparfait", "noteFr": "état qui dure → imparfait" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m01-i23",
+      "type": "clozeLemma",
+      "point": "pc-vs-imp",
+      "difficulty": 3,
+      "instructionFr": "Complète avec le verbe entre parenthèses, au passé composé ou à l'imparfait.",
+      "instructionEn": "Fill in the blank with the bracketed verb, in the passé composé or the imparfait.",
+      "promptFr": "Pendant les vacances de février, mes cousins ___ (venir) trois fois à la maison.",
+      "answer": "sont venus",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Piège : « pendant » n'est pas « pendant que » ; « trois fois » compte → passé composé",
+        "tagEn": "Trap: “pendant” is not “pendant que”; “trois fois” counts → passé composé",
+        "whyEn": "“Pendant que” introduces a background clause and calls for the imparfait, but “pendant” followed by a noun only measures a closed period, and here “trois fois” counts the visits. A counted, closed repetition is one finished block: passé composé. “Venaient trois fois” would need an open frame such as “chaque année”, not a single holiday that is already over.",
+        "whyFr": "« Pendant que » introduit une proposition-décor et demande l'imparfait, mais « pendant » suivi d'un nom mesure seulement une période fermée, et ici « trois fois » compte les visites. Une répétition comptée et fermée forme un bloc terminé : passé composé. « Venaient trois fois » exigerait un cadre ouvert comme « chaque année », pas des vacances déjà finies.",
+        "moreExamples": [
+          { "fr": "Pendant que mes cousins jouaient, j'ai préparé le goûter.", "noteEn": "“pendant que” + background → imparfait", "noteFr": "« pendant que » + décor → imparfait" },
+          { "fr": "Chaque année, mes cousins venaient plusieurs fois à la maison.", "noteEn": "open repetition → imparfait", "noteFr": "répétition ouverte → imparfait" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m01-i24",
+      "type": "cloze",
+      "point": "pc-vs-imp",
+      "difficulty": 3,
+      "spiralPoints": ["present"],
+      "instructionFr": "Complète avec le verbe qui manque, au temps du passé qui convient.",
+      "instructionEn": "Fill in the missing verb, in whichever past tense fits.",
+      "promptFr": "Aujourd'hui, mes parents habitent en Bretagne, mais avant leur retraite, ils ___ à Toulouse pendant vingt ans.",
+      "answer": "ont habité",
+      "accepted": [],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "« pendant vingt ans » ferme la durée → passé composé",
+        "tagEn": "“pendant vingt ans” closes the period → passé composé",
+        "whyEn": "Living somewhere is normally a state, but “pendant vingt ans” measures the state from outside and closes it: twenty years, then it ended. A period presented with its two edges visible is a block, so the passé composé. “Ils habitaient à Toulouse” would be right without the measured duration, for instance in “à cette époque, ils habitaient à Toulouse”, where the state is seen from the inside.",
+        "whyFr": "Habiter quelque part est normalement un état, mais « pendant vingt ans » mesure cet état de l'extérieur et le ferme : vingt ans, puis c'est fini. Une période dont on voit les deux bords forme un bloc, donc le passé composé. « Ils habitaient à Toulouse » serait juste sans la durée mesurée, par exemple dans « à cette époque, ils habitaient à Toulouse », où l'état est vu de l'intérieur.",
+        "moreExamples": [
+          { "fr": "Ma tante a travaillé quinze ans dans la même école.", "noteEn": "measured, closed period → passé composé", "noteFr": "durée mesurée et fermée → passé composé" },
+          { "fr": "À l'époque, ma tante travaillait dans une école du quartier.", "noteEn": "state seen from inside → imparfait", "noteFr": "état vu de l'intérieur → imparfait" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m01-i25",
+      "type": "cloze",
+      "point": "pc-vs-imp",
+      "difficulty": 2,
+      "instructionFr": "Écoute le dialogue, puis complète la phrase.",
+      "instructionEn": "Listen to the conversation, then complete the sentence.",
+      "promptFr": "L'année dernière, ils ___ un grand repas au restaurant pour l'anniversaire de leur grand-mère.",
+      "answer": "ont organisé",
+      "accepted": [],
+      "strictAccents": true,
+      "audio": "audio/b11-m01/b11-m01-l1.mp3",
+      "audioSlow": "audio/b11-m01/b11-m01-l1-slow.mp3",
+      "audioFrom": "b11-m01-l1",
+      "tts": null,
+      "feedback": {
+        "errorClass": "comprehension",
+        "tagFr": "Un événement daté du dialogue → passé composé",
+        "tagEn": "A dated event from the conversation → passé composé",
+        "whyEn": "In the recording, Julien says “L'année dernière, on a organisé un grand repas au restaurant”. The meal was organised once, last year, and it is over: a dot, so the passé composé. Listen for the auxiliary “ont/on a” before the participle — it is the clearest audible clue that you are hearing a completed event rather than a background.",
+        "whyFr": "Dans l'enregistrement, Julien dit : « L'année dernière, on a organisé un grand repas au restaurant. » Le repas a été organisé une fois, l'an dernier, et c'est terminé : un point, donc le passé composé. Écoute bien l'auxiliaire « ont / on a » devant le participe : c'est l'indice sonore le plus net d'un événement terminé, et non d'un décor.",
+        "moreExamples": [
+          { "fr": "Ils ont réservé une salle pour la fête de samedi.", "noteEn": "completed event → passé composé", "noteFr": "événement terminé → passé composé" },
+          { "fr": "Avant, ils réservaient toujours le même restaurant.", "noteEn": "habit → imparfait", "noteFr": "habitude → imparfait" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m01-i26",
+      "type": "cloze",
+      "point": "pc-vs-imp",
+      "difficulty": 2,
+      "instructionFr": "Écoute le dialogue, puis complète la phrase.",
+      "instructionEn": "Listen to the conversation, then complete the sentence.",
+      "promptFr": "Ce soir-là, mamie était fatiguée, alors elle ___ avant le dessert.",
+      "answer": "est partie",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "comprehension",
+        "tagFr": "État à l'imparfait, départ au passé composé",
+        "tagEn": "State in the imparfait, departure in the passé composé",
+        "whyEn": "Claire says “elle était fatiguée ce soir-là. Elle est partie avant le dessert.” The tiredness is the state that explains what follows, so it is a line; leaving the table is one precise action with a clear end, so it is a dot. “Elle partait avant le dessert” would describe a habit, not what happened that particular evening.",
+        "whyFr": "Claire dit : « elle était fatiguée ce soir-là. Elle est partie avant le dessert. » La fatigue est l'état qui explique la suite, donc une ligne ; quitter la table est une action précise et achevée, donc un point. « Elle partait avant le dessert » décrirait une habitude, et non ce qui s'est passé ce soir-là.",
+        "moreExamples": [
+          { "fr": "Il avait mal à la tête, alors il est rentré tôt.", "noteEn": "state then event", "noteFr": "état puis événement" },
+          { "fr": "À chaque repas de famille, il partait avant le café.", "noteEn": "habit → imparfait", "noteFr": "habitude → imparfait" }
+        ]
+      },
+      "audio": "audio/b11-m01/b11-m01-l1.mp3",
+      "audioSlow": "audio/b11-m01/b11-m01-l1-slow.mp3",
+      "audioFrom": "b11-m01-l1",
+      "tts": null
+    },
+    {
+      "id": "b11-m01-i27",
+      "type": "errorCorrect",
+      "point": "pc-vs-imp",
+      "difficulty": 3,
+      "instructionFr": "Écoute encore le dialogue, puis corrige la phrase : un verbe n'est pas au bon temps.",
+      "instructionEn": "Listen to the conversation again, then correct the sentence: one verb is in the wrong tense.",
+      "promptFr": "L'été dernier, mamie faisait un gâteau énorme pour l'anniversaire de papa.",
+      "errorSpan": "faisait",
+      "fix": "a fait",
+      "fixAccepted": ["elle a fait"],
+      "strictAccents": true,
+      "audio": "audio/b11-m01/b11-m01-l1.mp3",
+      "audioSlow": "audio/b11-m01/b11-m01-l1-slow.mp3",
+      "audioFrom": "b11-m01-l1",
+      "tts": null,
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Un gâteau fait une fois, l'été dernier → passé composé",
+        "tagEn": "A cake made once, last summer → passé composé",
+        "whyEn": "In the recording, Claire says “l'été dernier, elle a fait un gâteau énorme”. “L'été dernier” closes the period and the cake was made once, so the event is a dot: passé composé. “Faisait” would turn baking into a habit or an unfinished action, which does not match what the speakers describe as a memorable one-off.",
+        "whyFr": "Dans l'enregistrement, Claire dit : « l'été dernier, elle a fait un gâteau énorme ». « L'été dernier » ferme la période et le gâteau a été fait une seule fois : l'événement est donc un point, au passé composé. « Faisait » transformerait cela en habitude ou en action inachevée, ce qui ne correspond pas au souvenir unique que racontent les deux personnages.",
+        "moreExamples": [
+          { "fr": "Pour mes dix ans, ma mère a fait un gâteau au chocolat.", "noteEn": "one-off event → passé composé", "noteFr": "événement unique → passé composé" },
+          { "fr": "Quand j'étais petit, elle faisait un gâteau chaque dimanche.", "noteEn": "habit → imparfait", "noteFr": "habitude → imparfait" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m01-i28",
+      "type": "cloze",
+      "point": "pc-vs-imp",
+      "difficulty": 2,
+      "instructionFr": "Écoute le message, puis complète la phrase.",
+      "instructionEn": "Listen to the message, then complete the sentence.",
+      "promptFr": "Au début, la mère de Thomas ___ quelque chose de tout simple pour la fête.",
+      "answer": "voulait",
+      "accepted": [],
+      "audio": "audio/b11-m01/b11-m01-l2.mp3",
+      "audioSlow": "audio/b11-m01/b11-m01-l2-slow.mp3",
+      "audioFrom": "b11-m01-l2",
+      "tts": null,
+      "feedback": {
+        "errorClass": "comprehension",
+        "tagFr": "Une intention qui dure → imparfait",
+        "tagEn": "A lasting intention → imparfait",
+        "whyEn": "She says “au début, je voulais quelque chose de tout simple”. A wish or an intention held over a period is a state, a line, so the imparfait. “A voulu” would mean she suddenly decided at one moment, which contradicts “au début”, a phrase that opens a stretch of time before the plans changed.",
+        "whyFr": "Elle dit : « au début, je voulais quelque chose de tout simple ». Un souhait ou une intention qu'on garde pendant une période est un état, donc une ligne : imparfait. « A voulu » signifierait qu'elle a décidé d'un coup à un moment précis, ce qui contredit « au début », qui ouvre une période avant le changement de plan.",
+        "moreExamples": [
+          { "fr": "Au début, nous voulions inviter seulement les grands-parents.", "noteEn": "intention over a period → imparfait", "noteFr": "intention sur une période → imparfait" },
+          { "fr": "Finalement, nous avons invité toute la famille.", "noteEn": "decision taken → passé composé", "noteFr": "décision prise → passé composé" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m01-i29",
+      "type": "errorCorrect",
+      "point": "pc-vs-imp",
+      "difficulty": 2,
+      "instructionFr": "Écoute le message, puis corrige la phrase : un verbe n'est pas au bon temps.",
+      "instructionEn": "Listen to the message, then correct the sentence: one verb is in the wrong tense.",
+      "promptFr": "Hier, elle a téléphoné au traiteur : il a été très gentil au téléphone.",
+      "errorSpan": "a été",
+      "fix": "était",
+      "fixAccepted": ["il était"],
+      "strictAccents": true,
+      "audio": "audio/b11-m01/b11-m01-l2.mp3",
+      "audioSlow": "audio/b11-m01/b11-m01-l2-slow.mp3",
+      "audioFrom": "b11-m01-l2",
+      "tts": null,
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Être + adjectif pour décrire quelqu'un → imparfait",
+        "tagEn": "Être + adjective describing someone → imparfait",
+        "whyEn": "The phone call itself is the event, correctly in the passé composé. The caterer's friendliness, however, describes how he was during that call: a quality, a state, a line — “il était très gentil”, exactly as in the recording. “Il a été gentil” would frame his kindness as a short closed episode, which sounds odd for a description of someone's manner.",
+        "whyFr": "Le coup de téléphone est l'événement, correctement au passé composé. En revanche, la gentillesse du traiteur décrit sa manière d'être pendant cet appel : une qualité, un état, donc une ligne — « il était très gentil », exactement comme dans l'enregistrement. « Il a été gentil » présenterait cette gentillesse comme un court épisode fermé, ce qui sonne étrange pour décrire le comportement de quelqu'un.",
+        "moreExamples": [
+          { "fr": "J'ai appelé ma belle-mère : elle était de très bonne humeur.", "noteEn": "event + description of a state", "noteFr": "événement et description d'un état" },
+          { "fr": "Le vendeur était patient, alors nous avons pris notre temps.", "noteEn": "state → imparfait, action → passé composé", "noteFr": "état → imparfait, action → passé composé" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m01-i30",
+      "type": "translate",
+      "point": "pc-vs-imp",
+      "difficulty": 3,
+      "instructionFr": "Écoute le message, puis traduis en français la phrase que la mère dit à son fils.",
+      "instructionEn": "Listen to the message, then translate into French the sentence the mother says to her son.",
+      "promptFr": "Traduis : “You used to cook so well when you still lived here.”",
+      "promptEn": "You used to cook so well when you still lived here.",
+      "answer": "Tu cuisinais si bien quand tu habitais encore ici.",
+      "accepted": ["Tu cuisinais si bien lorsque tu habitais encore ici.", "Tu cuisinais tellement bien quand tu habitais encore ici.", "Quand tu habitais encore ici, tu cuisinais si bien.", "Lorsque tu habitais encore ici, tu cuisinais si bien."],
+      "audio": "audio/b11-m01/b11-m01-l2.mp3",
+      "audioSlow": "audio/b11-m01/b11-m01-l2-slow.mp3",
+      "audioFrom": "b11-m01-l2",
+      "tts": null,
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Deux lignes en même temps : habitude + situation → imparfait",
+        "tagEn": "Two lines at once: habit + situation → imparfait",
+        "whyEn": "Both verbs describe the same open past period: cooking well was a habit and living at home was the situation that framed it. Neither is an event, so both take the imparfait. “Tu as cuisiné” would report one particular meal, and “tu as habité ici” would close the period, which loses the nostalgic “when you still lived here”.",
+        "whyFr": "Les deux verbes décrivent la même période passée ouverte : bien cuisiner était une habitude et habiter à la maison était la situation qui l'encadrait. Ce ne sont pas des événements, donc les deux sont à l'imparfait. « Tu as cuisiné » raconterait un repas précis, et « tu as habité ici » fermerait la période, ce qui ferait perdre la nuance de « quand tu habitais encore ici ».",
+        "moreExamples": [
+          { "fr": "Tu chantais très bien quand tu étais au lycée.", "noteEn": "habit + framing state → imparfait", "noteFr": "habitude et état-cadre → imparfait" },
+          { "fr": "Hier, tu as chanté devant toute la famille.", "noteEn": "one performance → passé composé", "noteFr": "une seule fois → passé composé" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m01-x01",
+      "type": "mcq",
+      "point": "pc-vs-imp",
+      "difficulty": 2,
+      "instructionFr": "Choisis la forme verbale qui convient.",
+      "instructionEn": "Choose the verb form that fits.",
+      "promptFr": "Quand nous étions petits, mon père nous ___ des histoires tous les soirs.",
+      "options": [
+        { "id": "a", "textFr": "a lu" },
+        { "id": "b", "textFr": "lisait" },
+        { "id": "c", "textFr": "lisions" }
+      ],
+      "correctOption": "b",
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "« tous les soirs » → habitude → imparfait",
+        "tagEn": "“tous les soirs” → habit → imparfait",
+        "whyEn": "“Tous les soirs” marks a repetition with no end in sight, and the whole sentence is framed by the open period “quand nous étions petits”. That is a loop on the timeline, so the imparfait is required. The subject is “mon père”, third person singular, which fixes the ending -ait.",
+        "whyFr": "« Tous les soirs » marque une répétition sans fin visible, et toute la phrase est encadrée par la période ouverte « quand nous étions petits ». C'est une boucle sur la frise, donc l'imparfait est obligatoire. Le sujet est « mon père », troisième personne du singulier, ce qui impose la terminaison -ait.",
+        "optionWhy": {
+          "a": { "en": "“A lu” presents the reading as one finished event, which clashes with “tous les soirs”: a nightly habit cannot be a single dot on the timeline.", "fr": "« A lu » présente la lecture comme un événement unique et terminé, ce qui est incompatible avec « tous les soirs » : une habitude quotidienne ne peut pas être un point unique sur la frise." },
+          "c": { "en": "“Lisions” is the imparfait of “nous”, but the subject here is “mon père”, so the ending does not match the subject.", "fr": "« Lisions » est l'imparfait de « nous », or le sujet ici est « mon père » : la terminaison ne correspond pas au sujet." }
+        },
+        "moreExamples": [
+          { "fr": "Chaque soir, ma mère nous chantait une chanson.", "noteEn": "habit → imparfait", "noteFr": "habitude → imparfait" },
+          { "fr": "Ce soir-là, elle nous a chanté une chanson italienne.", "noteEn": "one evening → passé composé", "noteFr": "un seul soir → passé composé" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m01-x02",
+      "type": "mcq",
+      "point": "pc-vs-imp",
+      "difficulty": 2,
+      "instructionFr": "Choisis la forme verbale qui convient.",
+      "instructionEn": "Choose the verb form that fits.",
+      "promptFr": "Le 3 mai dernier, ma belle-sœur ___ une petite fille.",
+      "options": [
+        { "id": "a", "textFr": "avait" },
+        { "id": "b", "textFr": "aura" },
+        { "id": "c", "textFr": "a eu" }
+      ],
+      "correctOption": "c",
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Date précise + fait unique → passé composé",
+        "tagEn": "Precise date + one-off fact → passé composé",
+        "whyEn": "A birth happens once, and “le 3 mai dernier” pins it to one day that is already past. That is a dot on the timeline, so the passé composé. With “avoir un enfant”, the passé composé is the normal way to report the birth itself.",
+        "whyFr": "Une naissance a lieu une seule fois, et « le 3 mai dernier » la fixe à un jour déjà passé. C'est un point sur la frise, donc le passé composé. Avec « avoir un enfant », le passé composé est la façon normale d'annoncer la naissance elle-même.",
+        "optionWhy": {
+          "a": { "en": "“Avait” would describe a situation that was already going on, not the birth itself; with a precise date the sentence needs a completed event.", "fr": "« Avait » décrirait une situation déjà en cours, pas la naissance elle-même ; avec une date précise, la phrase demande un événement terminé." },
+          "b": { "en": "“Aura” is a future form, but “le 3 mai dernier” places the event firmly in the past.", "fr": "« Aura » est une forme du futur, alors que « le 3 mai dernier » situe clairement l'événement dans le passé." }
+        },
+        "moreExamples": [
+          { "fr": "Mon cousin a eu des jumeaux au mois de septembre.", "noteEn": "dated birth → passé composé", "noteFr": "naissance datée → passé composé" },
+          { "fr": "À l'époque, les familles avaient souvent quatre enfants.", "noteEn": "general situation → imparfait", "noteFr": "situation générale → imparfait" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m01-x03",
+      "type": "mcq",
+      "point": "pc-vs-imp",
+      "difficulty": 2,
+      "instructionFr": "Choisis la forme verbale qui convient.",
+      "instructionEn": "Choose the verb form that fits.",
+      "promptFr": "Nous dînions tranquillement quand ma cousine ___ à la porte.",
+      "options": [
+        { "id": "a", "textFr": "a frappé" },
+        { "id": "b", "textFr": "frappait" },
+        { "id": "c", "textFr": "frappe" }
+      ],
+      "correctOption": "a",
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "L'action qui interrompt le décor → passé composé",
+        "tagEn": "The action that interrupts the scene → passé composé",
+        "whyEn": "“Nous dînions” is the line already running; the knock at the door is what breaks into it. An interrupting event is short and complete, a dot, so the passé composé. This is the classic imparfait + quand + passé composé pattern.",
+        "whyFr": "« Nous dînions » est la ligne déjà en cours ; le coup frappé à la porte vient la couper. Un événement qui interrompt est bref et complet, c'est un point, donc le passé composé. C'est le schéma classique imparfait + quand + passé composé.",
+        "optionWhy": {
+          "b": { "en": "“Frappait” would make the knocking a second background action going on all along, and the sentence would lose the interruption “quand” announces.", "fr": "« Frappait » ferait des coups à la porte un second décor en cours tout du long, et la phrase perdrait l'interruption annoncée par « quand »." },
+          "c": { "en": "“Frappe” is the present tense; the rest of the sentence is in the past, so the two clauses would no longer be on the same timeline.", "fr": "« Frappe » est au présent, alors que le reste de la phrase est au passé : les deux propositions ne seraient plus sur la même frise." }
+        },
+        "moreExamples": [
+          { "fr": "Je faisais la vaisselle quand mon oncle est entré.", "noteEn": "line cut by a dot", "noteFr": "ligne coupée par un point" },
+          { "fr": "Il pleuvait quand nous avons quitté la maison.", "noteEn": "background + event", "noteFr": "décor et événement" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m01-x04",
+      "type": "mcq",
+      "point": "pc-vs-imp",
+      "difficulty": 2,
+      "instructionFr": "Choisis la forme verbale qui convient.",
+      "instructionEn": "Choose the verb form that fits.",
+      "promptFr": "Quand je suis entré dans le salon, tout le monde ___ silencieux.",
+      "options": [
+        { "id": "a", "textFr": "a été" },
+        { "id": "b", "textFr": "était" },
+        { "id": "c", "textFr": "est" }
+      ],
+      "correctOption": "b",
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "État constaté au moment de l'arrivée → imparfait",
+        "tagEn": "State observed at the moment of arrival → imparfait",
+        "whyEn": "Entering the room is the event, the dot. The silence is not a second event: it is the state already in place when the speaker walked in, so it goes on the line — imparfait. Être describing how things were almost always calls for the imparfait.",
+        "whyFr": "Entrer dans le salon est l'événement, le point. Le silence n'est pas un second événement : c'est l'état déjà installé au moment où le locuteur entre, donc il se place sur la ligne — imparfait. Être qui décrit comment les choses étaient demande presque toujours l'imparfait.",
+        "optionWhy": {
+          "a": { "en": "“A été silencieux” frames the silence as a short closed episode with a start and an end, which cannot serve as the background to the arrival.", "fr": "« A été silencieux » présente le silence comme un court épisode fermé, avec un début et une fin, qui ne peut pas servir de décor à l'arrivée." },
+          "c": { "en": "“Est” is the present tense and clashes with “je suis entré”, which already places the scene in the past.", "fr": "« Est » est au présent et jure avec « je suis entré », qui situe déjà la scène dans le passé." }
+        },
+        "moreExamples": [
+          { "fr": "Quand elle est arrivée, la maison était déjà pleine de monde.", "noteEn": "state as background → imparfait", "noteFr": "état-décor → imparfait" },
+          { "fr": "Tout le monde s'est tu quand elle a pris la parole.", "noteEn": "sudden change → passé composé", "noteFr": "changement soudain → passé composé" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m01-x05",
+      "type": "mcq",
+      "point": "pc-vs-imp",
+      "difficulty": 3,
+      "instructionFr": "Choisis la forme verbale qui convient.",
+      "instructionEn": "Choose the verb form that fits.",
+      "promptFr": "Pendant que mes parents ___ dans le salon, les enfants ont ouvert les cadeaux.",
+      "options": [
+        { "id": "a", "textFr": "ont discuté" },
+        { "id": "b", "textFr": "discutent" },
+        { "id": "c", "textFr": "discutaient" }
+      ],
+      "correctOption": "c",
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "« Pendant que » annonce le décor → imparfait",
+        "tagEn": "“Pendant que” announces the scene → imparfait",
+        "whyEn": "“Pendant que” says that one action was already unfolding while another one took place, so the verb after it is the background: imparfait. The main clause then carries the event that fits inside it, “ont ouvert”, a dot. Note the trap: “pendant que” behaves quite differently from plain “pendant” + a noun.",
+        "whyFr": "« Pendant que » indique qu'une action se déroulait déjà pendant qu'une autre avait lieu : le verbe qui suit est donc le décor, à l'imparfait. La principale porte ensuite l'événement qui s'y insère, « ont ouvert », un point. Attention au piège : « pendant que » ne fonctionne pas du tout comme « pendant » suivi d'un nom.",
+        "optionWhy": {
+          "a": { "en": "“Ont discuté” closes the conversation into a finished block, so it can no longer be the ongoing background that “pendant que” requires.", "fr": "« Ont discuté » ferme la conversation en un bloc terminé : elle ne peut plus être le décor en cours qu'exige « pendant que »." },
+          "b": { "en": "“Discutent” is the present tense, while the main clause “ont ouvert” is in the past; the two halves would not share a timeline.", "fr": "« Discutent » est au présent, alors que la principale « ont ouvert » est au passé : les deux parties ne seraient pas sur la même frise." }
+        },
+        "moreExamples": [
+          { "fr": "Pendant que ma tante rangeait, j'ai sorti les photos.", "noteEn": "scene → imparfait, event → passé composé", "noteFr": "décor → imparfait, événement → passé composé" },
+          { "fr": "Pendant les vacances, nous sommes allés deux fois à la mer.", "noteEn": "“pendant” + counted times → passé composé", "noteFr": "« pendant » + fois comptées → passé composé" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m01-x06",
+      "type": "mcq",
+      "point": "pc-vs-imp",
+      "difficulty": 3,
+      "instructionFr": "Choisis la forme verbale qui convient.",
+      "instructionEn": "Choose the verb form that fits.",
+      "promptFr": "L'année dernière, mes grands-parents ___ trois fois à Paris.",
+      "options": [
+        { "id": "a", "textFr": "sont venus" },
+        { "id": "b", "textFr": "venaient" },
+        { "id": "c", "textFr": "viennent" }
+      ],
+      "correctOption": "a",
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Répétition comptée dans une période fermée → passé composé",
+        "tagEn": "Counted repetition inside a closed period → passé composé",
+        "whyEn": "“Trois fois” counts the visits and “l'année dernière” closes the period, so the repetition forms one finished block rather than an open loop. French puts that block in the passé composé. Venir takes être, hence the agreement in “sont venus”.",
+        "whyFr": "« Trois fois » compte les visites et « l'année dernière » ferme la période : la répétition forme donc un bloc terminé, et non une boucle ouverte. Le français met ce bloc au passé composé. Venir se conjugue avec être, d'où l'accord dans « sont venus ».",
+        "optionWhy": {
+          "b": { "en": "“Venaient” draws an open habit, but the sentence counts the visits and closes the year, so the loop is already finished.", "fr": "« Venaient » dessine une habitude ouverte, alors que la phrase compte les visites et ferme l'année : la boucle est déjà terminée." },
+          "c": { "en": "“Viennent” is the present tense and contradicts “l'année dernière”, which places everything in a period that is over.", "fr": "« Viennent » est au présent et contredit « l'année dernière », qui situe le tout dans une période achevée." }
+        },
+        "moreExamples": [
+          { "fr": "Nous sommes allés quatre fois chez ma marraine cet hiver.", "noteEn": "counted block → passé composé", "noteFr": "bloc compté → passé composé" },
+          { "fr": "Avant, nous allions chez elle presque chaque mois.", "noteEn": "open loop → imparfait", "noteFr": "boucle ouverte → imparfait" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m01-x07",
+      "type": "vfn",
+      "point": "pc-vs-imp",
+      "difficulty": 2,
+      "instructionFr": "Vrai ou faux ? Dis si l'emploi des temps est correct dans cette phrase.",
+      "instructionEn": "True or false? Say whether the tenses are correctly used in this sentence.",
+      "promptFr": "« Hier, pendant que je faisais la cuisine, mon fils a mis la table. »",
+      "options": [
+        { "id": "v", "textFr": "Vrai" },
+        { "id": "f", "textFr": "Faux" }
+      ],
+      "correctOption": "v",
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Décor à l'imparfait + événement au passé composé : correct",
+        "tagEn": "Scene in the imparfait + event in the passé composé: correct",
+        "whyEn": "The sentence is built exactly the right way round: “pendant que je faisais la cuisine” gives the background that was already unfolding, in the imparfait, and “mon fils a mis la table” gives the event that took place inside it, in the passé composé. Both aspects are where they belong.",
+        "whyFr": "La phrase est construite exactement dans le bon sens : « pendant que je faisais la cuisine » donne le décor déjà en cours, à l'imparfait, et « mon fils a mis la table » donne l'événement qui s'y insère, au passé composé. Chaque aspect est à sa place.",
+        "optionWhy": {
+          "f": { "en": "Nothing is wrong here: “pendant que” correctly takes the imparfait and the main clause correctly takes the passé composé for a completed action.", "fr": "Il n'y a aucune erreur : « pendant que » prend bien l'imparfait et la principale prend bien le passé composé pour une action terminée." }
+        },
+        "moreExamples": [
+          { "fr": "Pendant que je repassais, mon mari a préparé le café.", "noteEn": "same correct pattern", "noteFr": "même schéma correct" },
+          { "fr": "Pendant que je faisais la cuisine, mon fils mettait la table.", "noteEn": "also possible: two simultaneous lines", "noteFr": "possible aussi : deux lignes simultanées" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m01-x08",
+      "type": "vfn",
+      "point": "pc-vs-imp",
+      "difficulty": 3,
+      "instructionFr": "Vrai ou faux ? Dis si l'emploi des temps est correct dans cette phrase.",
+      "instructionEn": "True or false? Say whether the tenses are correctly used in this sentence.",
+      "promptFr": "« Quand j'étais petite, j'ai eu peur des orages tous les étés. »",
+      "options": [
+        { "id": "v", "textFr": "Vrai" },
+        { "id": "f", "textFr": "Faux" }
+      ],
+      "correctOption": "f",
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Peur habituelle → « j'avais peur », pas « j'ai eu peur »",
+        "tagEn": "Habitual fear → “j'avais peur”, not “j'ai eu peur”",
+        "whyEn": "“Tous les étés” marks an open, repeated situation, and being afraid is a state, so the sentence needs the imparfait: “j'avais peur des orages tous les étés”. “J'ai eu peur” means the fear appeared suddenly at one particular moment, which cannot be repeated every summer in this frame.",
+        "whyFr": "« Tous les étés » marque une situation répétée et ouverte, et avoir peur est un état : la phrase demande donc l'imparfait, « j'avais peur des orages tous les étés ». « J'ai eu peur » signifie que la peur est arrivée d'un coup à un moment précis, ce qui ne peut pas se répéter chaque été dans ce cadre.",
+        "optionWhy": {
+          "v": { "en": "The sentence is not correct: “j'ai eu peur” reports a sudden one-off fear, which contradicts the habitual marker “tous les étés”.", "fr": "La phrase n'est pas correcte : « j'ai eu peur » rapporte une peur soudaine et unique, ce qui contredit le marqueur d'habitude « tous les étés »." }
+        },
+        "moreExamples": [
+          { "fr": "Quand j'étais petite, j'avais peur du noir.", "noteEn": "lasting state → imparfait", "noteFr": "état qui dure → imparfait" },
+          { "fr": "Ce soir-là, j'ai eu peur en entendant un bruit.", "noteEn": "fear starting at one moment → passé composé", "noteFr": "peur qui naît à un moment → passé composé" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m01-x09",
+      "type": "cloze",
+      "point": "pc-vs-imp",
+      "difficulty": 2,
+      "instructionFr": "Complète avec le verbe qui manque, au temps du passé qui convient.",
+      "instructionEn": "Fill in the missing verb, in whichever past tense fits.",
+      "promptFr": "Avant, ma belle-mère téléphonait tous les dimanches. Le week-end dernier, elle ___ le samedi soir.",
+      "answer": "a téléphoné",
+      "accepted": [],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "L'habitude s'arrête, l'exception est un point → passé composé",
+        "tagEn": "The habit stops, the exception is a dot → passé composé",
+        "whyEn": "The first sentence draws the Sunday habit with the imparfait. The second isolates one weekend and one call, so the same verb becomes a completed event: passé composé. Keeping “téléphonait” would describe a second habit rather than the exception the sentence is pointing out.",
+        "whyFr": "La première phrase dessine l'habitude du dimanche à l'imparfait. La seconde isole un week-end et un seul appel : le même verbe devient donc un événement terminé, au passé composé. Garder « téléphonait » décrirait une deuxième habitude au lieu de l'exception que la phrase met en avant.",
+        "moreExamples": [
+          { "fr": "Avant, il passait tous les mardis ; mardi dernier, il n'est pas passé.", "noteEn": "habit then one-off fact", "noteFr": "habitude puis fait unique" },
+          { "fr": "Elle nous écrivait souvent ; en juin, elle nous a écrit deux longues lettres.", "noteEn": "loop, then a counted block", "noteFr": "boucle, puis bloc compté" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m01-x10",
+      "type": "cloze",
+      "point": "pc-vs-imp",
+      "difficulty": 3,
+      "instructionFr": "Complète avec le verbe qui manque, au temps du passé qui convient.",
+      "instructionEn": "Fill in the missing verb, in whichever past tense fits.",
+      "promptFr": "Mes cousins veulent déménager cet été. Leurs parents, eux, ___ cinq fois en dix ans.",
+      "answer": "ont déménagé",
+      "accepted": [],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "« cinq fois en dix ans » : répétition comptée → passé composé",
+        "tagEn": "“cinq fois en dix ans”: counted repetition → passé composé",
+        "whyEn": "The first sentence is in the present because the plan is still open. The second counts the moves and closes them inside a measured period, so the repetition becomes one finished block: passé composé. “Déménageaient cinq fois en dix ans” would be wrong, because a counted total cannot be an open loop.",
+        "whyFr": "La première phrase est au présent parce que le projet est encore ouvert. La seconde compte les déménagements et les enferme dans une durée mesurée : la répétition devient donc un bloc terminé, au passé composé. « Déménageaient cinq fois en dix ans » serait faux, car un total compté ne peut pas former une boucle ouverte.",
+        "moreExamples": [
+          { "fr": "Ils ont changé trois fois de voiture en cinq ans.", "noteEn": "counted total → passé composé", "noteFr": "total compté → passé composé" },
+          { "fr": "À l'époque, ils changeaient de voiture très souvent.", "noteEn": "vague habit → imparfait", "noteFr": "habitude vague → imparfait" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m01-x11",
+      "type": "cloze",
+      "point": "pc-vs-imp",
+      "difficulty": 2,
+      "instructionFr": "Écoute le dialogue du module, puis complète la phrase.",
+      "instructionEn": "Listen to the module conversation, then complete the sentence.",
+      "promptFr": "Quand ils étaient petits, leur grand-mère ___ recevoir toute la famille à la maison.",
+      "answer": "adorait",
+      "accepted": [],
+      "audio": "audio/b11-m01/b11-m01-l1.mp3",
+      "audioSlow": "audio/b11-m01/b11-m01-l1-slow.mp3",
+      "audioFrom": "b11-m01-l1",
+      "tts": null,
+      "feedback": {
+        "errorClass": "comprehension",
+        "tagFr": "Goût durable dans une période ouverte → imparfait",
+        "tagEn": "A lasting taste inside an open period → imparfait",
+        "whyEn": "Julien says “Quand on était petits, elle adorait recevoir toute la famille à la maison.” Loving to do something is a state that lasted through the whole childhood period, so it is a line: imparfait. “A adoré” would suggest one single occasion of enjoyment, which is not what he describes.",
+        "whyFr": "Julien dit : « Quand on était petits, elle adorait recevoir toute la famille à la maison. » Aimer faire quelque chose est un état qui a duré pendant toute l'enfance : c'est donc une ligne, à l'imparfait. « A adoré » suggérerait un seul moment de plaisir, ce qui n'est pas ce qu'il raconte.",
+        "moreExamples": [
+          { "fr": "Elle aimait beaucoup préparer les repas de famille.", "noteEn": "lasting taste → imparfait", "noteFr": "goût durable → imparfait" },
+          { "fr": "Elle a adoré la surprise que nous lui avons faite.", "noteEn": "reaction to one event → passé composé", "noteFr": "réaction à un événement → passé composé" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m01-x12",
+      "type": "cloze",
+      "point": "pc-vs-imp",
+      "difficulty": 3,
+      "instructionFr": "Écoute le message vocal du module, puis complète la phrase.",
+      "instructionEn": "Listen to the module voice message, then complete the sentence.",
+      "promptFr": "Pour la fête de famille du 12 juin, la mère de Thomas ___ enfin la salle.",
+      "answer": "a réservé",
+      "accepted": [],
+      "strictAccents": true,
+      "audio": "audio/b11-m01/b11-m01-l2.mp3",
+      "audioSlow": "audio/b11-m01/b11-m01-l2-slow.mp3",
+      "audioFrom": "b11-m01-l2",
+      "tts": null,
+      "feedback": {
+        "errorClass": "comprehension",
+        "tagFr": "Une démarche enfin terminée → passé composé",
+        "tagEn": "A step finally completed → passé composé",
+        "whyEn": "In the message she says “j'ai enfin réservé la salle pour la fête de famille du 12 juin”. The booking was done once and it is settled — “enfin” underlines that the search is over — so it is a dot: passé composé. “Réservait” would describe a repeated or still-unfinished booking, which contradicts a matter that has just been closed.",
+        "whyFr": "Dans le message, elle dit : « j'ai enfin réservé la salle pour la fête de famille du 12 juin ». La réservation a été faite une fois et l'affaire est réglée — « enfin » souligne que les recherches sont finies — donc c'est un point, au passé composé. « Réservait » décrirait une réservation répétée ou encore en cours, ce qui contredit une question qui vient d'être bouclée.",
+        "moreExamples": [
+          { "fr": "Ma tante a envoyé les invitations la semaine dernière.", "noteEn": "one completed step → passé composé", "noteFr": "une démarche terminée → passé composé" },
+          { "fr": "Autrefois, elle envoyait toujours des cartes écrites à la main.", "noteEn": "old habit → imparfait", "noteFr": "habitude d'autrefois → imparfait" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m01-x13",
+      "type": "clozeLemma",
+      "point": "pc-vs-imp",
+      "difficulty": 2,
+      "instructionFr": "Complète avec le verbe entre parenthèses, au passé composé ou à l'imparfait.",
+      "instructionEn": "Fill in the blank with the bracketed verb, in the passé composé or the imparfait.",
+      "promptFr": "Mon arrière-grand-père ___ (partir) au Canada en 1952 et il n'est jamais revenu.",
+      "answer": "est parti",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Départ daté et définitif → passé composé",
+        "tagEn": "A dated, final departure → passé composé",
+        "whyEn": "“En 1952” fixes the departure to one year and the second clause confirms that it was final. A move that happens once and is over is a dot on the timeline: passé composé, with être as the auxiliary. “Partait” would describe a repeated or habitual departure, which the sentence rules out.",
+        "whyFr": "« En 1952 » fixe le départ à une année précise et la seconde proposition confirme qu'il a été définitif. Un départ qui a lieu une fois et qui est terminé est un point sur la frise : passé composé, avec l'auxiliaire être. « Partait » décrirait un départ répété ou habituel, ce que la phrase exclut.",
+        "moreExamples": [
+          { "fr": "Ma tante est partie en Espagne en 2003.", "noteEn": "dated departure → passé composé", "noteFr": "départ daté → passé composé" },
+          { "fr": "Chaque été, elle partait en Espagne avec ses enfants.", "noteEn": "habitual departure → imparfait", "noteFr": "départ habituel → imparfait" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m01-x14",
+      "type": "clozeLemma",
+      "point": "pc-vs-imp",
+      "difficulty": 2,
+      "instructionFr": "Complète avec le verbe entre parenthèses, au passé composé ou à l'imparfait.",
+      "instructionEn": "Fill in the blank with the bracketed verb, in the passé composé or the imparfait.",
+      "promptFr": "À l'époque, les familles ___ (avoir) souvent cinq ou six enfants.",
+      "answer": "avaient",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Situation générale d'une époque → imparfait",
+        "tagEn": "General situation of a period → imparfait",
+        "whyEn": "“À l'époque” plus “souvent” describes how things generally were over an open stretch of the past — no dates, no counting, no end point. That is a line, so the imparfait. “Ont eu” would report specific births in specific families, which is not what a general statement about a period does.",
+        "whyFr": "« À l'époque » et « souvent » décrivent comment les choses étaient en général, sur une période passée ouverte : pas de date, pas de compte, pas de fin. C'est une ligne, donc l'imparfait. « Ont eu » rapporterait des naissances précises dans des familles précises, ce que ne fait pas une phrase générale sur une époque.",
+        "moreExamples": [
+          { "fr": "Autrefois, les enfants aidaient à la ferme après l'école.", "noteEn": "general past situation → imparfait", "noteFr": "situation passée générale → imparfait" },
+          { "fr": "En 1970, mes grands-parents ont eu leur cinquième enfant.", "noteEn": "one dated event → passé composé", "noteFr": "un événement daté → passé composé" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m01-x15",
+      "type": "transform",
+      "point": "pc-vs-imp",
+      "difficulty": 2,
+      "instructionFr": "Récris la phrase à l'imparfait pour décrire une habitude d'autrefois.",
+      "instructionEn": "Rewrite the sentence in the imparfait so that it describes a habit from the past.",
+      "promptFr": "Transforme : « Le dimanche, ma mère nous emmène au marché. » Commence par « Autrefois, … »",
+      "keyword": "emmenait",
+      "answer": "Autrefois, le dimanche, ma mère nous emmenait au marché.",
+      "accepted": ["Autrefois, ma mère nous emmenait au marché le dimanche."],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "« Le dimanche » = chaque dimanche → imparfait",
+        "tagEn": "“Le dimanche” = every Sunday → imparfait",
+        "whyEn": "With a day of the week, the article “le” means “every”: “le dimanche” = every Sunday. Combined with “autrefois”, the sentence describes an open habit, so it takes the imparfait. There is no reason to use the passé composé, since nothing counts or closes the repetition.",
+        "whyFr": "Devant un jour de la semaine, l'article « le » signifie « chaque » : « le dimanche » = tous les dimanches. Avec « autrefois », la phrase décrit donc une habitude ouverte, à l'imparfait. Rien n'oblige à employer le passé composé, puisque rien ne compte ni ne ferme la répétition.",
+        "moreExamples": [
+          { "fr": "Le mercredi, mon père venait nous chercher à l'école.", "noteEn": "weekly habit → imparfait", "noteFr": "habitude hebdomadaire → imparfait" },
+          { "fr": "Mercredi dernier, il est venu nous chercher en avance.", "noteEn": "one Wednesday → passé composé", "noteFr": "un seul mercredi → passé composé" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m01-x16",
+      "type": "transform",
+      "point": "pc-vs-imp",
+      "difficulty": 3,
+      "instructionFr": "Récris la phrase au passé composé pour raconter un événement unique.",
+      "instructionEn": "Rewrite the sentence in the passé composé to report a single event.",
+      "promptFr": "Transforme : « Ma nièce apprend à nager cet été. » Remplace « cet été » par « l'été dernier ».",
+      "keyword": "a appris",
+      "answer": "Ma nièce a appris à nager l'été dernier.",
+      "accepted": ["L'été dernier, ma nièce a appris à nager."],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Un apprentissage achevé dans une période fermée → passé composé",
+        "tagEn": "A completed learning inside a closed period → passé composé",
+        "whyEn": "“L'été dernier” closes the period and the sentence reports a result that was reached: she can now swim. A completed achievement is a dot, so the passé composé. “Apprenait à nager l'été dernier” would only describe the lessons as a background, without saying that she got there.",
+        "whyFr": "« L'été dernier » ferme la période et la phrase rapporte un résultat atteint : maintenant, elle sait nager. Un apprentissage mené à son terme est un point, donc le passé composé. « Apprenait à nager l'été dernier » décrirait seulement les leçons comme un décor, sans dire qu'elle y est arrivée.",
+        "moreExamples": [
+          { "fr": "Mon neveu a appris à faire du vélo pendant les vacances.", "noteEn": "result reached → passé composé", "noteFr": "résultat atteint → passé composé" },
+          { "fr": "À six ans, il apprenait encore à lire.", "noteEn": "process in progress → imparfait", "noteFr": "processus en cours → imparfait" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m01-x17",
+      "type": "errorCorrect",
+      "point": "pc-vs-imp",
+      "difficulty": 2,
+      "instructionFr": "Trouve le verbe qui n'est pas au bon temps et corrige-le.",
+      "instructionEn": "Find the verb that is in the wrong tense and correct it.",
+      "promptFr": "Quand nous habitions à Lille, nous avons fêté Noël chez ma tante chaque année.",
+      "errorSpan": "avons fêté",
+      "fix": "fêtions",
+      "fixAccepted": ["nous fêtions"],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "« chaque année » → boucle → imparfait",
+        "tagEn": "“chaque année” → loop → imparfait",
+        "whyEn": "“Chaque année” marks an open repetition, and “quand nous habitions à Lille” already sets an open frame around it. The Christmas celebration is therefore a loop, not a dot, and needs the imparfait. The passé composé would only fit with a count, as in “nous avons fêté Noël chez elle trois fois”.",
+        "whyFr": "« Chaque année » marque une répétition ouverte, et « quand nous habitions à Lille » installe déjà un cadre ouvert autour. La fête de Noël est donc une boucle, pas un point, et demande l'imparfait. Le passé composé ne conviendrait qu'avec un compte, comme dans « nous avons fêté Noël chez elle trois fois ».",
+        "moreExamples": [
+          { "fr": "Chaque été, nous dînions dehors avec les voisins.", "noteEn": "open repetition → imparfait", "noteFr": "répétition ouverte → imparfait" },
+          { "fr": "Cet été, nous avons dîné dehors une seule fois.", "noteEn": "counted exception → passé composé", "noteFr": "exception comptée → passé composé" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m01-x18",
+      "type": "errorCorrect",
+      "point": "pc-vs-imp",
+      "difficulty": 3,
+      "instructionFr": "Trouve le verbe qui n'est pas au bon temps et corrige-le.",
+      "instructionEn": "Find the verb that is in the wrong tense and correct it.",
+      "promptFr": "Ce matin, ma fille était en retard : elle ratait son bus.",
+      "errorSpan": "ratait",
+      "fix": "a raté",
+      "fixAccepted": ["elle a raté"],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Manquer son bus = fait accompli, unique → passé composé",
+        "tagEn": "Missing the bus = one completed fact → passé composé",
+        "whyEn": "“Elle était en retard” is correct: being late is a state, a line. But missing the bus is a single event with a clear result, so it must be a dot — “elle a raté son bus”. “Ratait” would suggest she missed it regularly, which contradicts “ce matin”.",
+        "whyFr": "« Elle était en retard » est correct : être en retard est un état, donc une ligne. Mais rater son bus est un événement unique avec un résultat net : il faut donc un point — « elle a raté son bus ». « Ratait » laisserait entendre qu'elle le ratait régulièrement, ce qui contredit « ce matin ».",
+        "moreExamples": [
+          { "fr": "Il était pressé, alors il a oublié son sac.", "noteEn": "state + completed action", "noteFr": "état et action terminée" },
+          { "fr": "L'année dernière, elle ratait souvent son bus.", "noteEn": "repeated habit → imparfait", "noteFr": "habitude répétée → imparfait" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m01-x19",
+      "type": "translate",
+      "point": "pc-vs-imp",
+      "difficulty": 3,
+      "instructionFr": "Traduis la phrase en français.",
+      "instructionEn": "Translate the sentence into French.",
+      "promptFr": "Traduis : “My parents moved to Lyon when I was twelve.”",
+      "promptEn": "My parents moved to Lyon when I was twelve.",
+      "answer": "Mes parents ont déménagé à Lyon quand j'avais douze ans.",
+      "accepted": ["Quand j'avais douze ans, mes parents ont déménagé à Lyon.", "Mes parents ont déménagé à Lyon lorsque j'avais douze ans.", "Lorsque j'avais douze ans, mes parents ont déménagé à Lyon."],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Déménagement = point ; âge = ligne",
+        "tagEn": "The move is a dot; the age is a line",
+        "whyEn": "The move happened once and is finished, so it is a dot: passé composé. Being twelve is the situation that surrounded it, a line, so “j'avais douze ans” stays in the imparfait. French always uses avoir for age, never être, so “j'étais douze” is not possible.",
+        "whyFr": "Le déménagement a eu lieu une seule fois et il est terminé : c'est un point, donc le passé composé. Avoir douze ans est la situation qui l'entoure, une ligne, donc « j'avais douze ans » reste à l'imparfait. En français, l'âge se dit toujours avec avoir, jamais avec être : « j'étais douze » est impossible.",
+        "moreExamples": [
+          { "fr": "Nous avons changé d'école quand j'avais huit ans.", "noteEn": "dot inside a line", "noteFr": "un point dans une ligne" },
+          { "fr": "Quand j'avais huit ans, nous habitions encore à Nice.", "noteEn": "two lines together", "noteFr": "deux lignes ensemble" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m01-x20",
+      "type": "dictation",
+      "point": "pc-vs-imp",
+      "difficulty": 3,
+      "instructionFr": "Écoute et écris la phrase que tu entends.",
+      "instructionEn": "Listen and write down the sentence you hear.",
+      "promptFr": "Écoute l'enregistrement, puis écris la phrase complète.",
+      "answer": "Ma cousine a préparé le repas pendant que nous jouions dans le jardin.",
+      "accepted": [],
+      "homophoneStrict": true,
+      "strictAccents": true,
+      "audio": "audio/b11-m01/b11-m01-x20.mp3",
+      "audioSlow": "audio/b11-m01/b11-m01-x20-slow.mp3",
+      "tts": { "text": "Ma cousine a préparé le repas pendant que nous jouions dans le jardin.", "voice": "denise", "slow": true },
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Événement au passé composé, décor à l'imparfait",
+        "tagEn": "Event in the passé composé, scene in the imparfait",
+        "whyEn": "The main clause reports a completed action, “a préparé”, while “pendant que nous jouions” gives the background that was running at the same time. When writing it down, watch the two endings that sound alike: “préparé” is the participle after “a”, and “jouions” takes -ions because the subject is “nous”.",
+        "whyFr": "La principale rapporte une action terminée, « a préparé », tandis que « pendant que nous jouions » donne le décor en cours au même moment. À l'écrit, surveille les deux terminaisons qui se ressemblent : « préparé » est le participe après « a », et « jouions » prend -ions parce que le sujet est « nous ».",
+        "moreExamples": [
+          { "fr": "Mon oncle a allumé le barbecue pendant que nous mettions la table.", "noteEn": "dot + line", "noteFr": "point et ligne" },
+          { "fr": "Pendant que les adultes parlaient, les enfants ont mangé le gâteau.", "noteEn": "same contrast, other order", "noteFr": "même contraste, ordre inversé" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m01-x21",
+      "type": "mcq",
+      "point": "pc-vs-imp",
+      "difficulty": 2,
+      "instructionFr": "Choisis la forme verbale qui convient.",
+      "instructionEn": "Choose the verb form that fits.",
+      "promptFr": "Chaque été, mes grands-parents nous ___ à la mer pendant un mois.",
+      "options": [
+        { "id": "a", "textFr": "ont emmenés" },
+        { "id": "b", "textFr": "emmenaient" },
+        { "id": "c", "textFr": "emmenions" }
+      ],
+      "correctOption": "b",
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "« Chaque été » → habitude → imparfait",
+        "tagEn": "“Chaque été” → habit → imparfait",
+        "whyEn": "“Chaque été” marks a repetition that came back year after year with no end in sight, so the sentence draws a loop and needs the imparfait. Note that “pendant un mois” here measures each single summer, not the whole series, so it does not close the repetition.",
+        "whyFr": "« Chaque été » marque une répétition qui revenait année après année, sans fin visible : la phrase dessine donc une boucle et demande l'imparfait. Remarque que « pendant un mois » mesure ici chaque été séparément, pas toute la série : cela ne ferme donc pas la répétition.",
+        "optionWhy": {
+          "a": { "en": "“Ont emmenés” presents the trips as one finished block, which clashes with the open repetition marked by “chaque été”.", "fr": "« Ont emmenés » présente les voyages comme un bloc terminé, ce qui s'oppose à la répétition ouverte marquée par « chaque été »." },
+          "c": { "en": "“Emmenions” is the imparfait of “nous”, but the subject is “mes grands-parents”, so the ending does not match the subject.", "fr": "« Emmenions » est l'imparfait de « nous », or le sujet est « mes grands-parents » : la terminaison ne correspond pas au sujet." }
+        },
+        "moreExamples": [
+          { "fr": "Chaque hiver, mon parrain nous emmenait à la montagne.", "noteEn": "habit → imparfait", "noteFr": "habitude → imparfait" },
+          { "fr": "L'hiver dernier, il nous a emmenés à la montagne.", "noteEn": "one winter → passé composé", "noteFr": "un seul hiver → passé composé" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m01-x22",
+      "type": "mcq",
+      "point": "pc-vs-imp",
+      "difficulty": 2,
+      "instructionFr": "Choisis la forme verbale qui convient.",
+      "instructionEn": "Choose the verb form that fits.",
+      "promptFr": "Le 14 juillet dernier, mon parrain ___ toute la famille dans sa maison de campagne.",
+      "options": [
+        { "id": "a", "textFr": "invitait" },
+        { "id": "b", "textFr": "invitera" },
+        { "id": "c", "textFr": "a invité" }
+      ],
+      "correctOption": "c",
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Date précise + fait unique → passé composé",
+        "tagEn": "Precise date + one-off fact → passé composé",
+        "whyEn": "“Le 14 juillet dernier” names one day that is already past, and the invitation was issued once. That makes it a dot on the timeline and calls for the passé composé, whatever the verb.",
+        "whyFr": "« Le 14 juillet dernier » désigne un jour déjà passé, et l'invitation a été faite une seule fois. C'est donc un point sur la frise, qui appelle le passé composé, quel que soit le verbe.",
+        "optionWhy": {
+          "a": { "en": "“Invitait” would describe a repeated or habitual invitation, but the precise date shows the sentence is reporting one single occasion.", "fr": "« Invitait » décrirait une invitation répétée ou habituelle, alors que la date précise montre que la phrase rapporte une seule occasion." },
+          "b": { "en": "“Invitera” is a future form, which contradicts “dernier”: the event has already taken place.", "fr": "« Invitera » est une forme du futur, ce qui contredit « dernier » : l'événement a déjà eu lieu." }
+        },
+        "moreExamples": [
+          { "fr": "Le 1er janvier, ma marraine a réuni toute la famille.", "noteEn": "dated event → passé composé", "noteFr": "événement daté → passé composé" },
+          { "fr": "Avant, elle réunissait la famille deux fois par an.", "noteEn": "habit → imparfait", "noteFr": "habitude → imparfait" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m01-x23",
+      "type": "mcq",
+      "point": "pc-vs-imp",
+      "difficulty": 2,
+      "instructionFr": "Choisis la forme verbale qui convient.",
+      "instructionEn": "Choose the verb form that fits.",
+      "promptFr": "Ma sœur dormait encore quand le facteur ___ le colis.",
+      "options": [
+        { "id": "a", "textFr": "a apporté" },
+        { "id": "b", "textFr": "apportait" },
+        { "id": "c", "textFr": "apporte" }
+      ],
+      "correctOption": "a",
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "L'événement qui survient dans le décor → passé composé",
+        "tagEn": "The event landing inside the scene → passé composé",
+        "whyEn": "“Dormait encore” is the situation already in place, the line. Delivering the parcel is a short, complete action that lands inside that situation, so it is a dot: passé composé. “Quand” here introduces the event, not the background.",
+        "whyFr": "« Dormait encore » est la situation déjà installée, la ligne. Apporter le colis est une action brève et complète qui vient s'y insérer : c'est donc un point, au passé composé. Ici, « quand » introduit l'événement, pas le décor.",
+        "optionWhy": {
+          "b": { "en": "“Apportait” would turn the delivery into a second ongoing background, and nothing would actually happen in the sentence.", "fr": "« Apportait » ferait de la livraison un second décor en cours, et plus rien ne se passerait vraiment dans la phrase." },
+          "c": { "en": "“Apporte” is the present tense and does not belong in a sentence whose first clause is already in the past.", "fr": "« Apporte » est au présent et n'a pas sa place dans une phrase dont la première proposition est déjà au passé." }
+        },
+        "moreExamples": [
+          { "fr": "Nous dormions encore quand le téléphone a sonné.", "noteEn": "line cut by a dot", "noteFr": "ligne coupée par un point" },
+          { "fr": "Le facteur passait toujours vers dix heures.", "noteEn": "habit → imparfait", "noteFr": "habitude → imparfait" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m01-x24",
+      "type": "mcq",
+      "point": "pc-vs-imp",
+      "difficulty": 2,
+      "instructionFr": "Choisis la forme verbale qui convient.",
+      "instructionEn": "Choose the verb form that fits.",
+      "promptFr": "Le soir du départ, ma mère ___ les larmes aux yeux.",
+      "options": [
+        { "id": "a", "textFr": "a eu" },
+        { "id": "b", "textFr": "avait" },
+        { "id": "c", "textFr": "aura" }
+      ],
+      "correctOption": "b",
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "État physique décrit → imparfait",
+        "tagEn": "A described physical state → imparfait",
+        "whyEn": "“Avoir les larmes aux yeux” describes how someone looked, a state that lasted through the evening. States are lines, so the imparfait is the natural choice here. The sentence paints the scene of the departure rather than reporting an action.",
+        "whyFr": "« Avoir les larmes aux yeux » décrit l'apparence de quelqu'un, un état qui a duré pendant toute la soirée. Les états sont des lignes, donc l'imparfait s'impose ici. La phrase peint le décor du départ, elle ne rapporte pas une action.",
+        "optionWhy": {
+          "a": { "en": "“A eu” would mark the exact moment the tears appeared; here the sentence describes the mother's state during the whole evening, not that sudden start.", "fr": "« A eu » marquerait le moment précis où les larmes sont apparues ; ici, la phrase décrit l'état de la mère pendant toute la soirée, pas ce déclenchement soudain." },
+          "c": { "en": "“Aura” is a future form and cannot describe an evening presented as already past.", "fr": "« Aura » est une forme du futur et ne peut pas décrire une soirée présentée comme déjà passée." }
+        },
+        "moreExamples": [
+          { "fr": "Ce jour-là, mon père avait l'air fatigué.", "noteEn": "described state → imparfait", "noteFr": "état décrit → imparfait" },
+          { "fr": "Quand il a lu la lettre, il a eu les larmes aux yeux.", "noteEn": "state starting at one moment → passé composé", "noteFr": "état qui commence à un moment → passé composé" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m01-x25",
+      "type": "mcq",
+      "point": "pc-vs-imp",
+      "difficulty": 3,
+      "instructionFr": "Choisis la forme verbale qui convient.",
+      "instructionEn": "Choose the verb form that fits.",
+      "promptFr": "Pendant que nous ___ dans le salon, ma grand-mère a préparé le café.",
+      "options": [
+        { "id": "a", "textFr": "avons bavardé" },
+        { "id": "b", "textFr": "bavardons" },
+        { "id": "c", "textFr": "bavardions" }
+      ],
+      "correctOption": "c",
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "« Pendant que » annonce le décor → imparfait",
+        "tagEn": "“Pendant que” announces the scene → imparfait",
+        "whyEn": "“Pendant que” signals that the chatting was already unfolding while something else happened, so it is the background and takes the imparfait. The main clause carries the completed action, “a préparé le café”, which is the dot inside that background.",
+        "whyFr": "« Pendant que » indique que la conversation était déjà en cours pendant qu'autre chose se passait : c'est donc le décor, à l'imparfait. La principale porte l'action terminée, « a préparé le café », qui est le point à l'intérieur de ce décor.",
+        "optionWhy": {
+          "a": { "en": "“Avons bavardé” closes the conversation into a finished block, so it can no longer serve as the ongoing background “pendant que” requires.", "fr": "« Avons bavardé » ferme la conversation en un bloc terminé : elle ne peut plus servir de décor en cours, ce qu'exige « pendant que »." },
+          "b": { "en": "“Bavardons” is the present tense, while the main clause is in the past; the two clauses would not share the same timeline.", "fr": "« Bavardons » est au présent alors que la principale est au passé : les deux propositions ne partageraient pas la même frise." }
+        },
+        "moreExamples": [
+          { "fr": "Pendant que je surveillais les enfants, ma sœur a fait les courses.", "noteEn": "scene → imparfait, event → passé composé", "noteFr": "décor → imparfait, événement → passé composé" },
+          { "fr": "Pendant le repas, nous avons ri trois fois aux mêmes blagues.", "noteEn": "“pendant” + count → passé composé", "noteFr": "« pendant » + compte → passé composé" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m01-x26",
+      "type": "mcq",
+      "point": "pc-vs-imp",
+      "difficulty": 3,
+      "instructionFr": "Choisis la forme verbale qui convient.",
+      "instructionEn": "Choose the verb form that fits.",
+      "promptFr": "Après leur mariage, mes parents ___ deux ans à l'étranger.",
+      "options": [
+        { "id": "a", "textFr": "ont vécu" },
+        { "id": "b", "textFr": "vivaient" },
+        { "id": "c", "textFr": "vivent" }
+      ],
+      "correctOption": "a",
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Durée mesurée et fermée → passé composé",
+        "tagEn": "Measured, closed duration → passé composé",
+        "whyEn": "Living somewhere is normally a state, but “deux ans” measures the period from the outside and closes it: two years, then it ended. A duration with both edges visible is a finished block, so the passé composé is required.",
+        "whyFr": "Vivre quelque part est normalement un état, mais « deux ans » mesure la période de l'extérieur et la ferme : deux ans, puis c'est fini. Une durée dont on voit les deux bords forme un bloc terminé, donc le passé composé s'impose.",
+        "optionWhy": {
+          "b": { "en": "“Vivaient” shows the situation from the inside, without an end; it would need an open frame such as “à cette époque”, not a measured “deux ans”.", "fr": "« Vivaient » montre la situation de l'intérieur, sans fin ; il faudrait un cadre ouvert comme « à cette époque », et non une durée mesurée « deux ans »." },
+          "c": { "en": "“Vivent” is the present tense, but “après leur mariage” places the period entirely in the past.", "fr": "« Vivent » est au présent, alors que « après leur mariage » situe la période entièrement dans le passé." }
+        },
+        "moreExamples": [
+          { "fr": "Mon frère a vécu six mois au Portugal.", "noteEn": "measured block → passé composé", "noteFr": "bloc mesuré → passé composé" },
+          { "fr": "À cette époque, mon frère vivait au Portugal.", "noteEn": "state from inside → imparfait", "noteFr": "état vu de l'intérieur → imparfait" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m01-x27",
+      "type": "vfn",
+      "point": "pc-vs-imp",
+      "difficulty": 2,
+      "instructionFr": "Vrai ou faux ? Dis si l'emploi des temps est correct dans cette phrase.",
+      "instructionEn": "True or false? Say whether the tenses are correctly used in this sentence.",
+      "promptFr": "« L'année dernière, nous avons passé Noël chez ma belle-mère. »",
+      "options": [
+        { "id": "v", "textFr": "Vrai" },
+        { "id": "f", "textFr": "Faux" }
+      ],
+      "correctOption": "v",
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Fait unique dans une période fermée : passé composé correct",
+        "tagEn": "One-off fact inside a closed period: passé composé is correct",
+        "whyEn": "“L'année dernière” closes the period and Christmas happened once, so the sentence reports a single completed event. The passé composé is exactly the right choice here, and nothing else in the sentence needs changing.",
+        "whyFr": "« L'année dernière » ferme la période et Noël a eu lieu une seule fois : la phrase rapporte donc un événement unique et terminé. Le passé composé est ici le choix exact, et rien d'autre n'a besoin d'être modifié.",
+        "optionWhy": {
+          "f": { "en": "There is no mistake: with “l'année dernière” and a single Christmas, the passé composé is required; “nous passions Noël” would need a habitual marker such as “tous les ans”.", "fr": "Il n'y a pas d'erreur : avec « l'année dernière » et un seul Noël, le passé composé est obligatoire ; « nous passions Noël » exigerait un marqueur d'habitude comme « tous les ans »." }
+        },
+        "moreExamples": [
+          { "fr": "Tous les ans, nous passions Noël chez ma belle-mère.", "noteEn": "habit → imparfait", "noteFr": "habitude → imparfait" },
+          { "fr": "En 2022, nous avons passé Noël à l'étranger.", "noteEn": "dated one-off → passé composé", "noteFr": "fait daté et unique → passé composé" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m01-x28",
+      "type": "vfn",
+      "point": "pc-vs-imp",
+      "difficulty": 3,
+      "instructionFr": "Vrai ou faux ? Dis si l'emploi des temps est correct dans cette phrase.",
+      "instructionEn": "True or false? Say whether the tenses are correctly used in this sentence.",
+      "promptFr": "« Quand mon frère était bébé, il a pleuré toutes les nuits. »",
+      "options": [
+        { "id": "v", "textFr": "Vrai" },
+        { "id": "f", "textFr": "Faux" }
+      ],
+      "correctOption": "f",
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "« toutes les nuits » → habitude → « il pleurait »",
+        "tagEn": "“toutes les nuits” → habit → “il pleurait”",
+        "whyEn": "“Toutes les nuits” marks an open repetition inside the period “quand mon frère était bébé”, so the crying is a loop and the sentence needs “il pleurait”. “Il a pleuré” presents the crying as one finished block, which would only work with a closing count such as “pendant trois mois”.",
+        "whyFr": "« Toutes les nuits » marque une répétition ouverte à l'intérieur de la période « quand mon frère était bébé » : les pleurs forment donc une boucle et la phrase demande « il pleurait ». « Il a pleuré » présente les pleurs comme un bloc terminé, ce qui ne fonctionnerait qu'avec un compte de fermeture comme « pendant trois mois ».",
+        "optionWhy": {
+          "v": { "en": "The sentence is not correct as it stands: “a pleuré” closes the crying into one block, which contradicts the open habit marked by “toutes les nuits”.", "fr": "La phrase n'est pas correcte telle quelle : « a pleuré » ferme les pleurs en un bloc, ce qui contredit l'habitude ouverte marquée par « toutes les nuits »." }
+        },
+        "moreExamples": [
+          { "fr": "Quand mon frère était bébé, il pleurait toutes les nuits.", "noteEn": "corrected version → imparfait", "noteFr": "version corrigée → imparfait" },
+          { "fr": "La nuit dernière, il a pleuré pendant deux heures.", "noteEn": "one closed night → passé composé", "noteFr": "une nuit fermée → passé composé" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m01-x29",
+      "type": "cloze",
+      "point": "pc-vs-imp",
+      "difficulty": 2,
+      "instructionFr": "Complète avec le verbe qui manque, au temps du passé qui convient.",
+      "instructionEn": "Fill in the missing verb, in whichever past tense fits.",
+      "promptFr": "Avant, mon cousin venait nous voir chaque mois. Le mois dernier, il ___ avec sa femme et ses enfants.",
+      "answer": "est venu",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "L'habitude d'abord, puis une visite unique → passé composé",
+        "tagEn": "First the habit, then one single visit → passé composé",
+        "whyEn": "The first sentence draws the monthly habit with the imparfait. The second zooms in on one month and one visit, so the same verb becomes a completed event: passé composé, with être and agreement (“est venu”). Keeping “venait” would describe another habit instead of that particular visit.",
+        "whyFr": "La première phrase dessine l'habitude mensuelle à l'imparfait. La seconde se concentre sur un seul mois et une seule visite : le même verbe devient donc un événement terminé, au passé composé, avec être et accord (« est venu »). Garder « venait » décrirait une autre habitude au lieu de cette visite précise.",
+        "moreExamples": [
+          { "fr": "Avant, elle passait chaque semaine ; la semaine dernière, elle est passée deux fois.", "noteEn": "habit, then counted visits", "noteFr": "habitude, puis visites comptées" },
+          { "fr": "Mon oncle nous écrivait souvent ; hier, il nous a envoyé une photo.", "noteEn": "loop, then one dot", "noteFr": "boucle, puis un point" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m01-x30",
+      "type": "cloze",
+      "point": "pc-vs-imp",
+      "difficulty": 3,
+      "instructionFr": "Complète avec le verbe qui manque, au temps du passé qui convient.",
+      "instructionEn": "Fill in the missing verb, in whichever past tense fits.",
+      "promptFr": "Ma sœur va acheter une maison à la campagne. Nos parents, eux, ___ un appartement en ville il y a vingt ans.",
+      "answer": "ont acheté",
+      "accepted": [],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "« il y a vingt ans » date l'achat → passé composé",
+        "tagEn": "“il y a vingt ans” dates the purchase → passé composé",
+        "whyEn": "The first sentence is in the near future because the purchase has not happened yet. The second looks back at a purchase that took place at one identified moment, “il y a vingt ans”, so it is a dot: passé composé. “Achetaient” would describe repeated purchases, which makes no sense for a single flat.",
+        "whyFr": "La première phrase est au futur proche parce que l'achat n'a pas encore eu lieu. La seconde revient sur un achat réalisé à un moment identifié, « il y a vingt ans » : c'est donc un point, au passé composé. « Achetaient » décrirait des achats répétés, ce qui n'a pas de sens pour un seul appartement.",
+        "moreExamples": [
+          { "fr": "Mes grands-parents ont acheté leur maison il y a quarante ans.", "noteEn": "dated purchase → passé composé", "noteFr": "achat daté → passé composé" },
+          { "fr": "À l'époque, on achetait un appartement pour très peu d'argent.", "noteEn": "general situation → imparfait", "noteFr": "situation générale → imparfait" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m01-x31",
+      "type": "cloze",
+      "point": "pc-vs-imp",
+      "difficulty": 2,
+      "instructionFr": "Écoute le dialogue du module, puis complète la phrase.",
+      "instructionEn": "Listen to the module conversation, then complete the sentence.",
+      "promptFr": "L'été dernier, mamie ___ toute la journée dans la cuisine.",
+      "answer": "a passé",
+      "accepted": [],
+      "strictAccents": true,
+      "audio": "audio/b11-m01/b11-m01-l1.mp3",
+      "audioSlow": "audio/b11-m01/b11-m01-l1-slow.mp3",
+      "audioFrom": "b11-m01-l1",
+      "tts": null,
+      "feedback": {
+        "errorClass": "comprehension",
+        "tagFr": "Une journée entière, mais fermée → passé composé",
+        "tagEn": "A whole day, but a closed one → passé composé",
+        "whyEn": "Julien says “Elle a passé toute la journée dans la cuisine.” Even though the day was long, “toute la journée” measures it and closes it: one block with a beginning and an end. Length never decides the tense; what matters is that the period is presented as complete.",
+        "whyFr": "Julien dit : « Elle a passé toute la journée dans la cuisine. » Même si la journée a été longue, « toute la journée » la mesure et la ferme : c'est un bloc avec un début et une fin. La durée ne décide jamais du temps ; ce qui compte, c'est que la période soit présentée comme complète.",
+        "moreExamples": [
+          { "fr": "Nous avons passé tout l'après-midi à ranger le grenier.", "noteEn": "closed block → passé composé", "noteFr": "bloc fermé → passé composé" },
+          { "fr": "Le dimanche, elle passait la matinée dans son jardin.", "noteEn": "habit → imparfait", "noteFr": "habitude → imparfait" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m01-x32",
+      "type": "cloze",
+      "point": "pc-vs-imp",
+      "difficulty": 3,
+      "instructionFr": "Écoute le message vocal du module, puis complète la phrase.",
+      "instructionEn": "Listen to the module voice message, then complete the sentence.",
+      "promptFr": "C'est la sœur de Thomas qui ___ pour inviter les cousins de Toulouse.",
+      "answer": "a insisté",
+      "accepted": [],
+      "strictAccents": true,
+      "audio": "audio/b11-m01/b11-m01-l2.mp3",
+      "audioSlow": "audio/b11-m01/b11-m01-l2-slow.mp3",
+      "audioFrom": "b11-m01-l2",
+      "tts": null,
+      "feedback": {
+        "errorClass": "comprehension",
+        "tagFr": "Une intervention ponctuelle qui change les plans → passé composé",
+        "tagEn": "A one-off intervention that changes the plan → passé composé",
+        "whyEn": "The mother says “ta sœur a insisté pour inviter les cousins de Toulouse”. Insisting here is a single act that produced a result — the guest list grew — so it is a dot: passé composé. “Insistait” would describe a repeated attitude, not the decisive moment the message reports.",
+        "whyFr": "La mère dit : « ta sœur a insisté pour inviter les cousins de Toulouse ». Ici, insister est un acte unique qui a produit un résultat — la liste d'invités s'est allongée — donc c'est un point, au passé composé. « Insistait » décrirait une attitude répétée, et non le moment décisif que rapporte le message.",
+        "moreExamples": [
+          { "fr": "Mon beau-père a insisté pour payer le restaurant.", "noteEn": "one decisive act → passé composé", "noteFr": "un acte décisif → passé composé" },
+          { "fr": "Quand j'étais petit, il insistait toujours pour nous accompagner.", "noteEn": "repeated attitude → imparfait", "noteFr": "attitude répétée → imparfait" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m01-x33",
+      "type": "clozeLemma",
+      "point": "pc-vs-imp",
+      "difficulty": 2,
+      "instructionFr": "Complète avec le verbe entre parenthèses, au passé composé ou à l'imparfait.",
+      "instructionEn": "Fill in the blank with the bracketed verb, in the passé composé or the imparfait.",
+      "promptFr": "Ma marraine ___ (naître) dans un petit village d'Alsace, en 1960.",
+      "answer": "est née",
+      "accepted": [],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Naître : événement unique et daté → passé composé",
+        "tagEn": "Naître: a single dated event → passé composé",
+        "whyEn": "A birth happens once and is over at once, and “en 1960” dates it precisely: a dot on the timeline, so the passé composé. Naître takes être, so the participle agrees with the subject, giving the feminine “née”. The imparfait “naissait” is almost never used for a person's birth.",
+        "whyFr": "Une naissance a lieu une seule fois et se termine aussitôt, et « en 1960 » la date précisément : c'est un point sur la frise, donc le passé composé. Naître se conjugue avec être, donc le participe s'accorde avec le sujet, d'où le féminin « née ». L'imparfait « naissait » ne s'emploie presque jamais pour la naissance d'une personne.",
+        "moreExamples": [
+          { "fr": "Mon petit-fils est né un dimanche matin.", "noteEn": "single event → passé composé", "noteFr": "événement unique → passé composé" },
+          { "fr": "À l'époque, beaucoup d'enfants naissaient à la maison.", "noteEn": "general situation of a period → imparfait", "noteFr": "situation générale d'une époque → imparfait" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m01-x34",
+      "type": "clozeLemma",
+      "point": "pc-vs-imp",
+      "difficulty": 2,
+      "instructionFr": "Complète avec le verbe entre parenthèses, au passé composé ou à l'imparfait.",
+      "instructionEn": "Fill in the blank with the bracketed verb, in the passé composé or the imparfait.",
+      "promptFr": "Autrefois, les enfants ___ (aider) leurs parents à la ferme après l'école.",
+      "answer": "aidaient",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "« Autrefois » ouvre une période générale → imparfait",
+        "tagEn": "“Autrefois” opens a general period → imparfait",
+        "whyEn": "“Autrefois” refers to a vague, open stretch of the past and the sentence says how things generally worked, with no dates and no counting. That is a line on the timeline, so the imparfait. “Ont aidé” would report specific occasions, which a general statement about the past does not do.",
+        "whyFr": "« Autrefois » renvoie à une période passée vague et ouverte, et la phrase dit comment les choses se passaient en général, sans date ni compte. C'est une ligne sur la frise, donc l'imparfait. « Ont aidé » rapporterait des occasions précises, ce que ne fait pas une phrase générale sur le passé.",
+        "moreExamples": [
+          { "fr": "Autrefois, on se retrouvait tous les dimanches chez les grands-parents.", "noteEn": "general past → imparfait", "noteFr": "passé général → imparfait" },
+          { "fr": "Dimanche dernier, nous nous sommes retrouvés chez eux.", "noteEn": "one dated meeting → passé composé", "noteFr": "une réunion datée → passé composé" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m01-x35",
+      "type": "transform",
+      "point": "pc-vs-imp",
+      "difficulty": 2,
+      "instructionFr": "Récris la phrase à l'imparfait pour décrire une situation passée.",
+      "instructionEn": "Rewrite the sentence in the imparfait so that it describes a past situation.",
+      "promptFr": "Transforme : « Mon grand-père a une grande barbe blanche. » Commence par « Sur les photos de l'époque, … »",
+      "keyword": "avait",
+      "answer": "Sur les photos de l'époque, mon grand-père avait une grande barbe blanche.",
+      "accepted": [],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Description physique au passé → imparfait",
+        "tagEn": "Physical description in the past → imparfait",
+        "whyEn": "A beard is not an event: it is a physical feature that lasted, so describing it in the past requires the imparfait. “A eu une grande barbe blanche” would suggest that the beard appeared at one moment, which is not what a description of old photographs conveys.",
+        "whyFr": "Une barbe n'est pas un événement : c'est une caractéristique physique qui durait, donc la décrire au passé demande l'imparfait. « A eu une grande barbe blanche » suggérerait que la barbe est apparue à un moment précis, ce qui n'est pas le sens d'une description de vieilles photos.",
+        "moreExamples": [
+          { "fr": "Sur cette photo, ma tante portait une robe bleue.", "noteEn": "description → imparfait", "noteFr": "description → imparfait" },
+          { "fr": "Pour le mariage, elle a mis une robe bleue.", "noteEn": "action on one day → passé composé", "noteFr": "action un jour précis → passé composé" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m01-x36",
+      "type": "transform",
+      "point": "pc-vs-imp",
+      "difficulty": 3,
+      "instructionFr": "Récris la phrase au passé composé pour raconter un événement unique.",
+      "instructionEn": "Rewrite the sentence in the passé composé to report a single event.",
+      "promptFr": "Transforme : « Aujourd'hui, mon neveu réussit son permis. » Remplace « aujourd'hui » par « la semaine dernière ».",
+      "keyword": "a réussi",
+      "answer": "La semaine dernière, mon neveu a réussi son permis.",
+      "accepted": ["Mon neveu a réussi son permis la semaine dernière."],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Un résultat obtenu une fois → passé composé",
+        "tagEn": "A result obtained once → passé composé",
+        "whyEn": "Passing a driving test happens once and produces a result, so in the past it is a dot: passé composé. “Réussissait son permis la semaine dernière” would describe the attempt as an unfinished background, which loses the whole point of the sentence — that he actually got it.",
+        "whyFr": "Réussir son permis arrive une seule fois et produit un résultat : au passé, c'est donc un point, au passé composé. « Réussissait son permis la semaine dernière » décrirait la tentative comme un décor inachevé, ce qui ferait perdre tout l'intérêt de la phrase : il l'a vraiment obtenu.",
+        "moreExamples": [
+          { "fr": "Ma nièce a réussi son examen du premier coup.", "noteEn": "result obtained → passé composé", "noteFr": "résultat obtenu → passé composé" },
+          { "fr": "À l'époque, il ratait tous ses examens.", "noteEn": "repeated situation → imparfait", "noteFr": "situation répétée → imparfait" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m01-x37",
+      "type": "errorCorrect",
+      "point": "pc-vs-imp",
+      "difficulty": 2,
+      "instructionFr": "Trouve le verbe qui n'est pas au bon temps et corrige-le.",
+      "instructionEn": "Find the verb that is in the wrong tense and correct it.",
+      "promptFr": "Quand j'étais adolescent, je me suis disputé souvent avec ma sœur.",
+      "errorSpan": "me suis disputé",
+      "fix": "me disputais",
+      "fixAccepted": ["je me disputais"],
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "« souvent » dans une période ouverte → imparfait",
+        "tagEn": "“souvent” inside an open period → imparfait",
+        "whyEn": "“Souvent” describes a repetition with no count and no end, and “quand j'étais adolescent” already opens the frame. The arguments are therefore a loop and take the imparfait: “je me disputais souvent”. The passé composé would need a closing count, such as “je me suis disputé trois fois avec elle”.",
+        "whyFr": "« Souvent » décrit une répétition sans compte ni fin, et « quand j'étais adolescent » ouvre déjà le cadre. Les disputes forment donc une boucle et prennent l'imparfait : « je me disputais souvent ». Le passé composé exigerait un compte de fermeture, comme « je me suis disputé trois fois avec elle ».",
+        "moreExamples": [
+          { "fr": "Quand j'étais petit, je me disputais souvent avec mon cousin.", "noteEn": "repeated → imparfait", "noteFr": "répété → imparfait" },
+          { "fr": "Hier, je me suis disputé avec mon frère au téléphone.", "noteEn": "one argument → passé composé", "noteFr": "une seule dispute → passé composé" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m01-x38",
+      "type": "errorCorrect",
+      "point": "pc-vs-imp",
+      "difficulty": 3,
+      "instructionFr": "Trouve le verbe qui n'est pas au bon temps et corrige-le.",
+      "instructionEn": "Find the verb that is in the wrong tense and correct it.",
+      "promptFr": "Hier, mon beau-père voulait nous aider, alors il repeignait la chambre du bébé.",
+      "errorSpan": "repeignait",
+      "fix": "a repeint",
+      "fixAccepted": ["il a repeint"],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Intention à l'imparfait, action réalisée au passé composé",
+        "tagEn": "Intention in the imparfait, completed action in the passé composé",
+        "whyEn": "“Voulait nous aider” is correct: wanting is a state that lasted, a line. Repainting the room, however, is what he actually did, once, with a visible result — a dot, so “il a repeint”. Learners often extend the imparfait to the whole sentence, but each verb keeps its own aspect.",
+        "whyFr": "« Voulait nous aider » est correct : vouloir est un état qui dure, donc une ligne. En revanche, repeindre la chambre est ce qu'il a réellement fait, une fois, avec un résultat visible : c'est un point, donc « il a repeint ». On étend souvent l'imparfait à toute la phrase, mais chaque verbe garde son propre aspect.",
+        "moreExamples": [
+          { "fr": "Elle voulait faire une surprise, alors elle a préparé un gâteau.", "noteEn": "intention + action", "noteFr": "intention et action" },
+          { "fr": "Chaque printemps, il repeignait les volets de la maison.", "noteEn": "habit → imparfait", "noteFr": "habitude → imparfait" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m01-x39",
+      "type": "translate",
+      "point": "pc-vs-imp",
+      "difficulty": 3,
+      "instructionFr": "Traduis la phrase en français.",
+      "instructionEn": "Translate the sentence into French.",
+      "promptFr": "Traduis : “We were looking at the wedding photos when my aunt arrived.”",
+      "promptEn": "We were looking at the wedding photos when my aunt arrived.",
+      "answer": "Nous regardions les photos du mariage quand ma tante est arrivée.",
+      "accepted": ["On regardait les photos du mariage quand ma tante est arrivée.", "Nous regardions les photos du mariage lorsque ma tante est arrivée.", "Quand ma tante est arrivée, nous regardions les photos du mariage.", "Lorsque ma tante est arrivée, nous regardions les photos du mariage."],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Décor à l'imparfait, arrivée au passé composé",
+        "tagEn": "Scene in the imparfait, arrival in the passé composé",
+        "whyEn": "English marks the split with its own forms: “were looking” is the line, “arrived” is the dot, and French copies it with the imparfait and the passé composé. Arriver takes être, so the participle agrees with the subject: “ma tante est arrivée”. Note that “du mariage” contracts de + le.",
+        "whyFr": "L'anglais marque le partage avec ses propres formes : « were looking » est la ligne, « arrived » est le point, et le français le reprend avec l'imparfait et le passé composé. Arriver se conjugue avec être, donc le participe s'accorde avec le sujet : « ma tante est arrivée ». Remarque la contraction « du mariage » (de + le).",
+        "moreExamples": [
+          { "fr": "Nous parlions de toi quand ton frère est entré.", "noteEn": "line + dot", "noteFr": "ligne et point" },
+          { "fr": "Ma tante est arrivée avec un énorme bouquet.", "noteEn": "single event → passé composé", "noteFr": "événement unique → passé composé" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m01-x40",
+      "type": "dictation",
+      "point": "pc-vs-imp",
+      "difficulty": 3,
+      "instructionFr": "Écoute et écris la phrase que tu entends.",
+      "instructionEn": "Listen and write down the sentence you hear.",
+      "promptFr": "Écoute l'enregistrement, puis écris la phrase complète.",
+      "answer": "Mon père a réparé le vélo pendant que je rangeais le garage.",
+      "accepted": [],
+      "homophoneStrict": true,
+      "strictAccents": true,
+      "audio": "audio/b11-m01/b11-m01-x40.mp3",
+      "audioSlow": "audio/b11-m01/b11-m01-x40-slow.mp3",
+      "tts": { "text": "Mon père a réparé le vélo pendant que je rangeais le garage.", "voice": "henri", "slow": true },
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Action terminée au passé composé, décor à l'imparfait",
+        "tagEn": "Completed action in the passé composé, scene in the imparfait",
+        "whyEn": "“A réparé” is the completed job, the dot, and “pendant que je rangeais” is the background that was running at the same time, the line. When writing, remember that “réparé” is a participle in -é after “a”, never the infinitive “réparer”, and that “rangeais” keeps the e of the g before -ais.",
+        "whyFr": "« A réparé » est le travail terminé, le point, et « pendant que je rangeais » est le décor en cours au même moment, la ligne. À l'écrit, souviens-toi que « réparé » est un participe en -é après « a », jamais l'infinitif « réparer », et que « rangeais » garde le e du g devant -ais.",
+        "moreExamples": [
+          { "fr": "Ma mère a repeint la cuisine pendant que nous étions en vacances.", "noteEn": "dot + line", "noteFr": "point et ligne" },
+          { "fr": "Pendant que je travaillais, mon frère a tout rangé.", "noteEn": "same contrast, other order", "noteFr": "même contraste, ordre inversé" }
+        ]
+      }
+    }
+  ],
+  "production": {
+    "promptFr": "Ton amie française Léa prépare un album sur les familles. Elle t'écrit : « Raconte-moi un souvenir de famille important pour toi ! » Réponds-lui par un message : décris la situation (où tu étais, qui était là, quel temps il faisait, quelle était l'ambiance), puis raconte ce qui s'est passé ce jour-là et explique pourquoi tu te souviens encore de ce moment. Écris au moins 80 mots.",
+    "promptEn": "Your French friend Léa is putting together an album about families. She writes: “Tell me about a family memory that matters to you!” Reply with a message: set the scene (where you were, who was there, what the weather was like, what the mood was), then tell what happened that day and explain why you still remember it. Write at least 80 words.",
+    "minWords": 80,
+    "format": "message",
+    "rubric": [
+      { "criterionFr": "Réalisation de la tâche (situation + événement + explication)", "criterionEn": "Task completion (scene + event + explanation)", "points": 5 },
+      { "criterionFr": "Cohérence et cohésion du récit", "criterionEn": "Coherence and cohesion of the narrative", "points": 4 },
+      { "criterionFr": "Lexique de la famille et des souvenirs", "criterionEn": "Family and memory vocabulary", "points": 4 },
+      { "criterionFr": "Emploi du passé composé et de l'imparfait", "criterionEn": "Use of the passé composé and the imparfait", "points": 4 },
+      { "criterionFr": "Morphosyntaxe générale", "criterionEn": "General grammatical accuracy", "points": 3 }
+    ],
+    "modelAnswerFr": "Salut Léa ! Je pense tout de suite aux quatre-vingts ans de ma grand-mère. C'était en juillet, il faisait très chaud et toute la famille était réunie dans son jardin. Mes cousins jouaient au ballon, mon oncle préparait le barbecue et ma mère mettait la table. L'ambiance était joyeuse. Vers sept heures, ma grand-mère est arrivée et elle a pleuré en voyant tout le monde. Ensuite, mon père a sorti sa guitare et nous avons chanté jusqu'à minuit. Je me souviens encore de ce jour-là parce que c'était la dernière fois que nous étions tous ensemble. Et toi, tu as un souvenir comme ça ? Bises, Sacha",
+    "modelNotes": "The scene is built entirely in the imparfait (c'était, il faisait, était réunie, jouaient, préparait, mettait, l'ambiance était) and the story then advances through a chain of passé composé dots (est arrivée, a pleuré, a sorti, avons chanté), so the aspect contrast is visible at a glance. The closing sentence combines both again (je me souviens… parce que c'était… nous étions), which is exactly what a DELF examiner looks for. Register is informal throughout — Salut, tu, Bises — and appropriate for a message to a friend; the reply ends with a question back to Léa, which shows interactional awareness. Length is about 105 words, comfortably above the 80-word floor without padding.",
+    "domain": "famille"
+  },
+  "listening": [
+    {
+      "id": "b11-m01-l1",
+      "type": "dialogue",
+      "titleFr": "Organiser l'anniversaire de mamie",
+      "titleEn": "Planning grandma's birthday",
+      "instructionFr": "Écoute la conversation entre Claire et Julien, puis réponds aux questions.",
+      "instructionEn": "Listen to the conversation between Claire and Julien, then answer the questions.",
+      "maxReplays": 3,
+      "transcript": "Claire : Alors, tu as trouvé une idée pour les quatre-vingts ans de mamie ?\nJulien : Pas encore. L'année dernière, on a organisé un grand repas au restaurant, tu te souviens ?\nClaire : Oui, mais elle était fatiguée ce soir-là. Elle est partie avant le dessert.\nJulien : C'est vrai. Et puis elle n'aimait pas trop le bruit.\nClaire : Cette fois, on peut faire ça chez elle, dans le jardin.\nJulien : Bonne idée. Quand on était petits, elle adorait recevoir toute la famille à la maison.\nClaire : Exactement. Et l'été dernier, elle a fait un gâteau énorme pour l'anniversaire de papa.\nJulien : Oui ! Elle a passé toute la journée dans la cuisine et elle était très fière.",
+      "audio": "audio/b11-m01/b11-m01-l1.mp3",
+      "audioSlow": "audio/b11-m01/b11-m01-l1-slow.mp3",
+      "tts": {
+        "slow": true,
+        "lines": [
+          { "voice": "denise", "text": "Alors, tu as trouvé une idée pour les quatre-vingts ans de mamie ?" },
+          { "voice": "henri", "text": "Pas encore. L'année dernière, on a organisé un grand repas au restaurant, tu te souviens ?" },
+          { "voice": "denise", "text": "Oui, mais elle était fatiguée ce soir-là. Elle est partie avant le dessert." },
+          { "voice": "henri", "text": "C'est vrai. Et puis elle n'aimait pas trop le bruit." },
+          { "voice": "denise", "text": "Cette fois, on peut faire ça chez elle, dans le jardin." },
+          { "voice": "henri", "text": "Bonne idée. Quand on était petits, elle adorait recevoir toute la famille à la maison." },
+          { "voice": "denise", "text": "Exactement. Et l'été dernier, elle a fait un gâteau énorme pour l'anniversaire de papa." },
+          { "voice": "henri", "text": "Oui ! Elle a passé toute la journée dans la cuisine et elle était très fière." }
+        ]
+      },
+      "itemIds": ["b11-m01-i25", "b11-m01-i26", "b11-m01-i27"]
+    },
+    {
+      "id": "b11-m01-l2",
+      "type": "monologue",
+      "titleFr": "Un message vocal de maman",
+      "titleEn": "A voice message from Mum",
+      "instructionFr": "Écoute le message vocal, puis réponds aux questions.",
+      "instructionEn": "Listen to the voice message, then answer the questions.",
+      "maxReplays": 3,
+      "transcript": "Bonjour Thomas, c'est maman. Je t'appelle parce que j'ai enfin réservé la salle pour la fête de famille du 12 juin. Au début, je voulais quelque chose de tout simple, mais ta sœur a insisté pour inviter les cousins de Toulouse, alors nous allons être une trentaine. Hier, j'ai téléphoné au traiteur : il était très gentil et il nous prépare un buffet. Toi qui cuisinais si bien quand tu habitais encore ici, tu peux peut-être t'occuper du dessert ? Rappelle-moi ce soir. Bisous.",
+      "audio": "audio/b11-m01/b11-m01-l2.mp3",
+      "audioSlow": "audio/b11-m01/b11-m01-l2-slow.mp3",
+      "tts": {
+        "slow": true,
+        "lines": [
+          { "voice": "denise", "text": "Bonjour Thomas, c'est maman. Je t'appelle parce que j'ai enfin réservé la salle pour la fête de famille du 12 juin. Au début, je voulais quelque chose de tout simple, mais ta sœur a insisté pour inviter les cousins de Toulouse, alors nous allons être une trentaine. Hier, j'ai téléphoné au traiteur : il était très gentil et il nous prépare un buffet. Toi qui cuisinais si bien quand tu habitais encore ici, tu peux peut-être t'occuper du dessert ? Rappelle-moi ce soir. Bisous." }
+        ]
+      },
+      "itemIds": ["b11-m01-i28", "b11-m01-i29", "b11-m01-i30"]
+    }
+  ],
+  "vocab": [
+    { "fr": "neveu", "en": "nephew", "gender": "m", "exampleFr": "Mon neveu est né pendant que nous étions en vacances en Bretagne.", "domain": "famille" },
+    { "fr": "nièce", "en": "niece", "gender": "f", "exampleFr": "Ma nièce avait trois ans quand elle a commencé la danse.", "domain": "famille" },
+    { "fr": "beau-père", "en": "father-in-law / stepfather", "gender": "m", "exampleFr": "Mon beau-père a construit lui-même la table de la cuisine.", "domain": "famille" },
+    { "fr": "belle-mère", "en": "mother-in-law / stepmother", "gender": "f", "exampleFr": "Quand j'étais étudiant, ma belle-mère m'invitait à déjeuner tous les jeudis.", "domain": "famille" },
+    { "fr": "belle-sœur", "en": "sister-in-law", "gender": "f", "exampleFr": "Ma belle-sœur travaillait à Lyon avant la naissance des jumeaux.", "domain": "famille" },
+    { "fr": "jumeau", "en": "twin", "gender": "m", "exampleFr": "Mon frère jumeau et moi portions souvent les mêmes vêtements.", "domain": "famille" },
+    { "fr": "aîné", "en": "eldest child", "gender": "m", "exampleFr": "L'aîné de la famille a quitté la maison à dix-huit ans.", "domain": "famille" },
+    { "fr": "cadet", "en": "youngest child / younger sibling", "gender": "m", "exampleFr": "Le cadet était très timide quand il était petit.", "domain": "famille" },
+    { "fr": "petit-fils", "en": "grandson", "gender": "m", "exampleFr": "Mon grand-père était fier : son petit-fils venait le voir chaque dimanche.", "domain": "famille" },
+    { "fr": "petite-fille", "en": "granddaughter", "gender": "f", "exampleFr": "Sa petite-fille a appris à faire la tarte aux pommes avec elle.", "domain": "famille" },
+    { "fr": "parrain", "en": "godfather", "gender": "m", "exampleFr": "Mon parrain m'a offert mon premier vélo pour mes six ans.", "domain": "famille" },
+    { "fr": "marraine", "en": "godmother", "gender": "f", "exampleFr": "Ma marraine habitait à Marseille et nous écrivait très souvent.", "domain": "famille" },
+    { "fr": "baptême", "en": "christening", "gender": "m", "exampleFr": "Il pleuvait le jour du baptême, mais tout le monde était content.", "domain": "famille" },
+    { "fr": "naissance", "en": "birth", "gender": "f", "exampleFr": "Après la naissance de sa fille, mon frère a changé de travail.", "domain": "famille" },
+    { "fr": "mariage", "en": "wedding / marriage", "gender": "m", "exampleFr": "Le mariage de mes parents a eu lieu dans un petit village de Vendée.", "domain": "famille" },
+    { "fr": "foyer", "en": "home / household", "gender": "m", "exampleFr": "Elle a quitté le foyer familial quand elle avait vingt ans.", "domain": "famille" },
+    { "fr": "éducation", "en": "upbringing", "gender": "f", "exampleFr": "Mes grands-parents ont reçu une éducation très stricte.", "domain": "famille" },
+    { "fr": "dispute", "en": "argument", "gender": "f", "exampleFr": "Il y avait souvent des disputes à table, mais on se réconciliait vite.", "domain": "famille" },
+    { "fr": "souvenir", "en": "memory", "gender": "m", "exampleFr": "Ce voyage chez ma tante reste mon plus beau souvenir d'enfance.", "domain": "famille" },
+    { "fr": "ambiance", "en": "atmosphere / mood", "gender": "f", "exampleFr": "L'ambiance était joyeuse : tout le monde riait et chantait.", "domain": "famille" }
+  ],
+  "exam": {
+    "variants": [
+      {
+        "id": "b11-m01-ex-a",
+        "itemIds": ["b11-m01-x01", "b11-m01-x02", "b11-m01-x03", "b11-m01-x04", "b11-m01-x05", "b11-m01-x06", "b11-m01-x07", "b11-m01-x08", "b11-m01-x09", "b11-m01-x10", "b11-m01-x11", "b11-m01-x12", "b11-m01-x13", "b11-m01-x14", "b11-m01-x15", "b11-m01-x16", "b11-m01-x17", "b11-m01-x18", "b11-m01-x19", "b11-m01-x20"]
+      },
+      {
+        "id": "b11-m01-ex-b",
+        "itemIds": ["b11-m01-x21", "b11-m01-x22", "b11-m01-x23", "b11-m01-x24", "b11-m01-x25", "b11-m01-x26", "b11-m01-x27", "b11-m01-x28", "b11-m01-x29", "b11-m01-x30", "b11-m01-x31", "b11-m01-x32", "b11-m01-x33", "b11-m01-x34", "b11-m01-x35", "b11-m01-x36", "b11-m01-x37", "b11-m01-x38", "b11-m01-x39", "b11-m01-x40"]
+      }
+    ]
+  }
+}

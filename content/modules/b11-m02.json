@@ -1,0 +1,3240 @@
+{
+  "id": "b11-m02",
+  "tier": "b11",
+  "titleFr": "Le plus-que-parfait et le récit",
+  "titleEn": "The pluperfect and storytelling",
+  "grammarPoints": [
+    "pqp"
+  ],
+  "spiralPoints": [
+    "pc-vs-imp"
+  ],
+  "canDoFr": "Je peux raconter au passé une histoire de logement (visite, déménagement, état des lieux) en expliquant clairement ce qui s'était passé avant.",
+  "canDoEn": "I can tell a past story about housing (a viewing, a move, a check-in report) and explain clearly what had happened before.",
+  "domain": "logement",
+  "lesson": [
+    {
+      "kind": "pretest",
+      "titleFr": "Avant de commencer",
+      "titleEn": "Before you start",
+      "itemIds": [
+        "b11-m02-i01",
+        "b11-m02-i02",
+        "b11-m02-i03",
+        "b11-m02-i04"
+      ]
+    },
+    {
+      "kind": "rule",
+      "titleFr": "Le plus-que-parfait : un passé avant le passé",
+      "titleEn": "The pluperfect: a past before the past",
+      "bodyEn": "The plus-que-parfait is built with the IMPARFAIT of avoir or être plus the past participle: j'avais signé, elle était partie. It names an event that was already finished before another past moment. Picture two dots on a timeline: the passé composé marks the event you are telling, and the plus-que-parfait marks the earlier event that explains it. Choose the auxiliary exactly as you would in the passé composé — the same movement verbs (aller, venir, arriver, partir, rester, monter, descendre, entrer, sortir, tomber, rentrer, retourner, passer, naître, mourir, devenir) and all pronominal verbs take être; everything else takes avoir. Only the auxiliary changes tense, nothing else. Time markers such as déjà, avant, la veille, deux jours plus tôt and l'année précédente very often announce this tense.",
+      "bodyFr": "Le plus-que-parfait se forme avec l'imparfait de « avoir » ou « être » et le participe passé : j'avais signé, elle était partie. Il montre une action déjà terminée avant un autre moment du passé. L'auxiliaire est le même qu'au passé composé : les verbes de mouvement (aller, venir, arriver, partir, rester, monter, descendre, entrer, sortir, tomber, rentrer, retourner, passer, naître, mourir, devenir) et tous les verbes pronominaux se conjuguent avec « être » ; les autres avec « avoir ». Seul l'auxiliaire change de temps. Des mots comme « déjà », « avant », « la veille », « deux jours plus tôt » ou « l'année précédente » annoncent souvent ce temps.",
+      "examples": [
+        {
+          "fr": "Quand nous sommes arrivés, le camion était déjà parti.",
+          "en": "When we arrived, the truck had already left.",
+          "highlight": "était déjà parti"
+        },
+        {
+          "fr": "Elle a repris le studio que son frère avait quitté en juin.",
+          "en": "She took over the studio her brother had left in June.",
+          "highlight": "avait quitté"
+        },
+        {
+          "fr": "Nous étions fatigués : nous avions déménagé tout le week-end.",
+          "en": "We were tired: we had been moving house all weekend.",
+          "highlight": "avions déménagé"
+        },
+        {
+          "fr": "Le gardien n'avait pas prévenu les locataires.",
+          "en": "The caretaker had not warned the tenants.",
+          "highlight": "n'avait pas prévenu"
+        }
+      ],
+      "visual": "timeline"
+    },
+    {
+      "kind": "practice",
+      "titleFr": "Pratique 1 — former le plus-que-parfait",
+      "titleEn": "Practice 1 — forming the pluperfect",
+      "itemIds": [
+        "b11-m02-i05",
+        "b11-m02-i06",
+        "b11-m02-i07",
+        "b11-m02-i08",
+        "b11-m02-i09",
+        "b11-m02-i10",
+        "b11-m02-i11",
+        "b11-m02-i12"
+      ]
+    },
+    {
+      "kind": "rule",
+      "titleFr": "Raconter avec trois temps",
+      "titleEn": "Telling a story with three tenses",
+      "bodyEn": "In a story, three past tenses share the work. The imparfait paints the background — weather, setting, feelings, ongoing states: il pleuvait, l'appartement était vide. The passé composé moves the story forward, event after event: nous avons signé, le camion est arrivé. The plus-que-parfait steps backwards to what was already done before those events: le propriétaire avait repeint la cuisine. The usual joints are quand, parce que, déjà and avant. In « Quand nous sommes arrivés, les déménageurs étaient déjà partis », the leaving happens first even though it is written second — so word order never decides the tense. Rebuild the timeline, then choose: background line, event dot, or earlier dot.",
+      "bodyFr": "Pour raconter, trois temps se partagent le travail. L'imparfait donne le décor : le temps qu'il fait, les lieux, les sentiments, les situations qui durent (il pleuvait, l'appartement était vide). Le passé composé fait avancer l'histoire, action après action (nous avons signé, le camion est arrivé). Le plus-que-parfait revient en arrière, sur ce qui était déjà fait avant (le propriétaire avait repeint la cuisine). Les mots « quand », « parce que », « déjà » et « avant » relient ces temps. Attention : dans « Quand nous sommes arrivés, les déménageurs étaient déjà partis », le départ vient en premier dans le temps.",
+      "examples": [
+        {
+          "fr": "Il pleuvait le jour de la visite.",
+          "en": "It was raining on the day of the viewing.",
+          "highlight": "pleuvait"
+        },
+        {
+          "fr": "Nous avons signé le bail à quinze heures.",
+          "en": "We signed the lease at three o'clock.",
+          "highlight": "avons signé"
+        },
+        {
+          "fr": "L'agence avait envoyé le contrat la veille.",
+          "en": "The agency had sent the contract the day before.",
+          "highlight": "avait envoyé"
+        },
+        {
+          "fr": "Quand je suis rentrée, l'appartement était propre : ma colocataire avait fait le ménage.",
+          "en": "When I got home, the flat was clean: my flatmate had done the cleaning.",
+          "highlight": "était / avait fait"
+        }
+      ],
+      "visual": "timeline"
+    },
+    {
+      "kind": "practice",
+      "titleFr": "Pratique 2 — trois temps dans le récit",
+      "titleEn": "Practice 2 — three tenses in a narrative",
+      "itemIds": [
+        "b11-m02-i13",
+        "b11-m02-i14",
+        "b11-m02-i15",
+        "b11-m02-i16",
+        "b11-m02-i17",
+        "b11-m02-i18",
+        "b11-m02-i19",
+        "b11-m02-i20"
+      ]
+    },
+    {
+      "kind": "rule",
+      "titleFr": "Auxiliaire et accord du participe",
+      "titleEn": "Auxiliary choice and participle agreement",
+      "bodyEn": "The agreement rules of the passé composé carry over to the plus-que-parfait unchanged — only the auxiliary is in the imparfait. With être, the participle agrees with the subject: elle était descendue, ils étaient rentrés, nous nous étions installés. With avoir, the participle normally stays invariable, but it agrees with a direct object placed BEFORE the verb: les clés que tu m'avais données, cette maison, je l'avais visitée en mai. Two traps are worth memorising. First, monter, descendre, sortir, rentrer and passer switch to avoir when they have a direct object: nous avions monté les cartons. Second, every pronominal verb takes être: elle s'était installée, ils s'étaient plaints.",
+      "bodyFr": "Les règles d'accord du passé composé restent les mêmes au plus-que-parfait : seul l'auxiliaire est à l'imparfait. Avec « être », le participe s'accorde avec le sujet : elle était descendue, ils étaient rentrés, nous nous étions installés. Avec « avoir », le participe ne change pas, sauf si le complément direct est placé avant le verbe : les clés que tu m'avais données. Attention à deux pièges : monter, descendre, sortir, rentrer et passer prennent « avoir » quand ils ont un complément direct (nous avions monté les cartons) ; et tous les verbes pronominaux prennent « être » (elle s'était installée).",
+      "examples": [
+        {
+          "fr": "Ma sœur était descendue chercher le courrier.",
+          "en": "My sister had gone down to get the post.",
+          "highlight": "était descendue"
+        },
+        {
+          "fr": "Les photos que l'agence nous avait envoyées étaient anciennes.",
+          "en": "The photos the agency had sent us were old.",
+          "highlight": "avait envoyées"
+        },
+        {
+          "fr": "Nous avions monté les cartons par l'escalier.",
+          "en": "We had carried the boxes up the stairs.",
+          "highlight": "avions monté"
+        },
+        {
+          "fr": "Elle s'était installée à Nantes deux mois plus tôt.",
+          "en": "She had settled in Nantes two months earlier.",
+          "highlight": "s'était installée"
+        }
+      ],
+      "visual": "table"
+    },
+    {
+      "kind": "practice",
+      "titleFr": "Pratique 3 — auxiliaire et accord",
+      "titleEn": "Practice 3 — auxiliary and agreement",
+      "itemIds": [
+        "b11-m02-i21",
+        "b11-m02-i22",
+        "b11-m02-i23",
+        "b11-m02-i24",
+        "b11-m02-i25",
+        "b11-m02-i26"
+      ]
+    }
+  ],
+  "production": {
+    "promptFr": "Tu viens d'emménager dans un nouvel appartement. Écris un message à un(e) ami(e) francophone pour raconter ton déménagement : dis ce que tu avais préparé avant le jour J, raconte ce qui s'est passé ce jour-là et explique comment tu te sens maintenant. (80 mots minimum)",
+    "promptEn": "You have just moved into a new flat. Write a message to a French-speaking friend telling the story of your move: say what you had got ready before the big day, tell what happened on the day itself, and explain how you feel now. (80 words minimum)",
+    "minWords": 80,
+    "format": "message",
+    "rubric": [
+      {
+        "criterionFr": "Réalisation de la tâche (les trois moments sont racontés)",
+        "criterionEn": "Task completion (all three moments are covered)",
+        "points": 6
+      },
+      {
+        "criterionFr": "Cohérence et cohésion (chronologie claire, connecteurs)",
+        "criterionEn": "Coherence and cohesion (clear chronology, connectors)",
+        "points": 4
+      },
+      {
+        "criterionFr": "Lexique du logement",
+        "criterionEn": "Housing vocabulary",
+        "points": 5
+      },
+      {
+        "criterionFr": "Morphosyntaxe (temps du passé, accords)",
+        "criterionEn": "Grammar accuracy (past tenses, agreement)",
+        "points": 5
+      }
+    ],
+    "modelAnswerFr": "Salut Léa ! Ça y est, j'ai emménagé samedi dans mon nouveau studio, rue des Lilas. Tout s'est bien passé parce que j'avais tout préparé avant : j'avais emballé mes cartons la veille, j'avais prévenu le gardien et mes amis m'avaient promis leur aide. Le jour du déménagement, il pleuvait et l'ascenseur était tombé en panne la veille, alors nous avons monté les meubles à pied. Quand nous sommes arrivés, le propriétaire avait déjà remplacé la chaudière : quel soulagement ! Maintenant, l'appartement est encore plein de cartons, mais je me sens vraiment chez moi. Tu viens le voir bientôt ? Bises, Sarah",
+    "modelNotes": "Roughly 100 words in a genuinely informal register (Salut, Ça y est, Bises). The three-tense narrative is visible and correctly distributed: six plus-que-parfait forms for what was already done before the move (j'avais tout préparé, j'avais emballé, j'avais prévenu, mes amis m'avaient promis, l'ascenseur était tombé en panne la veille, le propriétaire avait déjà remplacé), imparfait for the background of the day (il pleuvait), and passé composé for the events that carry the story forward (j'ai emménagé, tout s'est bien passé, nous avons monté, nous sommes arrivés). Inside the pluperfect itself it shows the avoir/être contrast (mes amis m'avaient promis vs l'ascenseur était tombé), each earlier action anchored by an explicit marker (avant, la veille, quand nous sommes arrivés), plus the module's housing vocabulary (studio, gardien, ascenseur, cartons, chaudière), and it closes with a question, which is what keeps a message to a friend from reading like a report."
+  },
+  "listening": [
+    {
+      "id": "b11-m02-l1",
+      "titleFr": "Un petit problème à l'état des lieux",
+      "titleEn": "A small problem at the check-in",
+      "audio": "audio/b11-m02/b11-m02-l1.mp3",
+      "audioSlow": "audio/b11-m02/b11-m02-l1-slow.mp3",
+      "maxReplays": 3,
+      "instructionFr": "Écoute la conversation entre Claire et Marc, puis réponds aux questions.",
+      "instructionEn": "Listen to the conversation between Claire and Marc, then answer the questions.",
+      "transcript": "CLAIRE : Alors, ce nouvel appartement, il te plaît ?\nMARC : Beaucoup ! Mais le jour de l'état des lieux, il y a eu un petit problème.\nCLAIRE : Ah bon ? Qu'est-ce qui s'était passé ?\nMARC : Le chauffage ne marchait pas. L'ancien locataire était parti sans prévenir le syndic.\nCLAIRE : Et le propriétaire n'avait rien remarqué ?\nMARC : Non. Il avait fait les travaux dans la cuisine, mais il avait oublié la chaudière.\nCLAIRE : Tu as attendu longtemps ?\nMARC : Trois semaines. Heureusement, mes parents m'avaient prêté un radiateur électrique.",
+      "itemIds": [
+        "b11-m02-i27",
+        "b11-m02-i28",
+        "b11-m02-i29",
+        "b11-m02-i30"
+      ],
+      "tts": {
+        "slow": true,
+        "lines": [
+          {
+            "voice": "denise",
+            "text": "Alors, ce nouvel appartement, il te plaît ?"
+          },
+          {
+            "voice": "henri",
+            "text": "Beaucoup ! Mais le jour de l'état des lieux, il y a eu un petit problème."
+          },
+          {
+            "voice": "denise",
+            "text": "Ah bon ? Qu'est-ce qui s'était passé ?"
+          },
+          {
+            "voice": "henri",
+            "text": "Le chauffage ne marchait pas. L'ancien locataire était parti sans prévenir le syndic."
+          },
+          {
+            "voice": "denise",
+            "text": "Et le propriétaire n'avait rien remarqué ?"
+          },
+          {
+            "voice": "henri",
+            "text": "Non. Il avait fait les travaux dans la cuisine, mais il avait oublié la chaudière."
+          },
+          {
+            "voice": "denise",
+            "text": "Tu as attendu longtemps ?"
+          },
+          {
+            "voice": "henri",
+            "text": "Trois semaines. Heureusement, mes parents m'avaient prêté un radiateur électrique."
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-l2",
+      "titleFr": "Message de l'agence Bellevue",
+      "titleEn": "Voicemail from the Bellevue agency",
+      "audio": "audio/b11-m02/b11-m02-l2.mp3",
+      "audioSlow": "audio/b11-m02/b11-m02-l2-slow.mp3",
+      "maxReplays": 3,
+      "instructionFr": "Écoute le message laissé sur le répondeur, puis réponds aux questions.",
+      "instructionEn": "Listen to the voicemail message, then answer the questions.",
+      "transcript": "Bonjour Madame Leroy, c'est l'agence Bellevue. Je vous appelle au sujet du studio de la rue des Lilas. Quand notre technicien est passé lundi, il a vu que le propriétaire avait déjà remplacé la chaudière. En revanche, nous n'avions pas reçu votre attestation d'assurance avant la signature du bail. Pouvez-vous nous l'envoyer avant vendredi ? Autre chose : la gardienne est montée jeudi et le hall était encore plein de cartons. Le mois dernier, vous nous aviez demandé un double des clés : il est prêt. Bonne journée et à bientôt.",
+      "itemIds": [
+        "b11-m02-i31",
+        "b11-m02-i32",
+        "b11-m02-i33"
+      ],
+      "tts": {
+        "slow": true,
+        "lines": [
+          {
+            "voice": "denise",
+            "text": "Bonjour Madame Leroy, c'est l'agence Bellevue. Je vous appelle au sujet du studio de la rue des Lilas."
+          },
+          {
+            "voice": "denise",
+            "text": "Quand notre technicien est passé lundi, il a vu que le propriétaire avait déjà remplacé la chaudière."
+          },
+          {
+            "voice": "denise",
+            "text": "En revanche, nous n'avions pas reçu votre attestation d'assurance avant la signature du bail. Pouvez-vous nous l'envoyer avant vendredi ?"
+          },
+          {
+            "voice": "denise",
+            "text": "Autre chose : la gardienne est montée jeudi et le hall était encore plein de cartons."
+          },
+          {
+            "voice": "denise",
+            "text": "Le mois dernier, vous nous aviez demandé un double des clés : il est prêt. Bonne journée et à bientôt."
+          }
+        ]
+      }
+    }
+  ],
+  "vocab": [
+    {
+      "fr": "loyer",
+      "en": "rent",
+      "gender": "m",
+      "exampleFr": "Quand j'ai visité le studio, le propriétaire avait déjà baissé le loyer de cinquante euros.",
+      "domain": "logement"
+    },
+    {
+      "fr": "bail",
+      "en": "lease, rental contract",
+      "gender": "m",
+      "exampleFr": "Nous avons signé le bail une semaine après la visite.",
+      "domain": "logement"
+    },
+    {
+      "fr": "caution",
+      "en": "security deposit",
+      "gender": "f",
+      "exampleFr": "L'agence m'a rendu la caution parce que j'avais rendu l'appartement en bon état.",
+      "domain": "logement"
+    },
+    {
+      "fr": "locataire",
+      "en": "tenant (un locataire / une locataire)",
+      "gender": "m",
+      "exampleFr": "La locataire précédente était partie sans laisser sa nouvelle adresse.",
+      "domain": "logement"
+    },
+    {
+      "fr": "propriétaire",
+      "en": "owner, landlord (un propriétaire / une propriétaire)",
+      "gender": "m",
+      "exampleFr": "Le propriétaire avait repeint la cuisine avant notre arrivée.",
+      "domain": "logement"
+    },
+    {
+      "fr": "déménagement",
+      "en": "house move",
+      "gender": "m",
+      "exampleFr": "Le jour du déménagement, le camion est arrivé en retard parce que le chauffeur s'était trompé d'adresse.",
+      "domain": "logement"
+    },
+    {
+      "fr": "colocation",
+      "en": "flat-share",
+      "gender": "f",
+      "exampleFr": "Elle avait trouvé une colocation avant même de commencer ses études.",
+      "domain": "logement"
+    },
+    {
+      "fr": "chauffage",
+      "en": "heating",
+      "gender": "m",
+      "exampleFr": "Nous avions froid : personne n'avait allumé le chauffage.",
+      "domain": "logement"
+    },
+    {
+      "fr": "ascenseur",
+      "en": "lift, elevator",
+      "gender": "m",
+      "exampleFr": "Nous avons monté les cartons à pied parce que l'ascenseur était tombé en panne.",
+      "domain": "logement"
+    },
+    {
+      "fr": "cave",
+      "en": "cellar",
+      "gender": "f",
+      "exampleFr": "J'ai retrouvé le vélo que j'avais rangé à la cave l'hiver dernier.",
+      "domain": "logement"
+    },
+    {
+      "fr": "immeuble",
+      "en": "apartment building",
+      "gender": "m",
+      "exampleFr": "Avant d'emménager, nous avions visité tout l'immeuble avec la gardienne.",
+      "domain": "logement"
+    },
+    {
+      "fr": "étage",
+      "en": "floor, storey",
+      "gender": "m",
+      "exampleFr": "Elle s'était installée au quatrième étage, juste sous les toits.",
+      "domain": "logement"
+    },
+    {
+      "fr": "charges",
+      "en": "service charges",
+      "gender": "f",
+      "exampleFr": "Le locataire a été surpris : personne ne lui avait dit que les charges n'étaient pas comprises dans le loyer.",
+      "domain": "logement"
+    },
+    {
+      "fr": "gardien",
+      "en": "caretaker, concierge",
+      "gender": "m",
+      "exampleFr": "Le gardien nous avait laissé un mot devant la porte.",
+      "domain": "logement"
+    },
+    {
+      "fr": "état des lieux",
+      "en": "check-in/check-out inventory report",
+      "gender": "m",
+      "exampleFr": "Le jour de l'état des lieux, l'agence avait oublié d'apporter les clés.",
+      "domain": "logement"
+    },
+    {
+      "fr": "voisin",
+      "en": "neighbour",
+      "gender": "m",
+      "exampleFr": "Nos voisins s'étaient plaints du bruit bien avant notre arrivée.",
+      "domain": "logement"
+    },
+    {
+      "fr": "studio",
+      "en": "studio flat",
+      "gender": "m",
+      "exampleFr": "Il a loué un studio qu'il avait trouvé sur Internet.",
+      "domain": "logement"
+    },
+    {
+      "fr": "travaux",
+      "en": "renovation work",
+      "gender": "m",
+      "exampleFr": "Les ouvriers avaient fini les travaux la veille de notre arrivée.",
+      "domain": "logement"
+    },
+    {
+      "fr": "balcon",
+      "en": "balcony",
+      "gender": "m",
+      "exampleFr": "Elle avait mis des fleurs sur le balcon avant l'arrivée de ses invités.",
+      "domain": "logement"
+    },
+    {
+      "fr": "chaudière",
+      "en": "boiler",
+      "gender": "f",
+      "exampleFr": "Le technicien a vu que le propriétaire avait déjà remplacé la chaudière.",
+      "domain": "logement"
+    }
+  ],
+  "exam": {
+    "variants": [
+      {
+        "id": "b11-m02-ex-a",
+        "itemIds": [
+          "b11-m02-x01",
+          "b11-m02-x02",
+          "b11-m02-x03",
+          "b11-m02-x04",
+          "b11-m02-x05",
+          "b11-m02-x06",
+          "b11-m02-x07",
+          "b11-m02-x08",
+          "b11-m02-x09",
+          "b11-m02-x10",
+          "b11-m02-x11",
+          "b11-m02-x12",
+          "b11-m02-x13",
+          "b11-m02-x14",
+          "b11-m02-x15",
+          "b11-m02-x16",
+          "b11-m02-x17",
+          "b11-m02-x18",
+          "b11-m02-x19",
+          "b11-m02-x20"
+        ]
+      },
+      {
+        "id": "b11-m02-ex-b",
+        "itemIds": [
+          "b11-m02-x21",
+          "b11-m02-x22",
+          "b11-m02-x23",
+          "b11-m02-x24",
+          "b11-m02-x25",
+          "b11-m02-x26",
+          "b11-m02-x27",
+          "b11-m02-x28",
+          "b11-m02-x29",
+          "b11-m02-x30",
+          "b11-m02-x31",
+          "b11-m02-x32",
+          "b11-m02-x33",
+          "b11-m02-x34",
+          "b11-m02-x35",
+          "b11-m02-x36",
+          "b11-m02-x37",
+          "b11-m02-x38",
+          "b11-m02-x39",
+          "b11-m02-x40"
+        ]
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "b11-m02-i01",
+      "type": "clozeLemma",
+      "point": "pqp",
+      "difficulty": 1,
+      "pretest": true,
+      "instructionFr": "Complète avec le plus-que-parfait du verbe entre parenthèses.",
+      "instructionEn": "Fill in the blank with the pluperfect of the verb in brackets.",
+      "promptFr": "Quand je suis arrivé à la colocation, mes colocataires ___ (finir) le ménage.",
+      "answer": "avaient fini",
+      "accepted": [],
+      "strictAccents": false,
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Action déjà terminée avant un autre moment du passé → plus-que-parfait",
+        "tagEn": "Action already finished before another past moment → pluperfect",
+        "whyEn": "Two past moments are lined up here: my arrival, told in the passé composé (je suis arrivé), and the cleaning, which was already over at that moment. The plus-que-parfait avaient fini places the cleaning earlier on the timeline. It is built with the imparfait of avoir plus the participle: avaient + fini.",
+        "whyFr": "La phrase contient deux moments passés : mon arrivée, au passé composé (je suis arrivé), et le ménage, déjà terminé à ce moment-là. Le plus-que-parfait « avaient fini » place le ménage avant l'arrivée. On le forme avec l'imparfait de « avoir » et le participe passé : avaient + fini.",
+        "moreExamples": [
+          {
+            "fr": "Quand le facteur est passé, nous avions déjà déjeuné.",
+            "noteEn": "lunch comes before the postman → pluperfect",
+            "noteFr": "le déjeuner est avant le facteur → plus-que-parfait"
+          },
+          {
+            "fr": "Quand le facteur est passé, nous avons déjeuné ensemble.",
+            "noteEn": "one event after the other → passé composé",
+            "noteFr": "une action après l'autre → passé composé"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-i02",
+      "type": "clozeLemma",
+      "point": "pqp",
+      "difficulty": 1,
+      "pretest": true,
+      "instructionFr": "Complète avec le plus-que-parfait du verbe entre parenthèses.",
+      "instructionEn": "Fill in the blank with the pluperfect of the verb in brackets.",
+      "promptFr": "Nous ___ (visiter) six appartements avant de signer ce bail.",
+      "answer": "avions visité",
+      "accepted": [],
+      "strictAccents": false,
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "« avant de » annonce une action antérieure → plus-que-parfait",
+        "tagEn": "“avant de” signals an earlier action → pluperfect",
+        "whyEn": "The signing of the lease is the reference point in the past, and avant de places the viewings before it. The plus-que-parfait avions visité shows that all six viewings were finished by then. Visiter takes avoir, so the auxiliary is the imparfait of avoir: avions.",
+        "whyFr": "La signature du bail est le point de repère dans le passé, et « avant de » place les visites avant ce moment. Le plus-que-parfait « avions visité » montre que les six visites étaient terminées. « Visiter » se conjugue avec « avoir » : l'auxiliaire est donc « avions ».",
+        "moreExamples": [
+          {
+            "fr": "Ils avaient comparé trois agences avant de choisir la nôtre.",
+            "noteEn": "comparison before the choice → pluperfect",
+            "noteFr": "la comparaison précède le choix → plus-que-parfait"
+          },
+          {
+            "fr": "Ils ont comparé trois agences, puis ils ont choisi la nôtre.",
+            "noteEn": "two successive events → passé composé twice",
+            "noteFr": "deux actions successives → deux passés composés"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-i03",
+      "type": "clozeLemma",
+      "point": "pqp",
+      "difficulty": 1,
+      "pretest": true,
+      "instructionFr": "Complète avec le plus-que-parfait du verbe entre parenthèses.",
+      "instructionEn": "Fill in the blank with the pluperfect of the verb in brackets.",
+      "promptFr": "Le propriétaire nous a expliqué qu'il ___ (changer) toutes les fenêtres l'année précédente.",
+      "answer": "avait changé",
+      "accepted": [],
+      "strictAccents": false,
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Discours rapporté au passé : le fait antérieur passe au plus-que-parfait",
+        "tagEn": "Reported past speech: the earlier fact moves to the pluperfect",
+        "whyEn": "The main verb a expliqué is in the past, and l'année précédente pushes the window replacement further back still. French marks that extra step with the plus-que-parfait avait changé. Changer takes avoir, so the auxiliary is avait.",
+        "whyFr": "Le verbe principal « a expliqué » est au passé, et « l'année précédente » situe le changement des fenêtres encore avant. Le français marque cette étape supplémentaire avec le plus-que-parfait « avait changé ». « Changer » se conjugue avec « avoir » : l'auxiliaire est « avait ».",
+        "moreExamples": [
+          {
+            "fr": "Elle m'a dit qu'elle avait payé la caution en juin.",
+            "noteEn": "payment earlier than the telling → pluperfect",
+            "noteFr": "le paiement précède la parole → plus-que-parfait"
+          },
+          {
+            "fr": "Elle m'a dit qu'elle payait la caution ce matin-là.",
+            "noteEn": "action in progress at that moment → imparfait",
+            "noteFr": "action en cours à ce moment-là → imparfait"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-i04",
+      "type": "cloze",
+      "point": "pqp",
+      "difficulty": 2,
+      "pretest": true,
+      "instructionFr": "Complète avec l'auxiliaire qui convient au plus-que-parfait.",
+      "instructionEn": "Fill in the blank with the right pluperfect auxiliary.",
+      "promptFr": "Quand nous avons emménagé, les ouvriers ___ déjà fini les travaux.",
+      "answer": "avaient",
+      "accepted": [],
+      "strictAccents": false,
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "« finir » se conjugue avec « avoir » → avaient fini",
+        "tagEn": "“finir” takes avoir → avaient fini",
+        "whyEn": "The auxiliary in the plus-que-parfait is chosen exactly as in the passé composé: ils ont fini becomes ils avaient fini. Finir is a transitive verb with a direct object (les travaux), so it takes avoir, never être. Only the tense of the auxiliary changes — present ont becomes imparfait avaient.",
+        "whyFr": "Au plus-que-parfait, on choisit l'auxiliaire comme au passé composé : « ils ont fini » devient « ils avaient fini ». « Finir » a un complément direct (les travaux) : il se conjugue avec « avoir », jamais avec « être ». Seul le temps de l'auxiliaire change : « ont » devient « avaient ».",
+        "moreExamples": [
+          {
+            "fr": "Le peintre avait terminé le salon avant notre retour.",
+            "noteEn": "terminer → avoir",
+            "noteFr": "terminer → avoir"
+          },
+          {
+            "fr": "Le peintre était parti avant notre retour.",
+            "noteEn": "partir → être",
+            "noteFr": "partir → être"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-i05",
+      "type": "clozeLemma",
+      "point": "pqp",
+      "difficulty": 1,
+      "instructionFr": "Complète avec le plus-que-parfait du verbe entre parenthèses.",
+      "instructionEn": "Fill in the blank with the pluperfect of the verb in brackets.",
+      "promptFr": "Elle ___ (chercher) un studio pendant six mois avant de trouver celui-ci.",
+      "answer": "avait cherché",
+      "accepted": [],
+      "strictAccents": false,
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Recherche terminée avant le moment de référence → plus-que-parfait",
+        "tagEn": "Search finished before the reference moment → pluperfect",
+        "whyEn": "Trouver celui-ci is the past reference point, and avant de puts the six-month search before it. The plus-que-parfait avait cherché presents that search as a completed period seen from the moment she found the flat. Chercher takes avoir, so the auxiliary is avait.",
+        "whyFr": "« Trouver celui-ci » est le point de repère dans le passé, et « avant de » place les six mois de recherche avant ce moment. Le plus-que-parfait « avait cherché » présente cette recherche comme terminée. « Chercher » se conjugue avec « avoir » : l'auxiliaire est « avait ».",
+        "moreExamples": [
+          {
+            "fr": "Nous avions attendu deux ans avant d'obtenir ce logement.",
+            "noteEn": "completed waiting before the result → pluperfect",
+            "noteFr": "attente terminée avant le résultat → plus-que-parfait"
+          },
+          {
+            "fr": "Nous attendions une réponse depuis deux ans.",
+            "noteEn": "still going on at that time → imparfait",
+            "noteFr": "situation encore en cours à ce moment-là → imparfait"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-i06",
+      "type": "clozeLemma",
+      "point": "pqp",
+      "difficulty": 1,
+      "instructionFr": "Complète avec le plus-que-parfait du verbe entre parenthèses.",
+      "instructionEn": "Fill in the blank with the pluperfect of the verb in brackets.",
+      "promptFr": "Nous étions épuisés : nous ___ (déménager) tout le week-end.",
+      "answer": "avions déménagé",
+      "accepted": [],
+      "strictAccents": false,
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "La cause est antérieure à l'état décrit → plus-que-parfait",
+        "tagEn": "The cause comes before the state described → pluperfect",
+        "whyEn": "Nous étions épuisés describes a state in the past (imparfait); the moving that caused it happened before. The plus-que-parfait avions déménagé marks that earlier step. Déménager used without a direct object still takes avoir in modern French: avions déménagé.",
+        "whyFr": "« Nous étions épuisés » décrit un état passé (imparfait) ; le déménagement qui explique cet état vient avant. Le plus-que-parfait « avions déménagé » marque cette étape antérieure. Même sans complément direct, « déménager » se conjugue avec « avoir » : avions déménagé.",
+        "moreExamples": [
+          {
+            "fr": "Il avait mal au dos : il avait porté des cartons toute la journée.",
+            "noteEn": "cause before the state → pluperfect",
+            "noteFr": "la cause précède l'état → plus-que-parfait"
+          },
+          {
+            "fr": "Il avait mal au dos pendant qu'il portait les cartons.",
+            "noteEn": "two states at the same time → imparfait",
+            "noteFr": "deux états simultanés → imparfait"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-i07",
+      "type": "cloze",
+      "point": "pqp",
+      "difficulty": 2,
+      "instructionFr": "Complète avec l'auxiliaire qui convient au plus-que-parfait.",
+      "instructionEn": "Fill in the blank with the right pluperfect auxiliary.",
+      "promptFr": "L'agence m'a dit que la locataire ___ partie sans laisser d'adresse.",
+      "answer": "était",
+      "accepted": [],
+      "strictAccents": false,
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "« partir » se conjugue avec « être » → était partie",
+        "tagEn": "“partir” takes être → était partie",
+        "whyEn": "Partir is one of the movement verbs that take être, exactly as in the passé composé (elle est partie → elle était partie). The participle written partie, with a feminine -e, confirms it: an avoir participle would not agree with the subject. So the auxiliary here is the imparfait of être, était.",
+        "whyFr": "« Partir » fait partie des verbes de déplacement qui prennent « être », comme au passé composé (elle est partie → elle était partie). Le participe écrit « partie », avec un -e féminin, le confirme : avec « avoir », le participe ne s'accorde pas avec le sujet. L'auxiliaire est donc l'imparfait d'« être » : était.",
+        "moreExamples": [
+          {
+            "fr": "Le gardien nous a dit qu'elle était rentrée très tard.",
+            "noteEn": "rentrer without a direct object → être",
+            "noteFr": "rentrer sans complément direct → être"
+          },
+          {
+            "fr": "Le gardien nous a dit qu'elle avait rentré les poubelles.",
+            "noteEn": "rentrer with a direct object → avoir",
+            "noteFr": "rentrer avec un complément direct → avoir"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-i08",
+      "type": "clozeLemma",
+      "point": "pqp",
+      "difficulty": 2,
+      "instructionFr": "Complète avec le plus-que-parfait à la forme négative.",
+      "instructionEn": "Fill in the blank with the negative form of the pluperfect.",
+      "promptFr": "L'agence a refusé mon dossier parce que je ___ (ne pas envoyer) mes fiches de paie.",
+      "answer": "n'avais pas envoyé",
+      "accepted": [],
+      "strictAccents": false,
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "Négation : ne + auxiliaire + pas + participe",
+        "tagEn": "Negation: ne + auxiliary + pas + participle",
+        "whyEn": "The refusal is the past reference point and the missing payslips explain it, so the earlier fact goes into the plus-que-parfait. In a compound tense the two negative words wrap the AUXILIARY only, never the participle: n' + avais + pas + envoyé. Writing avais pas n'envoyé or n'avais envoyé pas is the usual slip.",
+        "whyFr": "Le refus est le repère dans le passé et les fiches manquantes l'expliquent : le fait antérieur passe au plus-que-parfait. Dans un temps composé, les deux mots de la négation entourent seulement l'AUXILIAIRE, jamais le participe : n' + avais + pas + envoyé.",
+        "moreExamples": [
+          {
+            "fr": "Il n'avait pas signé le contrat avant de partir.",
+            "noteEn": "ne … pas around the auxiliary",
+            "noteFr": "ne … pas autour de l'auxiliaire"
+          },
+          {
+            "fr": "Elle n'était jamais entrée dans cet immeuble.",
+            "noteEn": "same pattern with jamais, être auxiliary",
+            "noteFr": "même schéma avec « jamais » et l'auxiliaire « être »"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-i09",
+      "type": "transform",
+      "point": "pqp",
+      "difficulty": 2,
+      "instructionFr": "Réécris la phrase au plus-que-parfait.",
+      "instructionEn": "Rewrite the sentence in the pluperfect.",
+      "promptFr": "Réécris : « Nous avons signé le bail chez le notaire. »",
+      "keyword": "avions",
+      "answer": "Nous avions signé le bail chez le notaire.",
+      "accepted": [],
+      "strictAccents": false,
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "Passé composé → plus-que-parfait : seul l'auxiliaire change",
+        "tagEn": "Passé composé → pluperfect: only the auxiliary changes",
+        "whyEn": "To move a passé composé into the plus-que-parfait, put the auxiliary into the imparfait and leave everything else exactly as it is: avons signé becomes avions signé. The participle does not change, and the word order does not change either.",
+        "whyFr": "Pour passer du passé composé au plus-que-parfait, on met l'auxiliaire à l'imparfait et on ne touche à rien d'autre : « avons signé » devient « avions signé ». Le participe ne change pas, l'ordre des mots non plus.",
+        "moreExamples": [
+          {
+            "fr": "Ils ont visité la maison. → Ils avaient visité la maison.",
+            "noteEn": "avoir: ont → avaient",
+            "noteFr": "avoir : ont → avaient"
+          },
+          {
+            "fr": "Elle est montée au grenier. → Elle était montée au grenier.",
+            "noteEn": "être: est → était, agreement kept",
+            "noteFr": "être : est → était, l'accord est conservé"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-i10",
+      "type": "dictation",
+      "point": "pqp",
+      "difficulty": 2,
+      "instructionFr": "Écoute et écris la phrase exactement.",
+      "instructionEn": "Listen and write the sentence exactly as you hear it.",
+      "promptFr": "Écoute l'enregistrement et écris la phrase que tu entends.",
+      "answer": "Les anciens locataires avaient déjà rendu les clés à l'agence.",
+      "accepted": [],
+      "strictAccents": true,
+      "homophoneStrict": true,
+      "audio": "audio/b11-m02/b11-m02-i10.mp3",
+      "audioSlow": "audio/b11-m02/b11-m02-i10-slow.mp3",
+      "maxReplays": 3,
+      "tts": {
+        "text": "Les anciens locataires avaient déjà rendu les clés à l'agence.",
+        "voice": "denise",
+        "slow": true
+      },
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "« avaient rendu » : plus-que-parfait avec « déjà »",
+        "tagEn": "“avaient rendu”: pluperfect with “déjà”",
+        "whyEn": "Listen for the two-part verb: the imparfait auxiliary avaient carries the tense, and déjà slips between the auxiliary and the participle rendu, which is where French normally puts short adverbs in compound tenses. Two spellings are worth checking: clés with its acute accent, and à l'agence with a grave accent — a without an accent is the verb form of avoir.",
+        "whyFr": "Écoute le verbe en deux parties : l'auxiliaire à l'imparfait « avaient » porte le temps, et « déjà » se place entre l'auxiliaire et le participe « rendu », comme souvent aux temps composés. Attention à deux orthographes : « clés » avec un accent aigu, et « à l'agence » avec un accent grave — sans accent, « a » est le verbe « avoir ».",
+        "moreExamples": [
+          {
+            "fr": "Il avait déjà payé les charges du mois.",
+            "noteEn": "déjà between auxiliary and participle",
+            "noteFr": "« déjà » entre l'auxiliaire et le participe"
+          },
+          {
+            "fr": "Il a payé les charges à la gardienne.",
+            "noteEn": "a = verb avoir, à = preposition",
+            "noteFr": "« a » = verbe avoir, « à » = préposition"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-i11",
+      "type": "errorCorrect",
+      "point": "pqp",
+      "difficulty": 2,
+      "instructionFr": "Trouve le groupe verbal incorrect et corrige-le.",
+      "instructionEn": "Find the incorrect verb group and correct it.",
+      "promptFr": "Quand nous sommes rentrés, le plombier a déjà réparé la fuite.",
+      "errorSpan": "a déjà réparé",
+      "fix": "avait déjà réparé",
+      "fixAccepted": [],
+      "strictAccents": false,
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Deux moments passés : le plus ancien passe au plus-que-parfait",
+        "tagEn": "Two past moments: the earlier one goes into the pluperfect",
+        "whyEn": "The whole sentence is set in the past by nous sommes rentrés, so a réparé — a passé composé — cannot also mean “before that”. Déjà makes the anteriority explicit, and French marks it by putting the auxiliary into the imparfait: avait déjà réparé. The repair is finished at the moment we come home.",
+        "whyFr": "La phrase est déjà située dans le passé par « nous sommes rentrés » : « a réparé », un passé composé, ne peut pas exprimer en plus l'antériorité. « Déjà » rend cette antériorité explicite, et le français la marque en mettant l'auxiliaire à l'imparfait : « avait déjà réparé ». La réparation est finie au moment où nous rentrons.",
+        "moreExamples": [
+          {
+            "fr": "Quand elle est arrivée, l'électricien avait déjà changé le compteur.",
+            "noteEn": "earlier event → pluperfect",
+            "noteFr": "action antérieure → plus-que-parfait"
+          },
+          {
+            "fr": "Elle est arrivée et l'électricien a changé le compteur devant elle.",
+            "noteEn": "successive events → passé composé",
+            "noteFr": "actions successives → passé composé"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-i12",
+      "type": "transform",
+      "point": "pqp",
+      "difficulty": 2,
+      "instructionFr": "Réécris la phrase au plus-que-parfait en plaçant « déjà » au bon endroit.",
+      "instructionEn": "Rewrite the sentence in the pluperfect, putting “déjà” in the right place.",
+      "promptFr": "Réécris avec « déjà » : « Elle range les cartons. »",
+      "keyword": "déjà",
+      "answer": "Elle avait déjà rangé les cartons.",
+      "accepted": [],
+      "strictAccents": false,
+      "feedback": {
+        "errorClass": "word-order",
+        "tagFr": "Adverbe court : entre l'auxiliaire et le participe",
+        "tagEn": "Short adverb: between auxiliary and participle",
+        "whyEn": "In a compound tense, short adverbs such as déjà, encore, toujours, bien and jamais sit between the auxiliary and the participle: elle avait déjà rangé. Putting them after the participle (avait rangé déjà) sounds wrong to a French ear, and putting them before the auxiliary changes the emphasis of the whole sentence.",
+        "whyFr": "Aux temps composés, les adverbes courts comme « déjà », « encore », « toujours », « bien » ou « jamais » se placent entre l'auxiliaire et le participe : elle avait déjà rangé. Après le participe (« avait rangé déjà »), la phrase ne sonne pas français.",
+        "moreExamples": [
+          {
+            "fr": "Nous avions déjà visité trois studios ce matin-là.",
+            "noteEn": "déjà inside the verb group",
+            "noteFr": "« déjà » à l'intérieur du groupe verbal"
+          },
+          {
+            "fr": "Il n'avait jamais habité en colocation.",
+            "noteEn": "jamais in the same position",
+            "noteFr": "« jamais » à la même place"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-i13",
+      "type": "clozeLemma",
+      "point": "pc-vs-imp",
+      "difficulty": 2,
+      "spiral": true,
+      "instructionFr": "Complète avec le passé composé ou l'imparfait du verbe entre parenthèses.",
+      "instructionEn": "Fill in the blank with the passé composé or the imparfait of the verb in brackets.",
+      "promptFr": "Hier soir, pendant que je ___ (ranger) la cave, le voisin a sonné à la porte.",
+      "answer": "rangeais",
+      "accepted": [],
+      "strictAccents": false,
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "« pendant que » + action en cours → imparfait",
+        "tagEn": "“pendant que” + ongoing action → imparfait",
+        "whyEn": "Pendant que introduces the frame inside which something else happens: the tidying is a line stretching through the evening, and the doorbell is a dot that falls somewhere on it. A line takes the imparfait (je rangeais); the dot takes the passé composé (a sonné). Saying j'ai rangé here would turn the frame into a second finished event, and the two would no longer overlap.",
+        "whyFr": "« Pendant que » introduit le cadre dans lequel une autre action arrive : le rangement est une ligne qui dure toute la soirée, la sonnerie est un point sur cette ligne. La ligne demande l'imparfait (je rangeais), le point demande le passé composé (a sonné). Avec « j'ai rangé », les deux actions ne se superposeraient plus.",
+        "moreExamples": [
+          {
+            "fr": "Pendant que nous dînions, l'agence a téléphoné.",
+            "noteEn": "background line + event dot",
+            "noteFr": "ligne de fond + point"
+          },
+          {
+            "fr": "Nous avons dîné, puis l'agence a téléphoné.",
+            "noteEn": "two separate events, one after the other",
+            "noteFr": "deux actions séparées, l'une après l'autre"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-i14",
+      "type": "clozeLemma",
+      "point": "pqp",
+      "difficulty": 3,
+      "instructionFr": "Complète avec le plus-que-parfait du verbe entre parenthèses.",
+      "instructionEn": "Fill in the blank with the pluperfect of the verb in brackets.",
+      "promptFr": "Quand je suis rentrée, l'appartement était impeccable : ma colocataire ___ (faire) le ménage.",
+      "answer": "avait fait",
+      "accepted": [],
+      "strictAccents": false,
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Trois temps : je suis rentrée (fait) / était (décor) / avait fait (avant)",
+        "tagEn": "Three tenses: je suis rentrée (event) / était (background) / avait fait (earlier)",
+        "whyEn": "This sentence uses the full narrative machinery. Je suis rentrée is the event that moves the story forward, était impeccable is the state I found on arriving, and the cleaning is the earlier action that explains that state — so it takes the plus-que-parfait avait fait. A passé composé (a fait) would put the cleaning after my return, which contradicts the flat already being clean.",
+        "whyFr": "La phrase utilise les trois temps du récit. « Je suis rentrée » fait avancer l'histoire, « était impeccable » décrit l'état que je trouve en arrivant, et le ménage est l'action antérieure qui explique cet état : plus-que-parfait « avait fait ». Avec « a fait », le ménage viendrait après mon retour, ce qui contredit l'appartement déjà propre.",
+        "moreExamples": [
+          {
+            "fr": "Quand il est entré, la cuisine sentait la peinture : le propriétaire avait repeint les murs.",
+            "noteEn": "state explained by an earlier action",
+            "noteFr": "un état expliqué par une action antérieure"
+          },
+          {
+            "fr": "Il est entré et il a repeint les murs le jour même.",
+            "noteEn": "the painting follows the entrance",
+            "noteFr": "la peinture suit l'entrée"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-i15",
+      "type": "clozeLemma",
+      "point": "pc-vs-imp",
+      "difficulty": 3,
+      "spiral": true,
+      "instructionFr": "Complète avec le passé composé ou l'imparfait du verbe entre parenthèses.",
+      "instructionEn": "Fill in the blank with the passé composé or the imparfait of the verb in brackets.",
+      "promptFr": "Il ___ (pleuvoir) le jour de la visite, et le mur de la chambre avait déjà des traces d'humidité.",
+      "answer": "pleuvait",
+      "accepted": [],
+      "strictAccents": false,
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Le temps qu'il fait = décor → imparfait",
+        "tagEn": "Weather = background → imparfait",
+        "whyEn": "Weather belongs to the setting of a scene, not to the chain of events, so French puts it in the imparfait: il pleuvait. The second clause confirms the reading — avait déjà des traces is another background description, also in the imparfait. Il a plu would announce rain as a piece of news, a completed event, which does not fit a description of the day of the viewing.",
+        "whyFr": "Le temps qu'il fait appartient au décor de la scène, pas à la suite des événements : on utilise l'imparfait, « il pleuvait ». La suite le confirme : « avait déjà des traces » est aussi une description à l'imparfait. « Il a plu » présenterait la pluie comme un fait ponctuel, ce qui ne convient pas ici.",
+        "moreExamples": [
+          {
+            "fr": "Il faisait très froid dans l'appartement ce matin-là.",
+            "noteEn": "weather/setting → imparfait",
+            "noteFr": "temps et décor → imparfait"
+          },
+          {
+            "fr": "Il a plu pendant deux heures, puis nous sommes sortis.",
+            "noteEn": "closed period + next event → passé composé",
+            "noteFr": "durée fermée + action suivante → passé composé"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-i16",
+      "type": "cloze",
+      "point": "pqp",
+      "difficulty": 3,
+      "instructionFr": "Complète avec l'auxiliaire qui convient au plus-que-parfait.",
+      "instructionEn": "Fill in the blank with the right pluperfect auxiliary.",
+      "promptFr": "Elle nous a raconté qu'elle ___ arrivée à Lille en 2019, deux ans avant nous.",
+      "answer": "était",
+      "accepted": [],
+      "strictAccents": false,
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "« arriver » se conjugue avec « être » → était arrivée",
+        "tagEn": "“arriver” takes être → était arrivée",
+        "whyEn": "Arriver is one of the movement verbs conjugated with être, and the participle arrivée already carries the feminine -e, which only happens with an être auxiliary agreeing with the subject. The story is told in the past (elle nous a raconté) and deux ans avant nous places her arrival earlier still, so the auxiliary goes into the imparfait: était.",
+        "whyFr": "« Arriver » fait partie des verbes de déplacement qui prennent « être », et le participe « arrivée » porte déjà le -e du féminin, ce qui n'arrive qu'avec l'auxiliaire « être » accordé au sujet. Le récit est au passé (« elle nous a raconté ») et « deux ans avant nous » situe son arrivée encore avant : l'auxiliaire passe à l'imparfait, « était ».",
+        "moreExamples": [
+          {
+            "fr": "Il nous a dit qu'il était né dans cet immeuble.",
+            "noteEn": "naître → être",
+            "noteFr": "naître → être"
+          },
+          {
+            "fr": "Il nous a dit qu'il avait grandi dans cet immeuble.",
+            "noteEn": "grandir → avoir",
+            "noteFr": "grandir → avoir"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-i17",
+      "type": "translate",
+      "point": "pqp",
+      "difficulty": 3,
+      "instructionFr": "Traduis la phrase en français.",
+      "instructionEn": "Translate the sentence into French.",
+      "promptFr": "Traduis : « When we arrived, the movers had already left. »",
+      "answer": "Quand nous sommes arrivés, les déménageurs étaient déjà partis.",
+      "accepted": [
+        "Lorsque nous sommes arrivés, les déménageurs étaient déjà partis.",
+        "Quand on est arrivé, les déménageurs étaient déjà partis.",
+        "Quand on est arrivés, les déménageurs étaient déjà partis.",
+        "Lorsqu'on est arrivé, les déménageurs étaient déjà partis.",
+        "Lorsqu'on est arrivés, les déménageurs étaient déjà partis.",
+        "Les déménageurs étaient déjà partis quand nous sommes arrivés.",
+        "Les déménageurs étaient déjà partis lorsque nous sommes arrivés.",
+        "Les déménageurs étaient déjà partis quand on est arrivé.",
+        "Les déménageurs étaient déjà partis quand on est arrivés.",
+        "Les déménageurs étaient déjà partis lorsqu'on est arrivé.",
+        "Les déménageurs étaient déjà partis lorsqu'on est arrivés."
+      ],
+      "strictAccents": false,
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "« had left » → plus-que-parfait : étaient partis",
+        "tagEn": "“had left” → pluperfect: étaient partis",
+        "whyEn": "English had + participle maps directly onto the French plus-que-parfait. The main clause stays in the passé composé (nous sommes arrivés) because it is the event being told, and partir takes être, so the participle agrees with the plural subject: partis. Déjà goes between the auxiliary and the participle.",
+        "whyFr": "L'anglais « had + participe » correspond directement au plus-que-parfait français. La proposition principale reste au passé composé (« nous sommes arrivés »), car c'est l'action racontée. « Partir » se conjugue avec « être » : le participe s'accorde avec le sujet pluriel, « partis ». « Déjà » se place entre l'auxiliaire et le participe.",
+        "moreExamples": [
+          {
+            "fr": "Quand elle a téléphoné, nous avions déjà signé.",
+            "noteEn": "had signed → avions signé (avoir)",
+            "noteFr": "had signed → avions signé (avoir)"
+          },
+          {
+            "fr": "Quand elle a téléphoné, nous étions déjà sortis.",
+            "noteEn": "had gone out → étions sortis (être + agreement)",
+            "noteFr": "had gone out → étions sortis (être + accord)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-i18",
+      "type": "transform",
+      "point": "pqp",
+      "difficulty": 3,
+      "instructionFr": "Relie les deux phrases avec « quand » : mets l'action la plus ancienne au plus-que-parfait.",
+      "instructionEn": "Join the two sentences with “quand”: put the earlier action into the pluperfect.",
+      "promptFr": "Relie : « Le plombier est passé le matin. » + « Nous sommes rentrés à midi. »",
+      "keyword": "était",
+      "answer": "Quand nous sommes rentrés à midi, le plombier était déjà passé.",
+      "accepted": [
+        "Quand nous sommes rentrés à midi, le plombier était passé.",
+        "Le plombier était déjà passé quand nous sommes rentrés à midi.",
+        "Le plombier était passé quand nous sommes rentrés à midi."
+      ],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Le plus ancien au plus-que-parfait, le repère au passé composé",
+        "tagEn": "Earlier action in the pluperfect, reference point in the passé composé",
+        "whyEn": "Quand introduces the moment you take as your reference — here midday, our return — and that clause stays in the passé composé. The plumber's visit happened before it, so it moves one step back into the plus-que-parfait: était passé. Passer without a direct object takes être here, and déjà makes the anteriority audible.",
+        "whyFr": "« Quand » introduit le moment de référence, ici notre retour à midi : cette proposition reste au passé composé. La visite du plombier est antérieure, elle recule donc d'un cran, au plus-que-parfait : « était passé ». Sans complément direct, « passer » prend « être », et « déjà » rend l'antériorité plus claire.",
+        "moreExamples": [
+          {
+            "fr": "Quand j'ai ouvert la porte, le chat était déjà sorti.",
+            "noteEn": "sortir without object → être",
+            "noteFr": "sortir sans complément → être"
+          },
+          {
+            "fr": "Quand j'ai ouvert la porte, le chat a filé dans l'escalier.",
+            "noteEn": "event right after → passé composé",
+            "noteFr": "action qui suit → passé composé"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-i19",
+      "type": "dictation",
+      "point": "pqp",
+      "difficulty": 3,
+      "instructionFr": "Écoute et écris la phrase exactement.",
+      "instructionEn": "Listen and write the sentence exactly as you hear it.",
+      "promptFr": "Écoute l'enregistrement et écris la phrase que tu entends.",
+      "answer": "Elle a emménagé dans un studio qu'elle avait trouvé sur Internet.",
+      "accepted": [],
+      "strictAccents": true,
+      "homophoneStrict": true,
+      "audio": "audio/b11-m02/b11-m02-i19.mp3",
+      "audioSlow": "audio/b11-m02/b11-m02-i19-slow.mp3",
+      "maxReplays": 3,
+      "tts": {
+        "text": "Elle a emménagé dans un studio qu'elle avait trouvé sur Internet.",
+        "voice": "henri",
+        "slow": true
+      },
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "a emménagé (fait) + avait trouvé (avant) dans la même phrase",
+        "tagEn": "a emménagé (event) + avait trouvé (earlier) in one sentence",
+        "whyEn": "The sentence contains both tenses of the story: the move itself in the passé composé (a emménagé) and the earlier search in the plus-que-parfait (avait trouvé), because she found the studio before moving in. Two spellings deserve care: emménagé and trouvé end in -é, not -er, since both follow an auxiliary; and sur has no circumflex here.",
+        "whyFr": "La phrase contient les deux temps du récit : l'emménagement au passé composé (« a emménagé ») et la recherche antérieure au plus-que-parfait (« avait trouvé »), car elle a trouvé le studio avant d'y emménager. Attention à l'orthographe : « emménagé » et « trouvé » se terminent par -é, pas -er, car ils suivent un auxiliaire.",
+        "moreExamples": [
+          {
+            "fr": "Il a repris le bail que son frère avait signé.",
+            "noteEn": "event + earlier event in one sentence",
+            "noteFr": "un fait et un fait antérieur dans une phrase"
+          },
+          {
+            "fr": "Il va signer le bail que son frère veut quitter.",
+            "noteEn": "infinitive -er after another verb, no auxiliary",
+            "noteFr": "infinitif en -er après un autre verbe, sans auxiliaire"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-i20",
+      "type": "reorder",
+      "point": "pc-vs-imp",
+      "difficulty": 2,
+      "spiral": true,
+      "instructionFr": "Remets les groupes dans l'ordre pour reconstruire la phrase.",
+      "instructionEn": "Put the chunks back in order to rebuild the sentence.",
+      "promptFr": "il faisait froid / parce que le chauffage / Quand nous avons visité l'appartement, / était tombé en panne",
+      "order": [
+        "Quand nous avons visité l'appartement,",
+        "il faisait froid",
+        "parce que le chauffage",
+        "était tombé en panne"
+      ],
+      "feedback": {
+        "errorClass": "word-order",
+        "tagFr": "Repère (passé composé) → décor (imparfait) → cause antérieure (plus-que-parfait)",
+        "tagEn": "Reference point (passé composé) → background (imparfait) → earlier cause (pluperfect)",
+        "whyEn": "A three-tense narrative sentence is usually built in this order: quand + the event that fixes the moment (nous avons visité), then the state found at that moment (il faisait froid), then the earlier cause introduced by parce que (le chauffage était tombé en panne). The capital letter and the comma on the quand chunk show that it opens the sentence. Reading the tenses tells you where the others go, even before you think about meaning.",
+        "whyFr": "Une phrase de récit à trois temps se construit souvent dans cet ordre : « quand » + l'action qui fixe le moment (nous avons visité), puis l'état constaté à ce moment-là (il faisait froid), puis la cause antérieure introduite par « parce que » (le chauffage était tombé en panne). La majuscule et la virgule montrent que le groupe avec « quand » ouvre la phrase. Les temps eux-mêmes indiquent la place des autres groupes.",
+        "moreExamples": [
+          {
+            "fr": "Quand elle est entrée, la pièce était vide parce que les déménageurs avaient tout emporté.",
+            "noteEn": "same three-tense pattern",
+            "noteFr": "même schéma à trois temps"
+          },
+          {
+            "fr": "Elle est entrée, elle a ouvert la fenêtre et elle a rangé ses affaires.",
+            "noteEn": "pure sequence of events → passé composé only",
+            "noteFr": "suite d'actions → passé composé seulement"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-i21",
+      "type": "clozeLemma",
+      "point": "pqp",
+      "difficulty": 2,
+      "instructionFr": "Complète avec le plus-que-parfait et accorde le participe si nécessaire.",
+      "instructionEn": "Fill in the blank with the pluperfect, making the participle agree if needed.",
+      "promptFr": "Ma sœur nous attendait devant l'immeuble : elle ___ (descendre) chercher le courrier.",
+      "answer": "était descendue",
+      "accepted": [],
+      "strictAccents": false,
+      "feedback": {
+        "errorClass": "agreement",
+        "tagFr": "« descendre » sans complément direct → être + accord avec le sujet",
+        "tagEn": "“descendre” with no direct object → être + agreement with the subject",
+        "whyEn": "Here descendre has no direct object — she went down, she did not take anything down — so it takes être, and with être the participle agrees with the subject. Ma sœur is feminine singular, hence descendue with a final -e. Compare with elle avait descendu les poubelles, where a direct object switches the auxiliary to avoir and the participle stays unchanged.",
+        "whyFr": "Ici, « descendre » n'a pas de complément direct — elle est descendue, elle n'a rien descendu — donc l'auxiliaire est « être », et avec « être » le participe s'accorde avec le sujet. « Ma sœur » est féminin singulier : « descendue », avec un -e final. Comparez avec « elle avait descendu les poubelles », où le complément direct impose « avoir ».",
+        "moreExamples": [
+          {
+            "fr": "Elle était montée au sixième étage à pied.",
+            "noteEn": "no object → être + agreement",
+            "noteFr": "sans complément → être + accord"
+          },
+          {
+            "fr": "Elle avait monté les cartons au sixième étage.",
+            "noteEn": "direct object → avoir, no agreement",
+            "noteFr": "complément direct → avoir, pas d'accord"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-i22",
+      "type": "clozeLemma",
+      "point": "pqp",
+      "difficulty": 3,
+      "instructionFr": "Complète avec le plus-que-parfait et accorde le participe si nécessaire.",
+      "instructionEn": "Fill in the blank with the pluperfect, making the participle agree if needed.",
+      "promptFr": "Les photos que l'agence nous ___ (envoyer) ne montraient pas la fissure du plafond.",
+      "answer": "avait envoyées",
+      "accepted": [],
+      "strictAccents": false,
+      "feedback": {
+        "errorClass": "agreement",
+        "tagFr": "Complément direct placé avant « avoir » → accord du participe",
+        "tagEn": "Direct object before an avoir verb → the participle agrees",
+        "whyEn": "The subject of the relative clause is l'agence, singular, so the auxiliary is avait. But the relative pronoun que stands for les photos, a feminine plural direct object placed BEFORE the verb, and with avoir the participle agrees with such an object: envoyées. Note that nous is an indirect object here (sent TO us) and never triggers agreement.",
+        "whyFr": "Le sujet de la relative est « l'agence », singulier : l'auxiliaire est « avait ». Mais le pronom relatif « que » remplace « les photos », complément direct féminin pluriel placé AVANT le verbe : avec « avoir », le participe s'accorde avec ce complément, « envoyées ». « Nous » est un complément indirect et ne provoque jamais d'accord.",
+        "moreExamples": [
+          {
+            "fr": "La maison que nous avions visitée en mai est déjà vendue.",
+            "noteEn": "que = feminine singular object → visitée",
+            "noteFr": "que = complément féminin singulier → visitée"
+          },
+          {
+            "fr": "Nous avions visité une maison en mai.",
+            "noteEn": "object after the verb → no agreement",
+            "noteFr": "complément après le verbe → pas d'accord"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-i23",
+      "type": "clozeLemma",
+      "point": "pqp",
+      "difficulty": 3,
+      "instructionFr": "Complète avec le plus-que-parfait et accorde le participe si nécessaire.",
+      "instructionEn": "Fill in the blank with the pluperfect, making the participle agree if needed.",
+      "promptFr": "Nous ne l'avons pas vue au déménagement : elle ___ (s'installer) à Nantes deux mois plus tôt.",
+      "answer": "s'était installée",
+      "accepted": [],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "agreement",
+        "tagFr": "Verbe pronominal → toujours « être » + accord avec le sujet",
+        "tagEn": "Pronominal verb → always être + agreement with the subject",
+        "whyEn": "Every pronominal verb builds its compound tenses with être, so s'installer gives elle s'était installée, never elle s'avait installée. The reflexive pronoun se is the direct object here, placed before the verb, so the participle agrees with the feminine singular subject: installée. Deux mois plus tôt is what pushes the sentence into the pluperfect.",
+        "whyFr": "Tous les verbes pronominaux forment leurs temps composés avec « être » : « s'installer » donne « elle s'était installée », jamais « elle s'avait installée ». Le pronom « se » est ici complément direct placé avant le verbe : le participe s'accorde avec le sujet féminin singulier, « installée ». « Deux mois plus tôt » impose le plus-que-parfait.",
+        "moreExamples": [
+          {
+            "fr": "Ils s'étaient plaints du bruit avant notre arrivée.",
+            "noteEn": "pronominal → être, plural agreement",
+            "noteFr": "pronominal → être, accord au pluriel"
+          },
+          {
+            "fr": "Ils avaient prévenu le syndic avant notre arrivée.",
+            "noteEn": "non-pronominal transitive → avoir",
+            "noteFr": "verbe non pronominal → avoir"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-i24",
+      "type": "errorCorrect",
+      "point": "pqp",
+      "difficulty": 3,
+      "instructionFr": "Trouve le groupe verbal incorrect et corrige-le.",
+      "instructionEn": "Find the incorrect verb group and correct it.",
+      "promptFr": "Les voisins nous ont dit que la gardienne était parti à la retraite en janvier.",
+      "errorSpan": "était parti",
+      "fix": "était partie",
+      "fixAccepted": [],
+      "strictAccents": false,
+      "feedback": {
+        "errorClass": "agreement",
+        "tagFr": "Auxiliaire « être » → le participe s'accorde avec le sujet",
+        "tagEn": "Auxiliary être → the participle agrees with the subject",
+        "whyEn": "The tense and the auxiliary are both right: partir takes être, and the reported past requires the plus-que-parfait. What is wrong is the agreement. With être the participle behaves like an adjective attached to the subject, and la gardienne is feminine singular, so it must be written partie. The extra -e is silent, which is exactly why it gets forgotten.",
+        "whyFr": "Le temps et l'auxiliaire sont corrects : « partir » prend « être » et le discours rapporté au passé demande le plus-que-parfait. C'est l'accord qui est faux. Avec « être », le participe se comporte comme un adjectif lié au sujet, et « la gardienne » est féminin singulier : il faut écrire « partie ». Le -e ne s'entend pas, d'où l'oubli fréquent.",
+        "moreExamples": [
+          {
+            "fr": "Les locataires étaient rentrés très tard ce soir-là.",
+            "noteEn": "masculine plural subject → rentrés",
+            "noteFr": "sujet masculin pluriel → rentrés"
+          },
+          {
+            "fr": "Les locataires avaient rentré leurs vélos dans la cave.",
+            "noteEn": "avoir + object after the verb → no agreement",
+            "noteFr": "avoir + complément après le verbe → pas d'accord"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-i25",
+      "type": "cloze",
+      "point": "pqp",
+      "difficulty": 3,
+      "instructionFr": "Complète avec l'auxiliaire qui convient au plus-que-parfait.",
+      "instructionEn": "Fill in the blank with the right pluperfect auxiliary.",
+      "promptFr": "Hier, je n'ai pas pu ouvrir la boîte aux lettres : les clés que tu m'___ données la semaine dernière n'entraient même pas dans la serrure.",
+      "answer": "avais",
+      "accepted": [],
+      "strictAccents": false,
+      "feedback": {
+        "errorClass": "agreement",
+        "tagFr": "Participe accordé + « données » → auxiliaire « avoir » avec complément antéposé",
+        "tagEn": "Agreed participle “données” → avoir with a fronted object",
+        "whyEn": "The story is anchored in the past by je n'ai pas pu ouvrir, and la semaine dernière places the handing over of the keys before that moment, which is what licenses the pluperfect. Donner takes avoir, so the auxiliary is avais, not étais. The -es on données does not come from the subject tu but from les clés, the feminine plural direct object placed before the verb by the relative pronoun que. The pronoun m' is indirect (given TO me) and plays no part in the agreement.",
+        "whyFr": "Le récit est situé dans le passé par « je n'ai pas pu ouvrir », et « la semaine dernière » place la remise des clés avant ce moment : c'est ce qui impose le plus-que-parfait. « Donner » se conjugue avec « avoir » : l'auxiliaire est « avais », pas « étais ». Le -es de « données » ne vient pas du sujet « tu » mais de « les clés », complément direct féminin pluriel placé avant le verbe par le pronom relatif « que ». Le pronom « m' » est indirect et n'intervient pas dans l'accord.",
+        "moreExamples": [
+          {
+            "fr": "La lettre que l'agence m'avait envoyée était datée du 3 mai.",
+            "noteEn": "avoir + fronted object → envoyée",
+            "noteFr": "avoir + complément antéposé → envoyée"
+          },
+          {
+            "fr": "L'agence m'était apparue très sérieuse au téléphone.",
+            "noteEn": "apparaître → être, agreement with the subject",
+            "noteFr": "apparaître → être, accord avec le sujet"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-i26",
+      "type": "translate",
+      "point": "pc-vs-imp",
+      "difficulty": 3,
+      "spiral": true,
+      "instructionFr": "Traduis la phrase en français.",
+      "instructionEn": "Translate the sentence into French.",
+      "promptFr": "Traduis : « We were looking for a two-room flat when the agency called us. »",
+      "answer": "Nous cherchions un deux-pièces quand l'agence nous a appelés.",
+      "accepted": [
+        "Nous cherchions un deux-pièces quand l'agence nous a téléphoné.",
+        "On cherchait un deux-pièces quand l'agence nous a appelés.",
+        "Quand l'agence nous a appelés, nous cherchions un deux-pièces.",
+        "Quand l'agence nous a téléphoné, nous cherchions un deux-pièces."
+      ],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Situation qui dure → imparfait ; interruption → passé composé",
+        "tagEn": "Ongoing situation → imparfait; interruption → passé composé",
+        "whyEn": "English was looking for signals an activity in progress, which French renders with the imparfait: nous cherchions. The phone call interrupts it at one point, so it takes the passé composé: a appelés. Note the participle agrees with the preceding direct object nous in appelés, while téléphoner à quelqu'un is indirect and shows no agreement.",
+        "whyFr": "L'anglais « was looking for » indique une activité en cours : en français, on utilise l'imparfait, « nous cherchions ». L'appel interrompt cette activité à un moment précis : passé composé, « a appelés ». Le participe s'accorde avec le complément direct « nous » ; en revanche, « téléphoner à quelqu'un » est indirect et ne s'accorde pas.",
+        "moreExamples": [
+          {
+            "fr": "Je visitais un studio quand tu m'as écrit.",
+            "noteEn": "ongoing + interruption",
+            "noteFr": "action en cours + interruption"
+          },
+          {
+            "fr": "J'ai visité un studio, puis je t'ai écrit.",
+            "noteEn": "two completed events in a row",
+            "noteFr": "deux actions terminées qui se suivent"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-i27",
+      "type": "cloze",
+      "point": "pqp",
+      "difficulty": 2,
+      "listeningSet": "b11-m02-l1",
+      "instructionFr": "Écoute le dialogue, puis complète avec l'auxiliaire que tu entends.",
+      "instructionEn": "Listen to the dialogue, then fill in the auxiliary you hear.",
+      "promptFr": "« L'ancien locataire ___ parti sans prévenir le syndic. »",
+      "answer": "était",
+      "accepted": [],
+      "strictAccents": false,
+      "audio": "audio/b11-m02/b11-m02-l1.mp3",
+      "audioSlow": "audio/b11-m02/b11-m02-l1-slow.mp3",
+      "maxReplays": 3,
+      "tts": null,
+      "feedback": {
+        "errorClass": "comprehension",
+        "tagFr": "« partir » → être : était parti",
+        "tagEn": "“partir” → être: était parti",
+        "whyEn": "Marc explains why the heating did not work: the previous tenant had already left, before the check-in day. Partir takes être, so the pluperfect is était parti — you can hear the /e/ of était, not the /a/ of avait. The masculine singular participle keeps no extra ending.",
+        "whyFr": "Marc explique pourquoi le chauffage ne marchait pas : l'ancien locataire était déjà parti, avant le jour de l'état des lieux. « Partir » prend « être » : le plus-que-parfait est « était parti ». À l'oral, on entend le son /e/ de « était », pas celui de « avait ».",
+        "moreExamples": [
+          {
+            "fr": "Le voisin était descendu avant l'arrivée du camion.",
+            "noteEn": "descendre without object → être",
+            "noteFr": "descendre sans complément → être"
+          },
+          {
+            "fr": "Le voisin avait descendu ses cartons avant l'arrivée du camion.",
+            "noteEn": "with a direct object → avoir",
+            "noteFr": "avec un complément direct → avoir"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-i28",
+      "type": "clozeLemma",
+      "point": "pqp",
+      "difficulty": 2,
+      "listeningSet": "b11-m02-l1",
+      "instructionFr": "Écoute le dialogue, puis complète avec le plus-que-parfait du verbe entre parenthèses.",
+      "instructionEn": "Listen to the dialogue, then fill in the pluperfect of the verb in brackets.",
+      "promptFr": "« Le propriétaire ___ (faire) les travaux dans la cuisine, mais il avait oublié la chaudière. »",
+      "answer": "avait fait",
+      "accepted": [],
+      "strictAccents": false,
+      "audio": "audio/b11-m02/b11-m02-l1.mp3",
+      "audioSlow": "audio/b11-m02/b11-m02-l1-slow.mp3",
+      "maxReplays": 3,
+      "tts": null,
+      "feedback": {
+        "errorClass": "comprehension",
+        "tagFr": "Deux plus-que-parfaits coordonnés : avait fait / avait oublié",
+        "tagEn": "Two coordinated pluperfects: avait fait / avait oublié",
+        "whyEn": "Both halves of Marc's sentence describe what the owner had or had not done before the check-in day, so both verbs are in the plus-que-parfait. Faire takes avoir, and the second verb in the sentence (avait oublié) confirms the pattern you are listening for.",
+        "whyFr": "Les deux parties de la phrase de Marc décrivent ce que le propriétaire avait fait, ou oublié de faire, avant l'état des lieux : les deux verbes sont donc au plus-que-parfait. « Faire » se conjugue avec « avoir », et le second verbe (« avait oublié ») confirme le schéma.",
+        "moreExamples": [
+          {
+            "fr": "Il avait changé les fenêtres, mais il avait laissé la vieille porte.",
+            "noteEn": "two earlier actions, both pluperfect",
+            "noteFr": "deux actions antérieures, deux plus-que-parfaits"
+          },
+          {
+            "fr": "Il a changé les fenêtres et il a posé une nouvelle porte hier.",
+            "noteEn": "two events in the story itself → passé composé",
+            "noteFr": "deux actions du récit → passé composé"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-i29",
+      "type": "translate",
+      "point": "pqp",
+      "difficulty": 3,
+      "listeningSet": "b11-m02-l1",
+      "instructionFr": "Écoute le dialogue, puis traduis cette phrase en français.",
+      "instructionEn": "Listen to the dialogue, then translate this sentence into French.",
+      "promptFr": "Traduis d'après l'enregistrement : « His parents had lent him an electric heater. »",
+      "answer": "Ses parents lui avaient prêté un radiateur électrique.",
+      "accepted": [
+        "Ses parents lui avaient prêté un radiateur."
+      ],
+      "strictAccents": false,
+      "audio": "audio/b11-m02/b11-m02-l1.mp3",
+      "audioSlow": "audio/b11-m02/b11-m02-l1-slow.mp3",
+      "maxReplays": 3,
+      "tts": null,
+      "feedback": {
+        "errorClass": "comprehension",
+        "tagFr": "COI « lui » devant l'auxiliaire ; pas d'accord du participe",
+        "tagEn": "Indirect pronoun “lui” before the auxiliary; no participle agreement",
+        "whyEn": "Prêter quelque chose à quelqu'un is indirect, so “him” becomes lui, and the pronoun goes before the auxiliary: lui avaient prêté. An indirect object never makes the participle agree, so prêté keeps no ending. The plus-que-parfait is right because the loan happened before the three weeks Marc is describing.",
+        "whyFr": "« Prêter quelque chose à quelqu'un » est indirect : « him » devient « lui », placé avant l'auxiliaire (« lui avaient prêté »). Un complément indirect ne provoque jamais l'accord du participe : « prêté » reste invariable. Le plus-que-parfait convient, car le prêt est antérieur aux trois semaines dont parle Marc.",
+        "moreExamples": [
+          {
+            "fr": "L'agence lui avait envoyé le contrat en juin.",
+            "noteEn": "indirect object → no agreement",
+            "noteFr": "complément indirect → pas d'accord"
+          },
+          {
+            "fr": "L'agence l'avait envoyé en juin.",
+            "noteEn": "direct object pronoun → agreement possible",
+            "noteFr": "pronom complément direct → accord possible"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-i30",
+      "type": "errorCorrect",
+      "point": "pc-vs-imp",
+      "difficulty": 3,
+      "spiral": true,
+      "listeningSet": "b11-m02-l1",
+      "instructionFr": "Écoute le dialogue, puis corrige le groupe verbal qui ne correspond pas à l'enregistrement.",
+      "instructionEn": "Listen to the dialogue, then correct the verb group that does not match the recording.",
+      "promptFr": "Le chauffage n'a pas marché le jour de l'état des lieux.",
+      "errorSpan": "n'a pas marché",
+      "fix": "ne marchait pas",
+      "fixAccepted": [],
+      "strictAccents": false,
+      "audio": "audio/b11-m02/b11-m02-l1.mp3",
+      "audioSlow": "audio/b11-m02/b11-m02-l1-slow.mp3",
+      "maxReplays": 3,
+      "tts": null,
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "État constaté ce jour-là → imparfait",
+        "tagEn": "State observed on that day → imparfait",
+        "whyEn": "Marc says le chauffage ne marchait pas: he is describing the situation he found, a state that lasted, not a single event. French uses the imparfait for that. N'a pas marché would present the failure as one closed episode, and it would also change the negation pattern, since ne … pas wraps the auxiliary in a compound tense.",
+        "whyFr": "Marc dit « le chauffage ne marchait pas » : il décrit la situation qu'il a trouvée, un état qui dure, pas une action ponctuelle. Le français emploie l'imparfait dans ce cas. « N'a pas marché » présenterait la panne comme un épisode fermé.",
+        "moreExamples": [
+          {
+            "fr": "L'ascenseur ne marchait pas depuis une semaine.",
+            "noteEn": "lasting state → imparfait",
+            "noteFr": "état qui dure → imparfait"
+          },
+          {
+            "fr": "L'ascenseur est tombé en panne mardi matin.",
+            "noteEn": "single event → passé composé",
+            "noteFr": "événement unique → passé composé"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-i31",
+      "type": "clozeLemma",
+      "point": "pqp",
+      "difficulty": 2,
+      "listeningSet": "b11-m02-l2",
+      "instructionFr": "Écoute le message, puis complète avec le plus-que-parfait du verbe entre parenthèses.",
+      "instructionEn": "Listen to the message, then fill in the pluperfect of the verb in brackets.",
+      "promptFr": "« Quand notre technicien est passé lundi, il a vu que le propriétaire ___ (remplacer) la chaudière. »",
+      "answer": "avait déjà remplacé",
+      "accepted": [
+        "avait remplacé"
+      ],
+      "strictAccents": false,
+      "audio": "audio/b11-m02/b11-m02-l2.mp3",
+      "audioSlow": "audio/b11-m02/b11-m02-l2-slow.mp3",
+      "maxReplays": 3,
+      "tts": null,
+      "feedback": {
+        "errorClass": "comprehension",
+        "tagFr": "Ce que le technicien découvre était fait avant → plus-que-parfait",
+        "tagEn": "What the technician discovers was done earlier → pluperfect",
+        "whyEn": "The visit and the discovery are told in the passé composé (est passé, a vu), and what he discovered was already true before he arrived, so the boiler clause steps back into the plus-que-parfait. In the recording déjà is placed between the auxiliary and the participle: avait déjà remplacé.",
+        "whyFr": "La visite et la découverte sont racontées au passé composé (« est passé », « a vu »), et ce que le technicien découvre était déjà vrai avant son arrivée : la proposition sur la chaudière recule au plus-que-parfait. Dans l'enregistrement, « déjà » se place entre l'auxiliaire et le participe : « avait déjà remplacé ».",
+        "moreExamples": [
+          {
+            "fr": "Il a vu que les locataires avaient déjà vidé la cave.",
+            "noteEn": "discovery + earlier fact",
+            "noteFr": "découverte + fait antérieur"
+          },
+          {
+            "fr": "Il a vu les locataires et il a vidé la cave avec eux.",
+            "noteEn": "two events in sequence",
+            "noteFr": "deux actions successives"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-i32",
+      "type": "errorCorrect",
+      "point": "pqp",
+      "difficulty": 3,
+      "listeningSet": "b11-m02-l2",
+      "instructionFr": "Écoute le message, puis corrige le groupe verbal qui ne correspond pas à l'enregistrement.",
+      "instructionEn": "Listen to the message, then correct the verb group that does not match the recording.",
+      "promptFr": "Nous n'avons pas reçu votre attestation d'assurance avant la signature du bail.",
+      "errorSpan": "n'avons pas reçu",
+      "fix": "n'avions pas reçu",
+      "fixAccepted": [],
+      "strictAccents": false,
+      "audio": "audio/b11-m02/b11-m02-l2.mp3",
+      "audioSlow": "audio/b11-m02/b11-m02-l2-slow.mp3",
+      "maxReplays": 3,
+      "tts": null,
+      "feedback": {
+        "errorClass": "comprehension",
+        "tagFr": "Antériorité par rapport à la signature → n'avions pas reçu",
+        "tagEn": "Earlier than the signing → n'avions pas reçu",
+        "whyEn": "The agency measures the missing document against a past moment, the signing of the lease, so the verb must step back one tense: n'avions pas reçu. With a passé composé (n'avons pas reçu) the reference point would be now, and avant la signature du bail would no longer have anything in the past to attach to. The negation still wraps the auxiliary only.",
+        "whyFr": "L'agence situe le document manquant par rapport à un moment passé, la signature du bail : le verbe recule donc d'un temps, « n'avions pas reçu ». Avec un passé composé (« n'avons pas reçu »), le point de repère serait le présent, et « avant la signature du bail » n'aurait plus de moment passé auquel se rattacher.",
+        "moreExamples": [
+          {
+            "fr": "Nous n'avions pas reçu la caution avant votre départ.",
+            "noteEn": "reference point in the past → pluperfect",
+            "noteFr": "repère dans le passé → plus-que-parfait"
+          },
+          {
+            "fr": "Nous n'avons pas reçu la caution jusqu'à maintenant.",
+            "noteEn": "reference point = now → passé composé",
+            "noteFr": "repère = maintenant → passé composé"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-i33",
+      "type": "cloze",
+      "point": "pqp",
+      "difficulty": 3,
+      "listeningSet": "b11-m02-l2",
+      "instructionFr": "Écoute le message, puis complète avec l'auxiliaire que tu entends.",
+      "instructionEn": "Listen to the message, then fill in the auxiliary you hear.",
+      "promptFr": "« Le mois dernier, vous nous ___ demandé un double des clés : il est prêt. »",
+      "answer": "aviez",
+      "accepted": [],
+      "strictAccents": false,
+      "audio": "audio/b11-m02/b11-m02-l2.mp3",
+      "audioSlow": "audio/b11-m02/b11-m02-l2-slow.mp3",
+      "maxReplays": 3,
+      "tts": null,
+      "feedback": {
+        "errorClass": "comprehension",
+        "tagFr": "Vouvoiement + plus-que-parfait : vous aviez demandé",
+        "tagEn": "Formal “vous” + pluperfect: vous aviez demandé",
+        "whyEn": "Demander takes avoir, and the second person plural of the imparfait is aviez, so the pluperfect is vous aviez demandé. Le mois dernier places the request before the present situation the agency is reporting. Do not confuse aviez with the present avez: the recording clearly has the imparfait ending.",
+        "whyFr": "« Demander » se conjugue avec « avoir », et l'imparfait à la deuxième personne du pluriel est « aviez » : le plus-que-parfait est donc « vous aviez demandé ». « Le mois dernier » situe la demande avant la situation actuelle décrite par l'agence. Ne confonds pas « aviez » et le présent « avez ».",
+        "moreExamples": [
+          {
+            "fr": "Vous nous aviez signalé la fuite en février.",
+            "noteEn": "past request before now → pluperfect",
+            "noteFr": "demande antérieure → plus-que-parfait"
+          },
+          {
+            "fr": "Vous nous avez signalé la fuite ce matin.",
+            "noteEn": "recent event linked to now → passé composé",
+            "noteFr": "fait récent lié au présent → passé composé"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-x01",
+      "type": "mcq",
+      "point": "pqp",
+      "difficulty": 2,
+      "instructionFr": "Choisis la forme verbale qui convient.",
+      "instructionEn": "Choose the correct verb form.",
+      "promptFr": "Quand la propriétaire est arrivée, nous ___ le contrat.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "avions déjà signé"
+        },
+        {
+          "id": "b",
+          "textFr": "avons déjà signé"
+        },
+        {
+          "id": "c",
+          "textFr": "signions déjà"
+        }
+      ],
+      "correctOption": "a",
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Action terminée avant l'arrivée → plus-que-parfait",
+        "tagEn": "Action finished before the arrival → pluperfect",
+        "whyEn": "The arrival is the past reference point, and déjà says the signing was over by then, one step further back. That step is exactly what the plus-que-parfait marks: avions déjà signé. The other forms place the signing at the same moment as the arrival or during it, which contradicts déjà.",
+        "whyFr": "L'arrivée est le repère dans le passé, et « déjà » indique que la signature était terminée à ce moment-là, donc encore avant. C'est précisément ce que marque le plus-que-parfait : « avions déjà signé ». Les autres formes placent la signature au même moment que l'arrivée ou pendant celle-ci.",
+        "optionWhy": {
+          "b": {
+            "en": "“Avons déjà signé” is a passé composé anchored to now; inside a story set in the past it cannot express “before the arrival”.",
+            "fr": "« Avons déjà signé » est un passé composé rattaché au présent : dans un récit au passé, il ne peut pas exprimer l'antériorité par rapport à l'arrivée."
+          },
+          "c": {
+            "en": "“Signions” is an imparfait: it would mean the signing was still in progress when she arrived, which contradicts déjà.",
+            "fr": "« Signions » est un imparfait : la signature serait encore en cours à son arrivée, ce qui contredit « déjà »."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Quand il est entré, nous avions déjà payé la caution.",
+            "noteEn": "finished before the reference point",
+            "noteFr": "terminé avant le moment de référence"
+          },
+          {
+            "fr": "Quand il est entré, nous payions la caution.",
+            "noteEn": "in progress at that moment → imparfait",
+            "noteFr": "en cours à ce moment-là → imparfait"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-x02",
+      "type": "mcq",
+      "point": "pqp",
+      "difficulty": 2,
+      "instructionFr": "Choisis la forme verbale qui convient.",
+      "instructionEn": "Choose the correct verb form.",
+      "promptFr": "Ils ___ dans cet immeuble pendant dix ans avant d'acheter leur maison.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "avaient habité"
+        },
+        {
+          "id": "b",
+          "textFr": "étaient habité"
+        },
+        {
+          "id": "c",
+          "textFr": "avaient habités"
+        }
+      ],
+      "correctOption": "a",
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "« habiter » → avoir, participe invariable",
+        "tagEn": "“habiter” → avoir, invariable participle",
+        "whyEn": "Habiter is a normal transitive-style verb conjugated with avoir, so the pluperfect is avaient habité. With avoir the participle stays invariable unless a direct object comes before the verb, which is not the case here. Avant d'acheter is what makes the pluperfect necessary.",
+        "whyFr": "« Habiter » se conjugue avec « avoir » : le plus-que-parfait est « avaient habité ». Avec « avoir », le participe reste invariable, sauf si un complément direct est placé avant le verbe, ce qui n'est pas le cas ici. « Avant d'acheter » impose le plus-que-parfait.",
+        "optionWhy": {
+          "b": {
+            "en": "“Habiter” never takes être, and “étaient habité” would also leave the participle unagreed with a plural subject — the form is impossible.",
+            "fr": "« Habiter » ne prend jamais « être », et « étaient habité » laisserait en plus le participe non accordé avec un sujet pluriel : la forme est impossible."
+          },
+          "c": {
+            "en": "With avoir there is no direct object before the verb here, so the participle must not agree: “habités” adds an ending that nothing justifies.",
+            "fr": "Avec « avoir », aucun complément direct n'est placé avant le verbe : le participe ne doit pas s'accorder, « habités » ajoute une terminaison injustifiée."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Nous avions vécu deux ans en colocation avant ce studio.",
+            "noteEn": "avoir + invariable participle",
+            "noteFr": "avoir + participe invariable"
+          },
+          {
+            "fr": "La maison que nous avions habitée était plus grande.",
+            "noteEn": "fronted object → agreement",
+            "noteFr": "complément antéposé → accord"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-x03",
+      "type": "mcq",
+      "point": "pqp",
+      "difficulty": 3,
+      "instructionFr": "Choisis la forme verbale qui convient.",
+      "instructionEn": "Choose the correct verb form.",
+      "promptFr": "Les cartons que j'___ au grenier étaient beaucoup trop lourds.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "avais montés"
+        },
+        {
+          "id": "b",
+          "textFr": "étais monté"
+        },
+        {
+          "id": "c",
+          "textFr": "avais monté"
+        }
+      ],
+      "correctOption": "a",
+      "feedback": {
+        "errorClass": "agreement",
+        "tagFr": "« monter » + complément direct → avoir ; complément avant → accord",
+        "tagEn": "“monter” + direct object → avoir; object before the verb → agreement",
+        "whyEn": "Monter usually takes être, but when it has a direct object — here les cartons, brought up to the attic — it switches to avoir. The relative pronoun que places that object before the verb, so the participle agrees with it: masculine plural montés. Both rules have to fire together, which is what makes the form avais montés.",
+        "whyFr": "« Monter » prend normalement « être », mais avec un complément direct — ici « les cartons », montés au grenier — il passe à « avoir ». Le pronom relatif « que » place ce complément avant le verbe : le participe s'accorde donc au masculin pluriel, « montés ». Les deux règles s'appliquent ensemble.",
+        "optionWhy": {
+          "b": {
+            "en": "“Étais monté” describes the speaker going up, but the sentence says the boxes were taken up: with a direct object monter takes avoir.",
+            "fr": "« Étais monté » décrirait le déplacement du locuteur, alors que la phrase parle des cartons montés : avec un complément direct, « monter » prend « avoir »."
+          },
+          "c": {
+            "en": "The auxiliary is right, but “que” puts the plural object “les cartons” before the verb, so the participle must agree: montés.",
+            "fr": "L'auxiliaire est correct, mais « que » place le complément pluriel « les cartons » avant le verbe : le participe doit s'accorder, « montés »."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Les valises que nous avions descendues étaient dans l'entrée.",
+            "noteEn": "descendre + fronted object → avoir + agreement",
+            "noteFr": "descendre + complément antéposé → avoir + accord"
+          },
+          {
+            "fr": "Nous étions descendus par l'escalier de service.",
+            "noteEn": "no object → être + subject agreement",
+            "noteFr": "sans complément → être + accord avec le sujet"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-x04",
+      "type": "mcq",
+      "point": "pqp",
+      "difficulty": 3,
+      "instructionFr": "Choisis la forme verbale qui convient.",
+      "instructionEn": "Choose the correct verb form.",
+      "promptFr": "Il nous a expliqué qu'il ___ chez ses parents deux mois avant le début des travaux.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "s'était installé"
+        },
+        {
+          "id": "b",
+          "textFr": "s'avait installé"
+        },
+        {
+          "id": "c",
+          "textFr": "s'est installé"
+        }
+      ],
+      "correctOption": "a",
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "Verbe pronominal → être, et antériorité → plus-que-parfait",
+        "tagEn": "Pronominal verb → être, and anteriority → pluperfect",
+        "whyEn": "S'installer is pronominal, so its compound tenses are built with être — never avoir. The main verb a expliqué sets the story in the past and deux mois avant pushes the move further back, so the auxiliary goes into the imparfait: s'était installé.",
+        "whyFr": "« S'installer » est un verbe pronominal : ses temps composés se forment avec « être », jamais avec « avoir ». Le verbe principal « a expliqué » situe le récit dans le passé et « deux mois avant » place l'installation encore avant : l'auxiliaire passe à l'imparfait, « s'était installé ».",
+        "optionWhy": {
+          "b": {
+            "en": "“S'avait installé” does not exist: a pronominal verb can never take the auxiliary avoir.",
+            "fr": "« S'avait installé » n'existe pas : un verbe pronominal ne prend jamais l'auxiliaire « avoir »."
+          },
+          "c": {
+            "en": "“S'est installé” is a passé composé; it puts the move at the same level as the telling, so “deux mois avant le début des travaux” loses its past anchor.",
+            "fr": "« S'est installé » est un passé composé : il place l'installation au même niveau que le récit, et « deux mois avant le début des travaux » perd son repère passé."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Elle a dit qu'elle s'était habituée au bruit de la rue.",
+            "noteEn": "pronominal → être in the pluperfect",
+            "noteFr": "pronominal → être au plus-que-parfait"
+          },
+          {
+            "fr": "Elle a dit qu'elle avait accepté le bruit de la rue.",
+            "noteEn": "non-pronominal → avoir",
+            "noteFr": "verbe non pronominal → avoir"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-x05",
+      "type": "mcq",
+      "point": "pqp",
+      "difficulty": 2,
+      "instructionFr": "Choisis la forme verbale qui convient.",
+      "instructionEn": "Choose the correct verb form.",
+      "promptFr": "Quand nous avons ouvert la porte de la cave, le chat ___ par le soupirail.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "était déjà sorti"
+        },
+        {
+          "id": "b",
+          "textFr": "avait déjà sorti"
+        },
+        {
+          "id": "c",
+          "textFr": "est déjà sorti"
+        }
+      ],
+      "correctOption": "a",
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "« sortir » sans complément direct → être + plus-que-parfait",
+        "tagEn": "“sortir” with no direct object → être + pluperfect",
+        "whyEn": "The cat left on its own, so sortir has no direct object and takes être; déjà shows the escape was over before we opened the door, which calls for the pluperfect. Together that gives était déjà sorti, with the participle agreeing with the masculine singular subject.",
+        "whyFr": "Le chat est sorti tout seul : « sortir » n'a pas de complément direct et prend « être » ; « déjà » montre que la fuite était terminée avant l'ouverture de la porte, d'où le plus-que-parfait. On obtient « était déjà sorti », avec un participe accordé au sujet masculin singulier.",
+        "optionWhy": {
+          "b": {
+            "en": "“Avait sorti” needs a direct object (avoir sorti quelque chose); here nothing is taken out, so the auxiliary is wrong.",
+            "fr": "« Avait sorti » demande un complément direct (sortir quelque chose) ; ici, rien n'est sorti par quelqu'un : l'auxiliaire est faux."
+          },
+          "c": {
+            "en": "“Est déjà sorti” is a passé composé tied to the present moment; it clashes with a story already set in the past by “nous avons ouvert”.",
+            "fr": "« Est déjà sorti » est un passé composé lié au moment présent : il ne s'accorde pas avec un récit déjà situé au passé par « nous avons ouvert »."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Quand je suis descendu, le facteur était déjà reparti.",
+            "noteEn": "repartir → être",
+            "noteFr": "repartir → être"
+          },
+          {
+            "fr": "Quand je suis descendu, le gardien avait déjà sorti les poubelles.",
+            "noteEn": "sortir + object → avoir",
+            "noteFr": "sortir + complément → avoir"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-x06",
+      "type": "mcq",
+      "point": "pc-vs-imp",
+      "difficulty": 3,
+      "instructionFr": "Choisis la forme verbale qui convient.",
+      "instructionEn": "Choose the correct verb form.",
+      "promptFr": "Pendant que je ___ les cartons, mon frère a démonté le lit.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "descendais"
+        },
+        {
+          "id": "b",
+          "textFr": "ai descendu"
+        },
+        {
+          "id": "c",
+          "textFr": "avais descendu"
+        }
+      ],
+      "correctOption": "a",
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "« pendant que » = deux actions simultanées → imparfait pour le cadre",
+        "tagEn": "“pendant que” = two simultaneous actions → imparfait for the frame",
+        "whyEn": "Pendant que sets up two things happening at the same time: my carrying boxes down is the activity that lasts, my brother's dismantling is the event that happens inside it. The lasting activity takes the imparfait, descendais; the event keeps the passé composé.",
+        "whyFr": "« Pendant que » met en place deux actions simultanées : descendre les cartons est l'activité qui dure, démonter le lit est l'action qui se produit à l'intérieur. L'activité qui dure prend l'imparfait, « descendais » ; l'action ponctuelle garde le passé composé.",
+        "optionWhy": {
+          "b": {
+            "en": "“Ai descendu” closes the activity into a single finished event, so the two actions no longer overlap, which is what pendant que requires.",
+            "fr": "« Ai descendu » ferme l'activité en une action terminée : les deux actions ne se superposent plus, ce que « pendant que » exige."
+          },
+          "c": {
+            "en": "“Avais descendu” would place the boxes before my brother's work, but pendant que explicitly makes them simultaneous.",
+            "fr": "« Avais descendu » placerait les cartons avant le travail de mon frère, alors que « pendant que » les rend simultanés."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Pendant qu'il repeignait le couloir, j'ai nettoyé la cave.",
+            "noteEn": "background line + event",
+            "noteFr": "ligne de fond + action"
+          },
+          {
+            "fr": "Il a repeint le couloir, puis j'ai nettoyé la cave.",
+            "noteEn": "sequence, no overlap",
+            "noteFr": "succession, sans simultanéité"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-x07",
+      "type": "mcq",
+      "point": "pc-vs-imp",
+      "difficulty": 2,
+      "instructionFr": "Choisis la forme verbale qui convient.",
+      "instructionEn": "Choose the correct verb form.",
+      "promptFr": "Hier, nous ___ trois appartements en une seule matinée.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "avons visité"
+        },
+        {
+          "id": "b",
+          "textFr": "visitions"
+        },
+        {
+          "id": "c",
+          "textFr": "avions visité"
+        }
+      ],
+      "correctOption": "a",
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Fait daté et compté → passé composé",
+        "tagEn": "Dated, countable event → passé composé",
+        "whyEn": "Hier and en une seule matinée close the action inside a finished, counted period: three viewings, one morning, over. That is the passé composé. Nothing in the sentence points to an earlier past moment, so there is no reason to step back a tense.",
+        "whyFr": "« Hier » et « en une seule matinée » enferment l'action dans une période terminée et comptée : trois visites, une matinée, c'est fini. C'est le passé composé. Rien dans la phrase ne renvoie à un autre moment passé, il n'y a donc pas de raison de reculer d'un temps.",
+        "optionWhy": {
+          "b": {
+            "en": "“Visitions” is an imparfait; it would describe a habit or an unfinished activity, which clashes with counting three flats in one morning.",
+            "fr": "« Visitions » est un imparfait : il décrirait une habitude ou une action non terminée, ce qui ne va pas avec trois appartements comptés en une matinée."
+          },
+          "c": {
+            "en": "“Avions visité” needs a later past moment to be earlier than; the sentence gives none, so the pluperfect hangs in the air.",
+            "fr": "« Avions visité » exige un moment passé postérieur auquel se rattacher ; la phrase n'en donne aucun, le plus-que-parfait reste sans repère."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "La semaine dernière, ils ont signé le bail.",
+            "noteEn": "dated event → passé composé",
+            "noteFr": "fait daté → passé composé"
+          },
+          {
+            "fr": "À cette époque, ils signaient un bail chaque année.",
+            "noteEn": "habit → imparfait",
+            "noteFr": "habitude → imparfait"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-x08",
+      "type": "vfn",
+      "point": "pqp",
+      "difficulty": 2,
+      "instructionFr": "Vrai ou faux ?",
+      "instructionEn": "True or false?",
+      "promptFr": "Dans la phrase « Quand je suis rentré, elle était déjà parti », le participe passé est correctement accordé.",
+      "options": [
+        {
+          "id": "v",
+          "textFr": "Vrai"
+        },
+        {
+          "id": "f",
+          "textFr": "Faux"
+        }
+      ],
+      "correctOption": "f",
+      "feedback": {
+        "errorClass": "agreement",
+        "tagFr": "Avec « être », le participe s'accorde avec le sujet : partie",
+        "tagEn": "With être, the participle agrees with the subject: partie",
+        "whyEn": "The tense is right — partir before the return calls for the pluperfect — but the agreement is not. With the auxiliary être the participle agrees with the subject, and elle is feminine singular, so it must be written partie. The final -e is silent, which is why this mistake survives in writing.",
+        "whyFr": "Le temps est correct — le départ précède le retour, donc plus-que-parfait — mais l'accord ne l'est pas. Avec l'auxiliaire « être », le participe s'accorde avec le sujet : « elle » est féminin singulier, il faut donc écrire « partie ». Le -e final ne s'entend pas, d'où l'erreur fréquente à l'écrit.",
+        "optionWhy": {
+          "v": {
+            "en": "The form “était parti” would only be right with a masculine subject; here the subject is “elle”.",
+            "fr": "La forme « était parti » ne serait correcte qu'avec un sujet masculin ; ici, le sujet est « elle »."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Quand je suis rentré, mes colocataires étaient déjà partis.",
+            "noteEn": "masculine plural → partis",
+            "noteFr": "masculin pluriel → partis"
+          },
+          {
+            "fr": "Quand je suis rentré, elle avait déjà mangé.",
+            "noteEn": "avoir + no fronted object → no agreement",
+            "noteFr": "avoir sans complément antéposé → pas d'accord"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-x09",
+      "type": "cloze",
+      "point": "pqp",
+      "difficulty": 2,
+      "instructionFr": "Complète avec l'auxiliaire qui convient au plus-que-parfait.",
+      "instructionEn": "Fill in the blank with the right pluperfect auxiliary.",
+      "promptFr": "Le déménagement a été rapide : nous ___ tout emballé la veille.",
+      "answer": "avions",
+      "accepted": [],
+      "strictAccents": false,
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "« emballer » → avoir ; « la veille » → plus-que-parfait",
+        "tagEn": "“emballer” → avoir; “la veille” → pluperfect",
+        "whyEn": "Emballer takes avoir, so the auxiliary is avions, and la veille explicitly places the packing the day before the move, which is the past reference point. The packing explains why the move was quick — a classic use of the pluperfect.",
+        "whyFr": "« Emballer » se conjugue avec « avoir » : l'auxiliaire est « avions ». « La veille » place l'emballage la veille du déménagement, qui est le repère dans le passé. L'emballage explique la rapidité du déménagement : c'est un emploi typique du plus-que-parfait.",
+        "moreExamples": [
+          {
+            "fr": "Le contrôle a été simple : nous avions préparé tous les papiers.",
+            "noteEn": "earlier preparation explains the result",
+            "noteFr": "préparation antérieure qui explique le résultat"
+          },
+          {
+            "fr": "Le contrôle a été simple et nous avons signé tout de suite.",
+            "noteEn": "two successive events",
+            "noteFr": "deux actions successives"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-x10",
+      "type": "cloze",
+      "point": "pqp",
+      "difficulty": 3,
+      "instructionFr": "Complète avec l'auxiliaire qui convient au plus-que-parfait.",
+      "instructionEn": "Fill in the blank with the right pluperfect auxiliary.",
+      "promptFr": "La cave que le propriétaire nous ___ montrée en juin était pleine d'humidité.",
+      "answer": "avait",
+      "accepted": [],
+      "strictAccents": false,
+      "feedback": {
+        "errorClass": "agreement",
+        "tagFr": "« montrer » → avoir ; « montrée » s'accorde avec « la cave »",
+        "tagEn": "“montrer” → avoir; “montrée” agrees with “la cave”",
+        "whyEn": "Montrer takes avoir, so the auxiliary is avait, agreeing with the singular subject le propriétaire. The -e on montrée comes from the relative pronoun que, which stands for la cave, a feminine singular direct object placed before the verb. Nous is indirect and never affects the participle.",
+        "whyFr": "« Montrer » se conjugue avec « avoir » : l'auxiliaire est « avait », accordé au sujet singulier « le propriétaire ». Le -e de « montrée » vient du pronom relatif « que », qui remplace « la cave », complément direct féminin singulier placé avant le verbe. « Nous » est indirect et n'agit pas sur le participe.",
+        "moreExamples": [
+          {
+            "fr": "La chambre que l'agence nous avait décrite était minuscule.",
+            "noteEn": "avoir + fronted object → agreement",
+            "noteFr": "avoir + complément antéposé → accord"
+          },
+          {
+            "fr": "L'agence nous avait décrit une chambre minuscule.",
+            "noteEn": "object after the verb → no agreement",
+            "noteFr": "complément après le verbe → pas d'accord"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-x11",
+      "type": "cloze",
+      "point": "pqp",
+      "difficulty": 2,
+      "listeningSet": "b11-m02-l1",
+      "instructionFr": "Écoute le dialogue, puis complète avec l'auxiliaire que tu entends.",
+      "instructionEn": "Listen to the dialogue, then fill in the auxiliary you hear.",
+      "promptFr": "« Et le propriétaire n'___ rien remarqué ? »",
+      "answer": "avait",
+      "accepted": [],
+      "strictAccents": false,
+      "audio": "audio/b11-m02/b11-m02-l1.mp3",
+      "audioSlow": "audio/b11-m02/b11-m02-l1-slow.mp3",
+      "maxReplays": 3,
+      "tts": null,
+      "feedback": {
+        "errorClass": "comprehension",
+        "tagFr": "« remarquer » → avoir : n'avait rien remarqué",
+        "tagEn": "“remarquer” → avoir: n'avait rien remarqué",
+        "whyEn": "Claire is asking whether the owner had noticed nothing before the check-in day, so her question stays in the plus-que-parfait. Remarquer takes avoir, which gives the auxiliary avait — you hear avait, not était. In a compound tense the two negative words wrap the auxiliary only: n' + avait + rien + remarqué.",
+        "whyFr": "Claire demande si le propriétaire n'avait rien remarqué avant le jour de l'état des lieux : sa question reste au plus-que-parfait. « Remarquer » se conjugue avec « avoir », d'où l'auxiliaire « avait » — on entend « avait », pas « était ». Dans un temps composé, les deux mots de la négation entourent seulement l'auxiliaire : n' + avait + rien + remarqué.",
+        "moreExamples": [
+          {
+            "fr": "Le syndic n'avait rien signalé avant la visite.",
+            "noteEn": "signaler → avoir, ne … rien around the auxiliary",
+            "noteFr": "signaler → avoir, « ne … rien » autour de l'auxiliaire"
+          },
+          {
+            "fr": "Le syndic n'était pas venu avant la visite.",
+            "noteEn": "venir → être, same negation pattern",
+            "noteFr": "venir → être, même schéma de négation"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-x12",
+      "type": "clozeLemma",
+      "point": "pqp",
+      "difficulty": 2,
+      "instructionFr": "Complète avec le plus-que-parfait du verbe entre parenthèses.",
+      "instructionEn": "Fill in the blank with the pluperfect of the verb in brackets.",
+      "promptFr": "Nous ne pouvions pas entrer : le gardien ___ (fermer) la porte du hall à clé.",
+      "answer": "avait fermé",
+      "accepted": [],
+      "strictAccents": false,
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Cause antérieure d'une situation à l'imparfait → plus-que-parfait",
+        "tagEn": "Earlier cause of an imparfait situation → pluperfect",
+        "whyEn": "Nous ne pouvions pas entrer describes the situation in the imparfait; the locking of the door happened before it and explains it, so it takes the plus-que-parfait avait fermé. Fermer takes avoir and the participle stays invariable, since la porte comes after the verb.",
+        "whyFr": "« Nous ne pouvions pas entrer » décrit la situation à l'imparfait ; la fermeture de la porte est antérieure et l'explique : elle passe au plus-que-parfait, « avait fermé ». « Fermer » prend « avoir » et le participe reste invariable, car « la porte » est placée après le verbe.",
+        "moreExamples": [
+          {
+            "fr": "Nous avions froid : quelqu'un avait éteint le chauffage.",
+            "noteEn": "state + earlier cause",
+            "noteFr": "état + cause antérieure"
+          },
+          {
+            "fr": "Nous avons eu froid quand le chauffage s'est arrêté.",
+            "noteEn": "two events in sequence",
+            "noteFr": "deux actions successives"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-x13",
+      "type": "clozeLemma",
+      "point": "pqp",
+      "difficulty": 3,
+      "instructionFr": "Complète avec le plus-que-parfait et accorde le participe si nécessaire.",
+      "instructionEn": "Fill in the blank with the pluperfect, making the participle agree if needed.",
+      "promptFr": "Elle a retrouvé la lettre que l'agence lui ___ (envoyer) au printemps.",
+      "answer": "avait envoyée",
+      "accepted": [],
+      "strictAccents": false,
+      "feedback": {
+        "errorClass": "agreement",
+        "tagFr": "« que » = la lettre, complément direct avant le verbe → accord",
+        "tagEn": "“que” = la lettre, direct object before the verb → agreement",
+        "whyEn": "The subject of the relative clause is l'agence, so the auxiliary is avait. Que replaces la lettre, a feminine singular direct object standing before the verb, and with avoir the participle agrees with such an object: envoyée. The pronoun lui is indirect and is irrelevant to the agreement.",
+        "whyFr": "Le sujet de la relative est « l'agence » : l'auxiliaire est « avait ». « Que » remplace « la lettre », complément direct féminin singulier placé avant le verbe : avec « avoir », le participe s'accorde, « envoyée ». Le pronom « lui » est indirect et n'intervient pas.",
+        "moreExamples": [
+          {
+            "fr": "Le devis que le plombier lui avait remis datait de mars.",
+            "noteEn": "masculine object → remis, no extra -e",
+            "noteFr": "complément masculin → remis, sans -e"
+          },
+          {
+            "fr": "Le plombier lui avait remis un devis en mars.",
+            "noteEn": "object after the verb → no agreement",
+            "noteFr": "complément après le verbe → pas d'accord"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-x14",
+      "type": "clozeLemma",
+      "point": "pqp",
+      "difficulty": 3,
+      "instructionFr": "Complète avec le plus-que-parfait et accorde le participe si nécessaire.",
+      "instructionEn": "Fill in the blank with the pluperfect, making the participle agree if needed.",
+      "promptFr": "Mes voisins ___ (se plaindre) du bruit bien avant notre arrivée dans l'immeuble.",
+      "answer": "s'étaient plaints",
+      "accepted": [],
+      "strictAccents": false,
+      "feedback": {
+        "errorClass": "agreement",
+        "tagFr": "Verbe pronominal → être + accord au masculin pluriel",
+        "tagEn": "Pronominal verb → être + masculine plural agreement",
+        "whyEn": "Se plaindre is pronominal, so the auxiliary is être in the imparfait: s'étaient. Mes voisins is masculine plural, and the participle of plaindre is plaint, which takes -s here: plaints. Bien avant notre arrivée is what pushes the complaints into the pluperfect.",
+        "whyFr": "« Se plaindre » est pronominal : l'auxiliaire est « être » à l'imparfait, « s'étaient ». « Mes voisins » est masculin pluriel, et le participe de « plaindre » est « plaint », qui prend ici un -s : « plaints ». « Bien avant notre arrivée » impose le plus-que-parfait.",
+        "moreExamples": [
+          {
+            "fr": "Elles s'étaient installées au dernier étage.",
+            "noteEn": "feminine plural → installées",
+            "noteFr": "féminin pluriel → installées"
+          },
+          {
+            "fr": "Elles avaient installé une étagère au dernier étage.",
+            "noteEn": "non-pronominal → avoir, no agreement",
+            "noteFr": "verbe non pronominal → avoir, pas d'accord"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-x15",
+      "type": "transform",
+      "point": "pqp",
+      "difficulty": 2,
+      "instructionFr": "Réécris la phrase au plus-que-parfait.",
+      "instructionEn": "Rewrite the sentence in the pluperfect.",
+      "promptFr": "Réécris : « Ils ont repeint le salon en blanc. »",
+      "keyword": "avaient",
+      "answer": "Ils avaient repeint le salon en blanc.",
+      "accepted": [],
+      "strictAccents": false,
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "ont → avaient : seul l'auxiliaire change de temps",
+        "tagEn": "ont → avaient: only the auxiliary changes tense",
+        "whyEn": "Going from the passé composé to the plus-que-parfait means putting the auxiliary into the imparfait and touching nothing else: ont repeint becomes avaient repeint. The participle repeint keeps its form, and the rest of the sentence is copied unchanged.",
+        "whyFr": "Pour passer du passé composé au plus-que-parfait, on met l'auxiliaire à l'imparfait et on ne change rien d'autre : « ont repeint » devient « avaient repeint ». Le participe « repeint » garde sa forme et le reste de la phrase est recopié tel quel.",
+        "moreExamples": [
+          {
+            "fr": "Nous avons loué un studio. → Nous avions loué un studio.",
+            "noteEn": "avons → avions",
+            "noteFr": "avons → avions"
+          },
+          {
+            "fr": "Elles sont rentrées tard. → Elles étaient rentrées tard.",
+            "noteEn": "sont → étaient, agreement kept",
+            "noteFr": "sont → étaient, accord conservé"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-x16",
+      "type": "transform",
+      "point": "pqp",
+      "difficulty": 3,
+      "instructionFr": "Relie les deux phrases avec « quand » : mets l'action la plus ancienne au plus-que-parfait.",
+      "instructionEn": "Join the two sentences with “quand”: put the earlier action into the pluperfect.",
+      "promptFr": "Relie : « Les ouvriers sont arrivés à huit heures. » + « Je me suis réveillé à midi. »",
+      "keyword": "étaient",
+      "answer": "Quand je me suis réveillé à midi, les ouvriers étaient déjà arrivés.",
+      "accepted": [
+        "Quand je me suis réveillé à midi, les ouvriers étaient arrivés.",
+        "Les ouvriers étaient déjà arrivés quand je me suis réveillé à midi.",
+        "Les ouvriers étaient arrivés quand je me suis réveillé à midi."
+      ],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Repère au passé composé, action antérieure au plus-que-parfait",
+        "tagEn": "Reference point in the passé composé, earlier action in the pluperfect",
+        "whyEn": "The quand clause fixes the moment you are looking from — waking up at midday — and stays in the passé composé. The workmen came before that, so their arrival steps back into the plus-que-parfait: étaient déjà arrivés, with être because arriver is one of the movement verbs, and a masculine plural -s on the participle.",
+        "whyFr": "La proposition avec « quand » fixe le moment d'observation — le réveil à midi — et reste au passé composé. Les ouvriers sont arrivés avant : leur arrivée recule au plus-que-parfait, « étaient déjà arrivés », avec « être » car « arriver » est un verbe de déplacement, et un -s d'accord au masculin pluriel.",
+        "moreExamples": [
+          {
+            "fr": "Quand elle a téléphoné, le camion était déjà reparti.",
+            "noteEn": "earlier event → pluperfect",
+            "noteFr": "action antérieure → plus-que-parfait"
+          },
+          {
+            "fr": "Quand elle a téléphoné, le camion est reparti aussitôt.",
+            "noteEn": "event following the call",
+            "noteFr": "action qui suit l'appel"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-x17",
+      "type": "errorCorrect",
+      "point": "pqp",
+      "difficulty": 3,
+      "instructionFr": "Trouve le groupe verbal incorrect et corrige-le.",
+      "instructionEn": "Find the incorrect verb group and correct it.",
+      "promptFr": "Quand elle a visité le studio, les anciens locataires ont déjà emporté leurs meubles.",
+      "errorSpan": "ont déjà emporté",
+      "fix": "avaient déjà emporté",
+      "fixAccepted": [],
+      "strictAccents": false,
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Deux passés : le plus ancien recule au plus-que-parfait",
+        "tagEn": "Two past moments: the earlier one steps back to the pluperfect",
+        "whyEn": "Elle a visité fixes the story in the past, and déjà says the furniture was gone before that visit. A passé composé cannot express that extra step, so the auxiliary must go into the imparfait: avaient déjà emporté. The participle stays invariable, since leurs meubles follows the verb.",
+        "whyFr": "« Elle a visité » situe le récit dans le passé, et « déjà » indique que les meubles étaient partis avant cette visite. Un passé composé ne peut pas marquer cette étape supplémentaire : l'auxiliaire doit passer à l'imparfait, « avaient déjà emporté ». Le participe reste invariable car « leurs meubles » suit le verbe.",
+        "moreExamples": [
+          {
+            "fr": "Quand il est arrivé, les ouvriers avaient déjà démonté la cuisine.",
+            "noteEn": "earlier than the arrival",
+            "noteFr": "antérieur à l'arrivée"
+          },
+          {
+            "fr": "Il est arrivé et les ouvriers ont démonté la cuisine devant lui.",
+            "noteEn": "events in sequence",
+            "noteFr": "actions successives"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-x18",
+      "type": "translate",
+      "point": "pqp",
+      "difficulty": 3,
+      "instructionFr": "Traduis la phrase en français.",
+      "instructionEn": "Translate the sentence into French.",
+      "promptFr": "Traduis : « The agency had forgotten to send us the lease. »",
+      "answer": "L'agence avait oublié de nous envoyer le bail.",
+      "accepted": [
+        "L'agence avait oublié de nous envoyer le contrat de location."
+      ],
+      "strictAccents": false,
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "« oublier de » + infinitif, au plus-que-parfait",
+        "tagEn": "“oublier de” + infinitive, in the pluperfect",
+        "whyEn": "Had forgotten maps onto avait oublié, with avoir as the auxiliary. Oublier governs de before an infinitive — oublier de faire — and the pronoun nous goes between de and the infinitive: de nous envoyer. A common slip is to write oublié envoyer or oublié à envoyer.",
+        "whyFr": "« Had forgotten » devient « avait oublié », avec l'auxiliaire « avoir ». « Oublier » se construit avec « de » devant un infinitif — oublier de faire — et le pronom « nous » se place entre « de » et l'infinitif : « de nous envoyer ». On écrit souvent à tort « oublié envoyer » ou « oublié à envoyer ».",
+        "moreExamples": [
+          {
+            "fr": "Il avait oublié de rendre les clés.",
+            "noteEn": "oublier de + infinitive",
+            "noteFr": "oublier de + infinitif"
+          },
+          {
+            "fr": "Il avait réussi à ouvrir la porte.",
+            "noteEn": "réussir à + infinitive, a different preposition",
+            "noteFr": "réussir à + infinitif, autre préposition"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-x19",
+      "type": "dictation",
+      "point": "pqp",
+      "difficulty": 2,
+      "instructionFr": "Écoute et écris la phrase exactement.",
+      "instructionEn": "Listen and write the sentence exactly as you hear it.",
+      "promptFr": "Écoute l'enregistrement et écris la phrase que tu entends.",
+      "answer": "Nous avions rangé tous les cartons dans la cave avant midi.",
+      "accepted": [],
+      "strictAccents": true,
+      "homophoneStrict": true,
+      "audio": "audio/b11-m02/b11-m02-x19.mp3",
+      "audioSlow": "audio/b11-m02/b11-m02-x19-slow.mp3",
+      "maxReplays": 3,
+      "tts": {
+        "text": "Nous avions rangé tous les cartons dans la cave avant midi.",
+        "voice": "denise",
+        "slow": true
+      },
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "« avions rangé » : imparfait d'avoir + participe en -é",
+        "tagEn": "“avions rangé”: imparfait of avoir + participle in -é",
+        "whyEn": "The auxiliary avions carries the tense and rangé is the participle, spelt with -é and not -er, because it follows an auxiliary. Avant midi gives the past reference point that justifies the pluperfect: everything was in the cellar before that moment.",
+        "whyFr": "L'auxiliaire « avions » porte le temps et « rangé » est le participe, écrit avec -é et non -er, car il suit un auxiliaire. « Avant midi » donne le repère passé qui justifie le plus-que-parfait : tout était à la cave avant ce moment.",
+        "moreExamples": [
+          {
+            "fr": "Nous avions vidé le garage avant leur arrivée.",
+            "noteEn": "participle in -é after the auxiliary",
+            "noteFr": "participe en -é après l'auxiliaire"
+          },
+          {
+            "fr": "Nous allons vider le garage demain.",
+            "noteEn": "infinitive in -er after another verb",
+            "noteFr": "infinitif en -er après un autre verbe"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-x20",
+      "type": "cloze",
+      "point": "pc-vs-imp",
+      "difficulty": 3,
+      "listeningSet": "b11-m02-l2",
+      "instructionFr": "Écoute le message, puis complète avec le verbe que tu entends.",
+      "instructionEn": "Listen to the message, then fill in the verb you hear.",
+      "promptFr": "« Autre chose : la gardienne est montée jeudi et le hall ___ encore plein de cartons. »",
+      "answer": "était",
+      "accepted": [],
+      "strictAccents": false,
+      "audio": "audio/b11-m02/b11-m02-l2.mp3",
+      "audioSlow": "audio/b11-m02/b11-m02-l2-slow.mp3",
+      "maxReplays": 3,
+      "tts": null,
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "État constaté ce jour-là → imparfait : était",
+        "tagEn": "State observed on that day → imparfait: était",
+        "whyEn": "The caretaker going up on Thursday is the dated event and keeps the passé composé; what she found up there is a situation that was simply going on, and French describes that with the imparfait: le hall était encore plein de cartons. A passé composé (a été) would close the state into a finished episode, and encore would lose its point.",
+        "whyFr": "La montée de la gardienne jeudi est le fait daté et garde le passé composé ; ce qu'elle trouve en haut est une situation qui dure, et le français la décrit à l'imparfait : « le hall était encore plein de cartons ». Avec un passé composé (« a été »), l'état deviendrait un épisode fermé et « encore » n'aurait plus de sens.",
+        "moreExamples": [
+          {
+            "fr": "Il est monté au troisième et le couloir était plein de poussière.",
+            "noteEn": "event + state observed → passé composé + imparfait",
+            "noteFr": "action + état constaté → passé composé + imparfait"
+          },
+          {
+            "fr": "Il est monté au troisième et il a nettoyé le couloir.",
+            "noteEn": "two events in a row → passé composé twice",
+            "noteFr": "deux actions successives → deux passés composés"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-x21",
+      "type": "mcq",
+      "point": "pqp",
+      "difficulty": 2,
+      "instructionFr": "Choisis la forme verbale qui convient.",
+      "instructionEn": "Choose the correct verb form.",
+      "promptFr": "Le jour de l'état des lieux, tout était en ordre : l'électricien ___ le compteur.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "avait déjà vérifié"
+        },
+        {
+          "id": "b",
+          "textFr": "a déjà vérifié"
+        },
+        {
+          "id": "c",
+          "textFr": "vérifiait déjà"
+        }
+      ],
+      "correctOption": "a",
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Cause antérieure d'un état à l'imparfait → plus-que-parfait",
+        "tagEn": "Earlier cause of an imparfait state → pluperfect",
+        "whyEn": "Tout était en ordre describes the state found on the day of the check-in, in the imparfait. The check on the meter is what produced that state, so it happened before and takes the plus-que-parfait: avait déjà vérifié. The other forms cannot express that earlier step inside a past story.",
+        "whyFr": "« Tout était en ordre » décrit l'état constaté le jour de l'état des lieux, à l'imparfait. La vérification du compteur a produit cet état : elle est antérieure et passe au plus-que-parfait, « avait déjà vérifié ». Les autres formes ne peuvent pas marquer cette étape antérieure dans un récit au passé.",
+        "optionWhy": {
+          "b": {
+            "en": "“A déjà vérifié” is a passé composé anchored to the present; it cannot mark a step earlier than a past day already named in the sentence.",
+            "fr": "« A déjà vérifié » est un passé composé rattaché au présent : il ne peut pas marquer une étape antérieure à un jour passé déjà nommé dans la phrase."
+          },
+          "c": {
+            "en": "“Vérifiait” is an imparfait: the checking would still be going on that day, which contradicts the meter being already in order.",
+            "fr": "« Vérifiait » est un imparfait : la vérification serait encore en cours ce jour-là, ce qui contredit un compteur déjà en ordre."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Tout était propre : la gardienne avait déjà lavé l'entrée.",
+            "noteEn": "state + earlier cause",
+            "noteFr": "état + cause antérieure"
+          },
+          {
+            "fr": "La gardienne lavait l'entrée quand nous sommes arrivés.",
+            "noteEn": "action in progress → imparfait",
+            "noteFr": "action en cours → imparfait"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-x22",
+      "type": "mcq",
+      "point": "pqp",
+      "difficulty": 2,
+      "instructionFr": "Choisis la forme verbale qui convient.",
+      "instructionEn": "Choose the correct verb form.",
+      "promptFr": "Elles ___ dans ce quartier pendant huit ans avant de partir à Bordeaux.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "avaient vécu"
+        },
+        {
+          "id": "b",
+          "textFr": "étaient vécu"
+        },
+        {
+          "id": "c",
+          "textFr": "avaient vécues"
+        }
+      ],
+      "correctOption": "a",
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "« vivre » → avoir, participe invariable",
+        "tagEn": "“vivre” → avoir, invariable participle",
+        "whyEn": "Vivre is conjugated with avoir, so the pluperfect is avaient vécu. With avoir the participle does not agree with the subject, and there is no direct object placed before the verb here, so vécu keeps no ending. Avant de partir is what requires the pluperfect.",
+        "whyFr": "« Vivre » se conjugue avec « avoir » : le plus-que-parfait est « avaient vécu ». Avec « avoir », le participe ne s'accorde pas avec le sujet, et aucun complément direct n'est placé avant le verbe : « vécu » reste invariable. « Avant de partir » impose le plus-que-parfait.",
+        "optionWhy": {
+          "b": {
+            "en": "“Vivre” never takes être, and the form leaves the participle unagreed with a feminine plural subject as well — it is impossible either way.",
+            "fr": "« Vivre » ne prend jamais « être », et la forme laisserait en plus le participe non accordé avec un sujet féminin pluriel : elle est impossible."
+          },
+          "c": {
+            "en": "With avoir the participle agrees only with a direct object placed before the verb; the subject “elles” never triggers agreement, so “vécues” is wrong.",
+            "fr": "Avec « avoir », le participe ne s'accorde qu'avec un complément direct placé avant le verbe ; le sujet « elles » ne provoque jamais l'accord : « vécues » est faux."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Elles avaient dormi deux nuits à l'hôtel avant l'emménagement.",
+            "noteEn": "avoir + invariable participle",
+            "noteFr": "avoir + participe invariable"
+          },
+          {
+            "fr": "Elles étaient arrivées deux jours avant l'emménagement.",
+            "noteEn": "être + subject agreement",
+            "noteFr": "être + accord avec le sujet"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-x23",
+      "type": "mcq",
+      "point": "pqp",
+      "difficulty": 3,
+      "instructionFr": "Choisis la forme verbale qui convient.",
+      "instructionEn": "Choose the correct verb form.",
+      "promptFr": "Les meubles que nous ___ à la cave avaient pris l'humidité.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "avions descendus"
+        },
+        {
+          "id": "b",
+          "textFr": "étions descendus"
+        },
+        {
+          "id": "c",
+          "textFr": "avions descendu"
+        }
+      ],
+      "correctOption": "a",
+      "feedback": {
+        "errorClass": "agreement",
+        "tagFr": "« descendre » + complément direct → avoir ; complément avant → accord",
+        "tagEn": "“descendre” + direct object → avoir; object before the verb → agreement",
+        "whyEn": "Descendre normally takes être, but here it has a direct object — les meubles, taken down to the cellar — so it switches to avoir. The relative pronoun que puts that masculine plural object before the verb, and the participle therefore agrees: descendus.",
+        "whyFr": "« Descendre » prend normalement « être », mais il a ici un complément direct — « les meubles », descendus à la cave — et passe donc à « avoir ». Le pronom relatif « que » place ce complément masculin pluriel avant le verbe : le participe s'accorde, « descendus ».",
+        "optionWhy": {
+          "b": {
+            "en": "“Étions descendus” would mean that we went down, but the sentence is about the furniture being taken down: with an object, descendre takes avoir.",
+            "fr": "« Étions descendus » signifierait que nous sommes descendus, alors que la phrase parle des meubles descendus : avec un complément, « descendre » prend « avoir »."
+          },
+          "c": {
+            "en": "The auxiliary is right, but the object “les meubles” stands before the verb thanks to “que”, so the participle must take the plural ending.",
+            "fr": "L'auxiliaire est correct, mais le complément « les meubles » est placé avant le verbe grâce à « que » : le participe doit prendre la marque du pluriel."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Les cartons que j'avais montés étaient trop lourds.",
+            "noteEn": "monter + fronted object → avoir + agreement",
+            "noteFr": "monter + complément antéposé → avoir + accord"
+          },
+          {
+            "fr": "J'étais monté au grenier sans rien porter.",
+            "noteEn": "no object → être + subject agreement",
+            "noteFr": "sans complément → être + accord avec le sujet"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-x24",
+      "type": "mcq",
+      "point": "pqp",
+      "difficulty": 3,
+      "instructionFr": "Choisis la forme verbale qui convient.",
+      "instructionEn": "Choose the correct verb form.",
+      "promptFr": "Elle nous a raconté qu'elle ___ dans ce studio trois ans avant la naissance de son fils.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "s'était installée"
+        },
+        {
+          "id": "b",
+          "textFr": "s'avait installée"
+        },
+        {
+          "id": "c",
+          "textFr": "s'est installée"
+        }
+      ],
+      "correctOption": "a",
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "Pronominal → être ; récit rapporté au passé → plus-que-parfait",
+        "tagEn": "Pronominal → être; reported past narrative → pluperfect",
+        "whyEn": "S'installer is a pronominal verb, so its compound tenses use être. The telling is in the past (elle nous a raconté) and trois ans avant places the move earlier still, so the auxiliary takes the imparfait: s'était installée, with the participle agreeing with the feminine subject.",
+        "whyFr": "« S'installer » est un verbe pronominal : ses temps composés se forment avec « être ». Le récit est au passé (« elle nous a raconté ») et « trois ans avant » situe l'installation encore avant : l'auxiliaire passe à l'imparfait, « s'était installée », avec un participe accordé au féminin.",
+        "optionWhy": {
+          "b": {
+            "en": "A pronominal verb never takes avoir, so “s'avait installée” is not a possible French form.",
+            "fr": "Un verbe pronominal ne prend jamais « avoir » : « s'avait installée » n'est pas une forme possible en français."
+          },
+          "c": {
+            "en": "“S'est installée” is a passé composé: it places the move at the same level as the telling, leaving “trois ans avant” without a past reference point.",
+            "fr": "« S'est installée » est un passé composé : il place l'installation au même niveau que le récit et « trois ans avant » se retrouve sans repère passé."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Il a dit qu'il s'était trompé d'étage.",
+            "noteEn": "pronominal → être",
+            "noteFr": "pronominal → être"
+          },
+          {
+            "fr": "Il a dit qu'il avait sonné à la mauvaise porte.",
+            "noteEn": "non-pronominal → avoir",
+            "noteFr": "verbe non pronominal → avoir"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-x25",
+      "type": "mcq",
+      "point": "pqp",
+      "difficulty": 2,
+      "instructionFr": "Choisis la forme verbale qui convient.",
+      "instructionEn": "Choose the correct verb form.",
+      "promptFr": "Quand le camion de déménagement est arrivé, les voisins ___ leur voiture.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "avaient déjà déplacé"
+        },
+        {
+          "id": "b",
+          "textFr": "étaient déjà déplacés"
+        },
+        {
+          "id": "c",
+          "textFr": "déplaçaient déjà"
+        }
+      ],
+      "correctOption": "a",
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "« déplacer » + complément direct → avoir + plus-que-parfait",
+        "tagEn": "“déplacer” + direct object → avoir + pluperfect",
+        "whyEn": "The neighbours moved their car, so déplacer has a direct object and takes avoir; déjà shows the car was out of the way before the truck arrived, which calls for the pluperfect. Hence avaient déjà déplacé, with an invariable participle because the object follows the verb.",
+        "whyFr": "Les voisins ont déplacé leur voiture : « déplacer » a un complément direct et prend « avoir » ; « déjà » montre que la voiture était partie avant l'arrivée du camion, d'où le plus-que-parfait. On obtient « avaient déjà déplacé », avec un participe invariable car le complément suit le verbe.",
+        "optionWhy": {
+          "b": {
+            "en": "“Étaient déplacés” makes the neighbours the ones being moved; the sentence needs an active verb with avoir and its object “leur voiture”.",
+            "fr": "« Étaient déplacés » ferait des voisins les objets déplacés ; la phrase demande un verbe actif avec « avoir » et son complément « leur voiture »."
+          },
+          "c": {
+            "en": "“Déplaçaient” is an imparfait: the car would still be moving as the truck pulls up, which contradicts déjà.",
+            "fr": "« Déplaçaient » est un imparfait : la voiture serait encore en train de bouger à l'arrivée du camion, ce qui contredit « déjà »."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Quand nous sommes descendus, ils avaient déjà garé le camion.",
+            "noteEn": "avoir + object after the verb",
+            "noteFr": "avoir + complément après le verbe"
+          },
+          {
+            "fr": "Quand nous sommes descendus, ils étaient déjà partis.",
+            "noteEn": "partir → être + subject agreement",
+            "noteFr": "partir → être + accord avec le sujet"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-x26",
+      "type": "mcq",
+      "point": "pc-vs-imp",
+      "difficulty": 3,
+      "instructionFr": "Choisis la forme verbale qui convient.",
+      "instructionEn": "Choose the correct verb form.",
+      "promptFr": "Pendant que nous ___ les meubles, l'ascenseur est tombé en panne.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "montions"
+        },
+        {
+          "id": "b",
+          "textFr": "avons monté"
+        },
+        {
+          "id": "c",
+          "textFr": "avions monté"
+        }
+      ],
+      "correctOption": "a",
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "« pendant que » = simultanéité → imparfait pour l'activité qui dure",
+        "tagEn": "“pendant que” = simultaneity → imparfait for the lasting activity",
+        "whyEn": "Pendant que requires two things to overlap: carrying the furniture up is the activity that lasts, and the lift breaking down is the point event that interrupts it. The lasting activity goes into the imparfait, montions, while the interruption stays in the passé composé.",
+        "whyFr": "« Pendant que » demande deux actions simultanées : monter les meubles est l'activité qui dure, la panne d'ascenseur est le point qui l'interrompt. L'activité qui dure passe à l'imparfait, « montions », tandis que l'interruption reste au passé composé.",
+        "optionWhy": {
+          "b": {
+            "en": "“Avons monté” presents the carrying as one finished event, so it can no longer overlap with the breakdown.",
+            "fr": "« Avons monté » présente la montée comme une action terminée : elle ne peut plus être simultanée avec la panne."
+          },
+          "c": {
+            "en": "“Avions monté” would place the furniture upstairs before the breakdown, but pendant que states the two happen together.",
+            "fr": "« Avions monté » placerait les meubles en haut avant la panne, alors que « pendant que » indique la simultanéité."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Pendant qu'elle rangeait la cave, le voisin a sonné.",
+            "noteEn": "lasting activity + point event",
+            "noteFr": "activité qui dure + action ponctuelle"
+          },
+          {
+            "fr": "Elle a rangé la cave, puis le voisin a sonné.",
+            "noteEn": "sequence, no overlap",
+            "noteFr": "succession, sans simultanéité"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-x27",
+      "type": "mcq",
+      "point": "pc-vs-imp",
+      "difficulty": 2,
+      "instructionFr": "Choisis la forme verbale qui convient.",
+      "instructionEn": "Choose the correct verb form.",
+      "promptFr": "La semaine dernière, ils ___ le bail chez le notaire en dix minutes.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "ont signé"
+        },
+        {
+          "id": "b",
+          "textFr": "signaient"
+        },
+        {
+          "id": "c",
+          "textFr": "avaient signé"
+        }
+      ],
+      "correctOption": "a",
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Fait daté et achevé → passé composé",
+        "tagEn": "Dated, completed event → passé composé",
+        "whyEn": "La semaine dernière and en dix minutes both close the action inside a finished period, which is exactly what the passé composé expresses. The sentence names no later past moment, so there is nothing for a pluperfect to be earlier than.",
+        "whyFr": "« La semaine dernière » et « en dix minutes » enferment l'action dans une période terminée : c'est exactement ce qu'exprime le passé composé. La phrase ne mentionne aucun moment passé postérieur, il n'y a donc rien par rapport à quoi un plus-que-parfait pourrait être antérieur.",
+        "optionWhy": {
+          "b": {
+            "en": "“Signaient” is an imparfait: it would describe a habit or an unfinished action, which clashes with a single signing done in ten minutes.",
+            "fr": "« Signaient » est un imparfait : il décrirait une habitude ou une action inachevée, ce qui ne va pas avec une signature unique faite en dix minutes."
+          },
+          "c": {
+            "en": "“Avaient signé” requires a later past reference point to be anterior to; the sentence provides none.",
+            "fr": "« Avaient signé » exige un repère passé postérieur auquel se rattacher ; la phrase n'en fournit aucun."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Hier, nous avons rendu les clés à l'agence.",
+            "noteEn": "dated event → passé composé",
+            "noteFr": "fait daté → passé composé"
+          },
+          {
+            "fr": "Chaque été, nous rendions les clés à la gardienne.",
+            "noteEn": "repeated habit → imparfait",
+            "noteFr": "habitude répétée → imparfait"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-x28",
+      "type": "vfn",
+      "point": "pqp",
+      "difficulty": 2,
+      "instructionFr": "Vrai ou faux ?",
+      "instructionEn": "True or false?",
+      "promptFr": "Dans la phrase « Quand nous sommes entrés, elle s'avait déjà installée », l'auxiliaire est correct.",
+      "options": [
+        {
+          "id": "v",
+          "textFr": "Vrai"
+        },
+        {
+          "id": "f",
+          "textFr": "Faux"
+        }
+      ],
+      "correctOption": "f",
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "Verbe pronominal → toujours « être » : s'était installée",
+        "tagEn": "Pronominal verb → always être: s'était installée",
+        "whyEn": "S'installer is pronominal, and every pronominal verb builds its compound tenses with être, never avoir. The correct form is elle s'était déjà installée. The tense choice itself is fine: entering the flat is the reference point and the settling in happened before it.",
+        "whyFr": "« S'installer » est pronominal, et tous les verbes pronominaux forment leurs temps composés avec « être », jamais avec « avoir ». La forme correcte est « elle s'était déjà installée ». Le choix du temps, lui, est juste : l'entrée est le repère et l'installation est antérieure.",
+        "optionWhy": {
+          "v": {
+            "en": "“S'avait installée” cannot exist: no pronominal verb in French takes the auxiliary avoir.",
+            "fr": "« S'avait installée » ne peut pas exister : aucun verbe pronominal français ne prend l'auxiliaire « avoir »."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Ils s'étaient déjà couchés quand nous sommes rentrés.",
+            "noteEn": "pronominal → être",
+            "noteFr": "pronominal → être"
+          },
+          {
+            "fr": "Ils avaient déjà couché les enfants quand nous sommes rentrés.",
+            "noteEn": "non-pronominal → avoir",
+            "noteFr": "verbe non pronominal → avoir"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-x29",
+      "type": "cloze",
+      "point": "pqp",
+      "difficulty": 2,
+      "instructionFr": "Complète avec l'auxiliaire qui convient au plus-que-parfait.",
+      "instructionEn": "Fill in the blank with the right pluperfect auxiliary.",
+      "promptFr": "L'appartement sentait la peinture : le propriétaire ___ repeint toutes les pièces la veille.",
+      "answer": "avait",
+      "accepted": [],
+      "strictAccents": false,
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "« repeindre » → avoir ; « la veille » → antériorité",
+        "tagEn": "“repeindre” → avoir; “la veille” → anteriority",
+        "whyEn": "Repeindre has a direct object, toutes les pièces, so it takes avoir and the auxiliary is avait. The smell described in the imparfait is explained by an action finished the day before, which is what the pluperfect marks.",
+        "whyFr": "« Repeindre » a un complément direct, « toutes les pièces » : il prend « avoir » et l'auxiliaire est « avait ». L'odeur, décrite à l'imparfait, s'explique par une action terminée la veille, ce que marque le plus-que-parfait.",
+        "moreExamples": [
+          {
+            "fr": "La cuisine brillait : quelqu'un avait tout nettoyé le matin.",
+            "noteEn": "state + earlier cause",
+            "noteFr": "état + cause antérieure"
+          },
+          {
+            "fr": "La gardienne était passée le matin.",
+            "noteEn": "passer without object → être",
+            "noteFr": "passer sans complément → être"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-x30",
+      "type": "cloze",
+      "point": "pqp",
+      "difficulty": 3,
+      "instructionFr": "Complète avec l'auxiliaire qui convient au plus-que-parfait.",
+      "instructionEn": "Fill in the blank with the right pluperfect auxiliary.",
+      "promptFr": "Les clés que la gardienne nous ___ remises le matin ne fonctionnaient plus le soir.",
+      "answer": "avait",
+      "accepted": [],
+      "strictAccents": false,
+      "feedback": {
+        "errorClass": "agreement",
+        "tagFr": "« remettre » → avoir ; « remises » s'accorde avec « les clés »",
+        "tagEn": "“remettre” → avoir; “remises” agrees with “les clés”",
+        "whyEn": "Remettre takes avoir, so the auxiliary is avait, matching the singular subject la gardienne. The -es on remises comes from que, which stands for les clés, a feminine plural direct object placed before the verb. Nous is indirect and plays no part in the agreement.",
+        "whyFr": "« Remettre » se conjugue avec « avoir » : l'auxiliaire est « avait », accordé au sujet singulier « la gardienne ». Le -es de « remises » vient de « que », qui remplace « les clés », complément direct féminin pluriel placé avant le verbe. « Nous » est indirect et n'intervient pas dans l'accord.",
+        "moreExamples": [
+          {
+            "fr": "Les quittances que l'agence nous avait données étaient fausses.",
+            "noteEn": "fronted object → agreement",
+            "noteFr": "complément antéposé → accord"
+          },
+          {
+            "fr": "L'agence nous avait donné de fausses quittances.",
+            "noteEn": "object after the verb → no agreement",
+            "noteFr": "complément après le verbe → pas d'accord"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-x31",
+      "type": "cloze",
+      "point": "pqp",
+      "difficulty": 2,
+      "listeningSet": "b11-m02-l1",
+      "instructionFr": "Écoute le dialogue, puis complète avec l'auxiliaire que tu entends.",
+      "instructionEn": "Listen to the dialogue, then fill in the auxiliary you hear.",
+      "promptFr": "« Ah bon ? Qu'est-ce qui s'___ passé ? »",
+      "answer": "était",
+      "accepted": [],
+      "strictAccents": false,
+      "audio": "audio/b11-m02/b11-m02-l1.mp3",
+      "audioSlow": "audio/b11-m02/b11-m02-l1-slow.mp3",
+      "maxReplays": 3,
+      "tts": null,
+      "feedback": {
+        "errorClass": "comprehension",
+        "tagFr": "Verbe pronominal « se passer » → être : s'était passé",
+        "tagEn": "Pronominal “se passer” → être: s'était passé",
+        "whyEn": "Claire asks what had happened before the problem Marc has just mentioned, so her question steps back into the plus-que-parfait. Se passer is pronominal, and every pronominal verb builds its compound tenses with être, so the auxiliary is était and never avait. The participle passé stays masculine singular, agreeing with the neutral ce of qu'est-ce qui.",
+        "whyFr": "Claire demande ce qui s'était passé avant le problème que Marc vient d'évoquer : sa question recule au plus-que-parfait. « Se passer » est un verbe pronominal, et tous les pronominaux forment leurs temps composés avec « être » : l'auxiliaire est « était », jamais « avait ». Le participe « passé » reste au masculin singulier.",
+        "moreExamples": [
+          {
+            "fr": "Nous ne savions pas ce qui s'était passé dans l'immeuble.",
+            "noteEn": "pronominal → être",
+            "noteFr": "pronominal → être"
+          },
+          {
+            "fr": "Nous ne savions pas ce que le syndic avait décidé.",
+            "noteEn": "non-pronominal → avoir",
+            "noteFr": "verbe non pronominal → avoir"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-x32",
+      "type": "clozeLemma",
+      "point": "pqp",
+      "difficulty": 2,
+      "instructionFr": "Complète avec le plus-que-parfait du verbe entre parenthèses.",
+      "instructionEn": "Fill in the blank with the pluperfect of the verb in brackets.",
+      "promptFr": "Nous n'avons pas pu visiter le studio : l'agence ___ (oublier) de prévenir le locataire.",
+      "answer": "avait oublié",
+      "accepted": [],
+      "strictAccents": false,
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Cause antérieure à l'échec → plus-que-parfait",
+        "tagEn": "Cause earlier than the failure → pluperfect",
+        "whyEn": "The failed viewing is the past event, told in the passé composé, and the agency's oversight happened before it and explains it. That earlier step is the plus-que-parfait avait oublié. Oublier takes avoir, and the participle stays invariable here.",
+        "whyFr": "La visite manquée est l'événement passé, au passé composé, et l'oubli de l'agence est antérieur : il explique cet échec. Cette étape antérieure est le plus-que-parfait « avait oublié ». « Oublier » prend « avoir » et le participe reste invariable.",
+        "moreExamples": [
+          {
+            "fr": "Nous n'avons pas pu entrer : le gardien avait perdu le passe.",
+            "noteEn": "failure explained by an earlier fact",
+            "noteFr": "échec expliqué par un fait antérieur"
+          },
+          {
+            "fr": "Nous ne pouvions pas entrer, alors nous avons attendu dehors.",
+            "noteEn": "state + following event",
+            "noteFr": "état + action qui suit"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-x33",
+      "type": "clozeLemma",
+      "point": "pqp",
+      "difficulty": 3,
+      "instructionFr": "Complète avec le plus-que-parfait et accorde le participe si nécessaire.",
+      "instructionEn": "Fill in the blank with the pluperfect, making the participle agree if needed.",
+      "promptFr": "Il a relu la facture que le plombier lui ___ (laisser) sur la table de la cuisine.",
+      "answer": "avait laissée",
+      "accepted": [],
+      "strictAccents": false,
+      "feedback": {
+        "errorClass": "agreement",
+        "tagFr": "« que » = la facture, complément direct avant le verbe → accord",
+        "tagEn": "“que” = la facture, direct object before the verb → agreement",
+        "whyEn": "The subject of the relative clause is le plombier, so the auxiliary is avait. Que replaces la facture, a feminine singular direct object placed before the verb, and with avoir the participle agrees with it: laissée. The pronoun lui is indirect and does not affect the ending.",
+        "whyFr": "Le sujet de la relative est « le plombier » : l'auxiliaire est « avait ». « Que » remplace « la facture », complément direct féminin singulier placé avant le verbe : avec « avoir », le participe s'accorde, « laissée ». Le pronom « lui » est indirect et n'agit pas sur la terminaison.",
+        "moreExamples": [
+          {
+            "fr": "Le message que l'agence lui avait laissé datait de lundi.",
+            "noteEn": "masculine object → laissé",
+            "noteFr": "complément masculin → laissé"
+          },
+          {
+            "fr": "Le plombier lui avait laissé une facture salée.",
+            "noteEn": "object after the verb → no agreement",
+            "noteFr": "complément après le verbe → pas d'accord"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-x34",
+      "type": "clozeLemma",
+      "point": "pqp",
+      "difficulty": 3,
+      "instructionFr": "Complète avec le plus-que-parfait et accorde le participe si nécessaire.",
+      "instructionEn": "Fill in the blank with the pluperfect, making the participle agree if needed.",
+      "promptFr": "Mes colocataires ___ (se disputer) au sujet des charges bien avant mon arrivée.",
+      "answer": "s'étaient disputés",
+      "accepted": [],
+      "strictAccents": false,
+      "feedback": {
+        "errorClass": "agreement",
+        "tagFr": "Verbe pronominal → être + accord au masculin pluriel",
+        "tagEn": "Pronominal verb → être + masculine plural agreement",
+        "whyEn": "Se disputer is pronominal, so the auxiliary is être in the imparfait: s'étaient. The reflexive pronoun is the direct object and the subject mes colocataires is masculine plural, so the participle takes -s: disputés. Bien avant mon arrivée sets the pluperfect.",
+        "whyFr": "« Se disputer » est pronominal : l'auxiliaire est « être » à l'imparfait, « s'étaient ». Le pronom réfléchi est complément direct et le sujet « mes colocataires » est masculin pluriel : le participe prend un -s, « disputés ». « Bien avant mon arrivée » impose le plus-que-parfait.",
+        "moreExamples": [
+          {
+            "fr": "Elles s'étaient renseignées avant de signer.",
+            "noteEn": "feminine plural → renseignées",
+            "noteFr": "féminin pluriel → renseignées"
+          },
+          {
+            "fr": "Elles avaient renseigné le nouveau locataire.",
+            "noteEn": "non-pronominal → avoir, no agreement",
+            "noteFr": "verbe non pronominal → avoir, pas d'accord"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-x35",
+      "type": "transform",
+      "point": "pqp",
+      "difficulty": 2,
+      "instructionFr": "Réécris la phrase au plus-que-parfait.",
+      "instructionEn": "Rewrite the sentence in the pluperfect.",
+      "promptFr": "Réécris : « Elle a rendu les clés à l'agence. »",
+      "keyword": "avait",
+      "answer": "Elle avait rendu les clés à l'agence.",
+      "accepted": [],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "a → avait : seul l'auxiliaire change de temps",
+        "tagEn": "a → avait: only the auxiliary changes tense",
+        "whyEn": "Moving from the passé composé to the plus-que-parfait means putting the auxiliary into the imparfait: a rendu becomes avait rendu. Everything else is copied unchanged, including à l'agence with its grave accent — à is the preposition, while a without an accent is the verb.",
+        "whyFr": "Pour passer du passé composé au plus-que-parfait, on met l'auxiliaire à l'imparfait : « a rendu » devient « avait rendu ». Tout le reste est recopié à l'identique, y compris « à l'agence » avec son accent grave — « à » est la préposition, « a » sans accent est le verbe.",
+        "moreExamples": [
+          {
+            "fr": "Il a écrit au syndic. → Il avait écrit au syndic.",
+            "noteEn": "a → avait",
+            "noteFr": "a → avait"
+          },
+          {
+            "fr": "Elle est allée à la mairie. → Elle était allée à la mairie.",
+            "noteEn": "est → était, agreement kept",
+            "noteFr": "est → était, accord conservé"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-x36",
+      "type": "transform",
+      "point": "pqp",
+      "difficulty": 3,
+      "instructionFr": "Relie les deux phrases avec « quand » : mets l'action la plus ancienne au plus-que-parfait.",
+      "instructionEn": "Join the two sentences with “quand”: put the earlier action into the pluperfect.",
+      "promptFr": "Relie : « Les déménageurs sont partis vers dix-sept heures. » + « Nous sommes revenus le soir. »",
+      "keyword": "étaient",
+      "answer": "Quand nous sommes revenus le soir, les déménageurs étaient déjà partis.",
+      "accepted": [
+        "Quand nous sommes revenus le soir, les déménageurs étaient partis.",
+        "Les déménageurs étaient déjà partis quand nous sommes revenus le soir.",
+        "Les déménageurs étaient partis quand nous sommes revenus le soir."
+      ],
+      "strictAccents": false,
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Repère au passé composé, action antérieure au plus-que-parfait",
+        "tagEn": "Reference point in the passé composé, earlier action in the pluperfect",
+        "whyEn": "The quand clause names the moment you look from — our return in the evening — and keeps the passé composé. The movers left before that, so their departure steps back into the plus-que-parfait: étaient partis, with être and a masculine plural agreement.",
+        "whyFr": "La proposition avec « quand » nomme le moment d'observation — notre retour le soir — et garde le passé composé. Les déménageurs sont partis avant : leur départ recule au plus-que-parfait, « étaient partis », avec « être » et un accord au masculin pluriel.",
+        "moreExamples": [
+          {
+            "fr": "Quand je suis rentré, les ouvriers étaient déjà descendus.",
+            "noteEn": "être + plural agreement",
+            "noteFr": "être + accord au pluriel"
+          },
+          {
+            "fr": "Quand je suis rentré, les ouvriers avaient déjà fini.",
+            "noteEn": "finir → avoir, invariable participle",
+            "noteFr": "finir → avoir, participe invariable"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-x37",
+      "type": "errorCorrect",
+      "point": "pqp",
+      "difficulty": 3,
+      "instructionFr": "Trouve le groupe verbal incorrect et corrige-le.",
+      "instructionEn": "Find the incorrect verb group and correct it.",
+      "promptFr": "Le syndic nous a dit que l'ascenseur est tombé en panne deux fois avant notre emménagement.",
+      "errorSpan": "est tombé",
+      "fix": "était tombé",
+      "fixAccepted": [],
+      "strictAccents": false,
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Discours rapporté au passé + « avant » → plus-que-parfait",
+        "tagEn": "Reported past speech + “avant” → pluperfect",
+        "whyEn": "The reporting verb a dit is in the past, and avant notre emménagement places the breakdowns earlier still, so the subordinate verb must step back one tense: était tombé. The auxiliary stays être, because tomber is a movement verb, and the agreement with the masculine singular subject is unchanged.",
+        "whyFr": "Le verbe introducteur « a dit » est au passé, et « avant notre emménagement » situe les pannes encore avant : le verbe de la subordonnée doit reculer d'un temps, « était tombé ». L'auxiliaire reste « être », car « tomber » est un verbe de déplacement, et l'accord au masculin singulier ne change pas.",
+        "moreExamples": [
+          {
+            "fr": "Il nous a dit que la chaudière était tombée en panne en janvier.",
+            "noteEn": "feminine subject → tombée",
+            "noteFr": "sujet féminin → tombée"
+          },
+          {
+            "fr": "Il nous dit que la chaudière est tombée en panne ce matin.",
+            "noteEn": "present reporting verb → passé composé",
+            "noteFr": "verbe introducteur au présent → passé composé"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-x38",
+      "type": "translate",
+      "point": "pqp",
+      "difficulty": 3,
+      "instructionFr": "Traduis la phrase en français.",
+      "instructionEn": "Translate the sentence into French.",
+      "promptFr": "Traduis : « We had visited three flats before we found this studio. »",
+      "answer": "Nous avions visité trois appartements avant de trouver ce studio.",
+      "accepted": [
+        "On avait visité trois appartements avant de trouver ce studio.",
+        "Avant de trouver ce studio, nous avions visité trois appartements.",
+        "Avant de trouver ce studio, on avait visité trois appartements."
+      ],
+      "strictAccents": false,
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "« had visited » → avions visité ; « before we found » → avant de trouver",
+        "tagEn": "“had visited” → avions visité; “before we found” → avant de trouver",
+        "whyEn": "Had + participle becomes the plus-que-parfait avions visité, with avoir and an invariable participle. When the two clauses share the same subject, French prefers avant de + infinitive to a full clause, so before we found becomes avant de trouver rather than avant que nous trouvions.",
+        "whyFr": "« Had + participe » devient le plus-que-parfait « avions visité », avec « avoir » et un participe invariable. Quand les deux propositions ont le même sujet, le français préfère « avant de » + infinitif à une subordonnée complète : « before we found » devient « avant de trouver ».",
+        "moreExamples": [
+          {
+            "fr": "Ils avaient attendu six mois avant de trouver une colocation.",
+            "noteEn": "same subject → avant de + infinitive",
+            "noteFr": "même sujet → avant de + infinitif"
+          },
+          {
+            "fr": "Ils avaient tout emballé avant l'arrivée du camion.",
+            "noteEn": "avant + noun phrase",
+            "noteFr": "avant + groupe nominal"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-x39",
+      "type": "dictation",
+      "point": "pqp",
+      "difficulty": 2,
+      "instructionFr": "Écoute et écris la phrase exactement.",
+      "instructionEn": "Listen and write the sentence exactly as you hear it.",
+      "promptFr": "Écoute l'enregistrement et écris la phrase que tu entends.",
+      "answer": "Elle était déjà passée à l'agence pour signer le bail.",
+      "accepted": [],
+      "strictAccents": true,
+      "homophoneStrict": true,
+      "audio": "audio/b11-m02/b11-m02-x39.mp3",
+      "audioSlow": "audio/b11-m02/b11-m02-x39-slow.mp3",
+      "maxReplays": 3,
+      "tts": {
+        "text": "Elle était déjà passée à l'agence pour signer le bail.",
+        "voice": "henri",
+        "slow": true
+      },
+      "feedback": {
+        "errorClass": "agreement",
+        "tagFr": "« passer » sans complément → être + accord : était passée",
+        "tagEn": "“passer” with no object → être + agreement: était passée",
+        "whyEn": "Here passer means to drop by, with no direct object, so it takes être and the participle agrees with the feminine subject: passée. Two spellings to watch: à l'agence keeps its grave accent, and signer is an infinitive after pour, so it ends in -er, not -é.",
+        "whyFr": "Ici, « passer » signifie « se rendre quelque part », sans complément direct : il prend « être » et le participe s'accorde avec le sujet féminin, « passée ». Attention à deux orthographes : « à l'agence » garde son accent grave, et « signer » est un infinitif après « pour », donc en -er, pas en -é.",
+        "moreExamples": [
+          {
+            "fr": "Elle était passée chez le syndic avant midi.",
+            "noteEn": "passer without object → être",
+            "noteFr": "passer sans complément → être"
+          },
+          {
+            "fr": "Elle avait passé un coup de fil au syndic.",
+            "noteEn": "passer + direct object → avoir",
+            "noteFr": "passer + complément direct → avoir"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m02-x40",
+      "type": "cloze",
+      "point": "pc-vs-imp",
+      "difficulty": 3,
+      "listeningSet": "b11-m02-l2",
+      "instructionFr": "Écoute le message, puis complète avec l'auxiliaire que tu entends.",
+      "instructionEn": "Listen to the message, then fill in the auxiliary you hear.",
+      "promptFr": "« Quand notre technicien ___ passé lundi, il a vu que le propriétaire avait déjà remplacé la chaudière. »",
+      "answer": "est",
+      "accepted": [],
+      "strictAccents": false,
+      "audio": "audio/b11-m02/b11-m02-l2.mp3",
+      "audioSlow": "audio/b11-m02/b11-m02-l2-slow.mp3",
+      "maxReplays": 3,
+      "tts": null,
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Visite datée (« lundi ») → passé composé avec « être »",
+        "tagEn": "Dated visit (“lundi”) → passé composé with être",
+        "whyEn": "The technician's visit is the single dated event the rest of the message is measured against, so it stays on the story line and takes the passé composé, not the imparfait. Passer used here without a direct object takes être, which gives est passé. An imparfait (passait) would turn the visit into a repeated habit, and était passé would push it back before some other past moment, leaving avait déjà remplacé with nothing to be earlier than.",
+        "whyFr": "La visite du technicien est le fait daté par rapport auquel tout le message se situe : elle reste sur la ligne du récit et prend le passé composé, pas l'imparfait. Ici, « passer » n'a pas de complément direct : il se conjugue avec « être », d'où « est passé ». Un imparfait (« passait ») ferait de cette visite une habitude, et « était passé » la ferait reculer avant un autre moment passé, si bien que « avait déjà remplacé » n'aurait plus de repère.",
+        "moreExamples": [
+          {
+            "fr": "Le syndic est passé mardi pour relever les compteurs.",
+            "noteEn": "one dated event, passer with no object → est passé",
+            "noteFr": "un fait daté, passer sans complément → est passé"
+          },
+          {
+            "fr": "Le syndic passait tous les mardis à la même heure.",
+            "noteEn": "repeated habit → imparfait",
+            "noteFr": "habitude répétée → imparfait"
+          }
+        ]
+      }
+    }
+  ]
+}

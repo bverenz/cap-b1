@@ -1,0 +1,2103 @@
+{
+  "id": "b11-m07",
+  "tier": "b11",
+  "titleFr": "Le genre et les accords",
+  "titleEn": "Gender and agreement",
+  "grammarPoints": ["genre", "accord"],
+  "canDoFr": "Je peux deviner le genre d'un nom grâce à sa terminaison, reconnaître les noms qui commencent par une voyelle, et accorder correctement les adjectifs et les participes passés quand je parle de cuisine et de nourriture.",
+  "canDoEn": "I can predict a noun's gender from its ending, handle nouns that begin with a vowel, and make adjectives and past participles agree correctly when I talk about food and cooking.",
+  "domain": "nourriture",
+  "lesson": [
+    {
+      "kind": "pretest",
+      "titleFr": "Avant de commencer",
+      "titleEn": "Before we start",
+      "itemIds": ["b11-m07-i01", "b11-m07-i02", "b11-m07-i03", "b11-m07-i04"]
+    },
+    {
+      "kind": "rule",
+      "titleFr": "Les terminaisons qui trahissent le genre",
+      "titleEn": "The endings that give the gender away",
+      "bodyEn": "French nouns have no natural gender, but their ENDING is a strong predictor — reliable enough to guess right most of the time. Feminine endings: -tion / -sion (la portion, la dégustation, la décision), -té (la qualité), -ette (la recette), -ure (la confiture), -ance / -ence (la balance), -ée (l'entrée, la purée). Masculine endings: -age (le fromage, le potage), -eau (le gâteau, le couteau), -isme, -ment (le piment), -oir (le tiroir), -on (le citron). Careful with plain -son: it is NOT a family. La cuisson, la boisson and la saison are feminine, but le poisson, le poison and le buisson are masculine, so those words are learned one by one. Learn the other exception lists too: le musée, le lycée, le trophée despite -ée; la page, la plage, l'image, la cage despite -age; l'eau and la peau despite -eau.",
+      "bodyFr": "En français, le genre d'un nom se devine très souvent grâce à sa terminaison. Sont féminins : -tion et -sion (la portion, la dégustation), -té (la qualité), -ette (la recette), -ure (la confiture), -ance et -ence (la balance, la différence), -ée (l'entrée). Sont masculins : -age (le fromage), -eau (le gâteau), -isme, -ment (le piment), -oir (le tiroir), -on (le citron). Attention, -son n'est pas une famille sûre : la cuisson et la boisson sont féminines, mais le poisson et le buisson sont masculins ; ces mots-là s'apprennent un par un. Retiens aussi les exceptions : le musée et le lycée sont masculins, mais la page, la plage et l'image sont féminines, et l'eau est féminine malgré son -eau.",
+      "examples": [
+        { "fr": "La cuisson du poisson demande beaucoup d'attention.", "en": "Cooking the fish takes a lot of attention.", "highlight": "La cuisson" },
+        { "fr": "Même terminaison, genres opposés : la cuisson est féminine, le poisson est masculin.", "en": "Same ending, opposite genders: la cuisson is feminine, le poisson is masculine.", "highlight": "la cuisson / le poisson" },
+        { "fr": "Ce gâteau au chocolat est vraiment excellent.", "en": "This chocolate cake is really excellent.", "highlight": "Ce gâteau" },
+        { "fr": "Je cherche une recette simple pour ce soir.", "en": "I'm looking for a simple recipe for tonight.", "highlight": "une recette" },
+        { "fr": "Attention : la page et l'image sont féminines malgré leur -age.", "en": "Careful: la page and l'image are feminine despite their -age.", "highlight": "la page" }
+      ],
+      "visual": "table"
+    },
+    {
+      "kind": "practice",
+      "titleFr": "Pratique 1 — les terminaisons",
+      "titleEn": "Practice 1 — endings",
+      "itemIds": ["b11-m07-i05", "b11-m07-i06", "b11-m07-i07", "b11-m07-i08", "b11-m07-i09", "b11-m07-i10", "b11-m07-i11", "b11-m07-i12"]
+    },
+    {
+      "kind": "rule",
+      "titleFr": "Les noms qui commencent par une voyelle : aucun indice",
+      "titleEn": "Nouns beginning with a vowel: no clue at all",
+      "bodyEn": "Before a vowel or a mute h, French elides the article: l'eau, l'huile, l'argent, l'oignon all look identical, so the usual le / la clue disappears. Worse, the possessive gives no help either — a feminine noun starting with a vowel takes mon, ton, son (mon assiette, son huile), exactly like a masculine one. Two things do work. First, the indefinite article: say un or une in your head (une orange, un abricot). Second, any adjective in the sentence: “l'eau est fraîche” proves feminine, “l'argent est cher” proves masculine. For food, memorise the frequent ones: feminine — l'eau, l'huile, l'orange, l'assiette, l'entrée, l'odeur; masculine — l'argent, l'ail, l'oignon, l'abricot, l'ananas, l'artichaut.",
+      "bodyFr": "Devant une voyelle ou un h muet, l'article s'élide : l'eau, l'huile, l'argent, l'oignon se ressemblent tous. Le possessif ne t'aide pas non plus : un nom féminin qui commence par une voyelle prend mon, ton, son (mon assiette, son huile). Deux astuces marchent vraiment. D'abord, l'article indéfini : dis « un » ou « une » dans ta tête (une orange, un abricot). Ensuite, l'adjectif : « l'eau est fraîche » montre le féminin, « l'argent est cher » montre le masculin. Enfin, apprends par cœur les mots fréquents de la cuisine.",
+      "examples": [
+        { "fr": "L'eau est déjà chaude, tu peux verser les pâtes.", "en": "The water is already hot, you can pour in the pasta.", "highlight": "chaude" },
+        { "fr": "Cette huile d'olive est excellente, mais elle est chère.", "en": "This olive oil is excellent, but it's expensive.", "highlight": "Cette huile" },
+        { "fr": "Un oignon, une orange : l'article indéfini révèle le genre.", "en": "Un oignon, une orange: the indefinite article reveals the gender.", "highlight": "Un / une" },
+        { "fr": "Mon assiette est vide, et pourtant « assiette » reste féminin.", "en": "My plate is empty, and yet “assiette” is still feminine.", "highlight": "Mon assiette" }
+      ],
+      "visual": "table"
+    },
+    {
+      "kind": "practice",
+      "titleFr": "Pratique 2 — voyelle initiale",
+      "titleEn": "Practice 2 — vowel-initial nouns",
+      "itemIds": ["b11-m07-i13", "b11-m07-i14", "b11-m07-i15", "b11-m07-i16", "b11-m07-i17", "b11-m07-i18", "b11-m07-i19", "b11-m07-i20"]
+    },
+    {
+      "kind": "rule",
+      "titleFr": "Les accords : adjectifs et participes passés",
+      "titleEn": "Agreement: adjectives and past participles",
+      "bodyEn": "Once you know a noun's gender, everything attached to it must agree. The regular pattern adds -e for the feminine and -s for the plural: un plat chaud → une soupe chaude → des soupes chaudes. Several frequent adjectives have an irregular feminine you simply have to know: blanc → blanche, frais → fraîche, sec → sèche, doux → douce, long → longue, gros → grosse, épais → épaisse, bon → bonne, beau → belle, nouveau → nouvelle, vieux → vieille. The same logic reaches the passé composé: with ÊTRE, the past participle agrees with the SUBJECT (elle est partie, elles sont arrivées, ils sont montés). With AVOIR there is no agreement with the subject — “elle a mangé”, never “elle a mangée”.",
+      "bodyFr": "Quand tu connais le genre d'un nom, tout ce qui l'accompagne doit s'accorder. En général, on ajoute -e au féminin et -s au pluriel : un plat chaud, une soupe chaude, des soupes chaudes. Certains adjectifs très fréquents ont un féminin irrégulier : blanc → blanche, frais → fraîche, sec → sèche, doux → douce, long → longue, gros → grosse, épais → épaisse, bon → bonne, beau → belle, nouveau → nouvelle, vieux → vieille. Au passé composé avec être, le participe s'accorde avec le sujet : elle est partie, elles sont arrivées. Avec avoir, il n'y a pas d'accord avec le sujet : elle a mangé.",
+      "examples": [
+        { "fr": "La crème est fraîche et la sauce est encore blanche.", "en": "The cream is fresh and the sauce is still white.", "highlight": "fraîche / blanche" },
+        { "fr": "Mes sœurs sont arrivées avec une grosse tarte aux pommes.", "en": "My sisters arrived with a big apple tart.", "highlight": "arrivées" },
+        { "fr": "Elle a préparé une soupe épaisse et très douce.", "en": "She made a thick, very mild soup.", "highlight": "épaisse / douce" },
+        { "fr": "Les baguettes sont sorties du four, elles sont encore chaudes.", "en": "The baguettes have come out of the oven, they're still hot.", "highlight": "sorties / chaudes" }
+      ],
+      "visual": "table"
+    },
+    {
+      "kind": "practice",
+      "titleFr": "Pratique 3 — les accords",
+      "titleEn": "Practice 3 — agreement",
+      "itemIds": ["b11-m07-i21", "b11-m07-i22", "b11-m07-i23", "b11-m07-i24", "b11-m07-i25", "b11-m07-i26", "b11-m07-i34", "b11-m07-i35"]
+    }
+  ],
+  "items": [
+    {
+      "id": "b11-m07-i01",
+      "type": "cloze",
+      "point": "genre",
+      "difficulty": 1,
+      "instructionFr": "Complète avec l'article défini qui convient. Regarde bien la terminaison du nom.",
+      "instructionEn": "Fill in the correct definite article. Look closely at the noun's ending.",
+      "promptFr": "___ cuisson des légumes dure environ vingt minutes.",
+      "answer": "La",
+      "accepted": [],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "gender",
+        "tagFr": "« La cuisson » : un féminin à retenir, pas une règle",
+        "tagEn": "“La cuisson”: a feminine to memorise, not a rule",
+        "whyEn": "“Cuisson” is feminine, so the definite article is “la”. Be careful, though: the ending -son predicts nothing. La cuisson and la boisson are feminine, but le poisson, le poison and le buisson end the same way and are masculine. The family you can really trust is -tion / -sion (la portion, la dégustation); “cuisson” is learned as a single word.",
+        "whyFr": "« Cuisson » est féminin : l'article défini est donc « la ». Attention cependant, la terminaison -son ne prédit rien. « La cuisson » et « la boisson » sont féminins, mais « le poisson », « le poison » et « le buisson » se terminent pareil et sont masculins. La famille vraiment fiable, c'est -tion / -sion (la portion, la dégustation) ; « cuisson », lui, s'apprend comme un mot isolé.",
+        "moreExamples": [
+          { "fr": "La portion est vraiment généreuse dans ce restaurant.", "noteEn": "-tion → feminine, a family you can trust", "noteFr": "-tion → féminin, une famille fiable" },
+          { "fr": "Ce poisson est délicieux, mais la boisson coûte cher.", "noteEn": "le poisson (m) vs la boisson (f): same ending, opposite genders", "noteFr": "le poisson (m) et la boisson (f) : même terminaison, genres opposés" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-i02",
+      "type": "cloze",
+      "point": "genre",
+      "difficulty": 1,
+      "instructionFr": "Complète avec l'article indéfini qui convient (un / une).",
+      "instructionEn": "Fill in the correct indefinite article (un / une).",
+      "promptFr": "Le boulanger a préparé ___ gâteau magnifique pour le mariage.",
+      "answer": "un",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "gender",
+        "tagFr": "Terminaison -eau → masculin",
+        "tagEn": "Ending -eau → masculine",
+        "whyEn": "Nouns ending in -eau are masculine: le gâteau, le couteau, le morceau. The adjective confirms it — “magnifique” is invariable in gender, but you would have written “magnifique” either way, so the ending is your only real clue here. Only l'eau and la peau break this rule.",
+        "whyFr": "Les noms en -eau sont masculins : le gâteau, le couteau, le morceau. Ici, l'adjectif « magnifique » ne change pas au féminin, donc la terminaison reste ton seul indice. Seuls « l'eau » et « la peau » échappent à cette règle.",
+        "moreExamples": [
+          { "fr": "Le serveur apporte un grand plateau de fromages.", "noteEn": "-eau → masculine", "noteFr": "-eau → masculin" },
+          { "fr": "Attention, l'eau est froide : c'est une exception féminine.", "noteEn": "exception: l'eau is feminine", "noteFr": "exception : l'eau est féminin" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-i03",
+      "type": "clozeLemma",
+      "point": "accord",
+      "difficulty": 2,
+      "instructionFr": "Mets l'adjectif entre parenthèses à la forme qui convient.",
+      "instructionEn": "Put the adjective in brackets into the right form.",
+      "promptFr": "Cette tarte aux pommes est vraiment ___ (délicieux).",
+      "answer": "délicieuse",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "agreement",
+        "tagFr": "Adjectif accordé avec un nom féminin singulier",
+        "tagEn": "Adjective agrees with a feminine singular noun",
+        "whyEn": "The adjective describes “tarte”, which is feminine and singular, so “délicieux” takes the feminine form “délicieuse”. Adjectives in -eux change to -euse in the feminine (heureux → heureuse, sérieux → sérieuse). The demonstrative “cette” already told you the noun is feminine.",
+        "whyFr": "L'adjectif décrit « tarte », un nom féminin singulier : « délicieux » devient donc « délicieuse ». Les adjectifs en -eux font leur féminin en -euse (heureux → heureuse, sérieux → sérieuse). Le démonstratif « cette » t'indiquait déjà que le nom était féminin.",
+        "moreExamples": [
+          { "fr": "Cette sauce est trop épaisse, ajoute un peu d'eau.", "noteEn": "épais → épaisse before a feminine noun", "noteFr": "épais → épaisse devant un nom féminin" },
+          { "fr": "Ce plat est délicieux, mais la soupe est encore meilleure.", "noteEn": "masculine plat → délicieux, no -e", "noteFr": "plat masculin → délicieux, sans -e" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-i04",
+      "type": "cloze",
+      "point": "genre",
+      "difficulty": 2,
+      "instructionFr": "Complète avec l'article indéfini qui convient (un / une).",
+      "instructionEn": "Fill in the correct indefinite article (un / une).",
+      "promptFr": "Dans le placard, il reste encore ___ oignon et deux tomates.",
+      "answer": "un",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "gender",
+        "tagFr": "« oignon » est masculin, même si l'article s'élide",
+        "tagEn": "“oignon” is masculine, even though the article elides",
+        "whyEn": "You almost always meet this word as “l'oignon”, where the elided article hides the gender completely. The indefinite article is the test that reveals it: “un oignon”. The ending -on also points to masculine (le citron, le poisson, le melon), which matches.",
+        "whyFr": "On rencontre presque toujours ce mot sous la forme « l'oignon », où l'article élidé cache totalement le genre. L'article indéfini sert justement de test : « un oignon ». La terminaison -on confirme le masculin (le citron, le poisson, le melon).",
+        "moreExamples": [
+          { "fr": "J'ai acheté un ananas et une orange au marché.", "noteEn": "un ananas (m) vs une orange (f)", "noteFr": "un ananas (m) et une orange (f)" },
+          { "fr": "Il faut une orange entière pour cette recette.", "noteEn": "vowel-initial but feminine", "noteFr": "voyelle initiale, mais féminin" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-i05",
+      "type": "cloze",
+      "point": "genre",
+      "difficulty": 1,
+      "instructionFr": "Complète avec l'article défini qui convient.",
+      "instructionEn": "Fill in the correct definite article.",
+      "promptFr": "___ fromage de chèvre se marie très bien avec le miel.",
+      "answer": "Le",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "gender",
+        "tagFr": "Terminaison -age → masculin",
+        "tagEn": "Ending -age → masculine",
+        "whyEn": "Nouns ending in -age are masculine: le fromage, le potage, le voyage, le message. The article is therefore “le”. Keep the short exception list separate in your memory: la page, la plage, l'image and la cage are feminine even though they end in -age.",
+        "whyFr": "Les noms en -age sont masculins : le fromage, le potage, le voyage, le message. L'article est donc « le ». Garde à part la petite liste d'exceptions : la page, la plage, l'image et la cage sont féminines malgré leur -age.",
+        "moreExamples": [
+          { "fr": "Le potage aux poireaux est prêt en vingt minutes.", "noteEn": "-age → masculine", "noteFr": "-age → masculin" },
+          { "fr": "La page de gauche donne la liste des ingrédients.", "noteEn": "exception: la page is feminine", "noteFr": "exception : la page est féminin" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-i06",
+      "type": "cloze",
+      "point": "genre",
+      "difficulty": 1,
+      "instructionFr": "Complète avec l'article défini qui convient.",
+      "instructionEn": "Fill in the correct definite article.",
+      "promptFr": "Le chef insiste beaucoup sur ___ qualité de ses produits.",
+      "answer": "la",
+      "accepted": [],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "gender",
+        "tagFr": "Terminaison -té → féminin",
+        "tagEn": "Ending -té → feminine",
+        "whyEn": "Abstract nouns in -té are feminine: la qualité, la quantité, la beauté, la liberté. So the article is “la”. This family is one of the most reliable in the language — you can trust it almost without exception in everyday vocabulary.",
+        "whyFr": "Les noms abstraits en -té sont féminins : la qualité, la quantité, la beauté, la liberté. L'article est donc « la ». C'est l'une des familles les plus fiables du français : dans le vocabulaire courant, il n'y a presque aucune exception.",
+        "moreExamples": [
+          { "fr": "La quantité de sucre est trop importante dans cette recette.", "noteEn": "-té → feminine", "noteFr": "-té → féminin" },
+          { "fr": "Le marché du samedi attire toute la ville.", "noteEn": "-ché is not -té: le marché stays masculine", "noteFr": "-ché n'est pas -té : le marché reste masculin" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-i07",
+      "type": "match",
+      "point": "genre",
+      "difficulty": 1,
+      "instructionFr": "Associe chaque nom à son genre, en t'appuyant sur sa terminaison.",
+      "instructionEn": "Match each noun to its gender, using its ending.",
+      "promptFr": "cuisson — gâteau — recette — fromage — qualité — piment",
+      "pairs": {
+        "cuisson": "féminin",
+        "gâteau": "masculin",
+        "recette": "féminin",
+        "fromage": "masculin",
+        "qualité": "féminin",
+        "piment": "masculin"
+      },
+      "feedback": {
+        "errorClass": "gender",
+        "tagFr": "Familles fiables : -ette, -té féminines ; -eau, -age, -ment masculines",
+        "tagEn": "Reliable families: -ette, -té feminine; -eau, -age, -ment masculine",
+        "whyEn": "Group the vocabulary by ending, not by meaning. Recette (-ette) and qualité (-té) are feminine because their families are; gâteau (-eau), fromage (-age) and piment (-ment) are masculine for the same reason. Cuisson is a different case: it is feminine, but its -son ending proves nothing, since le poisson and le buisson are masculine — that one is stored as a single word.",
+        "whyFr": "Classe le vocabulaire par terminaison, pas par sens. « Recette » (-ette) et « qualité » (-té) sont féminins parce que leur famille l'est ; « gâteau » (-eau), « fromage » (-age) et « piment » (-ment) sont masculins pour la même raison. « Cuisson » est un cas à part : il est féminin, mais sa terminaison -son ne prouve rien, puisque « le poisson » et « le buisson » sont masculins — ce mot-là se retient tout seul.",
+        "moreExamples": [
+          { "fr": "Une assiette, une omelette, une baguette : -ette est féminin.", "noteEn": "-ette → feminine", "noteFr": "-ette → féminin" },
+          { "fr": "Un piment, un aliment, un condiment : -ment est masculin.", "noteEn": "-ment → masculine", "noteFr": "-ment → masculin" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-i08",
+      "type": "errorCorrect",
+      "point": "genre",
+      "difficulty": 2,
+      "instructionFr": "Repère le mot qui ne va pas et corrige-le.",
+      "instructionEn": "Spot the word that is wrong and correct it.",
+      "promptFr": "Corrige la phrase : « Le confiture de fraises est beaucoup trop sucrée. »",
+      "errorSpan": "Le",
+      "fix": "La",
+      "fixAccepted": [],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "gender",
+        "tagFr": "-ure → féminin : la confiture",
+        "tagEn": "-ure → feminine: la confiture",
+        "whyEn": "Nouns ending in -ure are feminine: la confiture, la voiture, la nature, la culture. The rest of the sentence already proves it — the adjective is written “sucrée”, with a feminine -e, so the article cannot be “le”. When an adjective and an article disagree in a sentence, one of them is the error.",
+        "whyFr": "Les noms en -ure sont féminins : la confiture, la voiture, la nature, la culture. Le reste de la phrase le prouve déjà : l'adjectif est écrit « sucrée », avec un -e du féminin. L'article ne peut donc pas être « le ». Quand l'article et l'adjectif ne s'accordent pas entre eux, l'un des deux est fautif.",
+        "moreExamples": [
+          { "fr": "La confiture d'abricots est meilleure que la confiture de fraises.", "noteEn": "-ure → feminine", "noteFr": "-ure → féminin" },
+          { "fr": "Le beurre est salé, mais la crème est douce.", "noteEn": "le beurre (m) vs la crème (f)", "noteFr": "le beurre (m) et la crème (f)" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-i09",
+      "type": "cloze",
+      "point": "genre",
+      "difficulty": 2,
+      "instructionFr": "Complète avec l'article indéfini qui convient (un / une).",
+      "instructionEn": "Fill in the correct indefinite article (un / une).",
+      "promptFr": "Pour commencer, nous avons commandé ___ potage aux légumes.",
+      "answer": "un",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "gender",
+        "tagFr": "-age → masculin : un potage",
+        "tagEn": "-age → masculine: un potage",
+        "whyEn": "“Potage” belongs to the -age family, which is masculine, so the indefinite article is “un”. Turkish and English speakers often reach for “une” because the word means “soup”, and “soupe” happens to be feminine — but gender follows the French word, never the translation.",
+        "whyFr": "« Potage » appartient à la famille -age, qui est masculine : l'article indéfini est donc « un ». On dit souvent « une » par influence du mot « soupe », qui est féminin — mais le genre suit le mot français, jamais sa traduction.",
+        "moreExamples": [
+          { "fr": "Un potage chaud, une soupe froide : deux genres différents.", "noteEn": "same idea, opposite genders", "noteFr": "même idée, genres opposés" },
+          { "fr": "Le fromage et le laitage viennent de la même ferme.", "noteEn": "-age → masculine", "noteFr": "-age → masculin" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-i10",
+      "type": "cloze",
+      "point": "genre",
+      "difficulty": 2,
+      "instructionFr": "Complète avec l'article défini qui convient. Attention, ce nom est une exception.",
+      "instructionEn": "Fill in the correct definite article. Careful — this noun is an exception.",
+      "promptFr": "Sur ___ page de gauche, tu trouveras la recette du gratin.",
+      "answer": "la",
+      "accepted": [],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "gender",
+        "tagFr": "Exception : la page est féminin malgré -age",
+        "tagEn": "Exception: la page is feminine despite -age",
+        "whyEn": "The -age family is masculine, but a small group of very common words breaks the rule: la page, la plage, l'image, la cage, la nage. They have to be learned as a block, because the ending will actively mislead you. Everything else in -age (le fromage, le voyage, le message) stays masculine.",
+        "whyFr": "La famille -age est masculine, mais un petit groupe de mots très fréquents fait exception : la page, la plage, l'image, la cage, la nage. Il faut les apprendre en bloc, car la terminaison t'induit ici en erreur. Tout le reste en -age (le fromage, le voyage, le message) reste masculin.",
+        "moreExamples": [
+          { "fr": "L'image du plat sur le menu était très appétissante.", "noteEn": "l'image is feminine (exception)", "noteFr": "l'image est féminin (exception)" },
+          { "fr": "Le message du chef était clair : pas de sucre ajouté.", "noteEn": "regular -age → masculine", "noteFr": "-age régulier → masculin" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-i11",
+      "type": "translate",
+      "point": "genre",
+      "difficulty": 2,
+      "instructionFr": "Traduis la phrase en français.",
+      "instructionEn": "Translate the sentence into French.",
+      "promptFr": "Traduis : “The flour is on the table.”",
+      "answer": "La farine est sur la table.",
+      "accepted": ["La farine se trouve sur la table."],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "gender",
+        "tagFr": "-ine → féminin : la farine",
+        "tagEn": "-ine → feminine: la farine",
+        "whyEn": "English “the” gives no gender information, so you have to supply it yourself: “farine” ends in -ine and is feminine, hence “la farine”. Watch the accents too — “sur” without a circumflex means “on”, while “sûr” means “sure”; and “la” without an accent is the article, while “là” means “there”.",
+        "whyFr": "En anglais, « the » ne donne aucune information de genre : c'est à toi de la fournir. « Farine » se termine par -ine et se dit « la farine ». Surveille aussi les accents : « sur » sans accent veut dire « on », « sûr » veut dire « certain » ; et « la » sans accent est l'article, alors que « là » signifie « à cet endroit ».",
+        "moreExamples": [
+          { "fr": "La cuisine est petite, mais la table est immense.", "noteEn": "two feminine nouns in a row", "noteFr": "deux noms féminins de suite" },
+          { "fr": "Le sucre est sur l'étagère, à côté de la farine.", "noteEn": "le sucre (m) vs la farine (f)", "noteFr": "le sucre (m) et la farine (f)" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-i12",
+      "type": "dictation",
+      "point": "genre",
+      "difficulty": 2,
+      "instructionFr": "Écoute, puis écris la phrase exactement comme tu l'entends.",
+      "instructionEn": "Listen, then write the sentence exactly as you hear it.",
+      "promptFr": "Écris la phrase que tu entends.",
+      "answer": "La cuisson du poisson est délicate, il faut surveiller la casserole.",
+      "accepted": [],
+      "strictAccents": true,
+      "homophoneStrict": true,
+      "audio": "audio/b11-m07/b11-m07-i12.mp3",
+      "audioSlow": "audio/b11-m07/b11-m07-i12-slow.mp3",
+      "maxReplays": 3,
+      "tts": { "text": "La cuisson du poisson est délicate, il faut surveiller la casserole.", "voice": "denise", "slow": true },
+      "feedback": {
+        "errorClass": "gender",
+        "tagFr": "La cuisson (féminin) → l'adjectif « délicate » l'entend",
+        "tagEn": "La cuisson (feminine) → the adjective “délicate” hears it",
+        "whyEn": "Two gender decisions are audible here. “La cuisson” is feminine — a word you simply have to know, because the ending is no guide: “poisson”, standing right next to it in the same sentence, is masculine. The adjective confirms the feminine: you can hear the final [t] of “délicate”, which a masculine “délicat” would not have. Note also “du poisson” — “de + le” contracts to “du” because “poisson” is masculine.",
+        "whyFr": "Deux décisions de genre s'entendent ici. « La cuisson » est féminin — un mot à connaître, car la terminaison ne sert de guide à rien : « poisson », juste à côté dans la même phrase, est masculin. L'adjectif confirme le féminin : on entend le [t] final de « délicate », qu'un masculin « délicat » n'aurait pas. Remarque aussi « du poisson » : « de + le » devient « du » parce que « poisson » est masculin.",
+        "moreExamples": [
+          { "fr": "La sauce est délicate à réussir, mais le plat est simple.", "noteEn": "délicate (f) vs simple (invariable)", "noteFr": "délicate (f) et simple (invariable)" },
+          { "fr": "Le goût du citron domine dans cette recette.", "noteEn": "du = de + le, masculine", "noteFr": "du = de + le, masculin" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-i13",
+      "type": "cloze",
+      "point": "genre",
+      "difficulty": 1,
+      "instructionFr": "Complète avec l'article indéfini qui convient (un / une).",
+      "instructionEn": "Fill in the correct indefinite article (un / une).",
+      "promptFr": "Il faut ajouter ___ oignon coupé en petits morceaux.",
+      "answer": "un",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "gender",
+        "tagFr": "Voyelle initiale : « un oignon » révèle le masculin",
+        "tagEn": "Vowel-initial: “un oignon” reveals the masculine",
+        "whyEn": "With “l'oignon” you can never see the gender, but the participle here does the job: “coupé” has no final -e, so the noun is masculine. The indefinite article “un” is the form that makes the gender visible, and it is the form to store in your memory.",
+        "whyFr": "Avec « l'oignon », le genre reste invisible ; mais ici, le participe le montre : « coupé » n'a pas de -e final, donc le nom est masculin. C'est l'article indéfini « un » qui rend le genre visible : c'est cette forme qu'il faut mémoriser.",
+        "moreExamples": [
+          { "fr": "Un oignon émincé, une échalote hachée : deux genres différents.", "noteEn": "un oignon (m) vs une échalote (f)", "noteFr": "un oignon (m) et une échalote (f)" },
+          { "fr": "L'ail écrasé donne plus de goût que l'ail entier.", "noteEn": "l'ail is masculine (écrasé, entier)", "noteFr": "l'ail est masculin (écrasé, entier)" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-i14",
+      "type": "cloze",
+      "point": "genre",
+      "difficulty": 2,
+      "instructionFr": "Complète avec l'article indéfini qui convient (un / une).",
+      "instructionEn": "Fill in the correct indefinite article (un / une).",
+      "promptFr": "Dans le frigo, il y a encore ___ orange et deux yaourts.",
+      "answer": "une",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "gender",
+        "tagFr": "« orange » est féminin : une orange",
+        "tagEn": "“orange” is feminine: une orange",
+        "whyEn": "“Orange” starts with a vowel, so you normally only ever see “l'orange” and the gender stays hidden. It is feminine: “une orange”, “l'orange est mûre”. Compare with the other vowel-initial fruits, which are masculine: un abricot, un ananas, un avocat.",
+        "whyFr": "« Orange » commence par une voyelle : on ne voit donc presque jamais que « l'orange », et le genre reste caché. Ce mot est féminin : « une orange », « l'orange est mûre ». Compare avec les autres fruits à voyelle initiale, qui sont masculins : un abricot, un ananas, un avocat.",
+        "moreExamples": [
+          { "fr": "Cette orange est très juteuse, prends-en une autre.", "noteEn": "cette / juteuse → feminine", "noteFr": "cette / juteuse → féminin" },
+          { "fr": "Cet abricot est encore vert, attends deux jours.", "noteEn": "cet + vert → masculine", "noteFr": "cet + vert → masculin" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-i15",
+      "type": "clozeLemma",
+      "point": "genre",
+      "difficulty": 2,
+      "instructionFr": "Mets l'adjectif entre parenthèses à la forme qui convient : il va te révéler le genre du nom.",
+      "instructionEn": "Put the adjective in brackets into the right form — it will reveal the noun's gender.",
+      "promptFr": "L'eau du robinet n'est pas assez ___ (froid) pour cette salade.",
+      "answer": "froide",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "gender",
+        "tagFr": "L'eau est féminin, malgré son -eau",
+        "tagEn": "L'eau is feminine, despite its -eau",
+        "whyEn": "Two traps meet in this word. The article is elided (l'eau), so it gives nothing away, and the ending -eau normally signals masculine. Yet “eau” is feminine — one of only two exceptions with “la peau”. The adjective is the proof you can hear and see: “froide”, with a final -e.",
+        "whyFr": "Deux pièges se rencontrent dans ce mot. L'article est élidé (l'eau) et ne dit rien, et la terminaison -eau annonce normalement le masculin. Pourtant, « eau » est féminin : c'est l'une des deux seules exceptions, avec « la peau ». L'adjectif en donne la preuve : « froide », avec un -e final.",
+        "moreExamples": [
+          { "fr": "L'eau est bouillante, fais attention en versant.", "noteEn": "bouillante → feminine", "noteFr": "bouillante → féminin" },
+          { "fr": "Le gâteau est encore chaud, laisse-le refroidir.", "noteEn": "regular -eau → masculine", "noteFr": "-eau régulier → masculin" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-i16",
+      "type": "cloze",
+      "point": "genre",
+      "difficulty": 2,
+      "instructionFr": "Complète avec l'article indéfini qui convient (un / une).",
+      "instructionEn": "Fill in the correct indefinite article (un / une).",
+      "promptFr": "Il me faut ___ assiette propre pour servir le fromage.",
+      "answer": "une",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "gender",
+        "tagFr": "-ette → féminin, même après élision : une assiette",
+        "tagEn": "-ette → feminine, even after elision: une assiette",
+        "whyEn": "“Assiette” ends in -ette, a solidly feminine family (la recette, l'omelette, la baguette), so it is “une assiette”. The elided form “l'assiette” hides that, and so does the possessive: French says “mon assiette”, not “ma assiette”, because “ma” cannot stand before a vowel — the word stays feminine all the same.",
+        "whyFr": "« Assiette » se termine par -ette, une famille nettement féminine (la recette, l'omelette, la baguette) : on dit donc « une assiette ». La forme élidée « l'assiette » le cache, et le possessif aussi : on dit « mon assiette » et non « ma assiette », car « ma » est impossible devant une voyelle. Le mot reste pourtant féminin.",
+        "moreExamples": [
+          { "fr": "Mon assiette est vide, mais le mot reste féminin.", "noteEn": "mon + feminine noun before a vowel", "noteFr": "mon + nom féminin devant voyelle" },
+          { "fr": "Une omelette aux herbes, c'est parfait pour ce soir.", "noteEn": "-ette → feminine", "noteFr": "-ette → féminin" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-i17",
+      "type": "errorCorrect",
+      "point": "genre",
+      "difficulty": 3,
+      "instructionFr": "Repère le mot qui ne va pas et corrige-le.",
+      "instructionEn": "Spot the word that is wrong and correct it.",
+      "promptFr": "Corrige la phrase : « Il a rapporté un huile d'olive excellente de son voyage. »",
+      "errorSpan": "un",
+      "fix": "une",
+      "fixAccepted": [],
+      "feedback": {
+        "errorClass": "gender",
+        "tagFr": "« huile » est féminin : une huile",
+        "tagEn": "“huile” is feminine: une huile",
+        "whyEn": "“Huile” begins with a mute h, so you almost always see “l'huile” and never meet a visible article. It is feminine: “une huile”, “l'huile est chère”. The sentence contradicts itself — the adjective is “excellente”, with a feminine -e, so the article “un” must be the mistake.",
+        "whyFr": "« Huile » commence par un h muet : on voit presque toujours « l'huile » et jamais d'article visible. Ce mot est féminin : « une huile », « l'huile est chère ». La phrase se contredit : l'adjectif « excellente » porte un -e du féminin, donc c'est l'article « un » qui est fautif.",
+        "moreExamples": [
+          { "fr": "Cette huile de noisette est douce et parfumée.", "noteEn": "cette / douce → feminine", "noteFr": "cette / douce → féminin" },
+          { "fr": "Cet artichaut est trop petit pour être farci.", "noteEn": "cet artichaut → masculine", "noteFr": "cet artichaut → masculin" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-i18",
+      "type": "cloze",
+      "point": "genre",
+      "difficulty": 2,
+      "instructionFr": "Complète avec l'article indéfini qui convient (un / une).",
+      "instructionEn": "Fill in the correct indefinite article (un / une).",
+      "promptFr": "Prends ___ abricot dans le panier, ils sont bien mûrs.",
+      "answer": "un",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "gender",
+        "tagFr": "« abricot » est masculin : un abricot",
+        "tagEn": "“abricot” is masculine: un abricot",
+        "whyEn": "“Abricot” is another vowel-initial noun where “l'” tells you nothing. It is masculine, and the sentence confirms it: the plural pronoun in “ils sont bien mûrs” refers back to the apricots, with a masculine adjective. Store the pair: un abricot (m) against une orange (f).",
+        "whyFr": "« Abricot » est encore un nom à voyelle initiale, où « l' » ne t'apprend rien. Il est masculin, et la phrase le confirme : « ils sont bien mûrs » reprend les abricots avec un adjectif masculin. Retiens la paire : un abricot (m) face à une orange (f).",
+        "moreExamples": [
+          { "fr": "Un abricot bien mûr n'a pas besoin de sucre.", "noteEn": "mûr → masculine", "noteFr": "mûr → masculin" },
+          { "fr": "Une orange bien mûre se pèle facilement.", "noteEn": "mûre → feminine", "noteFr": "mûre → féminin" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-i19",
+      "type": "dictation",
+      "point": "genre",
+      "difficulty": 3,
+      "instructionFr": "Écoute, puis écris la phrase exactement comme tu l'entends.",
+      "instructionEn": "Listen, then write the sentence exactly as you hear it.",
+      "promptFr": "Écris la phrase que tu entends.",
+      "answer": "Tu as mis un oignon, de l'ail et une orange dans la salade ?",
+      "accepted": [],
+      "strictAccents": true,
+      "homophoneStrict": true,
+      "audio": "audio/b11-m07/b11-m07-i19.mp3",
+      "audioSlow": "audio/b11-m07/b11-m07-i19-slow.mp3",
+      "maxReplays": 3,
+      "tts": { "text": "Tu as mis un oignon, de l'ail et une orange dans la salade ?", "voice": "henri", "slow": true },
+      "feedback": {
+        "errorClass": "gender",
+        "tagFr": "Trois noms à voyelle initiale, trois articles différents",
+        "tagEn": "Three vowel-initial nouns, three different articles",
+        "whyEn": "This sentence lines up the whole difficulty: “un oignon” (masculine), “de l'ail” (masculine, but elided so invisible) and “une orange” (feminine). Only the indefinite articles let you hear the gender; “l'ail” gives nothing away and has to be known. Notice too that “as” is the verb avoir, not the preposition “à”.",
+        "whyFr": "Cette phrase réunit toute la difficulté : « un oignon » (masculin), « de l'ail » (masculin, mais élidé donc invisible) et « une orange » (féminin). Seuls les articles indéfinis laissent entendre le genre ; « l'ail » ne dit rien et doit être connu par cœur. Remarque aussi que « as » est le verbe avoir, pas la préposition « à ».",
+        "moreExamples": [
+          { "fr": "L'ail nouveau est plus doux que l'ail sec.", "noteEn": "l'ail masculine (nouveau, sec)", "noteFr": "l'ail masculin (nouveau, sec)" },
+          { "fr": "Une orange pressée, un jus d'orange : même fruit, formes différentes.", "noteEn": "une orange (f), un jus (m)", "noteFr": "une orange (f), un jus (m)" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-i20",
+      "type": "translate",
+      "point": "genre",
+      "difficulty": 3,
+      "instructionFr": "Traduis la phrase en français.",
+      "instructionEn": "Translate the sentence into French.",
+      "promptFr": "Traduis : “The water is cold but the oil is still hot.”",
+      "answer": "L'eau est froide mais l'huile est encore chaude.",
+      "accepted": ["L'eau est froide mais l'huile est toujours chaude."],
+      "feedback": {
+        "errorClass": "gender",
+        "tagFr": "Deux noms élidés, deux adjectifs au féminin",
+        "tagEn": "Two elided nouns, two feminine adjectives",
+        "whyEn": "Neither article shows the gender here — both nouns elide to “l'”. But both are feminine, so the adjectives must carry the mark: “froide” and “chaude”, each with a final -e. Writing “froid” or “chaud” would be the classic sign that the learner assumed masculine because the article looked neutral.",
+        "whyFr": "Aucun article ne montre le genre ici : les deux noms s'élident en « l' ». Mais les deux sont féminins, donc ce sont les adjectifs qui portent la marque : « froide » et « chaude », avec un -e final. Écrire « froid » ou « chaud » serait le signe classique qu'on a supposé le masculin parce que l'article semblait neutre.",
+        "moreExamples": [
+          { "fr": "L'entrée était froide et l'assiette était sale.", "noteEn": "two feminine vowel-initial nouns", "noteFr": "deux noms féminins à voyelle initiale" },
+          { "fr": "L'argent est cher et l'ananas est mûr.", "noteEn": "two masculine vowel-initial nouns", "noteFr": "deux noms masculins à voyelle initiale" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-i21",
+      "type": "clozeLemma",
+      "point": "accord",
+      "difficulty": 1,
+      "instructionFr": "Mets l'adjectif entre parenthèses à la forme qui convient.",
+      "instructionEn": "Put the adjective in brackets into the right form.",
+      "promptFr": "Goûte vite : la crème est encore ___ (frais).",
+      "answer": "fraîche",
+      "accepted": ["fraiche"],
+      "feedback": {
+        "errorClass": "agreement",
+        "tagFr": "Féminin irrégulier : frais → fraîche",
+        "tagEn": "Irregular feminine: frais → fraîche",
+        "whyEn": "“Crème” is feminine, so the adjective must agree — but “frais” does not simply add an -e. Its feminine is “fraîche”, with a circumflex and an added -ch-. A handful of very frequent adjectives behave this way: blanc → blanche, sec → sèche, doux → douce, long → longue.",
+        "whyFr": "« Crème » est féminin, donc l'adjectif s'accorde — mais « frais » ne prend pas simplement un -e. Son féminin est « fraîche », avec un accent circonflexe et un -ch-. Quelques adjectifs très fréquents fonctionnent ainsi : blanc → blanche, sec → sèche, doux → douce, long → longue.",
+        "moreExamples": [
+          { "fr": "Les herbes sont fraîches, je viens de les couper.", "noteEn": "feminine plural → fraîches", "noteFr": "féminin pluriel → fraîches" },
+          { "fr": "Le poisson est frais, il arrive du port.", "noteEn": "masculine → frais, unchanged", "noteFr": "masculin → frais, sans changement" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-i22",
+      "type": "transform",
+      "point": "accord",
+      "difficulty": 2,
+      "instructionFr": "Réécris la phrase au féminin.",
+      "instructionEn": "Rewrite the sentence in the feminine.",
+      "promptFr": "Mets au féminin : « Le serveur est nouveau et très gentil. »",
+      "keyword": "nouvelle",
+      "answer": "La serveuse est nouvelle et très gentille.",
+      "accepted": [],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "agreement",
+        "tagFr": "Chaîne d'accords : article + nom + deux adjectifs",
+        "tagEn": "Agreement chain: article + noun + two adjectives",
+        "whyEn": "Changing the subject's gender forces every linked word to follow. The article becomes “la”, the noun becomes “serveuse”, and both adjectives change: “nouveau” has the irregular feminine “nouvelle”, while “gentil” doubles its -l before the -e, giving “gentille”. Missing even one of the four marks leaves the sentence half-agreed.",
+        "whyFr": "Quand le genre du sujet change, tous les mots liés suivent. L'article devient « la », le nom devient « serveuse », et les deux adjectifs changent : « nouveau » a un féminin irrégulier, « nouvelle », et « gentil » double son -l devant le -e, ce qui donne « gentille ». Si une seule des quatre marques manque, la phrase reste à moitié accordée.",
+        "moreExamples": [
+          { "fr": "La nouvelle boulangère est très gentille avec les clients.", "noteEn": "nouvelle + gentille, both feminine", "noteFr": "nouvelle + gentille, deux féminins" },
+          { "fr": "Le nouveau cuisinier est arrivé la semaine dernière.", "noteEn": "masculine → nouveau", "noteFr": "masculin → nouveau" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-i23",
+      "type": "errorCorrect",
+      "point": "accord",
+      "difficulty": 3,
+      "instructionFr": "Repère le mot qui ne va pas et corrige-le.",
+      "instructionEn": "Spot the word that is wrong and correct it.",
+      "promptFr": "Corrige la phrase : « Ma sœur est allé au marché très tôt ce matin. »",
+      "errorSpan": "allé",
+      "fix": "allée",
+      "fixAccepted": [],
+      "feedback": {
+        "errorClass": "agreement",
+        "tagFr": "Passé composé avec être → accord avec le sujet",
+        "tagEn": "Passé composé with être → agreement with the subject",
+        "whyEn": "“Aller” forms its passé composé with être, and with être the past participle agrees with the subject. The subject is “ma sœur”, feminine singular, so the participle takes a feminine -e: “allée”. The change is silent in speech, which is exactly why it is so often forgotten in writing.",
+        "whyFr": "« Aller » se conjugue au passé composé avec être, et avec être le participe passé s'accorde avec le sujet. Le sujet est « ma sœur », féminin singulier : le participe prend donc un -e, « allée ». Ce changement ne s'entend pas à l'oral, et c'est justement pour cela qu'on l'oublie si souvent à l'écrit.",
+        "moreExamples": [
+          { "fr": "Mes parents sont partis avant nous.", "noteEn": "masculine plural → partis", "noteFr": "masculin pluriel → partis" },
+          { "fr": "Ma sœur a acheté deux baguettes.", "noteEn": "avoir → no agreement with the subject", "noteFr": "avoir → pas d'accord avec le sujet" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-i24",
+      "type": "clozeLemma",
+      "point": "accord",
+      "difficulty": 3,
+      "instructionFr": "Mets le verbe entre parenthèses au participe passé et accorde-le.",
+      "instructionEn": "Put the verb in brackets into the past participle and make it agree.",
+      "promptFr": "Mes cousines sont ___ (arriver) hier soir avec un énorme gâteau.",
+      "answer": "arrivées",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "agreement",
+        "tagFr": "Être + participe → accord avec le sujet féminin pluriel",
+        "tagEn": "Être + participle → agreement with a feminine plural subject",
+        "whyEn": "“Arriver” takes être in the passé composé, so the participle agrees with the subject “mes cousines”: feminine plural, hence two marks — the -e of the feminine and the -s of the plural, giving “arrivées”. Compare “ils sont arrivés” (masculine plural) and “elle est arrivée” (feminine singular).",
+        "whyFr": "« Arriver » se conjugue avec être au passé composé : le participe s'accorde donc avec le sujet « mes cousines ». Ce sujet est féminin pluriel, d'où deux marques — le -e du féminin et le -s du pluriel : « arrivées ». Compare avec « ils sont arrivés » (masculin pluriel) et « elle est arrivée » (féminin singulier).",
+        "moreExamples": [
+          { "fr": "Mes tantes sont descendues à la cave chercher du vin.", "noteEn": "feminine plural → descendues", "noteFr": "féminin pluriel → descendues" },
+          { "fr": "Mes cousines ont apporté un gâteau énorme.", "noteEn": "avoir → apporté stays invariable here", "noteFr": "avoir → apporté reste invariable ici" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-i25",
+      "type": "cloze",
+      "point": "cod-coi",
+      "difficulty": 3,
+      "instructionFr": "Complète avec le pronom complément d'objet direct qui convient.",
+      "instructionEn": "Fill in the correct direct object pronoun.",
+      "promptFr": "— Tu as fini la confiture d'abricots ? — Non, je ___ garde pour demain matin.",
+      "answer": "la",
+      "accepted": [],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "gender",
+        "tagFr": "Le pronom COD prend le genre du nom remplacé",
+        "tagEn": "The direct object pronoun takes the gender of the noun it replaces",
+        "whyEn": "The pronoun stands for “la confiture”, a feminine noun (-ure family), so it must be “la”: “je la garde”. Choosing “le” here would show that the gender of the noun was never learned — this is why pronoun choice is such a good test of gender knowledge. Keep the accent off: “la” is the pronoun, “là” means “there”.",
+        "whyFr": "Le pronom remplace « la confiture », un nom féminin (famille -ure) : il faut donc « la », « je la garde ». Choisir « le » montrerait que le genre du nom n'est pas connu — c'est pour cela que le choix du pronom teste si bien la connaissance du genre. Attention à l'accent : « la » est le pronom, « là » signifie « à cet endroit ».",
+        "moreExamples": [
+          { "fr": "— Tu veux la recette ? — Oui, envoie-la-moi ce soir.", "noteEn": "la recette (f) → la", "noteFr": "la recette (f) → la" },
+          { "fr": "— Et le fromage ? — Je le sors du frigo tout de suite.", "noteEn": "le fromage (m) → le", "noteFr": "le fromage (m) → le" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-i26",
+      "type": "cloze",
+      "point": "cod-coi",
+      "difficulty": 3,
+      "instructionFr": "Complète avec le pronom complément d'objet direct qui convient.",
+      "instructionEn": "Fill in the correct direct object pronoun.",
+      "promptFr": "— Tu as vu mon gâteau au chocolat ? — Oui, je ___ trouve magnifique !",
+      "answer": "le",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "gender",
+        "tagFr": "-eau → masculin, donc le pronom est « le »",
+        "tagEn": "-eau → masculine, so the pronoun is “le”",
+        "whyEn": "The pronoun replaces “mon gâteau”, and “gâteau” is masculine because of its -eau ending, so the direct object pronoun is “le”. Note that the possessive “mon” proves nothing on its own: before a vowel, French also uses “mon” with feminine nouns (mon assiette, mon orange).",
+        "whyFr": "Le pronom remplace « mon gâteau », et « gâteau » est masculin à cause de sa terminaison -eau : le pronom COD est donc « le ». Attention, le possessif « mon » ne prouve rien à lui seul : devant une voyelle, on emploie aussi « mon » avec un nom féminin (mon assiette, mon orange).",
+        "moreExamples": [
+          { "fr": "— Et la tarte ? — Je la trouve trop sucrée.", "noteEn": "la tarte (f) → la", "noteFr": "la tarte (f) → la" },
+          { "fr": "— Mon orange ? — Je la mange à midi.", "noteEn": "mon orange is feminine, so the pronoun is la, not le", "noteFr": "« mon orange » est féminin : le pronom est « la », pas « le »" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-i27",
+      "type": "cloze",
+      "point": "genre",
+      "difficulty": 2,
+      "instructionFr": "Écoute le dialogue, puis complète la phrase avec l'article qui convient.",
+      "instructionEn": "Listen to the dialogue, then fill in the correct article.",
+      "promptFr": "Complète : « ___ crème est déjà dans le frigo. »",
+      "answer": "La",
+      "accepted": [],
+      "strictAccents": true,
+      "audio": "audio/b11-m07/b11-m07-l1.mp3",
+      "audioSlow": "audio/b11-m07/b11-m07-l1-slow.mp3",
+      "maxReplays": 3,
+      "tts": { "text": "La crème est déjà dans le frigo. Par contre, l'huile d'olive est finie.", "voice": "henri", "slow": false },
+      "feedback": {
+        "errorClass": "gender",
+        "tagFr": "« crème » est féminin : la crème",
+        "tagEn": "“crème” is feminine: la crème",
+        "whyEn": "Henri says “la crème est déjà dans le frigo”. The noun is feminine, and it is worth hearing the contrast in the same breath: “la crème” but “le frigo”. Nouns in -ème are usually masculine (le problème, le système, le thème), so “crème” has to be stored as the exception it is: la crème, and “la crème fraîche” with a feminine adjective.",
+        "whyFr": "Henri dit : « la crème est déjà dans le frigo ». Le nom est féminin, et il vaut la peine d'entendre le contraste dans la même phrase : « la crème » mais « le frigo ». Les noms en -ème sont en général masculins (le problème, le système, le thème) : « crème » est justement l'exception à retenir, « la crème », avec « la crème fraîche » au féminin.",
+        "moreExamples": [
+          { "fr": "La crème fraîche rend la sauce plus douce.", "noteEn": "fraîche → feminine", "noteFr": "fraîche → féminin" },
+          { "fr": "Le frigo est plein, mais il n'y a plus de beurre.", "noteEn": "le frigo (m)", "noteFr": "le frigo (m)" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-i28",
+      "type": "translate",
+      "point": "genre",
+      "difficulty": 2,
+      "instructionFr": "Écoute le dialogue, puis traduis la phrase en français.",
+      "instructionEn": "Listen to the dialogue, then translate the sentence into French.",
+      "promptFr": "Traduis : “The olive oil is finished.”",
+      "answer": "L'huile d'olive est finie.",
+      "accepted": ["L'huile d'olive est terminée."],
+      "audio": "audio/b11-m07/b11-m07-l1.mp3",
+      "audioSlow": "audio/b11-m07/b11-m07-l1-slow.mp3",
+      "maxReplays": 3,
+      "tts": { "text": "Par contre, l'huile d'olive est finie.", "voice": "henri", "slow": false },
+      "feedback": {
+        "errorClass": "gender",
+        "tagFr": "L'huile est féminin : le participe le montre (finie)",
+        "tagEn": "L'huile is feminine: the participle shows it (finie)",
+        "whyEn": "The article “l'” hides the gender, so the participle is the only visible mark: “finie”, with a final -e, because “huile” is feminine. Writing “fini” would silently turn the noun masculine. This is the safest habit with vowel-initial nouns — check what the adjective or participle must look like.",
+        "whyFr": "L'article « l' » cache le genre : c'est donc le participe qui porte la marque visible, « finie » avec un -e final, parce que « huile » est féminin. Écrire « fini » rendrait le nom masculin sans qu'on s'en aperçoive. C'est le bon réflexe avec les noms à voyelle initiale : vérifier la forme de l'adjectif ou du participe.",
+        "moreExamples": [
+          { "fr": "L'entrée est servie, le plat arrive dans dix minutes.", "noteEn": "servie → feminine", "noteFr": "servie → féminin" },
+          { "fr": "L'apéritif est servi sur la terrasse.", "noteEn": "servi → masculine", "noteFr": "servi → masculin" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-i29",
+      "type": "errorCorrect",
+      "point": "accord",
+      "difficulty": 3,
+      "instructionFr": "Écoute le dialogue, puis repère le mot qui ne va pas et corrige-le.",
+      "instructionEn": "Listen to the dialogue, then spot the word that is wrong and correct it.",
+      "promptFr": "Corrige la phrase : « Henri prépare une soupe froid avec un oignon. »",
+      "errorSpan": "froid",
+      "fix": "froide",
+      "fixAccepted": [],
+      "audio": "audio/b11-m07/b11-m07-l1.mp3",
+      "audioSlow": "audio/b11-m07/b11-m07-l1-slow.mp3",
+      "maxReplays": 3,
+      "tts": { "text": "Tu veux aussi faire une entrée ? Une soupe froide, par exemple ?", "voice": "denise", "slow": false },
+      "feedback": {
+        "errorClass": "agreement",
+        "tagFr": "L'adjectif suit le nom : une soupe froide",
+        "tagEn": "The adjective follows the noun: une soupe froide",
+        "whyEn": "“Soupe” is feminine, and the article “une” says so clearly, so the adjective must be “froide”. In the recording Denise says “une soupe froide”, with the final [d] audible. Note that the masculine “un oignon” in the same sentence is correct — each noun controls only its own adjective.",
+        "whyFr": "« Soupe » est féminin, et l'article « une » le dit clairement : l'adjectif doit donc être « froide ». Dans l'enregistrement, Denise dit bien « une soupe froide », avec le [d] final audible. Remarque que « un oignon », masculin, est correct dans la même phrase : chaque nom commande seulement son propre adjectif.",
+        "moreExamples": [
+          { "fr": "Une entrée froide et un plat chaud, c'est parfait.", "noteEn": "froide (f) vs chaud (m) in one sentence", "noteFr": "froide (f) et chaud (m) dans une seule phrase" },
+          { "fr": "Le gaspacho est une soupe froide d'origine espagnole.", "noteEn": "soupe → froide", "noteFr": "soupe → froide" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-i30",
+      "type": "cloze",
+      "point": "genre",
+      "difficulty": 2,
+      "instructionFr": "Écoute le dialogue, puis complète avec l'article qui convient.",
+      "instructionEn": "Listen to the dialogue, then fill in the correct article.",
+      "promptFr": "Complète : « Il nous faut de ___ farine, du sucre et de la crème fraîche. »",
+      "answer": "la",
+      "accepted": [],
+      "strictAccents": true,
+      "audio": "audio/b11-m07/b11-m07-l1.mp3",
+      "audioSlow": "audio/b11-m07/b11-m07-l1-slow.mp3",
+      "maxReplays": 3,
+      "tts": { "text": "Mais il nous faut de la farine, du sucre et de la crème fraîche.", "voice": "denise", "slow": false },
+      "feedback": {
+        "errorClass": "gender",
+        "tagFr": "Partitif : de la (f) / du (m)",
+        "tagEn": "Partitive: de la (f) / du (m)",
+        "whyEn": "The partitive article shows the gender directly: “de la farine” for a feminine noun, “du sucre” for a masculine one. Both appear in the same sentence, which makes the contrast easy to hear. “Farine” ends in -ine and is feminine, so “de la” is the only possibility.",
+        "whyFr": "L'article partitif montre le genre directement : « de la farine » pour un nom féminin, « du sucre » pour un nom masculin. Les deux se suivent dans la même phrase, donc le contraste s'entend bien. « Farine » se termine par -ine et est féminin : « de la » est la seule possibilité.",
+        "moreExamples": [
+          { "fr": "Je prends du fromage et de la confiture.", "noteEn": "du (m) vs de la (f)", "noteFr": "du (m) et de la (f)" },
+          { "fr": "Ajoute de l'huile : ici, l'élision cache le genre.", "noteEn": "de l' hides the gender", "noteFr": "de l' cache le genre" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-i31",
+      "type": "cloze",
+      "point": "genre",
+      "difficulty": 2,
+      "instructionFr": "Écoute l'annonce, puis complète avec l'article qui convient.",
+      "instructionEn": "Listen to the announcement, then fill in the correct article.",
+      "promptFr": "Complète : « ___ boulangerie ferme exceptionnellement à treize heures. »",
+      "answer": "La",
+      "accepted": [],
+      "strictAccents": true,
+      "audio": "audio/b11-m07/b11-m07-l2.mp3",
+      "audioSlow": "audio/b11-m07/b11-m07-l2-slow.mp3",
+      "maxReplays": 3,
+      "tts": { "text": "Attention, la boulangerie ferme exceptionnellement à treize heures.", "voice": "henri", "slow": false },
+      "feedback": {
+        "errorClass": "gender",
+        "tagFr": "-erie → féminin : la boulangerie",
+        "tagEn": "-erie → feminine: la boulangerie",
+        "whyEn": "Shop names in -erie are feminine: la boulangerie, la pâtisserie, la boucherie, la crèmerie. This family is extremely regular, so once you recognise the ending you never have to hesitate about the article for a shop.",
+        "whyFr": "Les noms de commerces en -erie sont féminins : la boulangerie, la pâtisserie, la boucherie, la crèmerie. Cette famille est très régulière : dès que tu reconnais la terminaison, tu n'hésites plus sur l'article d'un magasin.",
+        "moreExamples": [
+          { "fr": "La pâtisserie du coin fait des éclairs excellents.", "noteEn": "-erie → feminine", "noteFr": "-erie → féminin" },
+          { "fr": "Le marché couvert ouvre à sept heures.", "noteEn": "le marché (m)", "noteFr": "le marché (m)" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-i32",
+      "type": "translate",
+      "point": "accord",
+      "difficulty": 3,
+      "instructionFr": "Écoute l'annonce, puis traduis la phrase en français.",
+      "instructionEn": "Listen to the announcement, then translate the sentence into French.",
+      "promptFr": "Traduis : “The plastic bags are no longer given out.”",
+      "answer": "Les sacs en plastique ne sont plus distribués.",
+      "accepted": ["Les sacs en plastique ne sont plus distribués à l'entrée."],
+      "strictAccents": true,
+      "audio": "audio/b11-m07/b11-m07-l2.mp3",
+      "audioSlow": "audio/b11-m07/b11-m07-l2-slow.mp3",
+      "maxReplays": 3,
+      "tts": { "text": "Les sacs en plastique ne sont plus distribués à l'entrée.", "voice": "henri", "slow": false },
+      "feedback": {
+        "errorClass": "agreement",
+        "tagFr": "Participe passé accordé avec un sujet masculin pluriel",
+        "tagEn": "Past participle agreeing with a masculine plural subject",
+        "whyEn": "The subject is “les sacs”, masculine plural, so the participle takes an -s: “distribués”. The structure is a passive with être, and there the participle behaves exactly like an adjective attached to the subject. The negation wraps around the verb: ne + sont + plus.",
+        "whyFr": "Le sujet est « les sacs », masculin pluriel : le participe prend donc un -s, « distribués ». La structure est un passif avec être, et dans ce cas le participe se comporte exactement comme un adjectif attaché au sujet. La négation encadre le verbe : ne + sont + plus.",
+        "moreExamples": [
+          { "fr": "Les tartes sont préparées le matin même.", "noteEn": "feminine plural → préparées", "noteFr": "féminin pluriel → préparées" },
+          { "fr": "Le pain est cuit dans un four à bois.", "noteEn": "masculine singular → cuit", "noteFr": "masculin singulier → cuit" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-i33",
+      "type": "errorCorrect",
+      "point": "genre",
+      "difficulty": 3,
+      "instructionFr": "Écoute l'annonce, puis repère le mot qui ne va pas et corrige-le.",
+      "instructionEn": "Listen to the announcement, then spot the word that is wrong and correct it.",
+      "promptFr": "Corrige la phrase : « Le dégustation de fromages est gratuite jusqu'à midi. »",
+      "errorSpan": "Le",
+      "fix": "La",
+      "fixAccepted": [],
+      "strictAccents": true,
+      "audio": "audio/b11-m07/b11-m07-l2.mp3",
+      "audioSlow": "audio/b11-m07/b11-m07-l2-slow.mp3",
+      "maxReplays": 3,
+      "tts": { "text": "Le stand de fromages, au fond à droite, propose une dégustation gratuite jusqu'à midi.", "voice": "henri", "slow": false },
+      "feedback": {
+        "errorClass": "gender",
+        "tagFr": "-tion → féminin : la dégustation",
+        "tagEn": "-tion → feminine: la dégustation",
+        "whyEn": "“Dégustation” ends in -tion, one of the most reliable feminine families in French, so the article must be “la”. The sentence contradicts itself as it stands: the adjective “gratuite” already carries the feminine -e. In the recording you hear “une dégustation gratuite”, which confirms it.",
+        "whyFr": "« Dégustation » se termine par -tion, l'une des familles féminines les plus fiables du français : l'article doit donc être « la ». La phrase se contredit telle qu'elle est écrite, car l'adjectif « gratuite » porte déjà le -e du féminin. Dans l'enregistrement, on entend « une dégustation gratuite », ce qui le confirme.",
+        "moreExamples": [
+          { "fr": "La sélection de fromages change chaque semaine.", "noteEn": "-tion → feminine", "noteFr": "-tion → féminin" },
+          { "fr": "Le stand de fromages se trouve au fond à droite.", "noteEn": "le stand (m)", "noteFr": "le stand (m)" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-i34",
+      "type": "cloze",
+      "point": "cod-coi",
+      "difficulty": 3,
+      "instructionFr": "Complète avec le pronom complément d'objet direct qui convient.",
+      "instructionEn": "Fill in the correct direct object pronoun.",
+      "promptFr": "— Tu as goûté l'omelette aux champignons ? — Oui, je ___ trouve délicieuse.",
+      "answer": "la",
+      "accepted": [],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "gender",
+        "tagFr": "Nom élidé, pronom visible : l'omelette → « la »",
+        "tagEn": "Elided noun, visible pronoun: l'omelette → “la”",
+        "whyEn": "The article “l'” hides the gender of “omelette”, but the direct object pronoun cannot hide anything: you have to choose between “le” and “la”. “Omelette” belongs to the -ette family and is feminine, so “je la trouve”, and the adjective “délicieuse” confirms it. The pronoun is one of the places where a hidden gender becomes visible again. Keep it unaccented: “la” is the pronoun, “là” means “there”.",
+        "whyFr": "L'article « l' » cache le genre du mot « omelette », mais le pronom complément, lui, ne peut rien cacher : il faut choisir entre « le » et « la ». « Omelette » appartient à la famille -ette et est féminin, donc « je la trouve », et l'adjectif « délicieuse » le confirme. Le pronom est l'un des endroits où un genre caché redevient visible. Attention à l'accent : « la » est le pronom, « là » signifie « à cet endroit ».",
+        "moreExamples": [
+          { "fr": "— Et l'entrée ? — Je la sers dans cinq minutes.", "noteEn": "l'entrée (f) → la", "noteFr": "l'entrée (f) → la" },
+          { "fr": "— Et l'ananas ? — Je le coupe tout de suite.", "noteEn": "l'ananas (m) → le", "noteFr": "l'ananas (m) → le" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-i35",
+      "type": "cloze",
+      "point": "cod-coi",
+      "difficulty": 3,
+      "instructionFr": "Complète avec le pronom complément qui convient.",
+      "instructionEn": "Fill in the correct object pronoun.",
+      "promptFr": "— Tu as parlé à la boulangère ? — Oui, je ___ ai demandé la recette de sa brioche.",
+      "answer": "lui",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Demander à quelqu'un → « lui », au masculin comme au féminin",
+        "tagEn": "Demander à quelqu'un → “lui”, for masculine and feminine alike",
+        "whyEn": "“Demander” is built with “à + a person”, so that person is an indirect object and the pronoun is “lui”. Unlike the direct pronouns le / la, “lui” does not change with gender: “je lui ai demandé” works for la boulangère exactly as for le boulanger. Writing “je l'ai demandé” would turn the baker into a direct object, which this verb does not allow.",
+        "whyFr": "« Demander » se construit avec « à + une personne » : cette personne est donc un complément indirect, et le pronom est « lui ». Contrairement aux pronoms directs « le » et « la », « lui » ne change pas selon le genre : « je lui ai demandé » vaut pour la boulangère comme pour le boulanger. Écrire « je l'ai demandé » ferait du boulanger un complément direct, ce que ce verbe n'autorise pas.",
+        "moreExamples": [
+          { "fr": "— Et le serveur ? — Je lui ai demandé la carte des desserts.", "noteEn": "masculine person → lui as well", "noteFr": "personne masculine → « lui » aussi" },
+          { "fr": "— Et la recette ? — Je la note dans mon carnet.", "noteEn": "a thing as direct object → la", "noteFr": "une chose en COD → « la »" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-x01",
+      "type": "mcq",
+      "point": "genre",
+      "difficulty": 2,
+      "instructionFr": "Choisis l'article qui convient.",
+      "instructionEn": "Choose the right article.",
+      "promptFr": "Le chef a préparé ___ portion de gratin pour chaque invité.",
+      "options": [
+        { "id": "a", "textFr": "une" },
+        { "id": "b", "textFr": "un" },
+        { "id": "c", "textFr": "du" }
+      ],
+      "correctOption": "a",
+      "feedback": {
+        "errorClass": "gender",
+        "tagFr": "-tion → féminin : une portion",
+        "tagEn": "-tion → feminine: une portion",
+        "whyEn": "Nouns ending in -tion are feminine, so the indefinite article is “une”. “Un” would make the noun masculine, and “du” is a partitive that expresses an unmeasured quantity, which clashes with the countable idea of one portion per guest.",
+        "whyFr": "Les noms en -tion sont féminins : l'article indéfini est donc « une ». « Un » rendrait le nom masculin, et « du » est un partitif qui exprime une quantité non comptée, ce qui ne va pas avec l'idée d'une portion par invité.",
+        "optionWhy": {
+          "b": { "en": "“Un” is the masculine indefinite article; “portion” belongs to the -tion family, which is feminine.", "fr": "« Un » est l'article indéfini masculin ; « portion » appartient à la famille -tion, qui est féminine." },
+          "c": { "en": "“Du” is a masculine partitive (de + le) for an uncounted quantity; here one portion per guest is countable, and the noun is feminine anyway.", "fr": "« Du » est un partitif masculin (de + le) pour une quantité non comptée ; ici, une portion par invité se compte, et le nom est de toute façon féminin." }
+        },
+        "microCheck": {
+          "options": [
+            { "id": "a", "textFr": "La terminaison -tion est féminine", "textEn": "The ending -tion is feminine" },
+            { "id": "b", "textFr": "La terminaison -tion est masculine", "textEn": "The ending -tion is masculine" }
+          ],
+          "correct": "a"
+        },
+        "moreExamples": [
+          { "fr": "Une portion généreuse suffit pour deux personnes.", "noteEn": "-tion → feminine", "noteFr": "-tion → féminin" },
+          { "fr": "Un gratin de courgettes accompagne le poisson.", "noteEn": "le gratin (m)", "noteFr": "le gratin (m)" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-x02",
+      "type": "mcq",
+      "point": "genre",
+      "difficulty": 2,
+      "instructionFr": "Choisis l'article qui convient.",
+      "instructionEn": "Choose the right article.",
+      "promptFr": "Tu as goûté ___ gâteau que Marion a apporté hier ?",
+      "options": [
+        { "id": "a", "textFr": "le" },
+        { "id": "b", "textFr": "la" },
+        { "id": "c", "textFr": "l'" }
+      ],
+      "correctOption": "a",
+      "feedback": {
+        "errorClass": "gender",
+        "tagFr": "-eau → masculin : le gâteau",
+        "tagEn": "-eau → masculine: le gâteau",
+        "whyEn": "“Gâteau” ends in -eau and is masculine, so the definite article is “le”. “La” would make it feminine, and “l'” is impossible here for a purely phonetic reason: elision only happens before a vowel or a mute h, and “gâteau” begins with the consonant g.",
+        "whyFr": "« Gâteau » se termine par -eau et est masculin : l'article défini est donc « le ». « La » le rendrait féminin, et « l' » est impossible pour une raison purement phonétique : l'élision ne se fait que devant une voyelle ou un h muet, et « gâteau » commence par la consonne g.",
+        "optionWhy": {
+          "b": { "en": "“La” is the feminine article, but -eau nouns are masculine; only l'eau and la peau break that rule.", "fr": "« La » est l'article féminin, or les noms en -eau sont masculins ; seuls « l'eau » et « la peau » font exception." },
+          "c": { "en": "“L'” is only used before a vowel or a mute h — “gâteau” starts with a consonant, so no elision is possible.", "fr": "« L' » s'emploie seulement devant une voyelle ou un h muet ; « gâteau » commence par une consonne, l'élision est donc impossible." }
+        },
+        "moreExamples": [
+          { "fr": "Le morceau de gâteau est encore tiède.", "noteEn": "-eau → masculine, twice", "noteFr": "-eau → masculin, deux fois" },
+          { "fr": "L'eau du robinet est trop froide pour la pâte.", "noteEn": "exception: l'eau is feminine", "noteFr": "exception : l'eau est féminin" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-x03",
+      "type": "mcq",
+      "point": "genre",
+      "difficulty": 3,
+      "instructionFr": "Choisis l'article qui convient.",
+      "instructionEn": "Choose the right article.",
+      "promptFr": "Il ne reste plus qu'___ oignon dans le panier de légumes.",
+      "options": [
+        { "id": "a", "textFr": "un" },
+        { "id": "b", "textFr": "une" },
+        { "id": "c", "textFr": "des" }
+      ],
+      "correctOption": "a",
+      "feedback": {
+        "errorClass": "gender",
+        "tagFr": "« oignon » est masculin, l'élision de « que » ne change rien",
+        "tagEn": "“oignon” is masculine; the elision of “que” changes nothing",
+        "whyEn": "“Oignon” is masculine, so the article is “un”. The elided “qu'” in front belongs to “que”, not to the noun, and gives no gender information. “Une” would make the noun feminine, and “des” is plural, which contradicts “il ne reste plus que”, an expression pointing to one single remaining item.",
+        "whyFr": "« Oignon » est masculin : l'article est donc « un ». Le « qu' » élidé devant appartient à « que », pas au nom, et ne donne aucune information de genre. « Une » rendrait le nom féminin, et « des » est un pluriel, ce qui contredit « il ne reste plus que », qui désigne ici un seul élément.",
+        "optionWhy": {
+          "b": { "en": "“Une” is feminine; “oignon” is masculine, as the -on ending suggests (le citron, le melon).", "fr": "« Une » est féminin ; « oignon » est masculin, comme le suggère la terminaison -on (le citron, le melon)." },
+          "c": { "en": "“Des” is plural, but “il ne reste plus que…” here points to a single onion left in the basket.", "fr": "« Des » est un pluriel, alors que « il ne reste plus que… » désigne ici un seul oignon dans le panier." }
+        },
+        "microCheck": {
+          "options": [
+            { "id": "a", "textFr": "L'article élidé « l' » ne montre jamais le genre", "textEn": "The elided article “l'” never shows the gender" },
+            { "id": "b", "textFr": "L'article élidé « l' » montre le genre", "textEn": "The elided article “l'” shows the gender" }
+          ],
+          "correct": "a"
+        },
+        "moreExamples": [
+          { "fr": "Un oignon rouge est plus doux qu'un oignon blanc.", "noteEn": "masculine adjectives confirm the gender", "noteFr": "les adjectifs masculins confirment le genre" },
+          { "fr": "Une échalote remplace très bien un oignon.", "noteEn": "une échalote (f) vs un oignon (m)", "noteFr": "une échalote (f) et un oignon (m)" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-x04",
+      "type": "mcq",
+      "point": "genre",
+      "difficulty": 3,
+      "instructionFr": "Choisis l'article qui convient.",
+      "instructionEn": "Choose the right article.",
+      "promptFr": "La recette du clafoutis se trouve sur ___ page suivante.",
+      "options": [
+        { "id": "a", "textFr": "la" },
+        { "id": "b", "textFr": "le" },
+        { "id": "c", "textFr": "un" }
+      ],
+      "correctOption": "a",
+      "feedback": {
+        "errorClass": "gender",
+        "tagFr": "Exception : la page, féminin malgré -age",
+        "tagEn": "Exception: la page, feminine despite -age",
+        "whyEn": "“Page” is one of the small group of -age nouns that are feminine (la page, la plage, l'image, la cage), so the article is “la”. “Le” applies the general -age rule and falls straight into the trap. “Un” is indefinite and clashes with “suivante”, which identifies one specific page.",
+        "whyFr": "« Page » fait partie du petit groupe de noms en -age qui sont féminins (la page, la plage, l'image, la cage) : l'article est donc « la ». « Le » applique la règle générale du -age et tombe droit dans le piège. « Un » est indéfini et ne va pas avec « suivante », qui désigne une page précise.",
+        "optionWhy": {
+          "b": { "en": "“Le” follows the usual -age rule, but “page” is one of the four common exceptions that are feminine.", "fr": "« Le » applique la règle habituelle du -age, mais « page » fait partie des quatre exceptions courantes, qui sont féminines." },
+          "c": { "en": "“Un” is masculine and indefinite; “la page suivante” refers to one identified page, so a definite article is required.", "fr": "« Un » est masculin et indéfini ; « la page suivante » désigne une page identifiée, donc il faut un article défini." }
+        },
+        "moreExamples": [
+          { "fr": "L'image de la tarte occupe toute la page.", "noteEn": "two -age exceptions in one sentence", "noteFr": "deux exceptions en -age dans une phrase" },
+          { "fr": "Le fromage de ce village est très connu.", "noteEn": "regular -age → masculine", "noteFr": "-age régulier → masculin" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-x05",
+      "type": "mcq",
+      "point": "accord",
+      "difficulty": 2,
+      "instructionFr": "Choisis la forme de l'adjectif qui convient.",
+      "instructionEn": "Choose the right form of the adjective.",
+      "promptFr": "Attention, la crème n'est plus ___ : ne la mets pas dans le gâteau.",
+      "options": [
+        { "id": "a", "textFr": "fraîche" },
+        { "id": "b", "textFr": "frais" },
+        { "id": "c", "textFr": "fraîches" }
+      ],
+      "correctOption": "a",
+      "feedback": {
+        "errorClass": "agreement",
+        "tagFr": "Féminin singulier irrégulier : frais → fraîche",
+        "tagEn": "Irregular feminine singular: frais → fraîche",
+        "whyEn": "“Crème” is feminine and singular, so the adjective must be feminine singular. “Frais” has an irregular feminine, “fraîche”, with a circumflex and -ch-. The masculine “frais” leaves the noun unmarked, and “fraîches” adds a plural -s that no plural noun justifies here.",
+        "whyFr": "« Crème » est féminin singulier : l'adjectif doit donc être au féminin singulier. « Frais » a un féminin irrégulier, « fraîche », avec un accent circonflexe et un -ch-. Le masculin « frais » laisse le nom sans marque, et « fraîches » ajoute un -s de pluriel qu'aucun nom pluriel ne justifie ici.",
+        "optionWhy": {
+          "b": { "en": "“Frais” is the masculine form; the subject “la crème” is feminine, so the adjective needs its irregular feminine.", "fr": "« Frais » est la forme masculine ; le sujet « la crème » est féminin, l'adjectif doit donc prendre son féminin irrégulier." },
+          "c": { "en": "“Fraîches” is feminine plural, but “la crème” is singular — the -s has nothing to agree with.", "fr": "« Fraîches » est un féminin pluriel, or « la crème » est singulier : le -s ne s'accorde avec rien." }
+        },
+        "microCheck": {
+          "options": [
+            { "id": "a", "textFr": "Le féminin de « frais » est « fraîche »", "textEn": "The feminine of “frais” is “fraîche”" },
+            { "id": "b", "textFr": "Le féminin de « frais » est « fraise »", "textEn": "The feminine of “frais” is “fraise”" }
+          ],
+          "correct": "a"
+        },
+        "moreExamples": [
+          { "fr": "La salade est fraîche, mais le pain est sec.", "noteEn": "fraîche (f) vs sec (m)", "noteFr": "fraîche (f) et sec (m)" },
+          { "fr": "Les fruits sont frais et bien mûrs.", "noteEn": "masculine plural → frais, unchanged", "noteFr": "masculin pluriel → frais, invariable" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-x06",
+      "type": "mcq",
+      "point": "accord",
+      "difficulty": 3,
+      "instructionFr": "Choisis la forme du participe passé qui convient.",
+      "instructionEn": "Choose the right form of the past participle.",
+      "promptFr": "Mes deux sœurs sont ___ du marché avec un panier bien plein.",
+      "options": [
+        { "id": "a", "textFr": "rentrées" },
+        { "id": "b", "textFr": "rentré" },
+        { "id": "c", "textFr": "rentrés" }
+      ],
+      "correctOption": "a",
+      "feedback": {
+        "errorClass": "agreement",
+        "tagFr": "Être + participe → accord avec le sujet féminin pluriel",
+        "tagEn": "Être + participle → agreement with a feminine plural subject",
+        "whyEn": "“Rentrer” takes être in the passé composé, so the participle agrees with the subject. “Mes deux sœurs” is feminine plural, which calls for both marks: -e for the feminine and -s for the plural, giving “rentrées”. Neither of the other forms carries the feminine mark.",
+        "whyFr": "« Rentrer » se conjugue avec être au passé composé : le participe s'accorde donc avec le sujet. « Mes deux sœurs » est féminin pluriel, ce qui demande les deux marques : le -e du féminin et le -s du pluriel, d'où « rentrées ». Les autres formes ne portent pas la marque du féminin.",
+        "optionWhy": {
+          "b": { "en": "“Rentré” is masculine singular; the subject is plural and feminine, so two marks are missing.", "fr": "« Rentré » est masculin singulier ; le sujet est féminin pluriel, il manque donc deux marques." },
+          "c": { "en": "“Rentrés” marks the plural but keeps the masculine; “mes sœurs” requires the feminine -e as well.", "fr": "« Rentrés » marque le pluriel mais reste masculin ; « mes sœurs » exige aussi le -e du féminin." }
+        },
+        "moreExamples": [
+          { "fr": "Mes frères sont rentrés très tard du restaurant.", "noteEn": "masculine plural → rentrés", "noteFr": "masculin pluriel → rentrés" },
+          { "fr": "Mes sœurs ont rapporté deux melons du marché.", "noteEn": "avoir → no agreement with the subject", "noteFr": "avoir → pas d'accord avec le sujet" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-x07",
+      "type": "vfn",
+      "point": "genre",
+      "difficulty": 2,
+      "instructionFr": "Lis l'affirmation et dis si elle est vraie ou fausse.",
+      "instructionEn": "Read the statement and say whether it is true or false.",
+      "promptFr": "Dans « une belle image », le mot « image » est féminin, malgré sa terminaison en -age.",
+      "options": [
+        { "id": "a", "textFr": "Vrai" },
+        { "id": "b", "textFr": "Faux" }
+      ],
+      "correctOption": "a",
+      "feedback": {
+        "errorClass": "gender",
+        "tagFr": "« image » est une exception féminine en -age",
+        "tagEn": "“image” is a feminine exception in -age",
+        "whyEn": "The statement is true. The -age family is normally masculine, but “image” belongs to the short exception list with “page”, “plage” and “cage”. The article and the adjective in “une belle image” both confirm the feminine gender.",
+        "whyFr": "L'affirmation est vraie. La famille -age est normalement masculine, mais « image » appartient à la courte liste d'exceptions, avec « page », « plage » et « cage ». L'article et l'adjectif de « une belle image » confirment tous les deux le féminin.",
+        "optionWhy": {
+          "b": { "en": "Saying “faux” would mean applying the -age rule blindly; “image” is one of the well-known exceptions and is feminine.", "fr": "Répondre « faux » reviendrait à appliquer la règle du -age sans réfléchir ; « image » est l'une des exceptions bien connues et reste féminin." }
+        },
+        "moreExamples": [
+          { "fr": "Cette image est plus jolie que la précédente.", "noteEn": "cette / jolie → feminine", "noteFr": "cette / jolie → féminin" },
+          { "fr": "Ce village produit un fromage réputé.", "noteEn": "regular -age → masculine", "noteFr": "-age régulier → masculin" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-x08",
+      "type": "vfn",
+      "point": "accord",
+      "difficulty": 2,
+      "instructionFr": "Lis l'affirmation et dis si elle est vraie ou fausse.",
+      "instructionEn": "Read the statement and say whether it is true or false.",
+      "promptFr": "Dans « Elle a mangé une pomme », le participe « mangé » doit s'accorder avec « elle ».",
+      "options": [
+        { "id": "a", "textFr": "Vrai" },
+        { "id": "b", "textFr": "Faux" }
+      ],
+      "correctOption": "b",
+      "feedback": {
+        "errorClass": "agreement",
+        "tagFr": "Avec avoir, pas d'accord avec le sujet",
+        "tagEn": "With avoir, no agreement with the subject",
+        "whyEn": "The statement is false. The auxiliary here is “avoir”, and with avoir the past participle never agrees with the subject: “elle a mangé”, not “elle a mangée”. Subject agreement is the rule for être (elle est partie), which is precisely the contrast to keep in mind.",
+        "whyFr": "L'affirmation est fausse. L'auxiliaire est ici « avoir », et avec avoir le participe passé ne s'accorde jamais avec le sujet : « elle a mangé », et non « elle a mangée ». L'accord avec le sujet, c'est la règle de l'auxiliaire être (elle est partie) : c'est exactement le contraste à retenir.",
+        "optionWhy": {
+          "a": { "en": "Answering “vrai” applies the être rule to an avoir sentence; with avoir the participle stays invariable before its object.", "fr": "Répondre « vrai » applique la règle de « être » à une phrase avec « avoir » ; avec avoir, le participe reste invariable devant son complément." }
+        },
+        "moreExamples": [
+          { "fr": "Elle est arrivée à midi et elle a mangé une salade.", "noteEn": "être → arrivée; avoir → mangé", "noteFr": "être → arrivée ; avoir → mangé" },
+          { "fr": "Ils sont montés au grenier chercher des bocaux.", "noteEn": "être → montés", "noteFr": "être → montés" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-x09",
+      "type": "cloze",
+      "point": "genre",
+      "difficulty": 1,
+      "instructionFr": "Complète avec l'article défini qui convient.",
+      "instructionEn": "Fill in the correct definite article.",
+      "promptFr": "___ boisson préférée de mon frère, c'est le jus de pomme.",
+      "answer": "La",
+      "accepted": [],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "gender",
+        "tagFr": "« La boisson » est féminin, « le poisson » est masculin",
+        "tagEn": "“La boisson” is feminine, “le poisson” is masculine",
+        "whyEn": "“Boisson” is feminine, so the article is “la”, and the sentence confirms it at once: “préférée” carries a feminine -e right after the noun. Do not turn -son into a rule, though: la boisson and la cuisson are feminine, while le poisson, le poison and le buisson are masculine. Only -tion / -sion is a family you can trust.",
+        "whyFr": "« Boisson » est féminin : l'article est donc « la », et la phrase le confirme aussitôt, puisque « préférée » porte un -e du féminin juste après le nom. Ne fais pas de -son une règle : « la boisson » et « la cuisson » sont féminins, mais « le poisson », « le poison » et « le buisson » sont masculins. Seule la famille -tion / -sion est vraiment fiable.",
+        "moreExamples": [
+          { "fr": "Le poisson est servi chaud, mais la boisson arrive glacée.", "noteEn": "le poisson (m) vs la boisson (f)", "noteFr": "le poisson (m) et la boisson (f)" },
+          { "fr": "Le jus de pomme est ma boisson préférée.", "noteEn": "le jus (m), la boisson (f)", "noteFr": "le jus (m), la boisson (f)" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-x10",
+      "type": "cloze",
+      "point": "genre",
+      "difficulty": 2,
+      "instructionFr": "Complète avec l'article indéfini qui convient (un / une).",
+      "instructionEn": "Fill in the correct indefinite article (un / une).",
+      "promptFr": "Pour le dessert, j'ai acheté ___ nouveau fromage de Savoie.",
+      "answer": "un",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "gender",
+        "tagFr": "-age → masculin, confirmé par « nouveau »",
+        "tagEn": "-age → masculine, confirmed by “nouveau”",
+        "whyEn": "“Fromage” ends in -age and is masculine, so the article is “un”. The adjective in the sentence removes any doubt: “nouveau” is the masculine form, and a feminine noun would have required “nouvelle”.",
+        "whyFr": "« Fromage » se termine par -age et est masculin : l'article est donc « un ». L'adjectif de la phrase lève tout doute : « nouveau » est la forme masculine ; un nom féminin aurait exigé « nouvelle ».",
+        "moreExamples": [
+          { "fr": "Un nouveau fromage arrive chaque mois à la crèmerie.", "noteEn": "nouveau → masculine", "noteFr": "nouveau → masculin" },
+          { "fr": "Une nouvelle recette est affichée près de la caisse.", "noteEn": "nouvelle → feminine", "noteFr": "nouvelle → féminin" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-x11",
+      "type": "cloze",
+      "point": "genre",
+      "difficulty": 3,
+      "instructionFr": "Complète avec l'article indéfini qui convient (un / une).",
+      "instructionEn": "Fill in the correct indefinite article (un / une).",
+      "promptFr": "Le cuisinier a choisi ___ huile de noisette, plus douce que l'huile d'olive.",
+      "answer": "une",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "gender",
+        "tagFr": "« huile » est féminin, même derrière un h muet",
+        "tagEn": "“huile” is feminine, even behind a mute h",
+        "whyEn": "“Huile” starts with a mute h, so the article usually elides to “l'” and hides the gender. It is feminine: “une huile”. The comparative in the sentence proves it — “plus douce”, with the feminine form of “doux”.",
+        "whyFr": "« Huile » commence par un h muet : l'article s'élide donc d'habitude en « l' » et cache le genre. Ce mot est féminin : « une huile ». Le comparatif de la phrase le prouve — « plus douce », avec le féminin de « doux ».",
+        "moreExamples": [
+          { "fr": "Une huile parfumée change complètement une salade.", "noteEn": "une huile (f)", "noteFr": "une huile (f)" },
+          { "fr": "Un vinaigre doux accompagne bien les légumes.", "noteEn": "un vinaigre (m), doux masculine", "noteFr": "un vinaigre (m), doux au masculin" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-x12",
+      "type": "cloze",
+      "point": "genre",
+      "difficulty": 3,
+      "instructionFr": "Écoute le dialogue, puis complète avec l'article qui convient.",
+      "instructionEn": "Listen to the dialogue, then fill in the correct article.",
+      "promptFr": "Complète : « J'ai pensé à une tarte aux abricots. ___ recette est très simple. »",
+      "answer": "La",
+      "accepted": [],
+      "strictAccents": true,
+      "audio": "audio/b11-m07/b11-m07-l1.mp3",
+      "audioSlow": "audio/b11-m07/b11-m07-l1-slow.mp3",
+      "maxReplays": 2,
+      "tts": { "text": "J'ai pensé à une tarte aux abricots. La recette est très simple.", "voice": "henri", "slow": false },
+      "feedback": {
+        "errorClass": "gender",
+        "tagFr": "-ette → féminin : la recette",
+        "tagEn": "-ette → feminine: la recette",
+        "whyEn": "“Recette” ends in -ette, a reliably feminine family (la baguette, l'assiette, l'omelette), so the article is “la”. The adjective “simple” is invariable in gender, so it gives no help — the ending is the whole clue.",
+        "whyFr": "« Recette » se termine par -ette, une famille sûrement féminine (la baguette, l'assiette, l'omelette) : l'article est donc « la ». L'adjectif « simple » ne change pas au féminin et ne t'aide donc pas : c'est la terminaison qui donne tout l'indice.",
+        "moreExamples": [
+          { "fr": "La recette de ma grand-mère demande trois œufs.", "noteEn": "-ette → feminine", "noteFr": "-ette → féminin" },
+          { "fr": "Le carnet de recettes est resté chez elle.", "noteEn": "le carnet (m)", "noteFr": "le carnet (m)" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-x13",
+      "type": "cloze",
+      "point": "cod-coi",
+      "difficulty": 3,
+      "instructionFr": "Complète avec le pronom complément d'objet direct qui convient.",
+      "instructionEn": "Fill in the correct direct object pronoun.",
+      "promptFr": "— Tu as goûté la tarte aux abricots ? — Non, je ___ garde pour ce soir.",
+      "answer": "la",
+      "accepted": [],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "gender",
+        "tagFr": "Le pronom COD reprend le genre de « la tarte »",
+        "tagEn": "The direct object pronoun copies the gender of “la tarte”",
+        "whyEn": "The pronoun replaces “la tarte”, a feminine noun, so it has to be “la”: “je la garde”. Direct object pronouns are a very sharp test of gender knowledge, because the choice between “le” and “la” is impossible to fake. Remember the accent: “la” is the pronoun, “là” means “there”.",
+        "whyFr": "Le pronom remplace « la tarte », un nom féminin : il faut donc « la », « je la garde ». Les pronoms COD testent très bien la connaissance du genre, car le choix entre « le » et « la » ne peut pas être deviné. Attention à l'accent : « la » est le pronom, « là » signifie « à cet endroit ».",
+        "moreExamples": [
+          { "fr": "— Tu prends le dessert ? — Oui, je le prends maintenant.", "noteEn": "le dessert (m) → le", "noteFr": "le dessert (m) → le" },
+          { "fr": "— Et la salade ? — Je la prépare dans cinq minutes.", "noteEn": "la salade (f) → la", "noteFr": "la salade (f) → la" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-x14",
+      "type": "clozeLemma",
+      "point": "accord",
+      "difficulty": 2,
+      "instructionFr": "Mets l'adjectif entre parenthèses à la forme qui convient.",
+      "instructionEn": "Put the adjective in brackets into the right form.",
+      "promptFr": "Les assiettes du service sont ___ (blanc) avec un petit motif bleu.",
+      "answer": "blanches",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "agreement",
+        "tagFr": "Féminin irrégulier : blanc → blanche, au pluriel blanches",
+        "tagEn": "Irregular feminine: blanc → blanche, plural blanches",
+        "whyEn": "“Assiettes” is feminine plural, so the adjective needs both marks. “Blanc” has an irregular feminine, “blanche”, and the plural then adds -s: “blanches”. Writing “blancs” would keep the masculine, and “blanc” would leave the adjective completely unmarked.",
+        "whyFr": "« Assiettes » est féminin pluriel : l'adjectif doit donc porter les deux marques. « Blanc » a un féminin irrégulier, « blanche », auquel le pluriel ajoute un -s : « blanches ». Écrire « blancs » garderait le masculin, et « blanc » laisserait l'adjectif sans aucune marque.",
+        "moreExamples": [
+          { "fr": "La farine blanche donne une pâte plus légère.", "noteEn": "feminine singular → blanche", "noteFr": "féminin singulier → blanche" },
+          { "fr": "Les fromages blancs sont au rayon frais.", "noteEn": "masculine plural → blancs", "noteFr": "masculin pluriel → blancs" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-x15",
+      "type": "clozeLemma",
+      "point": "accord",
+      "difficulty": 3,
+      "instructionFr": "Mets le verbe entre parenthèses au participe passé et accorde-le.",
+      "instructionEn": "Put the verb in brackets into the past participle and make it agree.",
+      "promptFr": "Ma mère et ma tante sont ___ (descendre) à la cave chercher une bouteille.",
+      "answer": "descendues",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "agreement",
+        "tagFr": "Deux sujets féminins → participe au féminin pluriel",
+        "tagEn": "Two feminine subjects → feminine plural participle",
+        "whyEn": "“Descendre” is conjugated with être here (no direct object follows it), so the participle agrees with the subject. The subject is “ma mère et ma tante”: two feminine nouns joined by “et” make a feminine plural, hence “descendues”, with -e and -s.",
+        "whyFr": "« Descendre » se conjugue ici avec être (aucun complément d'objet direct ne le suit) : le participe s'accorde donc avec le sujet. Le sujet est « ma mère et ma tante » : deux noms féminins reliés par « et » forment un féminin pluriel, d'où « descendues », avec un -e et un -s.",
+        "moreExamples": [
+          { "fr": "Mon père et mon oncle sont descendus les premiers.", "noteEn": "two masculine subjects → descendus", "noteFr": "deux sujets masculins → descendus" },
+          { "fr": "Ma mère a descendu la bouteille elle-même.", "noteEn": "avoir + direct object after → no agreement", "noteFr": "avoir + COD placé après → pas d'accord" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-x16",
+      "type": "errorCorrect",
+      "point": "genre",
+      "difficulty": 2,
+      "instructionFr": "Repère le mot qui ne va pas et corrige-le.",
+      "instructionEn": "Spot the word that is wrong and correct it.",
+      "promptFr": "Corrige la phrase : « Le cuisson du gigot dure presque deux heures. »",
+      "errorSpan": "Le",
+      "fix": "La",
+      "fixAccepted": [],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "gender",
+        "tagFr": "« La cuisson » est féminin ; « le poisson » ne l'est pas",
+        "tagEn": "“La cuisson” is feminine; “le poisson” is not",
+        "whyEn": "“Cuisson” is feminine, so the article must be “la”. Its -son ending proves nothing on its own — le poisson and le buisson end the same way and are masculine — so this word is memorised individually. Note that “du gigot” in the same sentence is correct: “gigot” is masculine, and “de + le” contracts to “du”.",
+        "whyFr": "« Cuisson » est féminin : l'article doit donc être « la ». Sa terminaison -son ne prouve rien à elle seule — « le poisson » et « le buisson » se terminent pareil et sont masculins — donc ce mot se retient individuellement. Remarque que « du gigot » est correct dans la même phrase : « gigot » est masculin, et « de + le » devient « du ».",
+        "moreExamples": [
+          { "fr": "La cuisson à basse température garde la viande tendre.", "noteEn": "la cuisson (f), a word to know by heart", "noteFr": "la cuisson (f), un mot à connaître par cœur" },
+          { "fr": "Le gigot d'agneau se sert avec des haricots verts.", "noteEn": "le gigot (m)", "noteFr": "le gigot (m)" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-x17",
+      "type": "errorCorrect",
+      "point": "accord",
+      "difficulty": 3,
+      "instructionFr": "Repère le mot qui ne va pas et corrige-le.",
+      "instructionEn": "Spot the word that is wrong and correct it.",
+      "promptFr": "Corrige la phrase : « Cette soupe est vraiment trop épais pour les enfants. »",
+      "errorSpan": "épais",
+      "fix": "épaisse",
+      "fixAccepted": [],
+      "feedback": {
+        "errorClass": "agreement",
+        "tagFr": "Féminin irrégulier : épais → épaisse",
+        "tagEn": "Irregular feminine: épais → épaisse",
+        "whyEn": "The demonstrative “cette” marks “soupe” as feminine, so the adjective has to follow. “Épais” does not simply add an -e: it doubles the -s and becomes “épaisse”, like gros → grosse and bas → basse. Leaving “épais” would break the chain of agreement inside the sentence.",
+        "whyFr": "Le démonstratif « cette » indique que « soupe » est féminin : l'adjectif doit donc suivre. « Épais » ne prend pas simplement un -e : il double le -s et devient « épaisse », comme gros → grosse et bas → basse. Laisser « épais » casserait la chaîne d'accords dans la phrase.",
+        "moreExamples": [
+          { "fr": "Cette sauce est trop épaisse, ajoute un peu de bouillon.", "noteEn": "feminine → épaisse", "noteFr": "féminin → épaisse" },
+          { "fr": "Ce potage est un peu épais à mon goût.", "noteEn": "masculine → épais", "noteFr": "masculin → épais" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-x18",
+      "type": "errorCorrect",
+      "point": "accord",
+      "difficulty": 3,
+      "instructionFr": "Écoute l'annonce, puis repère le mot qui ne va pas et corrige-le.",
+      "instructionEn": "Listen to the announcement, then spot the word that is wrong and correct it.",
+      "promptFr": "Corrige la phrase : « L'huile d'olive de Provence est vendu six euros la bouteille. »",
+      "errorSpan": "vendu",
+      "fix": "vendue",
+      "fixAccepted": [],
+      "audio": "audio/b11-m07/b11-m07-l2.mp3",
+      "audioSlow": "audio/b11-m07/b11-m07-l2-slow.mp3",
+      "maxReplays": 2,
+      "tts": { "text": "Aujourd'hui, l'huile d'olive de Provence est en promotion : six euros la bouteille.", "voice": "henri", "slow": false },
+      "feedback": {
+        "errorClass": "agreement",
+        "tagFr": "Passif avec être → accord avec le sujet féminin",
+        "tagEn": "Passive with être → agreement with the feminine subject",
+        "whyEn": "In a passive built with être the participle behaves like an adjective and agrees with the subject. The subject is “l'huile”, feminine singular, so the correct form is “vendue”, with a final -e. The elided article “l'” hides the gender completely, and that is the whole trap: you have to know that “huile” is feminine before you can make the agreement.",
+        "whyFr": "Dans un passif construit avec être, le participe se comporte comme un adjectif et s'accorde avec le sujet. Le sujet est « l'huile », féminin singulier : la forme correcte est donc « vendue », avec un -e final. L'article élidé « l' » cache totalement le genre, et c'est là tout le piège : il faut savoir que « huile » est féminin avant de pouvoir accorder.",
+        "moreExamples": [
+          { "fr": "La confiture maison est vendue au stand du fond.", "noteEn": "feminine singular → vendue", "noteFr": "féminin singulier → vendue" },
+          { "fr": "Le miel de la région est vendu en petits pots.", "noteEn": "masculine singular → vendu", "noteFr": "masculin singulier → vendu" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-x19",
+      "type": "translate",
+      "point": "genre",
+      "difficulty": 3,
+      "instructionFr": "Traduis la phrase en français.",
+      "instructionEn": "Translate the sentence into French.",
+      "promptFr": "Traduis : “The water is cold and the plate is clean.”",
+      "answer": "L'eau est froide et l'assiette est propre.",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "gender",
+        "tagFr": "Deux noms féminins à voyelle initiale",
+        "tagEn": "Two feminine vowel-initial nouns",
+        "whyEn": "Both nouns elide their article, so only the adjectives can show the gender. “Eau” is feminine despite its -eau ending, hence “froide”. “Assiette” is feminine too (-ette family), but “propre” is invariable in gender, so nothing visible marks it — you have to know the word.",
+        "whyFr": "Les deux noms élident leur article : seuls les adjectifs peuvent montrer le genre. « Eau » est féminin malgré sa terminaison -eau, d'où « froide ». « Assiette » est féminin aussi (famille -ette), mais « propre » ne change pas au féminin : rien ne le marque, il faut donc connaître le mot.",
+        "moreExamples": [
+          { "fr": "L'assiette est sale, prends-en une autre.", "noteEn": "une autre → feminine", "noteFr": "une autre → féminin" },
+          { "fr": "L'eau est bouillante, attention aux mains.", "noteEn": "bouillante → feminine", "noteFr": "bouillante → féminin" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-x20",
+      "type": "dictation",
+      "point": "genre",
+      "difficulty": 2,
+      "instructionFr": "Écoute, puis écris la phrase exactement comme tu l'entends.",
+      "instructionEn": "Listen, then write the sentence exactly as you hear it.",
+      "promptFr": "Écris la phrase que tu entends.",
+      "answer": "La farine et l'huile sont dans le placard de la cuisine.",
+      "accepted": [],
+      "strictAccents": true,
+      "homophoneStrict": true,
+      "audio": "audio/b11-m07/b11-m07-x20.mp3",
+      "audioSlow": "audio/b11-m07/b11-m07-x20-slow.mp3",
+      "maxReplays": 2,
+      "tts": { "text": "La farine et l'huile sont dans le placard de la cuisine.", "voice": "denise", "slow": true },
+      "feedback": {
+        "errorClass": "gender",
+        "tagFr": "Trois genres à distinguer : la farine, l'huile, le placard",
+        "tagEn": "Three genders to tell apart: la farine, l'huile, le placard",
+        "whyEn": "The sentence puts a visible feminine (“la farine”), a hidden feminine (“l'huile”, elided) and a masculine (“le placard”) side by side. Only the first and the third can be heard as such; the middle one has to be known. Keep “la” without an accent — “là” would mean “there”.",
+        "whyFr": "La phrase place côte à côte un féminin visible (« la farine »), un féminin caché (« l'huile », élidé) et un masculin (« le placard »). Seuls le premier et le troisième s'entendent ; celui du milieu doit être connu. Garde « la » sans accent : « là » signifierait « à cet endroit ».",
+        "moreExamples": [
+          { "fr": "Le sucre est dans le placard, la farine aussi.", "noteEn": "le sucre (m), la farine (f)", "noteFr": "le sucre (m), la farine (f)" },
+          { "fr": "L'huile est sur l'étagère du haut.", "noteEn": "l'huile hides its feminine gender", "noteFr": "l'huile cache son genre féminin" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-x21",
+      "type": "mcq",
+      "point": "genre",
+      "difficulty": 2,
+      "instructionFr": "Choisis l'article qui convient.",
+      "instructionEn": "Choose the right article.",
+      "promptFr": "Le serveur nous a proposé ___ sélection de fromages régionaux.",
+      "options": [
+        { "id": "a", "textFr": "une" },
+        { "id": "b", "textFr": "un" },
+        { "id": "c", "textFr": "du" }
+      ],
+      "correctOption": "a",
+      "feedback": {
+        "errorClass": "gender",
+        "tagFr": "-tion → féminin : une sélection",
+        "tagEn": "-tion → feminine: une sélection",
+        "whyEn": "Nouns in -tion are feminine, so the article is “une”. “Un” would treat the noun as masculine, and “du” is a masculine partitive expressing an uncounted amount, which does not fit a single, identified selection offered by the waiter.",
+        "whyFr": "Les noms en -tion sont féminins : l'article est donc « une ». « Un » traiterait le nom comme un masculin, et « du » est un partitif masculin exprimant une quantité non comptée, ce qui ne convient pas à une sélection unique proposée par le serveur.",
+        "optionWhy": {
+          "b": { "en": "“Un” is masculine; every common noun in -tion (portion, sélection, dégustation) is feminine.", "fr": "« Un » est masculin ; tous les noms courants en -tion (portion, sélection, dégustation) sont féminins." },
+          "c": { "en": "“Du” is the masculine partitive (de + le); the noun is feminine and refers to one specific selection, not an uncounted quantity.", "fr": "« Du » est le partitif masculin (de + le) ; le nom est féminin et désigne une sélection précise, pas une quantité non comptée." }
+        },
+        "microCheck": {
+          "options": [
+            { "id": "a", "textFr": "-tion est une terminaison féminine", "textEn": "-tion is a feminine ending" },
+            { "id": "b", "textFr": "-tion est une terminaison masculine", "textEn": "-tion is a masculine ending" }
+          ],
+          "correct": "a"
+        },
+        "moreExamples": [
+          { "fr": "Une sélection de desserts est proposée le dimanche.", "noteEn": "-tion → feminine", "noteFr": "-tion → féminin" },
+          { "fr": "Un plateau de fromages coûte quinze euros.", "noteEn": "le plateau (m)", "noteFr": "le plateau (m)" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-x22",
+      "type": "mcq",
+      "point": "genre",
+      "difficulty": 2,
+      "instructionFr": "Choisis l'article qui convient.",
+      "instructionEn": "Choose the right article.",
+      "promptFr": "Passe-moi ___ couteau à pain, s'il te plaît.",
+      "options": [
+        { "id": "a", "textFr": "le" },
+        { "id": "b", "textFr": "la" },
+        { "id": "c", "textFr": "l'" }
+      ],
+      "correctOption": "a",
+      "feedback": {
+        "errorClass": "gender",
+        "tagFr": "-eau → masculin : le couteau",
+        "tagEn": "-eau → masculine: le couteau",
+        "whyEn": "“Couteau” ends in -eau and is masculine, so the article is “le”. “La” would make it feminine, and “l'” is ruled out by pronunciation: elision only occurs before a vowel or a mute h, and “couteau” begins with the consonant c.",
+        "whyFr": "« Couteau » se termine par -eau et est masculin : l'article est donc « le ». « La » le rendrait féminin, et « l' » est exclu par la prononciation : l'élision ne se fait que devant une voyelle ou un h muet, et « couteau » commence par la consonne c.",
+        "optionWhy": {
+          "b": { "en": "“La” is feminine; the -eau family is masculine, apart from l'eau and la peau.", "fr": "« La » est féminin ; la famille -eau est masculine, sauf « l'eau » et « la peau »." },
+          "c": { "en": "“L'” requires a following vowel or mute h; “couteau” starts with a consonant, so elision is impossible.", "fr": "« L' » exige une voyelle ou un h muet derrière ; « couteau » commence par une consonne, l'élision est impossible." }
+        },
+        "moreExamples": [
+          { "fr": "Le couteau à pain est dans le tiroir du haut.", "noteEn": "-eau → masculine", "noteFr": "-eau → masculin" },
+          { "fr": "La peau du poulet est bien croustillante.", "noteEn": "exception: la peau is feminine", "noteFr": "exception : la peau est féminin" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-x23",
+      "type": "mcq",
+      "point": "genre",
+      "difficulty": 3,
+      "instructionFr": "Choisis l'article qui convient.",
+      "instructionEn": "Choose the right article.",
+      "promptFr": "Il me faut encore ___ orange pour finir la salade de fruits.",
+      "options": [
+        { "id": "a", "textFr": "une" },
+        { "id": "b", "textFr": "un" },
+        { "id": "c", "textFr": "des" }
+      ],
+      "correctOption": "a",
+      "feedback": {
+        "errorClass": "gender",
+        "tagFr": "« orange » est féminin, malgré la voyelle initiale",
+        "tagEn": "“orange” is feminine, despite the initial vowel",
+        "whyEn": "“Orange” begins with a vowel, so you almost only ever see “l'orange” and the gender stays invisible. It is feminine: “une orange”. “Un” would make it masculine, like the other vowel-initial fruits (un abricot, un ananas), and “des” is plural while “encore une” points to one more single fruit.",
+        "whyFr": "« Orange » commence par une voyelle : on ne voit presque que « l'orange » et le genre reste invisible. Ce mot est féminin : « une orange ». « Un » le rendrait masculin, comme les autres fruits à voyelle initiale (un abricot, un ananas), et « des » est un pluriel alors que « encore une » désigne un seul fruit de plus.",
+        "optionWhy": {
+          "b": { "en": "“Un” is masculine; unlike un abricot or un ananas, “orange” is one of the feminine vowel-initial fruits.", "fr": "« Un » est masculin ; contrairement à « un abricot » ou « un ananas », « orange » fait partie des fruits féminins à voyelle initiale." },
+          "c": { "en": "“Des” is plural, but the sentence needs one more orange, not several.", "fr": "« Des » est un pluriel, alors que la phrase demande encore une orange, pas plusieurs." }
+        },
+        "microCheck": {
+          "options": [
+            { "id": "a", "textFr": "« une orange », féminin", "textEn": "“une orange”, feminine" },
+            { "id": "b", "textFr": "« un orange », masculin", "textEn": "“un orange”, masculine" }
+          ],
+          "correct": "a"
+        },
+        "moreExamples": [
+          { "fr": "Une orange bien sucrée termine parfaitement le repas.", "noteEn": "sucrée → feminine", "noteFr": "sucrée → féminin" },
+          { "fr": "Un ananas frais coûte cher en hiver.", "noteEn": "frais → masculine", "noteFr": "frais → masculin" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-x24",
+      "type": "mcq",
+      "point": "genre",
+      "difficulty": 3,
+      "instructionFr": "Choisis le démonstratif qui convient.",
+      "instructionEn": "Choose the right demonstrative.",
+      "promptFr": "___ image du plat, sur le menu, donne vraiment envie.",
+      "options": [
+        { "id": "a", "textFr": "Cette" },
+        { "id": "b", "textFr": "Ce" },
+        { "id": "c", "textFr": "Ces" }
+      ],
+      "correctOption": "a",
+      "feedback": {
+        "errorClass": "gender",
+        "tagFr": "Exception : l'image est féminin malgré -age",
+        "tagEn": "Exception: l'image is feminine despite -age",
+        "whyEn": "“Image” is one of the few -age nouns that are feminine (la page, la plage, l'image, la cage), so the demonstrative is “cette”. Because the article elides to “l'”, the demonstrative is one of the rare places where the gender becomes visible. “Ce” is masculine and “ces” is plural.",
+        "whyFr": "« Image » fait partie des rares noms en -age qui sont féminins (la page, la plage, l'image, la cage) : le démonstratif est donc « cette ». Comme l'article s'élide en « l' », le démonstratif est l'un des rares endroits où le genre devient visible. « Ce » est masculin et « ces » est un pluriel.",
+        "optionWhy": {
+          "b": { "en": "“Ce” is masculine, and it could not even stand before a vowel — French would require “cet” there; “image” is feminine anyway.", "fr": "« Ce » est masculin, et il ne pourrait même pas se placer devant une voyelle : il faudrait « cet ». De toute façon, « image » est féminin." },
+          "c": { "en": "“Ces” is the plural demonstrative; the sentence talks about one single picture on the menu.", "fr": "« Ces » est le démonstratif pluriel ; la phrase parle d'une seule image sur le menu." }
+        },
+        "moreExamples": [
+          { "fr": "Cette image est plus grande que la précédente.", "noteEn": "cette + grande → feminine", "noteFr": "cette + grande → féminin" },
+          { "fr": "Ce fromage vient d'un village des Alpes.", "noteEn": "regular -age → masculine", "noteFr": "-age régulier → masculin" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-x25",
+      "type": "mcq",
+      "point": "accord",
+      "difficulty": 2,
+      "instructionFr": "Choisis la forme de l'adjectif qui convient.",
+      "instructionEn": "Choose the right form of the adjective.",
+      "promptFr": "La sauce béchamel doit rester bien ___ jusqu'au service.",
+      "options": [
+        { "id": "a", "textFr": "blanche" },
+        { "id": "b", "textFr": "blanc" },
+        { "id": "c", "textFr": "blanches" }
+      ],
+      "correctOption": "a",
+      "feedback": {
+        "errorClass": "agreement",
+        "tagFr": "Féminin irrégulier : blanc → blanche",
+        "tagEn": "Irregular feminine: blanc → blanche",
+        "whyEn": "The subject “la sauce” is feminine singular, so the adjective must be feminine singular. “Blanc” has an irregular feminine, “blanche”, with an added -he. The masculine “blanc” leaves the noun unmarked, and the plural “blanches” has no plural noun to agree with here.",
+        "whyFr": "Le sujet « la sauce » est féminin singulier : l'adjectif doit donc être au féminin singulier. « Blanc » a un féminin irrégulier, « blanche », avec un -he ajouté. Le masculin « blanc » laisse le nom sans marque, et le pluriel « blanches » ne s'accorde ici avec aucun nom pluriel.",
+        "optionWhy": {
+          "b": { "en": "“Blanc” is the masculine form; “la sauce” is feminine, so the adjective needs its irregular feminine “blanche”.", "fr": "« Blanc » est la forme masculine ; « la sauce » est féminin, l'adjectif doit donc prendre son féminin irrégulier « blanche »." },
+          "c": { "en": "“Blanches” is feminine plural; the subject “la sauce” is singular, so the -s agrees with nothing.", "fr": "« Blanches » est un féminin pluriel ; le sujet « la sauce » est singulier, donc le -s ne s'accorde avec rien." }
+        },
+        "microCheck": {
+          "options": [
+            { "id": "a", "textFr": "Le féminin de « blanc » est « blanche »", "textEn": "The feminine of “blanc” is “blanche”" },
+            { "id": "b", "textFr": "Le féminin de « blanc » est « blance »", "textEn": "The feminine of “blanc” is “blance”" }
+          ],
+          "correct": "a"
+        },
+        "moreExamples": [
+          { "fr": "La nappe blanche est réservée aux grandes occasions.", "noteEn": "feminine singular → blanche", "noteFr": "féminin singulier → blanche" },
+          { "fr": "Le vin blanc accompagne bien le poisson.", "noteEn": "masculine → blanc", "noteFr": "masculin → blanc" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-x26",
+      "type": "mcq",
+      "point": "accord",
+      "difficulty": 3,
+      "instructionFr": "Choisis la forme du participe passé qui convient.",
+      "instructionEn": "Choose the right form of the past participle.",
+      "promptFr": "Julie et sa cousine sont ___ chez le boulanger avant midi.",
+      "options": [
+        { "id": "a", "textFr": "passées" },
+        { "id": "b", "textFr": "passé" },
+        { "id": "c", "textFr": "passés" }
+      ],
+      "correctOption": "a",
+      "feedback": {
+        "errorClass": "agreement",
+        "tagFr": "Être + participe → féminin pluriel : passées",
+        "tagEn": "Être + participle → feminine plural: passées",
+        "whyEn": "The auxiliary is être, so the participle agrees with the subject “Julie et sa cousine”. Two feminine nouns joined by “et” give a feminine plural, so the participle needs both marks: “passées”. The masculine forms would ignore the fact that both subjects are women.",
+        "whyFr": "L'auxiliaire est « être » : le participe s'accorde donc avec le sujet « Julie et sa cousine ». Deux noms féminins reliés par « et » donnent un féminin pluriel, et le participe porte les deux marques : « passées ». Les formes masculines ignoreraient que les deux sujets sont des femmes.",
+        "optionWhy": {
+          "b": { "en": "“Passé” is masculine singular; the subject is plural and feminine, so two marks are missing.", "fr": "« Passé » est masculin singulier ; le sujet est féminin pluriel, il manque donc deux marques." },
+          "c": { "en": "“Passés” marks the plural but stays masculine; a group of two women takes the feminine -e as well.", "fr": "« Passés » marque le pluriel mais reste masculin ; un groupe de deux femmes prend aussi le -e du féminin." }
+        },
+        "moreExamples": [
+          { "fr": "Paul et son frère sont passés à la boucherie.", "noteEn": "masculine plural → passés", "noteFr": "masculin pluriel → passés" },
+          { "fr": "Julie a passé une commande spéciale.", "noteEn": "avoir → passé, invariable here", "noteFr": "avoir → passé, invariable ici" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-x27",
+      "type": "vfn",
+      "point": "genre",
+      "difficulty": 2,
+      "instructionFr": "Lis l'affirmation et dis si elle est vraie ou fausse.",
+      "instructionEn": "Read the statement and say whether it is true or false.",
+      "promptFr": "Le mot « eau » est masculin, comme tous les noms qui se terminent par -eau.",
+      "options": [
+        { "id": "a", "textFr": "Vrai" },
+        { "id": "b", "textFr": "Faux" }
+      ],
+      "correctOption": "b",
+      "feedback": {
+        "errorClass": "gender",
+        "tagFr": "« eau » et « peau » sont les exceptions féminines en -eau",
+        "tagEn": "“eau” and “peau” are the feminine exceptions in -eau",
+        "whyEn": "The statement is false. The -eau family is indeed masculine (le gâteau, le couteau, le morceau), but “eau” and “peau” are feminine: “l'eau est froide”, “la peau est fine”. Because the article elides in “l'eau”, nothing on the surface warns you — the exception must be memorised.",
+        "whyFr": "L'affirmation est fausse. La famille -eau est bien masculine (le gâteau, le couteau, le morceau), mais « eau » et « peau » sont féminins : « l'eau est froide », « la peau est fine ». Comme l'article s'élide dans « l'eau », rien ne te prévient : il faut mémoriser l'exception.",
+        "optionWhy": {
+          "a": { "en": "Answering “vrai” applies the -eau rule without its exceptions; “l'eau est froide” shows the feminine agreement clearly.", "fr": "Répondre « vrai » applique la règle du -eau sans ses exceptions ; « l'eau est froide » montre clairement l'accord au féminin." }
+        },
+        "moreExamples": [
+          { "fr": "L'eau est encore trop chaude pour les enfants.", "noteEn": "chaude → feminine", "noteFr": "chaude → féminin" },
+          { "fr": "Le couteau est neuf, fais attention.", "noteEn": "regular -eau → masculine", "noteFr": "-eau régulier → masculin" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-x28",
+      "type": "vfn",
+      "point": "accord",
+      "difficulty": 2,
+      "instructionFr": "Lis l'affirmation et dis si elle est vraie ou fausse.",
+      "instructionEn": "Read the statement and say whether it is true or false.",
+      "promptFr": "Dans « Elles sont arrivées au marché », le participe s'accorde avec le sujet parce que le verbe se conjugue avec « être ».",
+      "options": [
+        { "id": "a", "textFr": "Vrai" },
+        { "id": "b", "textFr": "Faux" }
+      ],
+      "correctOption": "a",
+      "feedback": {
+        "errorClass": "agreement",
+        "tagFr": "Auxiliaire être → accord avec le sujet",
+        "tagEn": "Auxiliary être → agreement with the subject",
+        "whyEn": "The statement is true. “Arriver” is one of the movement verbs that build their passé composé with être, and with être the participle agrees with the subject: “elles sont arrivées”, feminine plural. With avoir, that subject agreement does not happen: “elles ont mangé”.",
+        "whyFr": "L'affirmation est vraie. « Arriver » fait partie des verbes de déplacement qui forment leur passé composé avec être, et avec être le participe s'accorde avec le sujet : « elles sont arrivées », féminin pluriel. Avec avoir, cet accord avec le sujet n'a pas lieu : « elles ont mangé ».",
+        "optionWhy": {
+          "b": { "en": "Answering “faux” would deny the core être rule; the -ées ending of “arrivées” is exactly that subject agreement.", "fr": "Répondre « faux » reviendrait à nier la règle de base de l'auxiliaire être ; la terminaison -ées de « arrivées » est justement cet accord avec le sujet." }
+        },
+        "moreExamples": [
+          { "fr": "Elles sont sorties du magasin avec deux paniers.", "noteEn": "être → sorties", "noteFr": "être → sorties" },
+          { "fr": "Elles ont acheté deux paniers de fraises.", "noteEn": "avoir → acheté, no subject agreement", "noteFr": "avoir → acheté, pas d'accord avec le sujet" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-x29",
+      "type": "cloze",
+      "point": "genre",
+      "difficulty": 1,
+      "instructionFr": "Complète avec l'article défini qui convient.",
+      "instructionEn": "Fill in the correct definite article.",
+      "promptFr": "___ cuisson des pâtes ne prend que huit minutes.",
+      "answer": "La",
+      "accepted": [],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "gender",
+        "tagFr": "« La cuisson » : féminin à retenir, pas une règle de terminaison",
+        "tagEn": "“La cuisson”: feminine, learned as a word, not from its ending",
+        "whyEn": "“Cuisson” is feminine, so the definite article is “la”. Learn it as a word: the -son ending is a false friend here, since le poisson and le poison are masculine. Do not let “des pâtes” distract you either — the article agrees with “cuisson”, the head noun of the group, not with the complement that follows it.",
+        "whyFr": "« Cuisson » est féminin : l'article défini est donc « la ». Retiens ce mot tel quel, car la terminaison -son est ici un faux ami : « le poisson » et « le poison » sont masculins. Ne te laisse pas distraire non plus par « des pâtes » : l'article s'accorde avec « cuisson », le nom principal du groupe, et non avec le complément qui suit.",
+        "moreExamples": [
+          { "fr": "La cuisson au four donne un meilleur résultat.", "noteEn": "la cuisson (f), memorised as a word", "noteFr": "la cuisson (f), mémorisé comme un mot" },
+          { "fr": "Le temps de cuisson est indiqué sur le paquet.", "noteEn": "le temps (m) is the head noun here", "noteFr": "ici, le nom principal est « le temps » (m)" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-x30",
+      "type": "cloze",
+      "point": "genre",
+      "difficulty": 2,
+      "instructionFr": "Complète avec l'article indéfini qui convient (un / une).",
+      "instructionEn": "Fill in the correct indefinite article (un / une).",
+      "promptFr": "Au dessert, nous avons partagé ___ gros gâteau au chocolat.",
+      "answer": "un",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "gender",
+        "tagFr": "-eau → masculin, confirmé par « gros »",
+        "tagEn": "-eau → masculine, confirmed by “gros”",
+        "whyEn": "“Gâteau” belongs to the masculine -eau family, so the article is “un”. The adjective settles it: “gros” is the masculine form, and a feminine noun would have forced “grosse”, with an audible final [s].",
+        "whyFr": "« Gâteau » appartient à la famille masculine -eau : l'article est donc « un ». L'adjectif tranche la question : « gros » est la forme masculine ; un nom féminin aurait imposé « grosse », avec un [s] final audible.",
+        "moreExamples": [
+          { "fr": "Un gros morceau de gâteau, c'est trop pour moi.", "noteEn": "gros → masculine", "noteFr": "gros → masculin" },
+          { "fr": "Une grosse part de tarte suffit largement.", "noteEn": "grosse → feminine", "noteFr": "grosse → féminin" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-x31",
+      "type": "cloze",
+      "point": "genre",
+      "difficulty": 3,
+      "instructionFr": "Complète avec l'article indéfini qui convient (un / une).",
+      "instructionEn": "Fill in the correct indefinite article (un / une).",
+      "promptFr": "Le marchand m'a conseillé ___ abricot bien mûr pour la tarte.",
+      "answer": "un",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "gender",
+        "tagFr": "« abricot » est masculin : un abricot bien mûr",
+        "tagEn": "“abricot” is masculine: un abricot bien mûr",
+        "whyEn": "“Abricot” starts with a vowel, so its article is normally elided and hides the gender. It is masculine, and the adjective proves it: “mûr” has no final -e, whereas a feminine noun would have required “mûre”. Note the circumflex — “mur” without it means “wall”.",
+        "whyFr": "« Abricot » commence par une voyelle : son article s'élide d'habitude et cache le genre. Ce mot est masculin, et l'adjectif le prouve : « mûr » n'a pas de -e final, alors qu'un nom féminin aurait exigé « mûre ». Attention à l'accent circonflexe : « mur » sans accent désigne un mur de maison.",
+        "moreExamples": [
+          { "fr": "Un abricot mûr se coupe très facilement.", "noteEn": "mûr → masculine", "noteFr": "mûr → masculin" },
+          { "fr": "Une pêche mûre parfume toute la cuisine.", "noteEn": "mûre → feminine", "noteFr": "mûre → féminin" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-x32",
+      "type": "cloze",
+      "point": "genre",
+      "difficulty": 3,
+      "instructionFr": "Écoute le dialogue, puis complète avec l'article qui convient.",
+      "instructionEn": "Listen to the dialogue, then fill in the correct article.",
+      "promptFr": "Complète : « Moi, je m'occupe ___ gâteau : il sera prêt quand tu arriveras. »",
+      "answer": "du",
+      "accepted": [],
+      "strictAccents": true,
+      "audio": "audio/b11-m07/b11-m07-l1.mp3",
+      "audioSlow": "audio/b11-m07/b11-m07-l1-slow.mp3",
+      "maxReplays": 2,
+      "tts": { "text": "Super. Moi, je m'occupe du gâteau : il sera prêt quand tu arriveras.", "voice": "henri", "slow": false },
+      "feedback": {
+        "errorClass": "gender",
+        "tagFr": "de + le = du : la contraction révèle le masculin",
+        "tagEn": "de + le = du: the contraction reveals the masculine",
+        "whyEn": "“S'occuper” is built with “de”, and “de + le” contracts to “du”. That contraction only happens with a masculine noun: “gâteau” ends in -eau and is masculine, hence “du gâteau”. A feminine noun would have kept “de la” (je m'occupe de la tarte), and a vowel-initial noun “de l'”, which hides the gender again. Keep the accent off: “du” is the article, “dû” is the past participle of devoir.",
+        "whyFr": "« S'occuper » se construit avec « de », et « de + le » devient « du ». Cette contraction n'a lieu qu'avec un nom masculin : « gâteau » se termine par -eau et est masculin, d'où « du gâteau ». Un nom féminin aurait gardé « de la » (je m'occupe de la tarte), et un nom à voyelle initiale « de l' », qui cache de nouveau le genre. Attention à l'accent : « du » est l'article, « dû » est le participe passé de devoir.",
+        "moreExamples": [
+          { "fr": "Je m'occupe du dessert et toi, tu t'occupes de la salade.", "noteEn": "du (m) vs de la (f)", "noteFr": "du (m) et de la (f)" },
+          { "fr": "Il parle souvent de l'huile d'olive de son village.", "noteEn": "de l' hides the gender again", "noteFr": "de l' cache de nouveau le genre" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-x33",
+      "type": "cloze",
+      "point": "cod-coi",
+      "difficulty": 3,
+      "instructionFr": "Complète avec le pronom complément d'objet direct qui convient.",
+      "instructionEn": "Fill in the correct direct object pronoun.",
+      "promptFr": "— Où as-tu mis le fromage de chèvre ? — Je ___ sors du frigo tout de suite.",
+      "answer": "le",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "gender",
+        "tagFr": "-age → masculin, donc pronom « le »",
+        "tagEn": "-age → masculine, so the pronoun is “le”",
+        "whyEn": "The pronoun replaces “le fromage”, masculine because of its -age ending, so the direct object pronoun is “le”. Choosing “la” would show that the noun's gender is not yet secure. The pronoun goes before the conjugated verb: “je le sors”.",
+        "whyFr": "Le pronom remplace « le fromage », masculin à cause de sa terminaison -age : le pronom complément est donc « le ». Choisir « la » montrerait que le genre du nom n'est pas encore acquis. Le pronom se place devant le verbe conjugué : « je le sors ».",
+        "moreExamples": [
+          { "fr": "— Et la confiture ? — Je la mets sur la table.", "noteEn": "la confiture (f) → la", "noteFr": "la confiture (f) → la" },
+          { "fr": "— Le potage ? — Je le réchauffe deux minutes.", "noteEn": "le potage (m) → le", "noteFr": "le potage (m) → le" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-x34",
+      "type": "clozeLemma",
+      "point": "accord",
+      "difficulty": 2,
+      "instructionFr": "Mets l'adjectif entre parenthèses à la forme qui convient.",
+      "instructionEn": "Put the adjective in brackets into the right form.",
+      "promptFr": "Les herbes du jardin sont encore ___ (frais) : je viens de les couper.",
+      "answer": "fraîches",
+      "accepted": ["fraiches"],
+      "feedback": {
+        "errorClass": "agreement",
+        "tagFr": "Féminin pluriel irrégulier : frais → fraîches",
+        "tagEn": "Irregular feminine plural: frais → fraîches",
+        "whyEn": "“Herbes” is feminine plural, so the adjective needs both marks. “Frais” has an irregular feminine, “fraîche”, and the plural adds -s: “fraîches”. Writing “frais” would leave the masculine untouched, which happens easily because the masculine already ends in -s.",
+        "whyFr": "« Herbes » est féminin pluriel : l'adjectif doit donc porter les deux marques. « Frais » a un féminin irrégulier, « fraîche », auquel le pluriel ajoute un -s : « fraîches ». Écrire « frais » laisserait le masculin tel quel, une erreur facile puisque le masculin se termine déjà par -s.",
+        "moreExamples": [
+          { "fr": "La menthe est fraîche, elle vient du balcon.", "noteEn": "feminine singular → fraîche", "noteFr": "féminin singulier → fraîche" },
+          { "fr": "Les légumes du marché sont très frais.", "noteEn": "masculine plural → frais", "noteFr": "masculin pluriel → frais" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-x35",
+      "type": "clozeLemma",
+      "point": "accord",
+      "difficulty": 3,
+      "instructionFr": "Mets le verbe entre parenthèses au participe passé et accorde-le.",
+      "instructionEn": "Put the verb in brackets into the past participle and make it agree.",
+      "promptFr": "Mes deux filles sont ___ (rester) à la maison pour préparer le dîner.",
+      "answer": "restées",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "agreement",
+        "tagFr": "Être + participe → accord avec « mes deux filles »",
+        "tagEn": "Être + participle → agreement with “mes deux filles”",
+        "whyEn": "“Rester” always takes être in the passé composé, so the participle agrees with the subject. “Mes deux filles” is feminine plural, which gives “restées”: -e for the feminine, -s for the plural. Both marks are silent, so only the written form shows the agreement.",
+        "whyFr": "« Rester » se conjugue toujours avec être au passé composé : le participe s'accorde donc avec le sujet. « Mes deux filles » est féminin pluriel, ce qui donne « restées » : un -e pour le féminin, un -s pour le pluriel. Ces deux marques ne s'entendent pas : seul l'écrit montre l'accord.",
+        "moreExamples": [
+          { "fr": "Mes deux fils sont restés au jardin tout l'après-midi.", "noteEn": "masculine plural → restés", "noteFr": "masculin pluriel → restés" },
+          { "fr": "Ma fille est restée seule à la cuisine.", "noteEn": "feminine singular → restée", "noteFr": "féminin singulier → restée" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-x36",
+      "type": "errorCorrect",
+      "point": "genre",
+      "difficulty": 2,
+      "instructionFr": "Repère le mot qui ne va pas et corrige-le.",
+      "instructionEn": "Spot the word that is wrong and correct it.",
+      "promptFr": "Corrige la phrase : « La fromage de brebis est excellent avec du miel. »",
+      "errorSpan": "La",
+      "fix": "Le",
+      "fixAccepted": [],
+      "feedback": {
+        "errorClass": "gender",
+        "tagFr": "-age → masculin : le fromage",
+        "tagEn": "-age → masculine: le fromage",
+        "whyEn": "“Fromage” ends in -age and is masculine, so the article must be “le”. The sentence already contradicts itself: the adjective “excellent” has no feminine -e, so it cannot follow a feminine article. When an article and an adjective disagree, one of them has to be corrected.",
+        "whyFr": "« Fromage » se termine par -age et est masculin : l'article doit donc être « le ». La phrase se contredit déjà : l'adjectif « excellent » n'a pas de -e du féminin, il ne peut donc pas suivre un article féminin. Quand l'article et l'adjectif ne s'accordent pas, il faut corriger l'un des deux.",
+        "moreExamples": [
+          { "fr": "Le fromage de brebis est plus doux que le fromage de chèvre.", "noteEn": "-age → masculine", "noteFr": "-age → masculin" },
+          { "fr": "La brebis donne un lait très riche.", "noteEn": "la brebis (f), a different noun", "noteFr": "la brebis (f), un autre nom" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-x37",
+      "type": "errorCorrect",
+      "point": "accord",
+      "difficulty": 3,
+      "instructionFr": "Repère le mot qui ne va pas et corrige-le.",
+      "instructionEn": "Spot the word that is wrong and correct it.",
+      "promptFr": "Corrige la phrase : « Cette sauce au citron est vraiment trop doux pour moi. »",
+      "errorSpan": "doux",
+      "fix": "douce",
+      "fixAccepted": [],
+      "feedback": {
+        "errorClass": "agreement",
+        "tagFr": "Féminin irrégulier : doux → douce",
+        "tagEn": "Irregular feminine: doux → douce",
+        "whyEn": "The demonstrative “cette” shows that “sauce” is feminine, so the adjective has to agree. “Doux” has an irregular feminine, “douce”, with -ce replacing -x. Note that the adjective describes “sauce”, not “citron” — the complement “au citron” does not control the agreement.",
+        "whyFr": "Le démonstratif « cette » montre que « sauce » est féminin : l'adjectif doit donc s'accorder. « Doux » a un féminin irrégulier, « douce », où le -ce remplace le -x. Attention : l'adjectif décrit « sauce », pas « citron » — le complément « au citron » ne commande pas l'accord.",
+        "moreExamples": [
+          { "fr": "Cette huile est douce et légèrement sucrée.", "noteEn": "feminine → douce", "noteFr": "féminin → douce" },
+          { "fr": "Ce vinaigre est trop doux pour la vinaigrette.", "noteEn": "masculine → doux", "noteFr": "masculin → doux" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-x38",
+      "type": "errorCorrect",
+      "point": "accord",
+      "difficulty": 3,
+      "instructionFr": "Écoute l'annonce, puis repère le mot qui ne va pas et corrige-le.",
+      "instructionEn": "Listen to the announcement, then spot the word that is wrong and correct it.",
+      "promptFr": "Corrige la phrase : « Les clients sont accueilli chaque matin au marché couvert de Rennes. »",
+      "errorSpan": "accueilli",
+      "fix": "accueillis",
+      "fixAccepted": [],
+      "audio": "audio/b11-m07/b11-m07-l2.mp3",
+      "audioSlow": "audio/b11-m07/b11-m07-l2-slow.mp3",
+      "maxReplays": 2,
+      "tts": { "text": "Mesdames et messieurs, bonjour et bienvenue au marché couvert de Rennes.", "voice": "henri", "slow": false },
+      "feedback": {
+        "errorClass": "agreement",
+        "tagFr": "Passif avec être → accord avec le sujet masculin pluriel",
+        "tagEn": "Passive with être → agreement with the masculine plural subject",
+        "whyEn": "In a passive with être the participle agrees with the subject, exactly like an adjective. The subject here is “les clients”, masculine plural, so the participle needs an -s: “accueillis”. That -s is completely silent, so the recording cannot hand you the answer — the agreement has to be reasoned out from the subject.",
+        "whyFr": "Dans un passif avec être, le participe s'accorde avec le sujet, exactement comme un adjectif. Le sujet est ici « les clients », masculin pluriel : le participe prend donc un -s, « accueillis ». Ce -s ne s'entend pas du tout : l'enregistrement ne peut pas te donner la réponse, il faut raisonner l'accord à partir du sujet.",
+        "moreExamples": [
+          { "fr": "Les visiteurs sont invités à goûter les produits du stand.", "noteEn": "masculine plural → invités", "noteFr": "masculin pluriel → invités" },
+          { "fr": "Les bouteilles vides sont reprises à la caisse.", "noteEn": "feminine plural → reprises", "noteFr": "féminin pluriel → reprises" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-x39",
+      "type": "translate",
+      "point": "genre",
+      "difficulty": 3,
+      "instructionFr": "Traduis la phrase en français.",
+      "instructionEn": "Translate the sentence into French.",
+      "promptFr": "Traduis : “The oil is hot and the cream is fresh.”",
+      "answer": "L'huile est chaude et la crème est fraîche.",
+      "accepted": [],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "gender",
+        "tagFr": "Un genre caché (l'huile) et un genre visible (la crème)",
+        "tagEn": "One hidden gender (l'huile) and one visible gender (la crème)",
+        "whyEn": "“Huile” elides its article, so only the adjective “chaude” shows that it is feminine. “Crème” keeps a visible “la”, and its adjective takes the irregular feminine “fraîche”. Two feminine nouns, two different ways of finding out — that is the whole skill of this module.",
+        "whyFr": "« Huile » élide son article : seul l'adjectif « chaude » montre qu'il est féminin. « Crème » garde un « la » visible, et son adjectif prend le féminin irrégulier « fraîche ». Deux noms féminins, deux façons différentes de le découvrir : c'est toute la compétence de ce module.",
+        "moreExamples": [
+          { "fr": "L'eau est chaude et la soupe est prête.", "noteEn": "hidden vs visible feminine", "noteFr": "féminin caché et féminin visible" },
+          { "fr": "L'ail est frais et le beurre est doux.", "noteEn": "two masculine nouns", "noteFr": "deux noms masculins" }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-x40",
+      "type": "dictation",
+      "point": "genre",
+      "difficulty": 2,
+      "instructionFr": "Écoute, puis écris la phrase exactement comme tu l'entends.",
+      "instructionEn": "Listen, then write the sentence exactly as you hear it.",
+      "promptFr": "Écris la phrase que tu entends.",
+      "answer": "La confiture est trop sucrée et la crème est trop épaisse.",
+      "accepted": [],
+      "strictAccents": true,
+      "homophoneStrict": true,
+      "audio": "audio/b11-m07/b11-m07-x40.mp3",
+      "audioSlow": "audio/b11-m07/b11-m07-x40-slow.mp3",
+      "maxReplays": 2,
+      "tts": { "text": "La confiture est trop sucrée et la crème est trop épaisse.", "voice": "henri", "slow": true },
+      "feedback": {
+        "errorClass": "gender",
+        "tagFr": "Deux noms féminins, deux adjectifs accordés",
+        "tagEn": "Two feminine nouns, two agreeing adjectives",
+        "whyEn": "Both nouns are feminine — “la confiture” (-ure family) and “la crème” — and each adjective carries the mark: “sucrée”, whose final -e is silent, and “épaisse”, whose doubled -ss is clearly audible. Keep “la” without an accent: “là” would mean “there”.",
+        "whyFr": "Les deux noms sont féminins — « la confiture » (famille -ure) et « la crème » — et chaque adjectif porte la marque : « sucrée », dont le -e final ne s'entend pas, et « épaisse », dont le -ss double s'entend nettement. Garde « la » sans accent : « là » signifierait « à cet endroit ».",
+        "moreExamples": [
+          { "fr": "La sauce est trop salée et le riz est trop cuit.", "noteEn": "salée (f) vs cuit (m)", "noteFr": "salée (f) et cuit (m)" },
+          { "fr": "Le sirop est trop sucré pour les enfants.", "noteEn": "masculine → sucré", "noteFr": "masculin → sucré" }
+        ]
+      }
+    }
+  ],
+  "production": {
+    "promptFr": "Tu viens de dîner chez un ami français qui a préparé un plat de sa région. Écris-lui un message (80 mots minimum) pour le remercier : dis ce que tu as mangé, décris deux plats ou deux ingrédients avec des adjectifs précis, et demande-lui la recette de ton plat préféré.",
+    "promptEn": "You've just had dinner at a French friend's place, where he cooked a dish from his region. Write him a message (at least 80 words) to say thank you: say what you ate, describe two dishes or ingredients using precise adjectives, and ask him for the recipe of your favourite dish.",
+    "minWords": 80,
+    "format": "message",
+    "rubric": [
+      { "criterionFr": "Réalisation de la tâche", "criterionEn": "Task completion — thanks, meal described, recipe requested", "points": 5 },
+      { "criterionFr": "Cohérence et cohésion", "criterionEn": "Coherence and cohesion", "points": 5 },
+      { "criterionFr": "Lexique de la nourriture", "criterionEn": "Food vocabulary", "points": 5 },
+      { "criterionFr": "Morphosyntaxe : genre et accords", "criterionEn": "Grammar accuracy: gender and agreement", "points": 5 }
+    ],
+    "modelAnswerFr": "Salut Théo ! Merci beaucoup pour hier soir, la soirée était vraiment réussie. Ton entrée était parfaite : la soupe froide aux tomates, avec un oignon et un peu d'huile d'olive, avait une saveur incroyable. Et ce gâteau aux abricots ! La pâte était légère et la crème toute fraîche. Ma sœur, qui est arrivée en retard, a quand même tout goûté et elle est repartie ravie. Est-ce que tu peux m'envoyer la recette du gâteau ? J'aimerais la préparer dimanche pour mes parents. À très vite ! Nora",
+    "modelNotes": "Roughly 90 words in a natural informal register (salut, à très vite, first-name sign-off). Gender is handled visibly and correctly across the whole text: la soupe froide, un oignon, l'huile d'olive, une saveur, ce gâteau, la pâte légère, la crème toute fraîche — including the two vowel-initial traps (un oignon masculine, l'huile feminine). Agreement is shown in three different systems: adjective agreement (froide, légère, fraîche, ravie), past-participle agreement with être (elle est arrivée, elle est repartie), and no agreement with avoir (elle a goûté). The spiral point appears too: “la recette … j'aimerais la préparer”, where the direct object pronoun reveals that the writer knows recette is feminine. The task is fully covered: thanks, two described dishes, and an explicit request for the recipe."
+  },
+  "listening": [
+    {
+      "id": "b11-m07-l1",
+      "titleFr": "Qu'est-ce qu'on prépare dimanche ?",
+      "titleEn": "What shall we cook on Sunday?",
+      "audio": "audio/b11-m07/b11-m07-l1.mp3",
+      "audioSlow": "audio/b11-m07/b11-m07-l1-slow.mp3",
+      "maxReplays": 3,
+      "transcript": "— Alors, qu'est-ce qu'on prépare pour le repas de dimanche ?\n— J'ai pensé à une tarte aux abricots. La recette est très simple.\n— Bonne idée ! Mais il nous faut de la farine, du sucre et de la crème fraîche.\n— La crème est déjà dans le frigo. Par contre, l'huile d'olive est finie.\n— Tu veux aussi faire une entrée ? Une soupe froide, par exemple ?\n— Oui, avec des tomates et un oignon. C'est rapide et tout le monde aime ça.\n— Parfait. Je passe au marché ce matin, je rentre vers midi.\n— Super. Moi, je m'occupe du gâteau : il sera prêt quand tu arriveras.",
+      "itemIds": ["b11-m07-i27", "b11-m07-i28", "b11-m07-i29", "b11-m07-i30"],
+      "tts": {
+        "slow": true,
+        "lines": [
+          { "voice": "denise", "text": "Alors, qu'est-ce qu'on prépare pour le repas de dimanche ?" },
+          { "voice": "henri", "text": "J'ai pensé à une tarte aux abricots. La recette est très simple." },
+          { "voice": "denise", "text": "Bonne idée ! Mais il nous faut de la farine, du sucre et de la crème fraîche." },
+          { "voice": "henri", "text": "La crème est déjà dans le frigo. Par contre, l'huile d'olive est finie." },
+          { "voice": "denise", "text": "Tu veux aussi faire une entrée ? Une soupe froide, par exemple ?" },
+          { "voice": "henri", "text": "Oui, avec des tomates et un oignon. C'est rapide et tout le monde aime ça." },
+          { "voice": "denise", "text": "Parfait. Je passe au marché ce matin, je rentre vers midi." },
+          { "voice": "henri", "text": "Super. Moi, je m'occupe du gâteau : il sera prêt quand tu arriveras." }
+        ]
+      }
+    },
+    {
+      "id": "b11-m07-l2",
+      "titleFr": "Annonce au marché couvert",
+      "titleEn": "Announcement at the covered market",
+      "audio": "audio/b11-m07/b11-m07-l2.mp3",
+      "audioSlow": "audio/b11-m07/b11-m07-l2-slow.mp3",
+      "maxReplays": 3,
+      "transcript": "Mesdames et messieurs, bonjour et bienvenue au marché couvert de Rennes. Aujourd'hui, l'huile d'olive de Provence est en promotion : six euros la bouteille. Le stand de fromages, au fond à droite, propose une dégustation gratuite jusqu'à midi. Attention, la boulangerie ferme exceptionnellement à treize heures. Enfin, n'oubliez pas votre panier : les sacs en plastique ne sont plus distribués à l'entrée. Bonne visite et bonne journée à tous !",
+      "itemIds": ["b11-m07-i31", "b11-m07-i32", "b11-m07-i33"],
+      "tts": {
+        "slow": true,
+        "lines": [
+          { "voice": "henri", "text": "Mesdames et messieurs, bonjour et bienvenue au marché couvert de Rennes." },
+          { "voice": "henri", "text": "Aujourd'hui, l'huile d'olive de Provence est en promotion : six euros la bouteille." },
+          { "voice": "henri", "text": "Le stand de fromages, au fond à droite, propose une dégustation gratuite jusqu'à midi." },
+          { "voice": "henri", "text": "Attention, la boulangerie ferme exceptionnellement à treize heures." },
+          { "voice": "henri", "text": "Enfin, n'oubliez pas votre panier : les sacs en plastique ne sont plus distribués à l'entrée." },
+          { "voice": "henri", "text": "Bonne visite et bonne journée à tous !" }
+        ]
+      }
+    }
+  ],
+  "vocab": [
+    { "fr": "pâtisserie", "en": "pastry shop; pastry", "gender": "f", "exampleFr": "La pâtisserie du coin ouvre à sept heures.", "domain": "nourriture" },
+    { "fr": "gâteau", "en": "cake", "gender": "m", "exampleFr": "Le gâteau aux abricots est encore tiède.", "domain": "nourriture" },
+    { "fr": "crème", "en": "cream", "gender": "f", "exampleFr": "La crème est fraîche, elle vient d'arriver.", "domain": "nourriture" },
+    { "fr": "fromage", "en": "cheese", "gender": "m", "exampleFr": "Ce fromage de chèvre est doux et crémeux.", "domain": "nourriture" },
+    { "fr": "confiture", "en": "jam", "gender": "f", "exampleFr": "La confiture d'abricots est trop sucrée pour moi.", "domain": "nourriture" },
+    { "fr": "huile", "en": "oil", "gender": "f", "exampleFr": "Cette huile d'olive est excellente et pas trop chère.", "domain": "nourriture" },
+    { "fr": "oignon", "en": "onion", "gender": "m", "exampleFr": "Un oignon coupé fin suffit pour cette soupe.", "domain": "nourriture" },
+    { "fr": "eau", "en": "water", "gender": "f", "exampleFr": "L'eau est déjà chaude, tu peux verser les pâtes.", "domain": "nourriture" },
+    { "fr": "plat", "en": "dish; course", "gender": "m", "exampleFr": "Le plat principal arrive dans dix minutes.", "domain": "nourriture" },
+    { "fr": "recette", "en": "recipe", "gender": "f", "exampleFr": "La recette de ma grand-mère demande trois œufs.", "domain": "nourriture" },
+    { "fr": "cuisson", "en": "cooking; cooking time", "gender": "f", "exampleFr": "La cuisson des légumes dure vingt minutes.", "domain": "nourriture" },
+    { "fr": "saveur", "en": "flavour", "gender": "f", "exampleFr": "Cette sauce a une saveur très douce.", "domain": "nourriture" },
+    { "fr": "légume", "en": "vegetable", "gender": "m", "exampleFr": "Le légume le plus vendu ici, c'est la tomate.", "domain": "nourriture" },
+    { "fr": "tranche", "en": "slice", "gender": "f", "exampleFr": "Coupe une tranche de pain bien épaisse.", "domain": "nourriture" },
+    { "fr": "assiette", "en": "plate", "gender": "f", "exampleFr": "Mon assiette est vide, le plat était délicieux.", "domain": "nourriture" },
+    { "fr": "repas", "en": "meal", "gender": "m", "exampleFr": "Le repas de dimanche réunit toute la famille.", "domain": "nourriture" },
+    { "fr": "boisson", "en": "drink", "gender": "f", "exampleFr": "La boisson est comprise dans le menu du midi.", "domain": "nourriture" },
+    { "fr": "farine", "en": "flour", "gender": "f", "exampleFr": "Il reste de la farine dans le placard.", "domain": "nourriture" },
+    { "fr": "abricot", "en": "apricot", "gender": "m", "exampleFr": "Cet abricot est bien mûr, goûte-le.", "domain": "nourriture" },
+    { "fr": "entrée", "en": "starter", "gender": "f", "exampleFr": "L'entrée était froide et vraiment excellente.", "domain": "nourriture" }
+  ],
+  "exam": {
+    "variants": [
+      {
+        "id": "b11-m07-ex-a",
+        "itemIds": [
+          "b11-m07-x01", "b11-m07-x02", "b11-m07-x03", "b11-m07-x04", "b11-m07-x05",
+          "b11-m07-x06", "b11-m07-x07", "b11-m07-x08", "b11-m07-x09", "b11-m07-x10",
+          "b11-m07-x11", "b11-m07-x12", "b11-m07-x13", "b11-m07-x14", "b11-m07-x15",
+          "b11-m07-x16", "b11-m07-x17", "b11-m07-x18", "b11-m07-x19", "b11-m07-x20"
+        ]
+      },
+      {
+        "id": "b11-m07-ex-b",
+        "itemIds": [
+          "b11-m07-x21", "b11-m07-x22", "b11-m07-x23", "b11-m07-x24", "b11-m07-x25",
+          "b11-m07-x26", "b11-m07-x27", "b11-m07-x28", "b11-m07-x29", "b11-m07-x30",
+          "b11-m07-x31", "b11-m07-x32", "b11-m07-x33", "b11-m07-x34", "b11-m07-x35",
+          "b11-m07-x36", "b11-m07-x37", "b11-m07-x38", "b11-m07-x39", "b11-m07-x40"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,3282 @@
+{
+  "id": "b11-m08",
+  "tier": "b11",
+  "titleFr": "Les prépositions — le temps et les verbes",
+  "titleEn": "Prepositions — time and verb-governed",
+  "grammarPoints": [
+    "prep-temps",
+    "prep-verbe"
+  ],
+  "canDoFr": "Je peux parler de mes loisirs et situer mes activités dans le temps : dire depuis quand je pratique une activité, quand j'ai commencé, combien de temps elle dure et quand elle aura lieu.",
+  "canDoEn": "I can talk about my hobbies and place my activities in time: say how long I have been doing something, when I started, how long it lasts and when it will happen.",
+  "domain": "loisirs",
+  "lesson": [
+    {
+      "kind": "pretest",
+      "titleFr": "Avant de commencer",
+      "titleEn": "Before you start",
+      "itemIds": [
+        "b11-m08-i01",
+        "b11-m08-i02",
+        "b11-m08-i03",
+        "b11-m08-i04"
+      ]
+    },
+    {
+      "kind": "rule",
+      "titleFr": "Depuis, pendant, il y a : mesurer le temps",
+      "titleEn": "Depuis, pendant, il y a: measuring time",
+      "bodyEn": "French sorts time with three prepositions English speakers constantly swap. DEPUIS + PRESENT measures a duration that began in the past and still runs now: “Je joue de la guitare depuis trois ans” = I have been playing for three years, and I still play. English uses a perfect here; French keeps the present — this module's biggest trap. IL Y A + passé composé points at ONE finished moment, counted back from now: “J'ai commencé il y a trois ans” = I started three years ago. But with QUE and a present tense, “il y a” and “ça fait” mean duration instead: “Il y a trois ans que je joue” = “Je joue depuis trois ans”. PENDANT measures a finished block: “J'ai joué pendant deux heures” = I played for two hours. Quick test: still true today → depuis; over and done → il y a / pendant.",
+      "bodyFr": "« Depuis » + PRÉSENT indique une durée commencée dans le passé et qui continue aujourd'hui : « Je joue de la guitare depuis trois ans. » L'anglais met un temps composé ; le français, le présent. « Il y a » + passé composé désigne un moment précis : « J'ai commencé il y a trois ans. » Avec « que » et le présent, « il y a » et « ça fait » signifient « depuis » : « Il y a trois ans que je joue. » « Pendant » mesure une action terminée : « J'ai joué pendant deux heures. » Test : encore vrai ? → depuis. Sinon → il y a / pendant.",
+      "examples": [
+        {
+          "fr": "Je fais du théâtre depuis deux ans.",
+          "en": "I have been doing theatre for two years (and still do).",
+          "highlight": "depuis"
+        },
+        {
+          "fr": "J'ai fait du théâtre pendant deux ans.",
+          "en": "I did theatre for two years (it's over).",
+          "highlight": "pendant"
+        },
+        {
+          "fr": "J'ai arrêté le théâtre il y a deux ans.",
+          "en": "I stopped theatre two years ago.",
+          "highlight": "il y a"
+        },
+        {
+          "fr": "Elle chante dans la chorale depuis septembre.",
+          "en": "She has been singing in the choir since September.",
+          "highlight": "depuis"
+        },
+        {
+          "fr": "Ça fait trois mois qu'elle nage tous les matins.",
+          "en": "She has been swimming every morning for three months.",
+          "highlight": "Ça fait … que"
+        }
+      ],
+      "visual": "timeline"
+    },
+    {
+      "kind": "practice",
+      "titleFr": "Pratique 1 — depuis, pendant, il y a, dans, en",
+      "titleEn": "Practice 1 — depuis, pendant, il y a, dans, en",
+      "itemIds": [
+        "b11-m08-i05",
+        "b11-m08-i06",
+        "b11-m08-i07",
+        "b11-m08-i08",
+        "b11-m08-i09",
+        "b11-m08-i10",
+        "b11-m08-i11",
+        "b11-m08-i12"
+      ]
+    },
+    {
+      "kind": "rule",
+      "titleFr": "Pour, dans, en : la durée prévue et le délai",
+      "titleEn": "Pour, dans, en: planned duration and delay",
+      "bodyEn": "Three more time prepositions, each with one job. POUR announces an INTENDED duration, usually with a verb of movement or planning: “Je pars à Lyon pour deux semaines” = I'm going to Lyon for two weeks (that's the plan). DANS counts forward from now to the moment something starts: “Le concert commence dans dix minutes” = the concert starts in ten minutes. EN measures the time you NEEDED to complete something: “J'ai fini le puzzle en une heure” = it took me one hour. Dans and en are the pair to keep apart: dans looks at a future starting point, en looks at how long the whole job took. “Je le fais dans une heure” = I'll start in an hour; “Je le fais en une heure” = it takes me an hour.",
+      "bodyFr": "Trois prépositions, trois usages. « Pour » annonce une durée PRÉVUE, souvent avec un verbe de déplacement : « Je pars à Lyon pour deux semaines. » « Dans » compte à partir de maintenant jusqu'au début d'une action : « Le concert commence dans dix minutes. » « En » mesure le temps NÉCESSAIRE pour terminer quelque chose : « J'ai fini le puzzle en une heure. » Ne confonds pas « dans » et « en » : « je le fais dans une heure » = je commence plus tard ; « je le fais en une heure » = il me faut une heure pour tout faire.",
+      "examples": [
+        {
+          "fr": "Elle part en stage de voile pour dix jours.",
+          "en": "She's going on a sailing course for ten days.",
+          "highlight": "pour"
+        },
+        {
+          "fr": "Le tournoi commence dans une semaine.",
+          "en": "The tournament starts in a week.",
+          "highlight": "dans"
+        },
+        {
+          "fr": "Il a monté la tente en cinq minutes.",
+          "en": "He put the tent up in five minutes.",
+          "highlight": "en"
+        },
+        {
+          "fr": "Je réserve le terrain dans deux jours.",
+          "en": "I'll book the court in two days (from now).",
+          "highlight": "dans"
+        }
+      ],
+      "visual": "table"
+    },
+    {
+      "kind": "practice",
+      "titleFr": "Pratique 2 — le système complet",
+      "titleEn": "Practice 2 — the full system",
+      "itemIds": [
+        "b11-m08-i13",
+        "b11-m08-i14",
+        "b11-m08-i15",
+        "b11-m08-i16",
+        "b11-m08-i17",
+        "b11-m08-i18",
+        "b11-m08-i19",
+        "b11-m08-i20"
+      ]
+    },
+    {
+      "kind": "rule",
+      "titleFr": "Les verbes et leurs prépositions",
+      "titleEn": "Verbs and the prepositions they take",
+      "bodyEn": "There is no rule here — only a list to learn, the way you learn a word's gender. Each verb carries its own preposition, and French does not always choose the same one as English. Learn them as blocks: JOUER À for games and sports (jouer au tennis, aux échecs), JOUER DE for instruments (jouer du piano, de la batterie). PENSER À = think about (Tu as pensé à réserver ?). S'INTÉRESSER À and PARTICIPER À normally take a noun, not an infinitive: s'intéresser à la photographie, participer à un tournoi. Then the two big families before an infinitive: À — commencer à, réussir à, apprendre à, arriver à, se mettre à; DE — finir de, décider de, essayer de, oublier de, rêver de, conseiller de, avoir besoin de, avoir envie de. Write the preposition into the flashcard with the verb; never store the verb alone.",
+      "bodyFr": "Ici, pas de règle : une liste à apprendre, comme le genre des noms. Chaque verbe garde sa préposition, souvent différente de l'anglais. Apprends des blocs : « jouer à » pour les jeux et les sports (jouer au tennis, aux échecs), « jouer de » pour les instruments (jouer du piano, de la batterie), « penser à » (Tu as pensé à réserver ?). « S'intéresser à » et « participer à » demandent un nom, pas un infinitif : participer à un tournoi. Devant un infinitif : à → commencer à, réussir à, apprendre à, arriver à ; de → finir de, décider de, essayer de, oublier de, rêver de, avoir besoin de, avoir envie de.",
+      "examples": [
+        {
+          "fr": "Mon frère joue de la batterie et moi, je joue au badminton.",
+          "en": "My brother plays the drums and I play badminton.",
+          "highlight": "de la / au"
+        },
+        {
+          "fr": "Elle a réussi à terminer le parcours en une heure.",
+          "en": "She managed to finish the course in an hour.",
+          "highlight": "réussi à"
+        },
+        {
+          "fr": "Nous avons décidé de nous inscrire au club de plongée.",
+          "en": "We decided to sign up for the diving club.",
+          "highlight": "décidé de"
+        },
+        {
+          "fr": "J'ai besoin de matériel neuf et j'ai envie d'essayer l'escalade.",
+          "en": "I need new gear and I feel like trying climbing.",
+          "highlight": "besoin de / envie d'"
+        }
+      ],
+      "visual": "table"
+    },
+    {
+      "kind": "practice",
+      "titleFr": "Pratique 3 — la banque des verbes",
+      "titleEn": "Practice 3 — the verb bank",
+      "itemIds": [
+        "b11-m08-i21",
+        "b11-m08-i22",
+        "b11-m08-i23",
+        "b11-m08-i24",
+        "b11-m08-i25",
+        "b11-m08-i26",
+        "b11-m08-i27",
+        "b11-m08-i28"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "b11-m08-i01",
+      "type": "cloze",
+      "point": "prep-temps",
+      "difficulty": 1,
+      "pretest": true,
+      "instructionFr": "Complète avec la préposition de temps qui convient.",
+      "instructionEn": "Fill in the blank with the right time preposition.",
+      "promptFr": "Je joue au badminton ___ deux ans et je m'entraîne encore tous les samedis.",
+      "answer": "depuis",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Durée qui continue → depuis + présent",
+        "tagEn": "Ongoing duration → depuis + present",
+        "whyEn": "The second half of the sentence says the training is still happening (“je m'entraîne encore”), so the duration is open: it began two years ago and continues now. French marks that with “depuis” plus the PRESENT tense. “Pendant” would close the block off, and “il y a” would point at a single finished moment.",
+        "whyFr": "La fin de la phrase montre que l'activité continue (« je m'entraîne encore ») : la durée est ouverte, elle a commencé il y a deux ans et dure toujours. Le français utilise alors « depuis » avec le PRÉSENT. « Pendant » fermerait la durée et « il y a » désignerait un moment terminé.",
+        "moreExamples": [
+          {
+            "fr": "Elle chante dans une chorale depuis l'automne.",
+            "noteEn": "still true today → depuis",
+            "noteFr": "encore vrai aujourd'hui → depuis"
+          },
+          {
+            "fr": "J'ai chanté dans une chorale pendant trois ans.",
+            "noteEn": "finished block → pendant",
+            "noteFr": "durée terminée → pendant"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-i02",
+      "type": "cloze",
+      "point": "prep-temps",
+      "difficulty": 1,
+      "pretest": true,
+      "instructionFr": "Complète avec l'expression de temps qui convient (trois mots).",
+      "instructionEn": "Fill in the blank with the right time expression (three words).",
+      "promptFr": "J'ai arrêté la guitare ___ trois ans, mais j'aimerais bien recommencer.",
+      "answer": "il y a",
+      "accepted": [],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Moment terminé, compté depuis maintenant → il y a",
+        "tagEn": "One finished moment, counted back from now → il y a",
+        "whyEn": "“J'ai arrêté” is a single completed event, not a duration, so the sentence needs the expression that measures backwards from now to that point: “il y a trois ans” = three years ago. “Depuis trois ans” would describe something still going on, which contradicts “j'ai arrêté”.",
+        "whyFr": "« J'ai arrêté » est un événement unique et terminé, pas une durée : il faut donc l'expression qui compte à partir de maintenant jusqu'à ce moment-là, « il y a trois ans ». « Depuis trois ans » décrirait une situation qui dure encore, ce qui contredit « j'ai arrêté ».",
+        "moreExamples": [
+          {
+            "fr": "Le club a ouvert il y a six mois.",
+            "noteEn": "point in the past → il y a",
+            "noteFr": "moment passé → il y a"
+          },
+          {
+            "fr": "Le club existe depuis six mois.",
+            "noteEn": "open duration → depuis",
+            "noteFr": "durée ouverte → depuis"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-i03",
+      "type": "cloze",
+      "point": "prep-verbe",
+      "difficulty": 1,
+      "pretest": true,
+      "instructionFr": "Complète avec la préposition (et l'article) que le verbe demande.",
+      "instructionEn": "Fill in the preposition (and article) the verb requires.",
+      "promptFr": "Ma sœur joue ___ piano depuis l'âge de six ans.",
+      "answer": "du",
+      "accepted": [],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "jouer DE + instrument de musique",
+        "tagEn": "jouer DE + musical instrument",
+        "whyEn": "French splits “to play” in two: “jouer de” for musical instruments and “jouer à” for games and sports. “Piano” is an instrument, so the verb takes “de” + “le” = “du”. Saying “jouer au piano” would mean playing with the piano as if it were a game.",
+        "whyFr": "Le français partage « jouer » en deux : « jouer de » pour les instruments de musique et « jouer à » pour les jeux et les sports. « Piano » est un instrument, donc « de » + « le » = « du ». « Jouer au piano » voudrait dire jouer avec le piano comme avec un jouet.",
+        "moreExamples": [
+          {
+            "fr": "Il joue de la batterie dans un groupe de jazz.",
+            "noteEn": "instrument → jouer de",
+            "noteFr": "instrument → jouer de"
+          },
+          {
+            "fr": "Il joue au volley tous les jeudis.",
+            "noteEn": "sport → jouer à",
+            "noteFr": "sport → jouer à"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-i04",
+      "type": "cloze",
+      "point": "prep-verbe",
+      "difficulty": 1,
+      "pretest": true,
+      "instructionFr": "Complète avec la préposition que le verbe demande devant l'infinitif.",
+      "instructionEn": "Fill in the preposition the verb requires before the infinitive.",
+      "promptFr": "Nous avons commencé ___ faire de l'escalade cet hiver.",
+      "answer": "à",
+      "accepted": [],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "commencer À + infinitif",
+        "tagEn": "commencer À + infinitive",
+        "whyEn": "“Commencer” belongs to the group of verbs that link to an infinitive with “à”: commencer à, apprendre à, réussir à, se mettre à. There is no logic to deduce here — the preposition is part of the verb and has to be memorised with it. English “start doing” gives no clue, which is exactly why it must be learned as a block.",
+        "whyFr": "« Commencer » fait partie des verbes qui se construisent avec « à » devant un infinitif : commencer à, apprendre à, réussir à, se mettre à. Il n'y a rien à déduire : la préposition fait partie du verbe et s'apprend avec lui. L'anglais « start doing » n'aide pas, d'où l'importance d'apprendre le bloc entier.",
+        "moreExamples": [
+          {
+            "fr": "Elle apprend à faire de la poterie.",
+            "noteEn": "apprendre à + infinitive",
+            "noteFr": "apprendre à + infinitif"
+          },
+          {
+            "fr": "Nous avons fini de ranger le matériel.",
+            "noteEn": "finir de + infinitive (the other family)",
+            "noteFr": "finir de + infinitif (l'autre famille)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-i05",
+      "type": "cloze",
+      "point": "prep-temps",
+      "difficulty": 1,
+      "instructionFr": "Complète avec la préposition de temps qui convient.",
+      "instructionEn": "Fill in the blank with the right time preposition.",
+      "promptFr": "Il pleuvait, alors j'ai regardé ma série ___ tout le week-end.",
+      "answer": "pendant",
+      "accepted": [
+        "durant"
+      ],
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Durée complète et terminée → pendant",
+        "tagEn": "Complete, finished duration → pendant",
+        "whyEn": "The weekend is over and the sentence measures the whole block from beginning to end, so French uses “pendant” (or the slightly more formal “durant”). “Depuis” is impossible because the passé composé here presents the watching as closed, and “dans” would push the action into the future.",
+        "whyFr": "Le week-end est terminé et la phrase mesure toute la durée, du début à la fin : on emploie « pendant » (ou « durant », un peu plus soutenu). « Depuis » est impossible, car le passé composé présente l'action comme close, et « dans » projetterait l'action dans le futur.",
+        "moreExamples": [
+          {
+            "fr": "Nous avons joué aux cartes pendant deux heures.",
+            "noteEn": "closed block → pendant",
+            "noteFr": "durée fermée → pendant"
+          },
+          {
+            "fr": "Nous jouons aux cartes depuis deux heures.",
+            "noteEn": "still playing → depuis",
+            "noteFr": "on joue encore → depuis"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-i06",
+      "type": "cloze",
+      "point": "prep-temps",
+      "difficulty": 2,
+      "instructionFr": "Complète la réponse avec l'expression de temps qui convient.",
+      "instructionEn": "Complete the reply with the right time expression.",
+      "promptFr": "— Tu fais de la poterie depuis longtemps ? — Non, j'ai commencé ___ six mois seulement.",
+      "answer": "il y a",
+      "accepted": [],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "« J'ai commencé » = un point → il y a",
+        "tagEn": "“J'ai commencé” = a point → il y a",
+        "whyEn": "The question asks about a duration, but the answer changes angle: it names the STARTING POINT. “Commencer” at the passé composé is one moment, so it goes with “il y a six mois” = six months ago. “Depuis six mois” would need a verb describing the ongoing activity, such as “je fais de la poterie depuis six mois”.",
+        "whyFr": "La question porte sur une durée, mais la réponse change d'angle : elle donne le POINT DE DÉPART. « Commencer » au passé composé désigne un moment unique, donc « il y a six mois ». Avec « depuis six mois », il faudrait un verbe qui décrit l'activité en cours : « je fais de la poterie depuis six mois ».",
+        "moreExamples": [
+          {
+            "fr": "Je me suis inscrit au club il y a deux semaines.",
+            "noteEn": "start point → il y a",
+            "noteFr": "point de départ → il y a"
+          },
+          {
+            "fr": "Je suis membre du club depuis deux semaines.",
+            "noteEn": "state that lasts → depuis",
+            "noteFr": "état qui dure → depuis"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-i07",
+      "type": "clozeLemma",
+      "point": "prep-temps",
+      "difficulty": 2,
+      "instructionFr": "Mets le verbe entre parenthèses au temps qui convient après « depuis ».",
+      "instructionEn": "Put the verb in brackets into the tense required after “depuis”.",
+      "promptFr": "Sophie ___ (habiter) à Nantes depuis 2019 et elle adore le club de plongée d'ici.",
+      "answer": "habite",
+      "accepted": [
+        "elle habite"
+      ],
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "depuis + PRÉSENT quand la situation dure encore",
+        "tagEn": "depuis + PRESENT when the situation still holds",
+        "whyEn": "This is the classic English-speaker trap. English says “she has lived in Nantes since 2019” with a perfect, but French sees a situation that is still true right now, so it uses the PRESENT: “elle habite depuis 2019”. A passé composé (“elle a habité”) would mean she no longer lives there, which contradicts “elle adore le club de plongée d'ici”.",
+        "whyFr": "C'est le piège classique pour un anglophone. L'anglais met un temps composé, mais le français voit une situation encore vraie aujourd'hui : on utilise donc le PRÉSENT, « elle habite depuis 2019 ». Un passé composé (« elle a habité ») signifierait qu'elle n'habite plus là, ce qui contredit « elle adore le club de plongée d'ici ».",
+        "moreExamples": [
+          {
+            "fr": "Je fais du yoga depuis six mois.",
+            "noteEn": "present after depuis = still doing it",
+            "noteFr": "présent après depuis = ça continue"
+          },
+          {
+            "fr": "J'ai fait du yoga pendant six mois.",
+            "noteEn": "passé composé + pendant = it's over",
+            "noteFr": "passé composé + pendant = c'est fini"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-i08",
+      "type": "transform",
+      "point": "prep-temps",
+      "difficulty": 3,
+      "instructionFr": "Récris la phrase avec « depuis » et le présent.",
+      "instructionEn": "Rewrite the sentence using “depuis” and the present tense.",
+      "promptFr": "Transforme : « J'ai commencé le yoga il y a quatre ans, et je continue. »",
+      "keyword": "depuis",
+      "answer": "Je fais du yoga depuis quatre ans.",
+      "accepted": [
+        "Je fais du yoga depuis quatre ans",
+        "Je pratique le yoga depuis quatre ans."
+      ],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "il y a + passé composé ↔ depuis + présent",
+        "tagEn": "il y a + passé composé ↔ depuis + present",
+        "whyEn": "The two sentences describe the same reality from two angles. “Il y a quatre ans” fixes the starting POINT and needs a completed verb (“j'ai commencé”). “Depuis quatre ans” measures the DURATION that is still running, so the verb must go into the present: “je fais du yoga depuis quatre ans”. Keeping “j'ai commencé” with “depuis” is the most common error here.",
+        "whyFr": "Les deux phrases décrivent la même réalité sous deux angles. « Il y a quatre ans » fixe le POINT de départ et demande un verbe terminé (« j'ai commencé »). « Depuis quatre ans » mesure la DURÉE qui continue : le verbe passe donc au présent, « je fais du yoga depuis quatre ans ». Garder « j'ai commencé » avec « depuis » est l'erreur la plus fréquente.",
+        "moreExamples": [
+          {
+            "fr": "Elle a rejoint l'équipe il y a deux saisons. → Elle joue dans l'équipe depuis deux saisons.",
+            "noteEn": "same fact, two angles",
+            "noteFr": "même fait, deux angles"
+          },
+          {
+            "fr": "Nous avons ouvert l'atelier il y a un an. → L'atelier existe depuis un an.",
+            "noteEn": "point → duration",
+            "noteFr": "point → durée"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-i09",
+      "type": "errorCorrect",
+      "point": "prep-temps",
+      "difficulty": 2,
+      "instructionFr": "Trouve la préposition fautive et corrige-la.",
+      "instructionEn": "Find the wrong preposition and correct it.",
+      "promptFr": "« Je collectionne les vinyles pendant dix ans et j'en ai déjà plus de trois cents. »",
+      "errorSpan": "pendant",
+      "fix": "depuis",
+      "fixAccepted": [],
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Présent + durée en cours → depuis, pas pendant",
+        "tagEn": "Present + ongoing duration → depuis, not pendant",
+        "whyEn": "The verb is in the present (“je collectionne”) and the collection is still growing (“j'en ai déjà plus de trois cents”), so the duration is open and “depuis” is required. “Pendant” closes a block and would force a past tense: “j'ai collectionné les vinyles pendant dix ans” — which would mean the hobby is over.",
+        "whyFr": "Le verbe est au présent (« je collectionne ») et la collection continue de grandir (« j'en ai déjà plus de trois cents ») : la durée est ouverte, il faut donc « depuis ». « Pendant » ferme la durée et exigerait un temps du passé : « j'ai collectionné les vinyles pendant dix ans », ce qui voudrait dire que c'est terminé.",
+        "moreExamples": [
+          {
+            "fr": "Il dessine depuis l'école primaire.",
+            "noteEn": "present + depuis = still drawing",
+            "noteFr": "présent + depuis = il dessine encore"
+          },
+          {
+            "fr": "Il a dessiné pendant toute son enfance.",
+            "noteEn": "past + pendant = closed block",
+            "noteFr": "passé + pendant = durée fermée"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-i10",
+      "type": "cloze",
+      "point": "prep-temps",
+      "difficulty": 1,
+      "instructionFr": "Complète avec la préposition de temps qui convient.",
+      "instructionEn": "Fill in the blank with the right time preposition.",
+      "promptFr": "Dépêche-toi ! Le concert commence ___ vingt minutes.",
+      "answer": "dans",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Délai avant le début → dans",
+        "tagEn": "Delay before the start → dans",
+        "whyEn": "“Dans” counts forward from the moment of speaking to the point where something begins: the concert has not started yet and it will start twenty minutes from now. “En vingt minutes” would say how long the concert takes to unfold, and “depuis” would claim it started twenty minutes ago — the opposite of “Dépêche-toi !”.",
+        "whyFr": "« Dans » compte à partir de maintenant jusqu'au moment où l'action commence : le concert n'a pas encore commencé et il commencera dans vingt minutes. « En vingt minutes » indiquerait le temps nécessaire pour tout faire, et « depuis » signifierait qu'il a commencé il y a vingt minutes, le contraire de « Dépêche-toi ! ».",
+        "moreExamples": [
+          {
+            "fr": "Le film commence dans un quart d'heure.",
+            "noteEn": "future start → dans",
+            "noteFr": "début à venir → dans"
+          },
+          {
+            "fr": "Le film dure depuis un quart d'heure.",
+            "noteEn": "already running → depuis",
+            "noteFr": "déjà commencé → depuis"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-i11",
+      "type": "cloze",
+      "point": "prep-temps",
+      "difficulty": 2,
+      "instructionFr": "Complète avec la préposition de temps qui convient.",
+      "instructionEn": "Fill in the blank with the right time preposition.",
+      "promptFr": "Elle a appris à jongler ___ une semaine : elle est vraiment douée.",
+      "answer": "en",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Temps nécessaire pour réussir → en",
+        "tagEn": "Time needed to complete something → en",
+        "whyEn": "“En” answers “how long did the whole job take?”, and the comment “elle est vraiment douée” shows that the point is the speed of the achievement. “Dans une semaine” would place the learning in the future, and “pendant une semaine” would only measure practice time without saying she succeeded.",
+        "whyFr": "« En » répond à la question « combien de temps a-t-il fallu pour tout réussir ? », et le commentaire « elle est vraiment douée » montre bien qu'on parle de la rapidité du résultat. « Dans une semaine » placerait l'apprentissage dans le futur, et « pendant une semaine » mesurerait seulement le temps d'entraînement, sans dire qu'elle a réussi.",
+        "moreExamples": [
+          {
+            "fr": "Il a monté le meuble en vingt minutes.",
+            "noteEn": "completion time → en",
+            "noteFr": "temps de réalisation → en"
+          },
+          {
+            "fr": "Il monte le meuble dans vingt minutes.",
+            "noteEn": "he'll start later → dans",
+            "noteFr": "il commencera plus tard → dans"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-i12",
+      "type": "cloze",
+      "point": "prep-temps",
+      "difficulty": 3,
+      "spiral": [
+        "pqp",
+        "pc-vs-imp"
+      ],
+      "instructionFr": "Complète avec la préposition de temps qui convient.",
+      "instructionEn": "Fill in the blank with the right time preposition.",
+      "promptFr": "Quand nous sommes arrivés au concert, le groupe avait déjà joué ___ une demi-heure.",
+      "answer": "pendant",
+      "accepted": [
+        "durant"
+      ],
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Durée fermée avant un autre passé → pendant",
+        "tagEn": "Closed duration before another past event → pendant",
+        "whyEn": "The plus-que-parfait “avait déjà joué” presents half an hour of music as a block completed before the arrival, so the duration is closed and takes “pendant”. “Depuis” needs an unfinished situation and would require the imparfait (“le groupe jouait depuis une demi-heure”), and “dans” is impossible in a past narrative like this one.",
+        "whyFr": "Le plus-que-parfait « avait déjà joué » présente la demi-heure de musique comme un bloc terminé avant notre arrivée : la durée est fermée, donc « pendant ». « Depuis » demanderait une situation encore en cours et donc l'imparfait (« le groupe jouait depuis une demi-heure »), et « dans » est impossible dans un récit au passé.",
+        "moreExamples": [
+          {
+            "fr": "Quand je suis entré, ils avaient répété pendant deux heures.",
+            "noteEn": "block finished before → pendant",
+            "noteFr": "bloc terminé avant → pendant"
+          },
+          {
+            "fr": "Quand je suis entré, ils répétaient depuis deux heures.",
+            "noteEn": "still going on then → depuis + imparfait",
+            "noteFr": "encore en cours → depuis + imparfait"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-i13",
+      "type": "cloze",
+      "point": "prep-temps",
+      "difficulty": 2,
+      "instructionFr": "Complète avec la préposition de temps qui convient.",
+      "instructionEn": "Fill in the blank with the right time preposition.",
+      "promptFr": "Je pars à La Rochelle ___ le week-end : je fais du kayak samedi et dimanche.",
+      "answer": "pour",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Durée prévue d'un séjour → pour",
+        "tagEn": "Planned length of a stay → pour",
+        "whyEn": "With a verb of movement such as “partir”, “pour” announces how long the stay is meant to last: the trip is planned as a weekend block. “Pendant le week-end” would describe an activity spread across the weekend, not the length of the trip, and “dans le week-end” is not idiomatic French.",
+        "whyFr": "Avec un verbe de déplacement comme « partir », « pour » annonce la durée prévue du séjour : le voyage est planifié pour un week-end. « Pendant le week-end » décrirait une activité répartie sur le week-end, pas la durée du séjour, et « dans le week-end » ne se dit pas.",
+        "moreExamples": [
+          {
+            "fr": "Elle part en stage de danse pour dix jours.",
+            "noteEn": "planned duration → pour",
+            "noteFr": "durée prévue → pour"
+          },
+          {
+            "fr": "Elle a dansé pendant dix jours sans s'arrêter.",
+            "noteEn": "measured activity → pendant",
+            "noteFr": "activité mesurée → pendant"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-i14",
+      "type": "cloze",
+      "point": "prep-temps",
+      "difficulty": 3,
+      "spiral": [
+        "pc-vs-imp"
+      ],
+      "instructionFr": "Complète avec la préposition de temps qui convient.",
+      "instructionEn": "Fill in the blank with the right time preposition.",
+      "promptFr": "Elle rêvait de devenir chanteuse : elle a joué dans un groupe de rock ___ cinq ans, puis elle a tout arrêté pour se mettre au piano.",
+      "answer": "pendant",
+      "accepted": [
+        "durant"
+      ],
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Passé composé + durée close → pendant",
+        "tagEn": "Passé composé + closed duration → pendant",
+        "whyEn": "The imparfait “elle rêvait” paints the background state, while the passé composé chain tells the story: “puis elle a tout arrêté” closes the five years off. A finished block of time takes “pendant”. “Depuis cinq ans” would claim the band is still going, which the second clause contradicts, and “il y a cinq ans” would name a starting point rather than measure a length.",
+        "whyFr": "L'imparfait « elle rêvait » plante le décor, tandis que la suite au passé composé raconte les événements : « puis elle a tout arrêté » ferme les cinq années. Une durée terminée demande « pendant ». « Depuis cinq ans » signifierait qu'elle joue encore, ce que la suite contredit, et « il y a cinq ans » désignerait un point de départ au lieu de mesurer une durée.",
+        "moreExamples": [
+          {
+            "fr": "Il a fait de la boxe pendant trois ans, puis il s'est blessé.",
+            "noteEn": "closed then stopped → pendant",
+            "noteFr": "durée fermée puis arrêt → pendant"
+          },
+          {
+            "fr": "Il fait de la boxe depuis trois ans.",
+            "noteEn": "still boxing → depuis",
+            "noteFr": "il en fait encore → depuis"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-i15",
+      "type": "clozeLemma",
+      "point": "prep-temps",
+      "difficulty": 3,
+      "spiral": [
+        "pc-vs-imp"
+      ],
+      "instructionFr": "Mets le verbe au temps qu'impose « il y a ».",
+      "instructionEn": "Put the verb into the tense that “il y a” requires.",
+      "promptFr": "Il y a deux ans, comme il cherchait une activité manuelle, Julien ___ (s'inscrire) à un cours de poterie du soir.",
+      "answer": "s'est inscrit",
+      "accepted": [
+        "il s'est inscrit"
+      ],
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "il y a + moment précis → passé composé",
+        "tagEn": "il y a + a precise moment → passé composé",
+        "whyEn": "“Il y a deux ans” pins the action to one dated moment in the past, and a dated, completed event takes the passé composé. Notice the contrast with the clause beside it: “il cherchait” stays in the imparfait because it describes an ongoing background state, not the event itself. “S'inscrire” is a pronominal verb, so it forms the passé composé with “être”: “il s'est inscrit”. A present tense (“s'inscrit”) would only work with “depuis”, which measures an open duration instead of a point.",
+        "whyFr": "« Il y a deux ans » situe l'action à un moment daté du passé, et un événement daté et terminé se met au passé composé. Observe le contraste avec la proposition voisine : « il cherchait » reste à l'imparfait, car cette phrase décrit un état de fond, pas l'événement. « S'inscrire » est un verbe pronominal : il forme le passé composé avec « être », d'où « il s'est inscrit ». Un présent (« s'inscrit ») ne serait possible qu'avec « depuis », qui mesure une durée ouverte et non un point.",
+        "moreExamples": [
+          {
+            "fr": "Il y a un mois, nous avons acheté des vélos électriques.",
+            "noteEn": "dated point → passé composé",
+            "noteFr": "point daté → passé composé"
+          },
+          {
+            "fr": "Depuis un mois, nous faisons du vélo tous les jours.",
+            "noteEn": "open duration → present",
+            "noteFr": "durée ouverte → présent"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-i16",
+      "type": "translate",
+      "point": "prep-temps",
+      "difficulty": 2,
+      "instructionFr": "Traduis la phrase en français.",
+      "instructionEn": "Translate the sentence into French.",
+      "promptFr": "Traduis : “I have been playing chess for five years.”",
+      "answer": "Je joue aux échecs depuis cinq ans.",
+      "accepted": [
+        "Je joue aux échecs depuis cinq ans",
+        "Je joue aux échecs depuis 5 ans.",
+        "Ça fait cinq ans que je joue aux échecs.",
+        "Ça fait cinq ans que je joue aux échecs"
+      ],
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "« for + durée » qui continue → depuis + présent",
+        "tagEn": "“for + duration” still true → depuis + present",
+        "whyEn": "English marks the still-running duration with a perfect (“have been playing”), but French marks it with the simple PRESENT plus “depuis”. Translating word for word gives “j'ai joué depuis cinq ans”, which a French ear reads as finished and wrong. Note also “jouer aux échecs”: a game takes “à”, not “de”.",
+        "whyFr": "L'anglais marque la durée en cours avec un temps composé, mais le français utilise le PRÉSENT simple avec « depuis ». Traduire mot à mot donne « j'ai joué depuis cinq ans », que l'oreille française comprend comme une action terminée : c'est une faute. Remarque aussi « jouer aux échecs » : un jeu demande « à », pas « de ».",
+        "moreExamples": [
+          {
+            "fr": "Nous nous entraînons ensemble depuis trois mois.",
+            "noteEn": "present + depuis for “have been -ing”",
+            "noteFr": "présent + depuis pour « have been -ing »"
+          },
+          {
+            "fr": "Nous nous sommes entraînés ensemble pendant trois mois.",
+            "noteEn": "finished block → passé composé + pendant",
+            "noteFr": "bloc terminé → passé composé + pendant"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-i17",
+      "type": "clozeLemma",
+      "point": "prep-temps",
+      "difficulty": 2,
+      "instructionFr": "Mets le verbe au temps qu'impose « depuis ».",
+      "instructionEn": "Put the verb into the tense that “depuis” requires.",
+      "promptFr": "On ___ (attendre) l'ouverture de la nouvelle piscine depuis le printemps.",
+      "answer": "attend",
+      "accepted": [
+        "on attend"
+      ],
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "depuis + présent : l'attente dure encore",
+        "tagEn": "depuis + present: the waiting is still going on",
+        "whyEn": "The pool has not opened yet, so the waiting started in spring and continues today. French expresses that open duration with the PRESENT tense after “depuis”: “on attend depuis le printemps”. English would say “we have been waiting”, but importing that perfect into French (“on a attendu”) would mean the waiting is over.",
+        "whyFr": "La piscine n'a pas encore ouvert : l'attente a commencé au printemps et continue aujourd'hui. Le français exprime cette durée ouverte avec le PRÉSENT après « depuis » : « on attend depuis le printemps ». « On a attendu » signifierait que l'attente est terminée.",
+        "moreExamples": [
+          {
+            "fr": "Ils cherchent un nouveau partenaire depuis mars.",
+            "noteEn": "search still on → present",
+            "noteFr": "recherche en cours → présent"
+          },
+          {
+            "fr": "Ils ont cherché un partenaire pendant trois mois.",
+            "noteEn": "search over → passé composé + pendant",
+            "noteFr": "recherche terminée → passé composé + pendant"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-i18",
+      "type": "cloze",
+      "point": "prep-temps",
+      "difficulty": 2,
+      "spiral": [
+        "fut-proche"
+      ],
+      "instructionFr": "Complète avec la préposition de temps qui convient.",
+      "instructionEn": "Fill in the blank with the right time preposition.",
+      "promptFr": "Ne t'inquiète pas, le cours de danse va commencer ___ cinq minutes.",
+      "answer": "dans",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Futur proche + délai → dans",
+        "tagEn": "Near future + delay → dans",
+        "whyEn": "“Va commencer” places the start in the near future, and “dans” measures the delay between now and that start. “En cinq minutes” would say the class only lasts five minutes from start to finish, and “pour cinq minutes” would announce a five-minute session — neither matches the reassurance “ne t'inquiète pas”.",
+        "whyFr": "« Va commencer » situe le début dans un futur proche, et « dans » mesure le délai entre maintenant et ce début. « En cinq minutes » indiquerait que le cours entier ne dure que cinq minutes, et « pour cinq minutes » annoncerait une séance de cinq minutes : aucun des deux ne correspond à « ne t'inquiète pas ».",
+        "moreExamples": [
+          {
+            "fr": "Le match va reprendre dans deux minutes.",
+            "noteEn": "delay before start → dans",
+            "noteFr": "délai avant le début → dans"
+          },
+          {
+            "fr": "Il a fait ses lacets en deux minutes.",
+            "noteEn": "time taken → en",
+            "noteFr": "temps nécessaire → en"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-i19",
+      "type": "cloze",
+      "point": "prep-verbe",
+      "difficulty": 2,
+      "instructionFr": "Complète avec la préposition que le verbe demande.",
+      "instructionEn": "Fill in the preposition the verb requires.",
+      "promptFr": "Tu as pensé ___ réserver les billets pour le festival ?",
+      "answer": "à",
+      "accepted": [],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "penser À = ne pas oublier de faire",
+        "tagEn": "penser À = remember to do",
+        "whyEn": "“Penser à” means to keep something in mind or remember to do it, and it is the form used before an infinitive. “Penser de” exists but only asks for an opinion, and almost always with “que” or a pronoun: “Qu'est-ce que tu penses de ce film ?”. Before “réserver”, only “à” is possible.",
+        "whyFr": "« Penser à » signifie garder quelque chose en tête, ne pas oublier de le faire : c'est la forme utilisée devant un infinitif. « Penser de » existe, mais seulement pour demander un avis : « Qu'est-ce que tu penses de ce film ? ». Devant « réserver », seul « à » est possible.",
+        "moreExamples": [
+          {
+            "fr": "Pense à prendre ton maillot de bain.",
+            "noteEn": "remember to → penser à",
+            "noteFr": "ne pas oublier de → penser à"
+          },
+          {
+            "fr": "Que penses-tu de ce nouveau club ?",
+            "noteEn": "opinion → penser de",
+            "noteFr": "avis → penser de"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-i20",
+      "type": "cloze",
+      "point": "prep-verbe",
+      "difficulty": 2,
+      "instructionFr": "Complète avec la préposition que l'expression demande.",
+      "instructionEn": "Fill in the preposition the expression requires.",
+      "promptFr": "Avant le stage de plongée, j'ai besoin ___ matériel plus léger.",
+      "answer": "de",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "avoir besoin DE + nom ou infinitif",
+        "tagEn": "avoir besoin DE + noun or infinitive",
+        "whyEn": "“Avoir besoin” is always followed by “de”, whether a noun or an infinitive comes next: “j'ai besoin de matériel”, “j'ai besoin de partir”. English “I need something” has no preposition at all, so learners often drop it. The same pattern governs “avoir envie de” and “avoir peur de”.",
+        "whyFr": "« Avoir besoin » se construit toujours avec « de », devant un nom comme devant un infinitif : « j'ai besoin de matériel », « j'ai besoin de partir ». L'anglais n'a pas de préposition ici, d'où l'oubli fréquent. Même construction pour « avoir envie de » et « avoir peur de ».",
+        "moreExamples": [
+          {
+            "fr": "J'ai envie de m'inscrire au club de randonnée.",
+            "noteEn": "avoir envie de + infinitive",
+            "noteFr": "avoir envie de + infinitif"
+          },
+          {
+            "fr": "Elle a peur du vide, alors elle évite l'escalade.",
+            "noteEn": "avoir peur de (+ du = de + le)",
+            "noteFr": "avoir peur de (+ du = de + le)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-i21",
+      "type": "cloze",
+      "point": "prep-verbe",
+      "difficulty": 3,
+      "spiral": [
+        "conditionnel"
+      ],
+      "instructionFr": "Complète avec la préposition que le verbe demande.",
+      "instructionEn": "Fill in the preposition the verb requires.",
+      "promptFr": "Si tu venais avec nous, tu réussirais ___ terminer le parcours sans problème.",
+      "answer": "à",
+      "accepted": [],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "réussir À + infinitif",
+        "tagEn": "réussir À + infinitive",
+        "whyEn": "“Réussir” takes “à” before an infinitive: réussir à faire, réussir à terminer. The tense of the verb changes nothing — here the conditional “réussirais” still governs “à”. Learners often write “réussir de” by analogy with “essayer de” or “décider de”, but those belong to the other family.",
+        "whyFr": "« Réussir » se construit avec « à » devant un infinitif : réussir à faire, réussir à terminer. Le temps du verbe ne change rien : ici, le conditionnel « réussirais » demande toujours « à ». On écrit souvent « réussir de » par analogie avec « essayer de » ou « décider de », mais ces verbes appartiennent à l'autre famille.",
+        "moreExamples": [
+          {
+            "fr": "Il a réussi à faire son premier saut en parachute.",
+            "noteEn": "réussir à + infinitive",
+            "noteFr": "réussir à + infinitif"
+          },
+          {
+            "fr": "Il a essayé de faire un saut, mais il a eu peur.",
+            "noteEn": "essayer de + infinitive",
+            "noteFr": "essayer de + infinitif"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-i22",
+      "type": "cloze",
+      "point": "prep-verbe",
+      "difficulty": 2,
+      "instructionFr": "Complète avec la préposition que le verbe demande.",
+      "instructionEn": "Fill in the preposition the verb requires.",
+      "promptFr": "On a fini ___ monter la tente juste avant l'orage.",
+      "answer": "de",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "finir DE + infinitif",
+        "tagEn": "finir DE + infinitive",
+        "whyEn": "“Finir” links to an infinitive with “de”: finir de manger, finir de ranger. It is the mirror image of “commencer à”, and the pair is worth memorising together. Careful with “finir par”, which exists but means “to end up doing”: “on a fini par abandonner” = we ended up giving up.",
+        "whyFr": "« Finir » se construit avec « de » devant un infinitif : finir de manger, finir de ranger. C'est le miroir de « commencer à » : apprends les deux ensemble. Attention à « finir par », qui existe mais signifie « faire quelque chose à la fin » : « on a fini par abandonner ».",
+        "moreExamples": [
+          {
+            "fr": "Elle a fini de peindre son décor de théâtre.",
+            "noteEn": "finir de + infinitive",
+            "noteFr": "finir de + infinitif"
+          },
+          {
+            "fr": "Elle a commencé à peindre à seize ans.",
+            "noteEn": "commencer à + infinitive",
+            "noteFr": "commencer à + infinitif"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-i23",
+      "type": "match",
+      "point": "prep-verbe",
+      "difficulty": 2,
+      "instructionFr": "Associe chaque verbe à la préposition qu'il demande.",
+      "instructionEn": "Match each verb with the preposition it takes.",
+      "promptFr": "Quelle préposition va avec quel verbe ?",
+      "pairs": {
+        "jouer (un instrument)": "de",
+        "jouer (un sport)": "à",
+        "avoir besoin": "de",
+        "réussir": "à",
+        "rêver": "de",
+        "s'intéresser": "à"
+      },
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Chaque verbe garde sa préposition : à apprendre par blocs",
+        "tagEn": "Each verb keeps its own preposition: learn them as blocks",
+        "whyEn": "There is no rule that predicts which preposition a verb takes — it is lexical information, exactly like the gender of a noun. “Jouer” even changes meaning with the preposition: “de” for instruments, “à” for games and sports. Store the preposition inside the flashcard (“rêver de”, “s'intéresser à”), never the bare verb.",
+        "whyFr": "Aucune règle ne permet de deviner la préposition d'un verbe : c'est une information lexicale, comme le genre d'un nom. « Jouer » change même de sens selon la préposition : « de » pour les instruments, « à » pour les jeux et les sports. Apprends toujours le bloc complet (« rêver de », « s'intéresser à »), jamais le verbe seul.",
+        "moreExamples": [
+          {
+            "fr": "Elle rêve de faire le tour du monde à vélo.",
+            "noteEn": "rêver de + infinitive",
+            "noteFr": "rêver de + infinitif"
+          },
+          {
+            "fr": "Il s'intéresse à la photographie depuis son voyage.",
+            "noteEn": "s'intéresser à + noun",
+            "noteFr": "s'intéresser à + nom"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-i24",
+      "type": "transform",
+      "point": "prep-verbe",
+      "difficulty": 2,
+      "instructionFr": "Récris la phrase avec « commencer à ».",
+      "instructionEn": "Rewrite the sentence using “commencer à”.",
+      "promptFr": "Transforme : « Elle apprend la guitare cette semaine. »",
+      "keyword": "commence à",
+      "answer": "Elle commence à apprendre la guitare cette semaine.",
+      "accepted": [
+        "Elle commence à apprendre la guitare cette semaine"
+      ],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "commencer À + infinitif",
+        "tagEn": "commencer À + infinitive",
+        "whyEn": "When “commencer” introduces another verb, that verb goes into the infinitive and is linked by “à”: “elle commence à apprendre”. Dropping the preposition (“elle commence apprendre”) is impossible in French, and “commencer de” belongs to a very formal, literary register you do not need at B1.",
+        "whyFr": "Quand « commencer » introduit un autre verbe, ce verbe se met à l'infinitif et se relie par « à » : « elle commence à apprendre ». Supprimer la préposition (« elle commence apprendre ») est impossible en français, et « commencer de » appartient à un registre très littéraire, inutile au niveau B1.",
+        "moreExamples": [
+          {
+            "fr": "Ils commencent à s'entraîner le lundi soir.",
+            "noteEn": "commencer à + infinitive",
+            "noteFr": "commencer à + infinitif"
+          },
+          {
+            "fr": "Ils ont décidé de s'entraîner le lundi soir.",
+            "noteEn": "décider de + infinitive",
+            "noteFr": "décider de + infinitif"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-i25",
+      "type": "translate",
+      "point": "prep-verbe",
+      "difficulty": 3,
+      "instructionFr": "Traduis la phrase en français.",
+      "instructionEn": "Translate the sentence into French.",
+      "promptFr": "Traduis : “I need to book a court before Saturday.”",
+      "answer": "J'ai besoin de réserver un terrain avant samedi.",
+      "accepted": [
+        "J'ai besoin de réserver un terrain avant samedi",
+        "J'ai besoin de réserver un court avant samedi."
+      ],
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "avoir besoin DE + infinitif",
+        "tagEn": "avoir besoin DE + infinitive",
+        "whyEn": "English “need to do” has no preposition, so learners write “j'ai besoin réserver”. French requires “de” between “besoin” and the infinitive, exactly as before a noun. Note also that a tennis court is normally “un terrain” (or “un court de tennis”), never a “cour”, which means a courtyard.",
+        "whyFr": "En anglais, « need to do » n'a pas de préposition, d'où l'erreur « j'ai besoin réserver ». Le français exige « de » entre « besoin » et l'infinitif, comme devant un nom. Attention aussi au mot : un terrain de tennis (ou un court de tennis), jamais « une cour », qui désigne un espace fermé, comme la cour d'une école.",
+        "moreExamples": [
+          {
+            "fr": "Nous avons besoin de louer des chaussures d'escalade.",
+            "noteEn": "besoin de + infinitive",
+            "noteFr": "besoin de + infinitif"
+          },
+          {
+            "fr": "Nous avons besoin d'un guide pour la randonnée.",
+            "noteEn": "besoin de + noun",
+            "noteFr": "besoin de + nom"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-i26",
+      "type": "dictation",
+      "point": "prep-temps",
+      "difficulty": 3,
+      "instructionFr": "Écoute et écris exactement la phrase que tu entends.",
+      "instructionEn": "Listen and write down exactly the sentence you hear.",
+      "promptFr": "Écoute l'enregistrement, puis écris la phrase complète.",
+      "answer": "J'ai commencé le tir à l'arc il y a deux ans, pendant les vacances.",
+      "accepted": [],
+      "strictAccents": true,
+      "homophoneStrict": true,
+      "audio": "audio/b11-m08/b11-m08-i26.mp3",
+      "audioSlow": "audio/b11-m08/b11-m08-i26-slow.mp3",
+      "tts": {
+        "text": "J'ai commencé le tir à l'arc il y a deux ans, pendant les vacances.",
+        "voice": "denise",
+        "slow": true
+      },
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "« il y a » (moment) et « pendant » (durée) dans la même phrase",
+        "tagEn": "“il y a” (a moment) and “pendant” (a duration) in one sentence",
+        "whyEn": "The sentence stacks the two past markers: “il y a deux ans” dates the start, “pendant les vacances” frames the block of time in which it happened. Watch the spelling traps too: “commencé” with é (a passé composé participle, not the infinitive “commencer”), and “à l'arc” with the accented à against the verb form “a” in “il y a”.",
+        "whyFr": "La phrase réunit les deux marqueurs du passé : « il y a deux ans » date le début, « pendant les vacances » encadre la période. Fais attention à l'orthographe : « commencé » avec é (participe passé, pas l'infinitif « commencer ») et « à l'arc » avec l'accent, à côté du verbe « a » dans « il y a ».",
+        "moreExamples": [
+          {
+            "fr": "J'ai découvert la voile il y a trois étés.",
+            "noteEn": "dated start → il y a",
+            "noteFr": "début daté → il y a"
+          },
+          {
+            "fr": "J'ai navigué pendant tout le mois d'août.",
+            "noteEn": "block of time → pendant",
+            "noteFr": "période complète → pendant"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-i27",
+      "type": "dictation",
+      "point": "prep-verbe",
+      "difficulty": 2,
+      "instructionFr": "Écoute et écris exactement la phrase que tu entends.",
+      "instructionEn": "Listen and write down exactly the sentence you hear.",
+      "promptFr": "Écoute l'enregistrement, puis écris la phrase complète.",
+      "answer": "Ma fille rêve de faire du théâtre depuis qu'elle a vu ce spectacle.",
+      "accepted": [],
+      "strictAccents": true,
+      "homophoneStrict": true,
+      "audio": "audio/b11-m08/b11-m08-i27.mp3",
+      "audioSlow": "audio/b11-m08/b11-m08-i27-slow.mp3",
+      "tts": {
+        "text": "Ma fille rêve de faire du théâtre depuis qu'elle a vu ce spectacle.",
+        "voice": "henri",
+        "slow": true
+      },
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "rêver DE + infinitif ; « depuis que » + verbe",
+        "tagEn": "rêver DE + infinitive; “depuis que” + verb",
+        "whyEn": "Two structures to hear correctly. “Rêver” takes “de” before an infinitive (rêver de faire, rêver de partir). And when “depuis” introduces a whole clause with its own verb, it becomes “depuis que”: “depuis qu'elle a vu”. Also note “faire du théâtre”, with the partitive “du” for an activity.",
+        "whyFr": "Deux structures à bien entendre. « Rêver » demande « de » devant un infinitif (rêver de faire, rêver de partir). Et quand « depuis » introduit une proposition avec son propre verbe, il devient « depuis que » : « depuis qu'elle a vu ». Remarque aussi « faire du théâtre », avec le partitif « du » devant une activité.",
+        "moreExamples": [
+          {
+            "fr": "Il rêve de participer à un marathon.",
+            "noteEn": "rêver de + infinitive",
+            "noteFr": "rêver de + infinitif"
+          },
+          {
+            "fr": "Depuis qu'il court, il dort beaucoup mieux.",
+            "noteEn": "depuis que + clause",
+            "noteFr": "depuis que + proposition"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-i28",
+      "type": "reorder",
+      "point": "prep-temps",
+      "difficulty": 3,
+      "spiral": [
+        "fut-simple"
+      ],
+      "instructionFr": "Remets les mots dans l'ordre pour former une phrase correcte.",
+      "instructionEn": "Put the words back in order to make a correct sentence.",
+      "promptFr": "randonnée / dans / partirons / trois / en / Nous / semaines",
+      "order": [
+        "Nous",
+        "partirons",
+        "en",
+        "randonnée",
+        "dans",
+        "trois",
+        "semaines"
+      ],
+      "feedback": {
+        "errorClass": "word-order",
+        "tagFr": "Le délai « dans + durée » se place après le verbe",
+        "tagEn": "The delay “dans + duration” goes after the verb",
+        "whyEn": "Two different “en/dans” jobs sit in this sentence. “Partir en randonnée” is a fixed expression (en + activity), while “dans trois semaines” measures the delay before the departure and normally follows the verb group. The future “partirons” fits “dans”, which always looks forward from the moment of speaking. In this exercise the capital letter on “Nous” shows where the sentence has to start, so only one order works with these tiles.",
+        "whyFr": "Cette phrase contient deux emplois différents. « Partir en randonnée » est une expression figée (en + activité), tandis que « dans trois semaines » mesure le délai avant le départ et se place après le groupe verbal. Le futur « partirons » s'accorde bien avec « dans », qui regarde toujours vers l'avant à partir de maintenant. Dans cet exercice, la majuscule de « Nous » indique où la phrase doit commencer : un seul ordre est donc possible avec ces étiquettes.",
+        "moreExamples": [
+          {
+            "fr": "Nous partirons en week-end dans quinze jours.",
+            "noteEn": "delay after the verb group",
+            "noteFr": "délai après le groupe verbal"
+          },
+          {
+            "fr": "Dans quinze jours, nous partirons en week-end.",
+            "noteEn": "fronting is possible when you write freely",
+            "noteFr": "en tête de phrase : possible à l'écrit libre"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-i29",
+      "type": "cloze",
+      "point": "prep-temps",
+      "difficulty": 2,
+      "instructionFr": "Écoute le dialogue, puis complète avec la préposition entendue.",
+      "instructionEn": "Listen to the dialogue, then fill in the preposition you heard.",
+      "promptFr": "Julien grimpe ___ quatre ans et il y va deux fois par semaine.",
+      "answer": "depuis",
+      "accepted": [],
+      "audio": "audio/b11-m08/b11-m08-l1.mp3",
+      "audioSlow": "audio/b11-m08/b11-m08-l1-slow.mp3",
+      "tts": {
+        "text": "Oui, je grimpe depuis quatre ans maintenant, et j'y vais deux fois par semaine.",
+        "voice": "henri",
+        "slow": false
+      },
+      "feedback": {
+        "errorClass": "comprehension",
+        "tagFr": "Il grimpe encore → depuis + présent",
+        "tagEn": "He still climbs → depuis + present",
+        "whyEn": "Julien says “je grimpe depuis quatre ans maintenant, et j'y vais deux fois par semaine”: the present tense plus the weekly routine show the activity is still alive. That is why the duration takes “depuis” and not “pendant”, which would mean he has stopped.",
+        "whyFr": "Julien dit « je grimpe depuis quatre ans maintenant, et j'y vais deux fois par semaine » : le présent et l'habitude hebdomadaire montrent que l'activité continue. La durée prend donc « depuis » et non « pendant », qui signifierait qu'il a arrêté.",
+        "moreExamples": [
+          {
+            "fr": "Je nage depuis l'été dernier.",
+            "noteEn": "still swimming → depuis",
+            "noteFr": "il nage encore → depuis"
+          },
+          {
+            "fr": "J'ai nagé pendant tout l'été.",
+            "noteEn": "summer over → pendant",
+            "noteFr": "l'été est fini → pendant"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-i30",
+      "type": "cloze",
+      "point": "prep-temps",
+      "difficulty": 2,
+      "instructionFr": "Écoute le dialogue, puis complète avec la préposition entendue.",
+      "instructionEn": "Listen to the dialogue, then fill in the preposition you heard.",
+      "promptFr": "Camille a essayé l'escalade ___ six mois, puis elle a arrêté.",
+      "answer": "pendant",
+      "accepted": [
+        "durant"
+      ],
+      "audio": "audio/b11-m08/b11-m08-l1.mp3",
+      "audioSlow": "audio/b11-m08/b11-m08-l1-slow.mp3",
+      "tts": {
+        "text": "Moi, j'ai essayé pendant six mois, puis j'ai arrêté. J'avais trop peur du vide.",
+        "voice": "denise",
+        "slow": false
+      },
+      "feedback": {
+        "errorClass": "comprehension",
+        "tagFr": "Elle a arrêté → durée fermée → pendant",
+        "tagEn": "She stopped → closed duration → pendant",
+        "whyEn": "Camille says “j'ai essayé pendant six mois, puis j'ai arrêté”. The passé composé and the word “puis” close the six months off, so the block takes “pendant”. “Depuis six mois” would mean she is still climbing today, which the dialogue clearly denies.",
+        "whyFr": "Camille dit « j'ai essayé pendant six mois, puis j'ai arrêté ». Le passé composé et le mot « puis » ferment la durée : le bloc prend donc « pendant ». « Depuis six mois » signifierait qu'elle grimpe encore aujourd'hui, ce que le dialogue contredit.",
+        "moreExamples": [
+          {
+            "fr": "Il a fait du piano pendant deux ans, puis il a changé d'instrument.",
+            "noteEn": "closed then stopped → pendant",
+            "noteFr": "durée fermée puis arrêt → pendant"
+          },
+          {
+            "fr": "Il fait du piano depuis deux ans.",
+            "noteEn": "still playing → depuis",
+            "noteFr": "il en fait encore → depuis"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-i31",
+      "type": "cloze",
+      "point": "prep-temps",
+      "difficulty": 2,
+      "instructionFr": "Écoute le dialogue, puis complète avec la préposition entendue.",
+      "instructionEn": "Listen to the dialogue, then fill in the preposition you heard.",
+      "promptFr": "Le club organise une sortie ___ quinze jours.",
+      "answer": "dans",
+      "accepted": [],
+      "audio": "audio/b11-m08/b11-m08-l1.mp3",
+      "audioSlow": "audio/b11-m08/b11-m08-l1-slow.mp3",
+      "tts": {
+        "text": "Dommage ! Justement, le club organise une sortie dans quinze jours. Tu viens avec nous ?",
+        "voice": "henri",
+        "slow": false
+      },
+      "feedback": {
+        "errorClass": "comprehension",
+        "tagFr": "Événement à venir → dans + durée",
+        "tagEn": "Upcoming event → dans + duration",
+        "whyEn": "The outing has not happened yet: “dans quinze jours” counts fifteen days forward from the moment of speaking. “Depuis quinze jours” would place the outing in the past, and “en quinze jours” would say how long the outing itself takes.",
+        "whyFr": "La sortie n'a pas encore eu lieu : « dans quinze jours » compte quinze jours à partir du moment où l'on parle. « Depuis quinze jours » situerait la sortie dans le passé, et « en quinze jours » indiquerait la durée nécessaire pour la faire.",
+        "moreExamples": [
+          {
+            "fr": "Le tournoi aura lieu dans un mois.",
+            "noteEn": "future point → dans",
+            "noteFr": "moment à venir → dans"
+          },
+          {
+            "fr": "Le tournoi a eu lieu il y a un mois.",
+            "noteEn": "past point → il y a",
+            "noteFr": "moment passé → il y a"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-i32",
+      "type": "cloze",
+      "point": "prep-verbe",
+      "difficulty": 2,
+      "instructionFr": "Écoute le dialogue, puis complète avec la préposition entendue.",
+      "instructionEn": "Listen to the dialogue, then fill in the preposition you heard.",
+      "promptFr": "Camille a besoin ___ louer des chaussures d'escalade.",
+      "answer": "de",
+      "accepted": [],
+      "audio": "audio/b11-m08/b11-m08-l1.mp3",
+      "audioSlow": "audio/b11-m08/b11-m08-l1-slow.mp3",
+      "tts": {
+        "text": "Dans quinze jours… D'accord, mais j'ai besoin de louer des chaussures.",
+        "voice": "denise",
+        "slow": false
+      },
+      "feedback": {
+        "errorClass": "comprehension",
+        "tagFr": "avoir besoin DE + infinitif",
+        "tagEn": "avoir besoin DE + infinitive",
+        "whyEn": "In the dialogue Camille says “j'ai besoin de louer des chaussures”. “Avoir besoin” always takes “de”, whether a noun or an infinitive follows. English “I need to rent” has no preposition, so the “de” is easy to miss when listening at speed.",
+        "whyFr": "Dans le dialogue, Camille dit « j'ai besoin de louer des chaussures ». « Avoir besoin » se construit toujours avec « de », devant un nom comme devant un infinitif. L'anglais n'a pas de préposition ici, et le « de » passe facilement inaperçu à l'écoute.",
+        "moreExamples": [
+          {
+            "fr": "On a besoin de réserver le terrain à l'avance.",
+            "noteEn": "besoin de + infinitive",
+            "noteFr": "besoin de + infinitif"
+          },
+          {
+            "fr": "On a besoin d'un casque pour le vélo.",
+            "noteEn": "besoin de + noun (d' before a vowel)",
+            "noteFr": "besoin de + nom (d' devant une voyelle)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-i33",
+      "type": "cloze",
+      "point": "prep-temps",
+      "difficulty": 2,
+      "instructionFr": "Écoute l'annonce, puis complète avec la préposition entendue.",
+      "instructionEn": "Listen to the announcement, then fill in the preposition you heard.",
+      "promptFr": "Les inscriptions aux ateliers sont ouvertes ___ lundi.",
+      "answer": "depuis",
+      "accepted": [],
+      "audio": "audio/b11-m08/b11-m08-l2.mp3",
+      "audioSlow": "audio/b11-m08/b11-m08-l2-slow.mp3",
+      "tts": {
+        "text": "Les inscriptions aux ateliers sont ouvertes depuis lundi.",
+        "voice": "denise",
+        "slow": false
+      },
+      "feedback": {
+        "errorClass": "comprehension",
+        "tagFr": "depuis + date de départ, situation encore vraie",
+        "tagEn": "depuis + starting date, situation still true",
+        "whyEn": "Registration opened on Monday and is still open now, so “depuis lundi” gives the starting point of an ongoing state. Note that “depuis” works both with a duration (depuis trois jours) and with a date or a day (depuis lundi, depuis 2019).",
+        "whyFr": "Les inscriptions ont ouvert lundi et sont toujours ouvertes : « depuis lundi » donne le point de départ d'une situation qui dure. Remarque que « depuis » s'emploie aussi bien avec une durée (depuis trois jours) qu'avec une date ou un jour (depuis lundi, depuis 2019).",
+        "moreExamples": [
+          {
+            "fr": "La piscine est fermée depuis septembre.",
+            "noteEn": "start date + still true → depuis",
+            "noteFr": "date de départ + encore vrai → depuis"
+          },
+          {
+            "fr": "La piscine a fermé il y a trois mois.",
+            "noteEn": "dated event → il y a",
+            "noteFr": "événement daté → il y a"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-i34",
+      "type": "cloze",
+      "point": "prep-temps",
+      "difficulty": 2,
+      "instructionFr": "Écoute l'annonce, puis complète avec la préposition entendue.",
+      "instructionEn": "Listen to the announcement, then fill in the preposition you heard.",
+      "promptFr": "Les inscriptions se terminent ___ dix jours.",
+      "answer": "dans",
+      "accepted": [],
+      "audio": "audio/b11-m08/b11-m08-l2.mp3",
+      "audioSlow": "audio/b11-m08/b11-m08-l2-slow.mp3",
+      "tts": {
+        "text": "Elles se terminent dans dix jours.",
+        "voice": "denise",
+        "slow": false
+      },
+      "feedback": {
+        "errorClass": "comprehension",
+        "tagFr": "Échéance à venir → dans",
+        "tagEn": "Upcoming deadline → dans",
+        "whyEn": "The deadline is in the future: ten days from now the registrations will close. “Dans” is the preposition for that forward count. Notice how the same announcement uses “depuis lundi” for what has already started and “dans dix jours” for what is still to come.",
+        "whyFr": "L'échéance est à venir : dans dix jours, les inscriptions seront fermées. « Dans » est la préposition de ce compte à rebours vers l'avant. Observe comment la même annonce utilise « depuis lundi » pour ce qui a déjà commencé et « dans dix jours » pour ce qui reste à venir.",
+        "moreExamples": [
+          {
+            "fr": "Le stage commence dans une semaine.",
+            "noteEn": "forward count → dans",
+            "noteFr": "compte vers l'avant → dans"
+          },
+          {
+            "fr": "Le stage a commencé il y a une semaine.",
+            "noteEn": "backward count → il y a",
+            "noteFr": "compte vers l'arrière → il y a"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-i35",
+      "type": "cloze",
+      "point": "prep-temps",
+      "difficulty": 3,
+      "instructionFr": "Écoute l'annonce, puis complète avec la préposition entendue.",
+      "instructionEn": "Listen to the announcement, then fill in the preposition you heard.",
+      "promptFr": "Chaque cours dure deux heures et se déroule ___ les vacances scolaires.",
+      "answer": "pendant",
+      "accepted": [
+        "durant"
+      ],
+      "audio": "audio/b11-m08/b11-m08-l2.mp3",
+      "audioSlow": "audio/b11-m08/b11-m08-l2-slow.mp3",
+      "tts": {
+        "text": "Chaque cours dure deux heures et se déroule pendant les vacances scolaires.",
+        "voice": "denise",
+        "slow": false
+      },
+      "feedback": {
+        "errorClass": "comprehension",
+        "tagFr": "Cadre temporel d'une activité → pendant",
+        "tagEn": "Time frame of an activity → pendant",
+        "whyEn": "Here “pendant” does not measure a number of hours; it names the period inside which the courses take place — the school holidays. This is the second use of “pendant”: a named block of time, not just a counted duration. “Depuis les vacances” would mean the courses started at the holidays and have run ever since.",
+        "whyFr": "Ici, « pendant » ne mesure pas un nombre d'heures : il désigne la période à l'intérieur de laquelle les cours ont lieu, les vacances scolaires. C'est le second emploi de « pendant » : une période nommée, et pas seulement une durée chiffrée. « Depuis les vacances » signifierait que les cours ont commencé aux vacances et continuent depuis.",
+        "moreExamples": [
+          {
+            "fr": "L'atelier fonctionne pendant l'année scolaire.",
+            "noteEn": "named period → pendant",
+            "noteFr": "période nommée → pendant"
+          },
+          {
+            "fr": "L'atelier existe depuis l'année dernière.",
+            "noteEn": "start point + still true → depuis",
+            "noteFr": "point de départ + encore vrai → depuis"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-i36",
+      "type": "cloze",
+      "point": "prep-verbe",
+      "difficulty": 2,
+      "instructionFr": "Écoute l'annonce, puis complète avec la préposition que le verbe demande.",
+      "instructionEn": "Listen to the announcement, then fill in the preposition the verb requires.",
+      "promptFr": "Les adhérents ne doivent pas oublier ___ apporter leur carte.",
+      "answer": "d'",
+      "accepted": [
+        "d'apporter"
+      ],
+      "audio": "audio/b11-m08/b11-m08-l2.mp3",
+      "audioSlow": "audio/b11-m08/b11-m08-l2-slow.mp3",
+      "tts": {
+        "text": "Pensez à réserver votre place à l'accueil et n'oubliez pas d'apporter votre carte d'adhérent.",
+        "voice": "denise",
+        "slow": false
+      },
+      "feedback": {
+        "errorClass": "comprehension",
+        "tagFr": "oublier DE + infinitif (d' devant une voyelle)",
+        "tagEn": "oublier DE + infinitive (d' before a vowel)",
+        "whyEn": "The announcement says “n'oubliez pas d'apporter votre carte d'adhérent”. “Oublier” takes “de” before an infinitive, and “de” elides to “d'” in front of the vowel of “apporter”. Writing “oublier à apporter” would put the verb in the wrong family.",
+        "whyFr": "L'annonce dit « n'oubliez pas d'apporter votre carte d'adhérent ». « Oublier » se construit avec « de » devant un infinitif, et « de » s'élide en « d' » devant la voyelle d'« apporter ». « Oublier à apporter » placerait le verbe dans la mauvaise famille.",
+        "moreExamples": [
+          {
+            "fr": "N'oublie pas de prendre ta licence.",
+            "noteEn": "oublier de + consonant",
+            "noteFr": "oublier de + consonne"
+          },
+          {
+            "fr": "N'oublie pas d'arriver en avance.",
+            "noteEn": "elision before a vowel → d'",
+            "noteFr": "élision devant une voyelle → d'"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-x01",
+      "type": "mcq",
+      "point": "prep-temps",
+      "difficulty": 2,
+      "instructionFr": "Choisis la préposition qui convient.",
+      "instructionEn": "Choose the right preposition.",
+      "promptFr": "Je fais de la guitare ___ deux ans et je prends toujours des cours.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "depuis"
+        },
+        {
+          "id": "b",
+          "textFr": "pendant"
+        },
+        {
+          "id": "c",
+          "textFr": "il y a"
+        }
+      ],
+      "correctOption": "a",
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Durée ouverte + présent → depuis",
+        "tagEn": "Open duration + present → depuis",
+        "whyEn": "The present tense and “je prends toujours des cours” show the activity is still going on, so the duration is open and takes “depuis”. Both other options close the time off in some way and clash with the second half of the sentence.",
+        "whyFr": "Le présent et « je prends toujours des cours » montrent que l'activité continue : la durée est ouverte et demande « depuis ». Les deux autres réponses ferment le temps d'une manière ou d'une autre et contredisent la fin de la phrase.",
+        "optionWhy": {
+          "b": {
+            "en": "“Pendant” measures a finished block and needs a past tense: “j'ai fait de la guitare pendant deux ans” would mean I stopped.",
+            "fr": "« Pendant » mesure une durée terminée et demande un passé : « j'ai fait de la guitare pendant deux ans » signifierait que j'ai arrêté."
+          },
+          "c": {
+            "en": "“Il y a deux ans” names one point in the past and cannot combine with the present tense “je fais”.",
+            "fr": "« Il y a deux ans » désigne un moment passé et ne peut pas se combiner avec le présent « je fais »."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Elle peint depuis l'adolescence.",
+            "noteEn": "open duration → depuis",
+            "noteFr": "durée ouverte → depuis"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-x02",
+      "type": "mcq",
+      "point": "prep-temps",
+      "difficulty": 2,
+      "instructionFr": "Choisis l'expression de temps qui convient.",
+      "instructionEn": "Choose the right time expression.",
+      "promptFr": "J'ai acheté ma raquette ___ un mois, aux soldes d'hiver.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "depuis"
+        },
+        {
+          "id": "b",
+          "textFr": "il y a"
+        },
+        {
+          "id": "c",
+          "textFr": "dans"
+        }
+      ],
+      "correctOption": "b",
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Achat daté et terminé → il y a",
+        "tagEn": "A dated, finished purchase → il y a",
+        "whyEn": "“J'ai acheté” is a single completed event, so the sentence needs the expression that counts backwards from now to that moment: “il y a un mois”. The purchase is not a duration, and it is definitely not in the future.",
+        "whyFr": "« J'ai acheté » est un événement unique et terminé : il faut donc l'expression qui compte à partir de maintenant vers le passé, « il y a un mois ». L'achat n'est pas une durée, et il n'est certainement pas dans le futur.",
+        "optionWhy": {
+          "a": {
+            "en": "“Depuis un mois” measures a duration that still runs; it cannot describe a one-off purchase like “j'ai acheté”.",
+            "fr": "« Depuis un mois » mesure une durée encore en cours ; cela ne peut pas décrire un achat unique comme « j'ai acheté »."
+          },
+          "c": {
+            "en": "“Dans un mois” points to the future, which contradicts the passé composé and “aux soldes d'hiver”.",
+            "fr": "« Dans un mois » désigne le futur, ce qui contredit le passé composé et « aux soldes d'hiver »."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Nous avons rejoint le club il y a trois semaines.",
+            "noteEn": "dated event → il y a",
+            "noteFr": "événement daté → il y a"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-x03",
+      "type": "mcq",
+      "point": "prep-temps",
+      "difficulty": 2,
+      "instructionFr": "Choisis la préposition qui convient.",
+      "instructionEn": "Choose the right preposition.",
+      "promptFr": "Le stage de photo se termine ___ trois jours : profite bien de la fin !",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "depuis"
+        },
+        {
+          "id": "b",
+          "textFr": "pendant"
+        },
+        {
+          "id": "c",
+          "textFr": "dans"
+        }
+      ],
+      "correctOption": "c",
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Compte à rebours vers un moment futur → dans",
+        "tagEn": "Countdown to a future moment → dans",
+        "whyEn": "The course is still running and will end three days from now, so “dans” counts forward from the moment of speaking. The advice “profite bien de la fin” confirms the ending has not happened yet.",
+        "whyFr": "Le stage est en cours et se terminera dans trois jours : « dans » compte à partir de maintenant vers l'avant. Le conseil « profite bien de la fin » confirme que la fin n'a pas encore eu lieu.",
+        "optionWhy": {
+          "a": {
+            "en": "“Depuis trois jours” would mean the course has been ending for three days, which makes no sense for a single end point.",
+            "fr": "« Depuis trois jours » signifierait que le stage est en train de se terminer depuis trois jours, ce qui n'a pas de sens pour un moment unique."
+          },
+          "b": {
+            "en": "“Pendant trois jours” measures a block of activity, not the delay before a single future event.",
+            "fr": "« Pendant trois jours » mesure une durée d'activité, pas le délai avant un événement futur unique."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Les inscriptions ferment dans une semaine.",
+            "noteEn": "future deadline → dans",
+            "noteFr": "échéance future → dans"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-x04",
+      "type": "mcq",
+      "point": "prep-temps",
+      "difficulty": 3,
+      "instructionFr": "Choisis la préposition qui convient.",
+      "instructionEn": "Choose the right preposition.",
+      "promptFr": "Elle a réparé son vélo ___ vingt minutes : elle a vraiment l'habitude.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "dans"
+        },
+        {
+          "id": "b",
+          "textFr": "en"
+        },
+        {
+          "id": "c",
+          "textFr": "depuis"
+        }
+      ],
+      "correctOption": "b",
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Temps nécessaire pour terminer → en",
+        "tagEn": "Time needed to finish → en",
+        "whyEn": "The comment “elle a vraiment l'habitude” praises her speed, so the sentence measures how long the whole repair took from start to finish. That is exactly the job of “en” + duration.",
+        "whyFr": "Le commentaire « elle a vraiment l'habitude » souligne sa rapidité : la phrase mesure donc le temps qu'a pris la réparation complète, du début à la fin. C'est précisément le rôle de « en » + durée.",
+        "optionWhy": {
+          "a": {
+            "en": "“Dans vingt minutes” places the start of the repair in the future, which is impossible with the passé composé “a réparé”.",
+            "fr": "« Dans vingt minutes » situe le début de la réparation dans le futur, ce qui est impossible avec le passé composé « a réparé »."
+          },
+          "c": {
+            "en": "“Depuis vingt minutes” would mean the repair is still going on, contradicting the completed “a réparé”.",
+            "fr": "« Depuis vingt minutes » signifierait que la réparation est encore en cours, ce qui contredit « a réparé », une action terminée."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Il a appris le morceau en deux répétitions.",
+            "noteEn": "completion time → en",
+            "noteFr": "temps de réalisation → en"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-x05",
+      "type": "mcq",
+      "point": "prep-verbe",
+      "difficulty": 2,
+      "instructionFr": "Choisis la forme qui convient.",
+      "instructionEn": "Choose the right form.",
+      "promptFr": "Mon frère joue ___ batterie dans un groupe de jazz.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "à la"
+        },
+        {
+          "id": "b",
+          "textFr": "sur la"
+        },
+        {
+          "id": "c",
+          "textFr": "de la"
+        }
+      ],
+      "correctOption": "c",
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "jouer DE + instrument de musique",
+        "tagEn": "jouer DE + musical instrument",
+        "whyEn": "“Batterie” is a musical instrument, and French uses “jouer de” for instruments: jouer de la batterie, du piano, de la guitare. “Jouer à” is reserved for games and sports, and no other preposition is idiomatic here.",
+        "whyFr": "« Batterie » est un instrument de musique, et le français emploie « jouer de » pour les instruments : jouer de la batterie, du piano, de la guitare. « Jouer à » est réservé aux jeux et aux sports, et aucune autre préposition ne se dit ici.",
+        "optionWhy": {
+          "a": {
+            "en": "“Jouer à la batterie” would treat the drum kit as a game or a sport, which is not what the sentence means.",
+            "fr": "« Jouer à la batterie » traiterait la batterie comme un jeu ou un sport, ce qui n'est pas le sens de la phrase."
+          },
+          "b": {
+            "en": "“Sur” describes a physical surface, not the act of playing music; French never says “jouer sur la batterie” in this sense.",
+            "fr": "« Sur » décrit une surface physique, pas l'acte de jouer de la musique ; on ne dit pas « jouer sur la batterie » dans ce sens."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Elle joue du violon depuis l'école primaire.",
+            "noteEn": "instrument → jouer de",
+            "noteFr": "instrument → jouer de"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-x06",
+      "type": "mcq",
+      "point": "prep-verbe",
+      "difficulty": 2,
+      "instructionFr": "Choisis la préposition qui convient.",
+      "instructionEn": "Choose the right preposition.",
+      "promptFr": "Est-ce que tu as pensé ___ prendre ton maillot pour la piscine ?",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "à"
+        },
+        {
+          "id": "b",
+          "textFr": "de"
+        },
+        {
+          "id": "c",
+          "textFr": "en"
+        }
+      ],
+      "correctOption": "a",
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "penser À = ne pas oublier de faire",
+        "tagEn": "penser À = remember to do",
+        "whyEn": "“Penser à” means to bear something in mind or remember to do it, and it is the only form possible before an infinitive here. “Penser de” exists, but only to ask for an opinion about something.",
+        "whyFr": "« Penser à » signifie garder quelque chose en tête, ne pas oublier de le faire : c'est la seule forme possible devant cet infinitif. « Penser de » existe, mais seulement pour demander un avis sur quelque chose.",
+        "optionWhy": {
+          "b": {
+            "en": "“Penser de” asks for an opinion (“Qu'est-ce que tu penses de ce club ?”) and never introduces an infinitive like this.",
+            "fr": "« Penser de » sert à demander un avis (« Qu'est-ce que tu penses de ce club ? ») et n'introduit jamais un infinitif de cette façon."
+          },
+          "c": {
+            "en": "“Penser en” is not a French construction; “en” before a verb only appears in the gerund form (“en prenant”).",
+            "fr": "« Penser en » n'existe pas ; « en » devant un verbe n'apparaît qu'au gérondif (« en prenant »)."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Pense à réserver le terrain avant vendredi.",
+            "noteEn": "remember to → penser à",
+            "noteFr": "ne pas oublier de → penser à"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-x07",
+      "type": "vfn",
+      "point": "prep-temps",
+      "difficulty": 2,
+      "instructionFr": "Vrai ou faux ?",
+      "instructionEn": "True or false?",
+      "promptFr": "« Je danse depuis huit ans » signifie que je danse encore aujourd'hui.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "Vrai"
+        },
+        {
+          "id": "b",
+          "textFr": "Faux"
+        }
+      ],
+      "correctOption": "a",
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "depuis + présent = la situation dure encore",
+        "tagEn": "depuis + present = the situation still holds",
+        "whyEn": "“Depuis” with a present-tense verb always describes an open duration: it began eight years ago and reaches the present moment. If the dancing had stopped, French would say “j'ai dansé pendant huit ans”.",
+        "whyFr": "« Depuis » avec un verbe au présent décrit toujours une durée ouverte : elle a commencé il y a huit ans et va jusqu'à maintenant. Si la danse était terminée, on dirait « j'ai dansé pendant huit ans ».",
+        "optionWhy": {
+          "b": {
+            "en": "Marking this false confuses “depuis” with “pendant”: only “pendant” closes the duration off.",
+            "fr": "Répondre « faux » revient à confondre « depuis » et « pendant » : seul « pendant » ferme la durée."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Je danse depuis huit ans. / J'ai dansé pendant huit ans.",
+            "noteEn": "still dancing vs stopped",
+            "noteFr": "elle danse encore vs elle a arrêté"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-x08",
+      "type": "vfn",
+      "point": "prep-verbe",
+      "difficulty": 2,
+      "instructionFr": "Vrai ou faux ?",
+      "instructionEn": "True or false?",
+      "promptFr": "« Elle joue du tennis tous les samedis » est une phrase correcte.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "Vrai"
+        },
+        {
+          "id": "b",
+          "textFr": "Faux"
+        }
+      ],
+      "correctOption": "b",
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Sport → jouer AU tennis",
+        "tagEn": "Sport → jouer AU tennis",
+        "whyEn": "Tennis is a sport, so French requires “jouer à”: “elle joue au tennis”. “Jouer du tennis” applies the instrument pattern to a sport and is ungrammatical. The split is strict: “de” for instruments, “à” for games and sports.",
+        "whyFr": "Le tennis est un sport : le français exige « jouer à », donc « elle joue au tennis ». « Jouer du tennis » applique le schéma des instruments à un sport et n'est pas correct. La répartition est stricte : « de » pour les instruments, « à » pour les jeux et les sports.",
+        "optionWhy": {
+          "a": {
+            "en": "Marking this true accepts “jouer du tennis”, which mixes up the instrument pattern (“jouer du piano”) with the sport pattern (“jouer au tennis”).",
+            "fr": "Répondre « vrai » accepte « jouer du tennis », qui mélange le schéma des instruments (« jouer du piano ») et celui des sports (« jouer au tennis »)."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Elle joue au tennis et son frère joue de la flûte.",
+            "noteEn": "sport → à, instrument → de",
+            "noteFr": "sport → à, instrument → de"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-x09",
+      "type": "cloze",
+      "point": "prep-temps",
+      "difficulty": 2,
+      "instructionFr": "Complète la question avec la préposition qui convient.",
+      "instructionEn": "Complete the question with the right preposition.",
+      "promptFr": "___ combien de temps est-ce que tu fais du théâtre ?",
+      "answer": "Depuis",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Question sur une durée en cours → Depuis combien de temps",
+        "tagEn": "Asking about an ongoing duration → Depuis combien de temps",
+        "whyEn": "The verb is in the present, so the question asks how long an activity that is still going on has lasted: “Depuis combien de temps… ?”. “Pendant combien de temps” would ask about a finished block and would need a past tense answer.",
+        "whyFr": "Le verbe est au présent : la question porte donc sur la durée d'une activité qui continue, « Depuis combien de temps… ? ». « Pendant combien de temps » interrogerait sur une durée terminée et demanderait une réponse au passé.",
+        "moreExamples": [
+          {
+            "fr": "Depuis combien de temps est-ce que tu joues dans cet orchestre ?",
+            "noteEn": "still playing → depuis",
+            "noteFr": "il joue encore → depuis"
+          },
+          {
+            "fr": "Pendant combien de temps as-tu joué dans cet orchestre ?",
+            "noteEn": "finished → pendant",
+            "noteFr": "terminé → pendant"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-x10",
+      "type": "cloze",
+      "point": "prep-temps",
+      "difficulty": 3,
+      "spiral": [
+        "pc-vs-imp"
+      ],
+      "instructionFr": "Complète avec la préposition de temps qui convient.",
+      "instructionEn": "Fill in the blank with the right time preposition.",
+      "promptFr": "Quand j'étais au lycée, j'ai fait de l'athlétisme ___ quatre ans, puis j'ai arrêté.",
+      "answer": "pendant",
+      "accepted": [
+        "durant"
+      ],
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Durée terminée dans un récit passé → pendant",
+        "tagEn": "Finished duration in a past narrative → pendant",
+        "whyEn": "The whole sentence sits in the past: the imparfait sets the background (“quand j'étais au lycée”) and the passé composé closes the four years off (“puis j'ai arrêté”). A closed block of time takes “pendant”, never “depuis”.",
+        "whyFr": "Toute la phrase est au passé : l'imparfait plante le décor (« quand j'étais au lycée ») et le passé composé ferme les quatre années (« puis j'ai arrêté »). Une durée fermée demande « pendant », jamais « depuis ».",
+        "moreExamples": [
+          {
+            "fr": "J'ai fait du judo pendant six ans, puis j'ai changé de sport.",
+            "noteEn": "closed block → pendant",
+            "noteFr": "durée fermée → pendant"
+          },
+          {
+            "fr": "Je fais du judo depuis six ans.",
+            "noteEn": "still training → depuis",
+            "noteFr": "il s'entraîne encore → depuis"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-x11",
+      "type": "cloze",
+      "point": "prep-temps",
+      "difficulty": 2,
+      "instructionFr": "Écoute le dialogue, puis complète avec l'expression de temps entendue.",
+      "instructionEn": "Listen to the dialogue, then fill in the time expression you heard.",
+      "promptFr": "D'après le dialogue, Julien a fait son premier cours d'essai ___ quatre ans.",
+      "answer": "il y a",
+      "accepted": [],
+      "strictAccents": true,
+      "audio": "audio/b11-m08/b11-m08-l1.mp3",
+      "audioSlow": "audio/b11-m08/b11-m08-l1-slow.mp3",
+      "tts": {
+        "text": "Un ami m'a inscrit à un cours d'essai il y a quatre ans, et je n'ai jamais arrêté.",
+        "voice": "henri",
+        "slow": false
+      },
+      "feedback": {
+        "errorClass": "comprehension",
+        "tagFr": "Début daté du passé → il y a",
+        "tagEn": "A dated start in the past → il y a",
+        "whyEn": "Julien explains how it all began: “Un ami m'a inscrit à un cours d'essai il y a quatre ans.” The trial class is one completed event, counted backwards from the moment of speaking, so it takes “il y a”. “Depuis quatre ans” would measure how long he has been climbing — a different question — and it could not follow the passé composé “a fait”.",
+        "whyFr": "Julien raconte le tout début : « Un ami m'a inscrit à un cours d'essai il y a quatre ans. » Le cours d'essai est un événement unique et terminé, compté à partir de maintenant vers le passé : il demande « il y a ». « Depuis quatre ans » mesurerait la durée pendant laquelle il grimpe, une autre question, et ne pourrait pas suivre le passé composé « a fait ».",
+        "moreExamples": [
+          {
+            "fr": "Il a passé son premier examen de plongée il y a deux étés.",
+            "noteEn": "dated event → il y a",
+            "noteFr": "événement daté → il y a"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-x12",
+      "type": "cloze",
+      "point": "prep-temps",
+      "difficulty": 2,
+      "instructionFr": "Complète avec la préposition de temps qui convient.",
+      "instructionEn": "Fill in the blank with the right time preposition.",
+      "promptFr": "Il est huit heures quarante-cinq et la séance commence à neuf heures : elle commence ___ un quart d'heure.",
+      "answer": "dans",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Délai calculé à partir de maintenant → dans",
+        "tagEn": "Delay counted from now → dans",
+        "whyEn": "The sentence itself does the arithmetic: fifteen minutes separate the present moment from the start of the session. “Dans” is the preposition that measures that gap forward. “En un quart d'heure” would describe how long the session takes to unfold.",
+        "whyFr": "La phrase fait elle-même le calcul : un quart d'heure sépare le moment présent du début de la séance. « Dans » mesure cet écart vers l'avant. « En un quart d'heure » indiquerait le temps nécessaire pour dérouler la séance.",
+        "moreExamples": [
+          {
+            "fr": "La répétition commence dans dix minutes.",
+            "noteEn": "delay before start → dans",
+            "noteFr": "délai avant le début → dans"
+          },
+          {
+            "fr": "Elle a rangé le matériel en dix minutes.",
+            "noteEn": "time taken → en",
+            "noteFr": "temps nécessaire → en"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-x13",
+      "type": "cloze",
+      "point": "prep-verbe",
+      "difficulty": 2,
+      "instructionFr": "Complète avec la préposition que le verbe demande.",
+      "instructionEn": "Fill in the preposition the verb requires.",
+      "promptFr": "Après le concert, les musiciens ont fini ___ ranger leur matériel vers minuit.",
+      "answer": "de",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "finir DE + infinitif",
+        "tagEn": "finir DE + infinitive",
+        "whyEn": "“Finir” links to an infinitive with “de”: finir de ranger, finir de jouer. It is the exact mirror of “commencer à”, and the two are best memorised as a pair. “Finir par” exists but means “to end up doing”, a different meaning.",
+        "whyFr": "« Finir » se construit avec « de » devant un infinitif : finir de ranger, finir de jouer. C'est exactement le miroir de « commencer à » : apprends les deux ensemble. « Finir par » existe, mais signifie « faire quelque chose à la fin », un autre sens.",
+        "moreExamples": [
+          {
+            "fr": "Nous avons fini de préparer les costumes.",
+            "noteEn": "finir de + infinitive",
+            "noteFr": "finir de + infinitif"
+          },
+          {
+            "fr": "Nous avons commencé à préparer les costumes en mars.",
+            "noteEn": "commencer à + infinitive",
+            "noteFr": "commencer à + infinitif"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-x14",
+      "type": "cloze",
+      "point": "prep-verbe",
+      "difficulty": 3,
+      "instructionFr": "Complète avec la préposition (et l'article) que le verbe demande.",
+      "instructionEn": "Fill in the preposition (and article) the verb requires.",
+      "promptFr": "Depuis son voyage au Maroc, ma cousine s'intéresse ___ photographie de rue.",
+      "answer": "à la",
+      "accepted": [],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "s'intéresser À + nom",
+        "tagEn": "s'intéresser À + noun",
+        "whyEn": "“S'intéresser” always takes “à” before the thing one is interested in, and the article stays: “à la photographie”, “au cinéma”, “aux échecs”. English “interested in” pushes learners towards “en” or “dans”, but neither works with this verb.",
+        "whyFr": "« S'intéresser » se construit toujours avec « à » devant l'objet de l'intérêt, et l'article reste : « à la photographie », « au cinéma », « aux échecs ». L'anglais « interested in » pousse à écrire « en » ou « dans », mais aucun des deux ne fonctionne avec ce verbe.",
+        "moreExamples": [
+          {
+            "fr": "Il s'intéresse au théâtre depuis le lycée.",
+            "noteEn": "à + le → au",
+            "noteFr": "à + le → au"
+          },
+          {
+            "fr": "Elle s'intéresse aux jeux de société.",
+            "noteEn": "à + les → aux",
+            "noteFr": "à + les → aux"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-x15",
+      "type": "cloze",
+      "point": "prep-verbe",
+      "difficulty": 2,
+      "instructionFr": "Écoute l'annonce, puis complète avec la préposition entendue.",
+      "instructionEn": "Listen to the announcement, then fill in the preposition you heard.",
+      "promptFr": "D'après l'annonce, il faut penser ___ réserver sa place à l'accueil.",
+      "answer": "à",
+      "accepted": [],
+      "strictAccents": true,
+      "audio": "audio/b11-m08/b11-m08-l2.mp3",
+      "audioSlow": "audio/b11-m08/b11-m08-l2-slow.mp3",
+      "tts": {
+        "text": "Pensez à réserver votre place à l'accueil et n'oubliez pas d'apporter votre carte d'adhérent.",
+        "voice": "denise",
+        "slow": false
+      },
+      "feedback": {
+        "errorClass": "comprehension",
+        "tagFr": "penser À + infinitif",
+        "tagEn": "penser À + infinitive",
+        "whyEn": "The announcement says “Pensez à réserver votre place à l'accueil”. Before an infinitive, “penser” always takes “à” and means “remember to”. The same sentence then uses “oublier de”, which shows the two families side by side.",
+        "whyFr": "L'annonce dit « Pensez à réserver votre place à l'accueil ». Devant un infinitif, « penser » prend toujours « à » et signifie « ne pas oublier de ». La même phrase emploie ensuite « oublier de » : les deux familles apparaissent côte à côte.",
+        "moreExamples": [
+          {
+            "fr": "Pense à apporter ta licence sportive.",
+            "noteEn": "penser à + infinitive",
+            "noteFr": "penser à + infinitif"
+          },
+          {
+            "fr": "N'oublie pas de payer ton abonnement.",
+            "noteEn": "oublier de + infinitive",
+            "noteFr": "oublier de + infinitif"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-x16",
+      "type": "clozeLemma",
+      "point": "prep-temps",
+      "difficulty": 2,
+      "instructionFr": "Mets le verbe au temps qu'impose « depuis ».",
+      "instructionEn": "Put the verb into the tense that “depuis” requires.",
+      "promptFr": "Marc ___ (attendre) les résultats du tournoi depuis lundi matin.",
+      "answer": "attend",
+      "accepted": [
+        "il attend"
+      ],
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "depuis + présent : l'attente continue",
+        "tagEn": "depuis + present: the waiting continues",
+        "whyEn": "The results have not arrived, so the waiting started on Monday and is still going on. After “depuis”, French uses the PRESENT for a situation that reaches the moment of speaking. A passé composé would announce that the waiting is over.",
+        "whyFr": "Les résultats ne sont pas arrivés : l'attente a commencé lundi et continue. Après « depuis », le français emploie le PRÉSENT pour une situation qui va jusqu'au moment où l'on parle. Un passé composé annoncerait que l'attente est terminée.",
+        "moreExamples": [
+          {
+            "fr": "Nous cherchons un local depuis le printemps.",
+            "noteEn": "search ongoing → present",
+            "noteFr": "recherche en cours → présent"
+          },
+          {
+            "fr": "Nous avons cherché un local pendant six mois.",
+            "noteEn": "search finished → pendant",
+            "noteFr": "recherche terminée → pendant"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-x17",
+      "type": "transform",
+      "point": "prep-temps",
+      "difficulty": 3,
+      "instructionFr": "Récris la phrase avec « depuis » et le présent.",
+      "instructionEn": "Rewrite the sentence using “depuis” and the present tense.",
+      "promptFr": "Transforme : « J'ai commencé la natation il y a six mois, et je continue. »",
+      "keyword": "depuis",
+      "answer": "Je fais de la natation depuis six mois.",
+      "accepted": [
+        "Je fais de la natation depuis six mois",
+        "Je nage depuis six mois.",
+        "Je pratique la natation depuis six mois."
+      ],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "il y a + passé composé ↔ depuis + présent",
+        "tagEn": "il y a + passé composé ↔ depuis + present",
+        "whyEn": "Turning “il y a” into “depuis” changes the angle from a starting point to an open duration, and the verb must follow: the passé composé “j'ai commencé” becomes the present “je fais”. Keeping the compound tense with “depuis” is the classic error.",
+        "whyFr": "Passer de « il y a » à « depuis » change l'angle : on ne donne plus un point de départ mais une durée ouverte, et le verbe doit suivre. Le passé composé « j'ai commencé » devient le présent « je fais ». Garder le temps composé avec « depuis » est l'erreur classique.",
+        "moreExamples": [
+          {
+            "fr": "Il a rejoint la chorale il y a un an. → Il chante dans la chorale depuis un an.",
+            "noteEn": "point → duration",
+            "noteFr": "point → durée"
+          },
+          {
+            "fr": "Le club a ouvert il y a deux ans. → Le club existe depuis deux ans.",
+            "noteEn": "same fact, two angles",
+            "noteFr": "même fait, deux angles"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-x18",
+      "type": "translate",
+      "point": "prep-temps",
+      "difficulty": 2,
+      "instructionFr": "Traduis la phrase en français.",
+      "instructionEn": "Translate the sentence into French.",
+      "promptFr": "Traduis : “The show starts in ten minutes.”",
+      "answer": "Le spectacle commence dans dix minutes.",
+      "accepted": [
+        "Le spectacle commence dans dix minutes",
+        "Le spectacle va commencer dans dix minutes.",
+        "Le spectacle commencera dans dix minutes."
+      ],
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "« in + durée » (futur) → dans",
+        "tagEn": "“in + duration” (future) → dans",
+        "whyEn": "English “in ten minutes” is ambiguous, but here it announces a future start, which French renders with “dans”. Translating it as “en dix minutes” would say the show only lasts ten minutes from beginning to end.",
+        "whyFr": "L'anglais « in ten minutes » est ambigu, mais il annonce ici un début à venir : le français emploie « dans ». Traduire par « en dix minutes » signifierait que le spectacle entier ne dure que dix minutes.",
+        "moreExamples": [
+          {
+            "fr": "Le train part dans cinq minutes.",
+            "noteEn": "future start → dans",
+            "noteFr": "départ à venir → dans"
+          },
+          {
+            "fr": "Il a préparé la scène en cinq minutes.",
+            "noteEn": "time taken → en",
+            "noteFr": "temps nécessaire → en"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-x19",
+      "type": "errorCorrect",
+      "point": "prep-verbe",
+      "difficulty": 2,
+      "instructionFr": "Trouve la préposition fautive et corrige-la.",
+      "instructionEn": "Find the wrong preposition and correct it.",
+      "promptFr": "« Nous avons décidé à partir en week-end dans les Vosges. »",
+      "errorSpan": "à",
+      "fix": "de",
+      "fixAccepted": [],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "décider DE + infinitif",
+        "tagEn": "décider DE + infinitive",
+        "whyEn": "“Décider” belongs to the “de” family before an infinitive: décider de partir, décider de s'inscrire. English “decide to do” carries no preposition, and the “à” of “réussir à / apprendre à” pulls learners towards the wrong family. Store the verb together with its preposition: décider DE.",
+        "whyFr": "« Décider » appartient à la famille « de » devant un infinitif : décider de partir, décider de s'inscrire. En anglais, « decide to do » n'a pas de préposition, et le « à » de « réussir à » ou « apprendre à » attire l'erreur. Retiens toujours le verbe avec sa préposition : décider DE.",
+        "moreExamples": [
+          {
+            "fr": "Ils ont décidé de s'inscrire au club de voile.",
+            "noteEn": "décider de + infinitive",
+            "noteFr": "décider de + infinitif"
+          },
+          {
+            "fr": "Ils ont réussi à réserver deux places.",
+            "noteEn": "réussir à + infinitive (other family)",
+            "noteFr": "réussir à + infinitif (l'autre famille)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-x20",
+      "type": "dictation",
+      "point": "prep-temps",
+      "difficulty": 3,
+      "instructionFr": "Écoute et écris exactement la phrase que tu entends.",
+      "instructionEn": "Listen and write down exactly the sentence you hear.",
+      "promptFr": "Écoute l'enregistrement, puis écris la phrase complète.",
+      "answer": "Nous avons répété pendant trois heures avant le concert de samedi.",
+      "accepted": [],
+      "homophoneStrict": true,
+      "audio": "audio/b11-m08/b11-m08-x20.mp3",
+      "audioSlow": "audio/b11-m08/b11-m08-x20-slow.mp3",
+      "tts": {
+        "text": "Nous avons répété pendant trois heures avant le concert de samedi.",
+        "voice": "denise",
+        "slow": true
+      },
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Répétition terminée → pendant + passé composé",
+        "tagEn": "Finished rehearsal → pendant + passé composé",
+        "whyEn": "The rehearsal took place before the concert and is over, so the three hours form a closed block introduced by “pendant”. Watch the ending of “répété”: it is a past participle in é, not the infinitive “répéter”, and both are pronounced alike.",
+        "whyFr": "La répétition a eu lieu avant le concert et elle est terminée : les trois heures forment un bloc fermé introduit par « pendant ». Attention à la finale de « répété » : c'est un participe passé en é, pas l'infinitif « répéter », et les deux se prononcent de la même façon.",
+        "moreExamples": [
+          {
+            "fr": "Nous avons joué pendant deux heures sans pause.",
+            "noteEn": "closed block → pendant",
+            "noteFr": "bloc fermé → pendant"
+          },
+          {
+            "fr": "Nous répétons depuis deux heures.",
+            "noteEn": "still rehearsing → depuis",
+            "noteFr": "on répète encore → depuis"
+          }
+        ]
+      },
+      "strictAccents": true
+    },
+    {
+      "id": "b11-m08-x21",
+      "type": "mcq",
+      "point": "prep-temps",
+      "difficulty": 2,
+      "instructionFr": "Choisis la préposition qui convient.",
+      "instructionEn": "Choose the right preposition.",
+      "promptFr": "Elle chante dans la chorale ___ trois ans et elle y va toujours le mardi.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "pendant"
+        },
+        {
+          "id": "b",
+          "textFr": "il y a"
+        },
+        {
+          "id": "c",
+          "textFr": "depuis"
+        }
+      ],
+      "correctOption": "c",
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Durée ouverte + présent → depuis",
+        "tagEn": "Open duration + present → depuis",
+        "whyEn": "The present tense and “elle y va toujours le mardi” show the choir is still part of her week, so the three years form an open duration marked by “depuis”. Nothing in the sentence closes the period off.",
+        "whyFr": "Le présent et « elle y va toujours le mardi » montrent que la chorale fait encore partie de sa semaine : les trois années forment une durée ouverte marquée par « depuis ». Rien dans la phrase ne ferme la période.",
+        "optionWhy": {
+          "a": {
+            "en": "“Pendant trois ans” measures a finished block and would require a past tense, contradicting “elle y va toujours”.",
+            "fr": "« Pendant trois ans » mesure une durée terminée et demanderait un passé, ce qui contredit « elle y va toujours »."
+          },
+          "b": {
+            "en": "“Il y a trois ans” names a single past moment and cannot follow the present-tense verb “elle chante”.",
+            "fr": "« Il y a trois ans » désigne un moment passé unique et ne peut pas suivre le présent « elle chante »."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Il fait partie du club depuis la rentrée.",
+            "noteEn": "open duration → depuis",
+            "noteFr": "durée ouverte → depuis"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-x22",
+      "type": "mcq",
+      "point": "prep-temps",
+      "difficulty": 2,
+      "instructionFr": "Choisis l'expression de temps qui convient.",
+      "instructionEn": "Choose the right time expression.",
+      "promptFr": "Nous sommes allés à ce festival ___ deux étés, avec toute la bande.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "il y a"
+        },
+        {
+          "id": "b",
+          "textFr": "depuis"
+        },
+        {
+          "id": "c",
+          "textFr": "dans"
+        }
+      ],
+      "correctOption": "a",
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Souvenir daté → il y a",
+        "tagEn": "A dated memory → il y a",
+        "whyEn": "“Nous sommes allés” is one completed trip, and “deux étés” counts backwards from now to that trip: “il y a deux étés” = two summers ago. The sentence tells a memory, not a duration and not a plan.",
+        "whyFr": "« Nous sommes allés » désigne un déplacement unique et terminé, et « deux étés » se compte à partir de maintenant vers le passé : « il y a deux étés ». La phrase raconte un souvenir, pas une durée ni un projet.",
+        "optionWhy": {
+          "b": {
+            "en": "“Depuis deux étés” would describe a habit that is still going on, which does not fit a single completed trip.",
+            "fr": "« Depuis deux étés » décrirait une habitude encore actuelle, ce qui ne convient pas à un déplacement unique et terminé."
+          },
+          "c": {
+            "en": "“Dans deux étés” points to the future and clashes with the passé composé “nous sommes allés”.",
+            "fr": "« Dans deux étés » désigne le futur et ne va pas avec le passé composé « nous sommes allés »."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "J'ai vu ce spectacle il y a deux hivers.",
+            "noteEn": "dated memory → il y a",
+            "noteFr": "souvenir daté → il y a"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-x23",
+      "type": "mcq",
+      "point": "prep-temps",
+      "difficulty": 2,
+      "instructionFr": "Choisis la préposition qui convient.",
+      "instructionEn": "Choose the right preposition.",
+      "promptFr": "Le tournoi de pétanque commence ___ une heure : on a le temps de boire un café.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "en"
+        },
+        {
+          "id": "b",
+          "textFr": "dans"
+        },
+        {
+          "id": "c",
+          "textFr": "depuis"
+        }
+      ],
+      "correctOption": "b",
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Délai avant le début → dans",
+        "tagEn": "Delay before the start → dans",
+        "whyEn": "“On a le temps de boire un café” proves the tournament has not started: an hour still separates us from the beginning. “Dans” measures exactly that gap between now and a future starting point.",
+        "whyFr": "« On a le temps de boire un café » prouve que le tournoi n'a pas commencé : une heure nous sépare encore du début. « Dans » mesure précisément cet écart entre maintenant et un début à venir.",
+        "optionWhy": {
+          "a": {
+            "en": "“En une heure” would say the whole tournament is played within an hour, not that it starts in an hour.",
+            "fr": "« En une heure » signifierait que tout le tournoi se joue en une heure, pas qu'il commence dans une heure."
+          },
+          "c": {
+            "en": "“Depuis une heure” would mean the tournament started an hour ago, contradicting “on a le temps”.",
+            "fr": "« Depuis une heure » signifierait que le tournoi a commencé il y a une heure, ce qui contredit « on a le temps »."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "La séance commence dans vingt minutes.",
+            "noteEn": "future start → dans",
+            "noteFr": "début à venir → dans"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-x24",
+      "type": "mcq",
+      "point": "prep-temps",
+      "difficulty": 3,
+      "instructionFr": "Choisis la préposition qui convient.",
+      "instructionEn": "Choose the right preposition.",
+      "promptFr": "Championne de rapidité, elle a fini le puzzle ___ moins d'une heure.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "dans"
+        },
+        {
+          "id": "b",
+          "textFr": "depuis"
+        },
+        {
+          "id": "c",
+          "textFr": "en"
+        }
+      ],
+      "correctOption": "c",
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Temps nécessaire pour terminer → en",
+        "tagEn": "Time needed to finish → en",
+        "whyEn": "“Championne de rapidité” and the verb “finir” both point to the time the whole task took, from first piece to last. “En” is the preposition that measures a completed performance.",
+        "whyFr": "« Championne de rapidité » et le verbe « finir » désignent tous deux le temps qu'a pris la tâche entière, de la première à la dernière pièce. « En » est la préposition qui mesure une performance achevée.",
+        "optionWhy": {
+          "a": {
+            "en": "“Dans moins d'une heure” would place the finishing in the future, which is impossible with the passé composé “a fini”.",
+            "fr": "« Dans moins d'une heure » situerait la fin dans le futur, ce qui est impossible avec le passé composé « a fini »."
+          },
+          "b": {
+            "en": "“Depuis moins d'une heure” would say the puzzle has been finished for less than an hour — a different, unlikely meaning here.",
+            "fr": "« Depuis moins d'une heure » signifierait que le puzzle est terminé depuis moins d'une heure : un autre sens, qui ne correspond pas ici."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Il a résolu la grille de mots croisés en dix minutes.",
+            "noteEn": "completion time → en",
+            "noteFr": "temps de réalisation → en"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-x25",
+      "type": "mcq",
+      "point": "prep-verbe",
+      "difficulty": 2,
+      "instructionFr": "Choisis la forme qui convient.",
+      "instructionEn": "Choose the right form.",
+      "promptFr": "Ma voisine joue ___ échecs tous les jeudis au café du coin.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "des"
+        },
+        {
+          "id": "b",
+          "textFr": "aux"
+        },
+        {
+          "id": "c",
+          "textFr": "les"
+        }
+      ],
+      "correctOption": "b",
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "jouer À + jeu (à + les = aux)",
+        "tagEn": "jouer À + game (à + les = aux)",
+        "whyEn": "Chess is a game, so French uses “jouer à”, and “à + les” contracts to “aux”: jouer aux échecs, aux cartes, au football. The instrument pattern “jouer de” does not apply to games.",
+        "whyFr": "Les échecs sont un jeu : le français emploie « jouer à », et « à + les » se contracte en « aux » : jouer aux échecs, aux cartes, au football. Le schéma des instruments (« jouer de ») ne s'applique pas aux jeux.",
+        "optionWhy": {
+          "a": {
+            "en": "“Des” comes from “de + les” and belongs to the instrument pattern (“jouer de la flûte”), not to games.",
+            "fr": "« Des » vient de « de + les » et appartient au schéma des instruments (« jouer de la flûte »), pas aux jeux."
+          },
+          "c": {
+            "en": "“Jouer les échecs” drops the preposition entirely; “jouer” needs à or de before what is played.",
+            "fr": "« Jouer les échecs » supprime la préposition ; « jouer » exige à ou de devant ce que l'on joue."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Nous jouons aux cartes le dimanche soir.",
+            "noteEn": "game → jouer à",
+            "noteFr": "jeu → jouer à"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-x26",
+      "type": "mcq",
+      "point": "prep-verbe",
+      "difficulty": 2,
+      "instructionFr": "Choisis la préposition qui convient.",
+      "instructionEn": "Choose the right preposition.",
+      "promptFr": "Tu as réussi ___ terminer le parcours en moins d'une heure ?",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "à"
+        },
+        {
+          "id": "b",
+          "textFr": "de"
+        },
+        {
+          "id": "c",
+          "textFr": "pour"
+        }
+      ],
+      "correctOption": "a",
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "réussir À + infinitif",
+        "tagEn": "réussir À + infinitive",
+        "whyEn": "“Réussir” takes “à” before an infinitive: réussir à finir, réussir à gagner. It is one of the “à” verbs, alongside commencer à, apprendre à and arriver à, and no other preposition is possible here.",
+        "whyFr": "« Réussir » prend « à » devant un infinitif : réussir à finir, réussir à gagner. Il fait partie des verbes en « à », avec commencer à, apprendre à et arriver à ; aucune autre préposition n'est possible ici.",
+        "optionWhy": {
+          "b": {
+            "en": "“Réussir de” copies verbs like “décider de” or “essayer de”, but “réussir” does not belong to that family.",
+            "fr": "« Réussir de » copie des verbes comme « décider de » ou « essayer de », mais « réussir » n'appartient pas à cette famille."
+          },
+          "c": {
+            "en": "“Pour” would express a purpose (“in order to finish”), which changes the meaning of the question completely.",
+            "fr": "« Pour » exprimerait un but (« afin de terminer »), ce qui change complètement le sens de la question."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Elle a réussi à monter la voie la plus difficile.",
+            "noteEn": "réussir à + infinitive",
+            "noteFr": "réussir à + infinitif"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-x27",
+      "type": "vfn",
+      "point": "prep-temps",
+      "difficulty": 2,
+      "instructionFr": "Vrai ou faux ?",
+      "instructionEn": "True or false?",
+      "promptFr": "« Il y a deux ans que je fais du karaté » signifie la même chose que « Je fais du karaté depuis deux ans ».",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "Vrai"
+        },
+        {
+          "id": "b",
+          "textFr": "Faux"
+        }
+      ],
+      "correctOption": "a",
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "« il y a … que » + présent = « depuis »",
+        "tagEn": "“il y a … que” + present = “depuis”",
+        "whyEn": "Followed by “que” and a present-tense verb, “il y a” stops naming a past point and measures an ongoing duration, exactly like “depuis”. The three equivalents are “il y a deux ans que…”, “ça fait deux ans que…” and “depuis deux ans”. Without “que”, “il y a deux ans” means “two years ago”.",
+        "whyFr": "Suivi de « que » et d'un verbe au présent, « il y a » ne désigne plus un moment passé : il mesure une durée en cours, exactement comme « depuis ». Les trois équivalents sont « il y a deux ans que… », « ça fait deux ans que… » et « depuis deux ans ». Sans « que », « il y a deux ans » signifie « deux ans plus tôt » (un moment précis dans le passé).",
+        "optionWhy": {
+          "b": {
+            "en": "Marking this false ignores the “que”: it is precisely “que” plus the present tense that turns “il y a” into a duration marker.",
+            "fr": "Répondre « faux » revient à ignorer le « que » : c'est justement « que » et le présent qui transforment « il y a » en marqueur de durée."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Ça fait six mois que je fais du karaté.",
+            "noteEn": "another equivalent of depuis",
+            "noteFr": "autre équivalent de depuis"
+          },
+          {
+            "fr": "J'ai arrêté le karaté il y a six mois.",
+            "noteEn": "no “que” → a past point",
+            "noteFr": "sans « que » → un moment passé"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-x28",
+      "type": "vfn",
+      "point": "prep-verbe",
+      "difficulty": 2,
+      "instructionFr": "Vrai ou faux ?",
+      "instructionEn": "True or false?",
+      "promptFr": "« J'ai envie à sortir ce soir » est une phrase correcte.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "Vrai"
+        },
+        {
+          "id": "b",
+          "textFr": "Faux"
+        }
+      ],
+      "correctOption": "b",
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "avoir envie DE + infinitif",
+        "tagEn": "avoir envie DE + infinitive",
+        "whyEn": "“Avoir envie” always takes “de”: “j'ai envie de sortir”. It belongs to the same group as “avoir besoin de” and “avoir peur de”, all built with “de” before a noun or an infinitive. “Envie à” does not exist.",
+        "whyFr": "« Avoir envie » se construit toujours avec « de » : « j'ai envie de sortir ». Cette expression appartient au même groupe que « avoir besoin de » et « avoir peur de », toutes construites avec « de » devant un nom ou un infinitif. « Envie à » n'existe pas.",
+        "optionWhy": {
+          "a": {
+            "en": "Marking this true accepts “envie à”, which does not exist in French; the fixed form is “avoir envie de”.",
+            "fr": "Répondre « vrai » accepte « envie à », qui n'existe pas en français ; la forme figée est « avoir envie de »."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "J'ai envie de m'inscrire au cours de salsa.",
+            "noteEn": "avoir envie de + infinitive",
+            "noteFr": "avoir envie de + infinitif"
+          },
+          {
+            "fr": "J'ai besoin de repos avant le match.",
+            "noteEn": "same family → de",
+            "noteFr": "même famille → de"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-x29",
+      "type": "cloze",
+      "point": "prep-temps",
+      "difficulty": 2,
+      "instructionFr": "Complète la question avec la préposition qui convient.",
+      "instructionEn": "Complete the question with the right preposition.",
+      "promptFr": "___ quand est-ce que tu joues dans cet orchestre ?",
+      "answer": "Depuis",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Question sur le point de départ d'une situation actuelle → Depuis quand",
+        "tagEn": "Asking for the starting point of a current situation → Depuis quand",
+        "whyEn": "The verb “joues” is in the present, so the question asks since when a still-current situation began: “Depuis quand… ?”. The answer would be a date or a moment (“depuis septembre”, “depuis l'année dernière”), while “Depuis combien de temps” would expect a length.",
+        "whyFr": "Le verbe « joues » est au présent : la question demande depuis quel moment une situation actuelle a commencé, « Depuis quand… ? ». La réponse sera une date ou un moment (« depuis septembre », « depuis l'année dernière »), alors que « Depuis combien de temps » attendrait une durée.",
+        "moreExamples": [
+          {
+            "fr": "Depuis quand est-ce que tu fais de la photo ?",
+            "noteEn": "asks for a start date",
+            "noteFr": "demande une date de départ"
+          },
+          {
+            "fr": "Depuis combien de temps est-ce que tu fais de la photo ?",
+            "noteEn": "asks for a length",
+            "noteFr": "demande une durée"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-x30",
+      "type": "cloze",
+      "point": "prep-temps",
+      "difficulty": 3,
+      "spiral": [
+        "pc-vs-imp"
+      ],
+      "instructionFr": "Complète avec la préposition de temps qui convient.",
+      "instructionEn": "Fill in the blank with the right time preposition.",
+      "promptFr": "L'été dernier, nous avons campé au bord du lac ___ deux semaines, et c'était magnifique.",
+      "answer": "pendant",
+      "accepted": [
+        "durant"
+      ],
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Séjour passé et terminé → pendant",
+        "tagEn": "A past, finished stay → pendant",
+        "whyEn": "“L'été dernier” and the passé composé place the camping entirely in the past, and the imparfait “c'était magnifique” looks back on it. Two weeks are therefore a closed block, which takes “pendant”.",
+        "whyFr": "« L'été dernier » et le passé composé situent le camping entièrement dans le passé, et l'imparfait « c'était magnifique » porte un regard en arrière. Les deux semaines forment donc un bloc fermé, qui demande « pendant ».",
+        "moreExamples": [
+          {
+            "fr": "Nous avons voyagé en van pendant trois semaines.",
+            "noteEn": "closed block → pendant",
+            "noteFr": "bloc fermé → pendant"
+          },
+          {
+            "fr": "Nous voyageons en van depuis trois semaines.",
+            "noteEn": "still travelling → depuis",
+            "noteFr": "le voyage continue → depuis"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-x31",
+      "type": "cloze",
+      "point": "prep-temps",
+      "difficulty": 2,
+      "instructionFr": "Écoute le dialogue, puis complète avec la préposition entendue.",
+      "instructionEn": "Listen to the dialogue, then fill in the preposition you heard.",
+      "promptFr": "D'après le dialogue, Julien et Camille partent ___ le week-end, à Fontainebleau.",
+      "answer": "pour",
+      "accepted": [],
+      "audio": "audio/b11-m08/b11-m08-l1.mp3",
+      "audioSlow": "audio/b11-m08/b11-m08-l1-slow.mp3",
+      "tts": {
+        "text": "Pas de problème, on s'occupe de tout. On part pour le week-end, à Fontainebleau.",
+        "voice": "henri",
+        "slow": false
+      },
+      "feedback": {
+        "errorClass": "comprehension",
+        "tagFr": "Durée prévue d'un déplacement → pour",
+        "tagEn": "Planned length of a trip → pour",
+        "whyEn": "At the very end of the dialogue Julien says: “On part pour le week-end, à Fontainebleau.” With a verb of movement such as “partir”, “pour” announces how long the trip is meant to last. “Pendant le week-end” would say when an activity takes place rather than how long the trip is planned for, and “dans le week-end” is not idiomatic French.",
+        "whyFr": "Tout à la fin du dialogue, Julien dit : « On part pour le week-end, à Fontainebleau. » Avec un verbe de déplacement comme « partir », « pour » annonce la durée prévue du séjour. « Pendant le week-end » indiquerait quand se passe une activité, pas la durée prévue du voyage, et « dans le week-end » ne se dit pas.",
+        "moreExamples": [
+          {
+            "fr": "Ils partent en stage de plongée pour une semaine.",
+            "noteEn": "planned duration → pour",
+            "noteFr": "durée prévue → pour"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-x32",
+      "type": "cloze",
+      "point": "prep-temps",
+      "difficulty": 2,
+      "instructionFr": "Complète avec la préposition de temps qui convient.",
+      "instructionEn": "Fill in the blank with the right time preposition.",
+      "promptFr": "Il est dix-neuf heures cinquante et le cours de yoga commence à vingt heures : il commence ___ dix minutes.",
+      "answer": "dans",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Écart entre maintenant et le début → dans",
+        "tagEn": "Gap between now and the start → dans",
+        "whyEn": "The two times given in the sentence make the calculation explicit: ten minutes separate the present moment from the start of the class. “Dans” expresses that forward gap; “en dix minutes” would describe how long something takes to complete.",
+        "whyFr": "Les deux heures données dans la phrase rendent le calcul explicite : dix minutes séparent le moment présent du début du cours. « Dans » exprime cet écart vers l'avant ; « en dix minutes » indiquerait le temps nécessaire pour faire quelque chose.",
+        "moreExamples": [
+          {
+            "fr": "Le cours commence dans une demi-heure.",
+            "noteEn": "delay before start → dans",
+            "noteFr": "délai avant le début → dans"
+          },
+          {
+            "fr": "Elle s'est changée en cinq minutes.",
+            "noteEn": "time taken → en",
+            "noteFr": "temps nécessaire → en"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-x33",
+      "type": "cloze",
+      "point": "prep-verbe",
+      "difficulty": 2,
+      "instructionFr": "Complète avec la préposition que le verbe demande.",
+      "instructionEn": "Fill in the preposition the verb requires.",
+      "promptFr": "Les enfants ont commencé ___ apprendre le solfège cette année.",
+      "answer": "à",
+      "accepted": [],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "commencer À + infinitif",
+        "tagEn": "commencer À + infinitive",
+        "whyEn": "“Commencer” introduces an infinitive with “à”: commencer à apprendre, commencer à jouer. The preposition is part of the verb and has to be learned with it, since English “start learning” offers no clue.",
+        "whyFr": "« Commencer » introduit un infinitif avec « à » : commencer à apprendre, commencer à jouer. La préposition fait partie du verbe et s'apprend avec lui, car l'anglais « start learning » n'aide pas.",
+        "moreExamples": [
+          {
+            "fr": "Elle a commencé à dessiner à cinq ans.",
+            "noteEn": "commencer à + infinitive",
+            "noteFr": "commencer à + infinitif"
+          },
+          {
+            "fr": "Elle a fini de dessiner vers minuit.",
+            "noteEn": "finir de + infinitive",
+            "noteFr": "finir de + infinitif"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-x34",
+      "type": "cloze",
+      "point": "prep-verbe",
+      "difficulty": 3,
+      "instructionFr": "Complète avec la préposition que le verbe demande.",
+      "instructionEn": "Fill in the preposition the verb requires.",
+      "promptFr": "Depuis ce documentaire, mon frère rêve ___ faire le tour du monde à vélo.",
+      "answer": "de",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "rêver DE + infinitif",
+        "tagEn": "rêver DE + infinitive",
+        "whyEn": "“Rêver” belongs to the “de” family before an infinitive: rêver de partir, rêver de gagner. Note the contrast with “penser à”, which looks similar in meaning but takes the other preposition — proof that the choice is lexical, not logical.",
+        "whyFr": "« Rêver » appartient à la famille « de » devant un infinitif : rêver de partir, rêver de gagner. Compare avec « penser à », proche par le sens mais construit avec l'autre préposition : le choix est lexical, pas logique.",
+        "moreExamples": [
+          {
+            "fr": "Elle rêve de participer à un festival de danse.",
+            "noteEn": "rêver de + infinitive",
+            "noteFr": "rêver de + infinitif"
+          },
+          {
+            "fr": "Elle pense à s'inscrire au festival.",
+            "noteEn": "penser à + infinitive",
+            "noteFr": "penser à + infinitif"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-x35",
+      "type": "cloze",
+      "point": "prep-verbe",
+      "difficulty": 2,
+      "instructionFr": "Écoute l'annonce, puis complète avec la préposition entendue.",
+      "instructionEn": "Listen to the announcement, then fill in the preposition you heard.",
+      "promptFr": "D'après l'annonce, la Maison des loisirs conseille ___ s'inscrire rapidement.",
+      "answer": "de",
+      "accepted": [],
+      "audio": "audio/b11-m08/b11-m08-l2.mp3",
+      "audioSlow": "audio/b11-m08/b11-m08-l2-slow.mp3",
+      "tts": {
+        "text": "Nous vous conseillons de vous inscrire rapidement, car les places sont limitées.",
+        "voice": "denise",
+        "slow": false
+      },
+      "feedback": {
+        "errorClass": "comprehension",
+        "tagFr": "conseiller DE + infinitif",
+        "tagEn": "conseiller DE + infinitive",
+        "whyEn": "The announcement says “Nous vous conseillons de vous inscrire rapidement”. “Conseiller” takes “de” before an infinitive, like proposer de, demander de and promettre de — verbs of communication that all share this pattern.",
+        "whyFr": "L'annonce dit « Nous vous conseillons de vous inscrire rapidement ». « Conseiller » prend « de » devant un infinitif, comme proposer de, demander de et promettre de : les verbes de communication partagent ce schéma.",
+        "moreExamples": [
+          {
+            "fr": "Il nous a proposé de venir à la répétition.",
+            "noteEn": "proposer de + infinitive",
+            "noteFr": "proposer de + infinitif"
+          },
+          {
+            "fr": "Il nous a invités à venir à la répétition.",
+            "noteEn": "inviter à + infinitive",
+            "noteFr": "inviter à + infinitif"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-x36",
+      "type": "clozeLemma",
+      "point": "prep-temps",
+      "difficulty": 2,
+      "instructionFr": "Mets le verbe au temps qu'impose « depuis ».",
+      "instructionEn": "Put the verb into the tense that “depuis” requires.",
+      "promptFr": "Ils ___ (chercher) un nouveau partenaire de tennis depuis le mois de mars.",
+      "answer": "cherchent",
+      "accepted": [
+        "ils cherchent"
+      ],
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "depuis + présent : la recherche continue",
+        "tagEn": "depuis + present: the search is still on",
+        "whyEn": "They have not found anyone, so the search began in March and is still going on today. After “depuis”, a situation that reaches the present takes the PRESENT tense in French, where English would use a perfect.",
+        "whyFr": "Ils n'ont trouvé personne : la recherche a commencé en mars et continue aujourd'hui. Après « depuis », une situation qui va jusqu'au présent se met au PRÉSENT en français, là où l'anglais emploie un temps composé.",
+        "moreExamples": [
+          {
+            "fr": "Nous attendons une réponse du club depuis deux semaines.",
+            "noteEn": "still waiting → present",
+            "noteFr": "on attend encore → présent"
+          },
+          {
+            "fr": "Nous avons attendu une réponse pendant deux semaines.",
+            "noteEn": "waiting over → pendant",
+            "noteFr": "attente terminée → pendant"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-x37",
+      "type": "transform",
+      "point": "prep-temps",
+      "difficulty": 3,
+      "instructionFr": "Récris la phrase avec « depuis » et le présent.",
+      "instructionEn": "Rewrite the sentence using “depuis” and the present tense.",
+      "promptFr": "Transforme : « J'ai commencé le dessin il y a deux ans, et je continue. »",
+      "keyword": "depuis",
+      "answer": "Je fais du dessin depuis deux ans.",
+      "accepted": [
+        "Je fais du dessin depuis deux ans",
+        "Je dessine depuis deux ans.",
+        "Je pratique le dessin depuis deux ans."
+      ],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "il y a + passé composé ↔ depuis + présent",
+        "tagEn": "il y a + passé composé ↔ depuis + present",
+        "whyEn": "“Il y a deux ans” gives the starting point and needs a completed verb; “depuis deux ans” gives the open duration and needs the present. Rewriting one into the other means changing BOTH the time marker and the tense, not just the preposition.",
+        "whyFr": "« Il y a deux ans » donne le point de départ et demande un verbe terminé ; « depuis deux ans » donne la durée ouverte et demande le présent. Passer de l'un à l'autre, c'est changer À LA FOIS le marqueur de temps et le temps du verbe, pas seulement la préposition.",
+        "moreExamples": [
+          {
+            "fr": "Elle est entrée dans le club il y a un an. → Elle est membre du club depuis un an.",
+            "noteEn": "point → duration",
+            "noteFr": "point → durée"
+          },
+          {
+            "fr": "J'ai acheté ma guitare il y a cinq ans. → J'ai cette guitare depuis cinq ans.",
+            "noteEn": "event → lasting state",
+            "noteFr": "événement → état qui dure"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-x38",
+      "type": "translate",
+      "point": "prep-temps",
+      "difficulty": 2,
+      "instructionFr": "Traduis la phrase en français.",
+      "instructionEn": "Translate the sentence into French.",
+      "promptFr": "Traduis : “I watched the match for two hours.”",
+      "answer": "J'ai regardé le match pendant deux heures.",
+      "accepted": [
+        "J'ai regardé le match pendant deux heures",
+        "J'ai regardé le match durant deux heures."
+      ],
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "« for + durée » terminée → pendant + passé composé",
+        "tagEn": "“for + duration” finished → pendant + passé composé",
+        "whyEn": "English uses “for” both for finished and for ongoing durations, but French splits them. Here the simple past “watched” closes the block, so French takes the passé composé with “pendant”. Translating it as “depuis deux heures” would mean the match is still on.",
+        "whyFr": "L'anglais utilise « for » pour les durées terminées comme pour les durées en cours, mais le français les sépare. Ici, le passé anglais ferme la durée : on emploie donc le passé composé avec « pendant ». Traduire par « depuis deux heures » signifierait que le match n'est pas fini.",
+        "moreExamples": [
+          {
+            "fr": "J'ai attendu pendant une heure devant le stade.",
+            "noteEn": "finished → pendant",
+            "noteFr": "terminé → pendant"
+          },
+          {
+            "fr": "J'attends depuis une heure devant le stade.",
+            "noteEn": "still waiting → depuis",
+            "noteFr": "il attend encore → depuis"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-x39",
+      "type": "errorCorrect",
+      "point": "prep-verbe",
+      "difficulty": 2,
+      "instructionFr": "Trouve la préposition fautive et corrige-la.",
+      "instructionEn": "Find the wrong preposition and correct it.",
+      "promptFr": "« Elle a réussi de gagner son premier tournoi la semaine dernière. »",
+      "errorSpan": "de",
+      "fix": "à",
+      "fixAccepted": [],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "réussir À + infinitif",
+        "tagEn": "réussir À + infinitive",
+        "whyEn": "“Réussir” takes “à” before an infinitive: elle a réussi à gagner. The pull towards “de” comes from the neighbouring family — essayer de, décider de, oublier de — which works the opposite way. There is no logic to work out here, only the pair verb + preposition to memorise.",
+        "whyFr": "« Réussir » prend « à » devant un infinitif : elle a réussi à gagner. L'erreur vient de la famille voisine — essayer de, décider de, oublier de — qui fonctionne à l'inverse. Il n'y a pas de logique à comprendre, seulement le couple verbe + préposition à mémoriser.",
+        "moreExamples": [
+          {
+            "fr": "Il a réussi à battre son record personnel.",
+            "noteEn": "réussir à + infinitive",
+            "noteFr": "réussir à + infinitif"
+          },
+          {
+            "fr": "Il a essayé de battre son record personnel.",
+            "noteEn": "essayer de + infinitive",
+            "noteFr": "essayer de + infinitif"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-x40",
+      "type": "dictation",
+      "point": "prep-temps",
+      "difficulty": 3,
+      "instructionFr": "Écoute et écris exactement la phrase que tu entends.",
+      "instructionEn": "Listen and write down exactly the sentence you hear.",
+      "promptFr": "Écoute l'enregistrement, puis écris la phrase complète.",
+      "answer": "Le club a organisé une sortie à vélo il y a quinze jours.",
+      "accepted": [],
+      "strictAccents": true,
+      "homophoneStrict": true,
+      "audio": "audio/b11-m08/b11-m08-x40.mp3",
+      "audioSlow": "audio/b11-m08/b11-m08-x40-slow.mp3",
+      "tts": {
+        "text": "Le club a organisé une sortie à vélo il y a quinze jours.",
+        "voice": "henri",
+        "slow": true
+      },
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Événement daté → il y a + passé composé",
+        "tagEn": "Dated event → il y a + passé composé",
+        "whyEn": "The outing took place at one identifiable moment in the past, so French uses the passé composé with “il y a quinze jours”. When writing, keep the two homophones apart: the verb “a” (in “le club a organisé” and in “il y a”) never takes an accent, while the preposition “à” in “à vélo” always does.",
+        "whyFr": "La sortie a eu lieu à un moment précis du passé : le français emploie donc le passé composé avec « il y a quinze jours ». À l'écrit, distingue bien les deux homophones : le verbe « a » (dans « le club a organisé » et dans « il y a ») ne prend jamais d'accent, alors que la préposition « à » de « à vélo » en prend toujours un.",
+        "moreExamples": [
+          {
+            "fr": "Le club a organisé un tournoi il y a un mois.",
+            "noteEn": "dated event → il y a",
+            "noteFr": "événement daté → il y a"
+          },
+          {
+            "fr": "Le club organise des sorties depuis dix ans.",
+            "noteEn": "ongoing habit → depuis",
+            "noteFr": "habitude qui dure → depuis"
+          }
+        ]
+      }
+    }
+  ],
+  "production": {
+    "promptFr": "Tu écris un message à un(e) ami(e) francophone pour lui parler d'une activité de loisir que tu pratiques. Dis depuis combien de temps tu la pratiques, raconte comment tu as commencé (il y a…), explique combien de temps tu t'entraînes chaque semaine, et propose-lui de venir avec toi la prochaine fois. Écris au moins 80 mots.",
+    "promptEn": "Write a message to a French-speaking friend about a hobby you do. Say how long you have been doing it, tell them how you started (il y a…), explain how long you practise each week, and invite them to come with you next time. Write at least 80 words.",
+    "minWords": 80,
+    "format": "message",
+    "rubric": [
+      {
+        "criterionFr": "Réalisation de la tâche (les quatre points sont traités)",
+        "criterionEn": "Task completion (all four points covered)",
+        "points": 6
+      },
+      {
+        "criterionFr": "Cohérence et cohésion (message clair, connecteurs simples)",
+        "criterionEn": "Coherence and cohesion (clear message, simple connectors)",
+        "points": 4
+      },
+      {
+        "criterionFr": "Lexique des loisirs",
+        "criterionEn": "Leisure vocabulary",
+        "points": 5
+      },
+      {
+        "criterionFr": "Morphosyntaxe : prépositions de temps et prépositions des verbes",
+        "criterionEn": "Grammar: time prepositions and verb-governed prepositions",
+        "points": 5
+      }
+    ],
+    "modelAnswerFr": "Salut Inès ! Je voulais te raconter : je fais de l'escalade depuis presque trois ans. J'ai commencé il y a trois ans, dans une petite salle près de la gare, parce qu'un collègue m'avait invité un samedi. Au début, j'ai eu du mal pendant deux mois, puis j'ai réussi à monter mes premières voies. Maintenant, je m'entraîne pendant deux heures, deux fois par semaine, et j'ai vraiment besoin de ça pour me vider la tête. Le club organise une sortie dans trois semaines : tu as envie de venir ? On peut louer le matériel sur place, tu n'as pas besoin d'acheter des chaussures. Dis-moi vite ! Bises, Théo",
+    "modelNotes": "Covers all four required points in order and stays in the informal register of a message to a friend (tu, “Salut”, “Dis-moi vite”, “Bises”). The whole time system appears naturally and contrastively: “depuis presque trois ans” with a present tense for the open duration, “il y a trois ans” with a passé composé for the dated start, “pendant deux mois / pendant deux heures” for closed blocks, and “dans trois semaines” for the upcoming outing. The verb-governed prepositions are used, not listed: réussir à, avoir besoin de, avoir envie de. It also spirals earlier tense work (plus-que-parfait “m'avait invité”, passé composé vs imparfait) and reuses module vocabulary (escalade, club, sortie, matériel, s'entraîner).",
+    "wordCountTarget": 100
+  },
+  "listening": [
+    {
+      "id": "b11-m08-l1",
+      "kind": "dialogue",
+      "titleFr": "Retrouvailles à la salle d'escalade",
+      "titleEn": "Meeting again at the climbing gym",
+      "instructionFr": "Écoute le dialogue entre Camille et Julien, puis réponds aux questions.",
+      "instructionEn": "Listen to the dialogue between Camille and Julien, then answer the questions.",
+      "transcript": "— Camille : Salut Julien ! Ça fait longtemps ! Tu fais toujours de l'escalade ?\n— Julien : Oui, je grimpe depuis quatre ans maintenant, et j'y vais deux fois par semaine.\n— Camille : Quatre ans déjà ! Et comment est-ce que tu as commencé ?\n— Julien : Un ami m'a inscrit à un cours d'essai il y a quatre ans, et je n'ai jamais arrêté.\n— Camille : Moi, j'ai essayé pendant six mois, puis j'ai arrêté. J'avais trop peur du vide.\n— Julien : Dommage ! Justement, le club organise une sortie dans quinze jours. Tu viens avec nous ?\n— Camille : Dans quinze jours… D'accord, mais j'ai besoin de louer des chaussures.\n— Julien : Pas de problème, on s'occupe de tout. On part pour le week-end, à Fontainebleau.",
+      "audio": "audio/b11-m08/b11-m08-l1.mp3",
+      "audioSlow": "audio/b11-m08/b11-m08-l1-slow.mp3",
+      "maxReplays": 3,
+      "itemIds": [
+        "b11-m08-i29",
+        "b11-m08-i30",
+        "b11-m08-i31",
+        "b11-m08-i32"
+      ],
+      "tts": {
+        "slow": true,
+        "lines": [
+          {
+            "voice": "denise",
+            "text": "Salut Julien ! Ça fait longtemps ! Tu fais toujours de l'escalade ?"
+          },
+          {
+            "voice": "henri",
+            "text": "Oui, je grimpe depuis quatre ans maintenant, et j'y vais deux fois par semaine."
+          },
+          {
+            "voice": "denise",
+            "text": "Quatre ans déjà ! Et comment est-ce que tu as commencé ?"
+          },
+          {
+            "voice": "henri",
+            "text": "Un ami m'a inscrit à un cours d'essai il y a quatre ans, et je n'ai jamais arrêté."
+          },
+          {
+            "voice": "denise",
+            "text": "Moi, j'ai essayé pendant six mois, puis j'ai arrêté. J'avais trop peur du vide."
+          },
+          {
+            "voice": "henri",
+            "text": "Dommage ! Justement, le club organise une sortie dans quinze jours. Tu viens avec nous ?"
+          },
+          {
+            "voice": "denise",
+            "text": "Dans quinze jours… D'accord, mais j'ai besoin de louer des chaussures."
+          },
+          {
+            "voice": "henri",
+            "text": "Pas de problème, on s'occupe de tout. On part pour le week-end, à Fontainebleau."
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m08-l2",
+      "kind": "monologue",
+      "titleFr": "Annonce : la Maison des loisirs de Bellevue",
+      "titleEn": "Announcement: the Bellevue leisure centre",
+      "instructionFr": "Écoute l'annonce, puis réponds aux questions.",
+      "instructionEn": "Listen to the announcement, then answer the questions.",
+      "transcript": "Bienvenue à la Maison des loisirs de Bellevue. Les inscriptions aux ateliers sont ouvertes depuis lundi et elles se terminent dans dix jours. Cette année, nous proposons de la poterie, du théâtre et de la photographie. L'atelier de photographie existe depuis quinze ans et il a beaucoup de succès. Nous vous conseillons de vous inscrire rapidement, car les places sont limitées. Chaque cours dure deux heures et se déroule pendant les vacances scolaires. Pensez à réserver votre place à l'accueil et n'oubliez pas d'apporter votre carte d'adhérent. Bonne journée !",
+      "audio": "audio/b11-m08/b11-m08-l2.mp3",
+      "audioSlow": "audio/b11-m08/b11-m08-l2-slow.mp3",
+      "maxReplays": 3,
+      "itemIds": [
+        "b11-m08-i33",
+        "b11-m08-i34",
+        "b11-m08-i35",
+        "b11-m08-i36"
+      ],
+      "tts": {
+        "slow": true,
+        "lines": [
+          {
+            "voice": "denise",
+            "text": "Bienvenue à la Maison des loisirs de Bellevue."
+          },
+          {
+            "voice": "denise",
+            "text": "Les inscriptions aux ateliers sont ouvertes depuis lundi et elles se terminent dans dix jours."
+          },
+          {
+            "voice": "denise",
+            "text": "Cette année, nous proposons de la poterie, du théâtre et de la photographie."
+          },
+          {
+            "voice": "denise",
+            "text": "L'atelier de photographie existe depuis quinze ans et il a beaucoup de succès."
+          },
+          {
+            "voice": "denise",
+            "text": "Nous vous conseillons de vous inscrire rapidement, car les places sont limitées."
+          },
+          {
+            "voice": "denise",
+            "text": "Chaque cours dure deux heures et se déroule pendant les vacances scolaires."
+          },
+          {
+            "voice": "denise",
+            "text": "Pensez à réserver votre place à l'accueil et n'oubliez pas d'apporter votre carte d'adhérent."
+          },
+          {
+            "voice": "denise",
+            "text": "Bonne journée !"
+          }
+        ]
+      }
+    }
+  ],
+  "vocab": [
+    {
+      "fr": "loisir",
+      "en": "leisure activity, hobby",
+      "gender": "m",
+      "exampleFr": "Le vélo est mon loisir préféré depuis l'adolescence.",
+      "domain": "loisirs"
+    },
+    {
+      "fr": "randonnée",
+      "en": "hike, hiking",
+      "gender": "f",
+      "exampleFr": "Nous partons en randonnée dans les Pyrénées dans trois semaines.",
+      "domain": "loisirs"
+    },
+    {
+      "fr": "escalade",
+      "en": "climbing",
+      "gender": "f",
+      "exampleFr": "Il fait de l'escalade depuis quatre ans.",
+      "domain": "loisirs"
+    },
+    {
+      "fr": "natation",
+      "en": "swimming",
+      "gender": "f",
+      "exampleFr": "La natation me détend pendant les périodes de stress.",
+      "domain": "loisirs"
+    },
+    {
+      "fr": "spectacle",
+      "en": "show, performance",
+      "gender": "m",
+      "exampleFr": "Le spectacle a duré deux heures sans entracte.",
+      "domain": "loisirs"
+    },
+    {
+      "fr": "atelier",
+      "en": "workshop, class",
+      "gender": "m",
+      "exampleFr": "Je me suis inscrit à un atelier de poterie il y a trois mois.",
+      "domain": "loisirs"
+    },
+    {
+      "fr": "adhérent",
+      "en": "member (of a club or association)",
+      "gender": "m",
+      "exampleFr": "Chaque adhérent reçoit une carte au moment de l'inscription.",
+      "domain": "loisirs"
+    },
+    {
+      "fr": "entraînement",
+      "en": "training session",
+      "gender": "m",
+      "exampleFr": "L'entraînement commence dans un quart d'heure.",
+      "domain": "loisirs"
+    },
+    {
+      "fr": "répétition",
+      "en": "rehearsal",
+      "gender": "f",
+      "exampleFr": "La répétition de la chorale a lieu le mardi soir depuis septembre.",
+      "domain": "loisirs"
+    },
+    {
+      "fr": "bricolage",
+      "en": "DIY, home crafts",
+      "gender": "m",
+      "exampleFr": "Le bricolage l'occupe pendant tout le week-end.",
+      "domain": "loisirs"
+    },
+    {
+      "fr": "tricot",
+      "en": "knitting",
+      "gender": "m",
+      "exampleFr": "Elle a appris le tricot en quelques semaines.",
+      "domain": "loisirs"
+    },
+    {
+      "fr": "échecs",
+      "en": "chess",
+      "gender": "m",
+      "exampleFr": "Je joue aux échecs depuis l'école primaire.",
+      "domain": "loisirs"
+    },
+    {
+      "fr": "bénévolat",
+      "en": "volunteering",
+      "gender": "m",
+      "exampleFr": "Il fait du bénévolat dans une association sportive depuis deux ans.",
+      "domain": "loisirs"
+    },
+    {
+      "fr": "sortie",
+      "en": "outing, trip",
+      "gender": "f",
+      "exampleFr": "Le club organise une sortie dans quinze jours.",
+      "domain": "loisirs"
+    },
+    {
+      "fr": "stage",
+      "en": "short course, training course",
+      "gender": "m",
+      "exampleFr": "Elle a réussi à terminer le stage de voile en cinq jours.",
+      "domain": "loisirs"
+    },
+    {
+      "fr": "licence",
+      "en": "sports membership licence",
+      "gender": "f",
+      "exampleFr": "Sans licence, tu ne peux pas participer à la compétition.",
+      "domain": "loisirs"
+    },
+    {
+      "fr": "équipe",
+      "en": "team",
+      "gender": "f",
+      "exampleFr": "Notre équipe s'entraîne ensemble depuis le mois de septembre.",
+      "domain": "loisirs"
+    },
+    {
+      "fr": "terrain",
+      "en": "pitch, court",
+      "gender": "m",
+      "exampleFr": "Le terrain de tennis est libre pendant une heure seulement.",
+      "domain": "loisirs"
+    },
+    {
+      "fr": "matériel",
+      "en": "equipment, gear",
+      "gender": "m",
+      "exampleFr": "J'ai besoin de matériel plus léger pour la plongée.",
+      "domain": "loisirs"
+    },
+    {
+      "fr": "abonnement",
+      "en": "subscription, membership",
+      "gender": "m",
+      "exampleFr": "Mon abonnement à la salle de sport se termine dans un mois.",
+      "domain": "loisirs"
+    }
+  ],
+  "exam": {
+    "variants": [
+      {
+        "id": "b11-m08-ex-a",
+        "itemIds": [
+          "b11-m08-x01",
+          "b11-m08-x02",
+          "b11-m08-x03",
+          "b11-m08-x04",
+          "b11-m08-x05",
+          "b11-m08-x06",
+          "b11-m08-x07",
+          "b11-m08-x08",
+          "b11-m08-x09",
+          "b11-m08-x10",
+          "b11-m08-x11",
+          "b11-m08-x12",
+          "b11-m08-x13",
+          "b11-m08-x14",
+          "b11-m08-x15",
+          "b11-m08-x16",
+          "b11-m08-x17",
+          "b11-m08-x18",
+          "b11-m08-x19",
+          "b11-m08-x20"
+        ]
+      },
+      {
+        "id": "b11-m08-ex-b",
+        "itemIds": [
+          "b11-m08-x21",
+          "b11-m08-x22",
+          "b11-m08-x23",
+          "b11-m08-x24",
+          "b11-m08-x25",
+          "b11-m08-x26",
+          "b11-m08-x27",
+          "b11-m08-x28",
+          "b11-m08-x29",
+          "b11-m08-x30",
+          "b11-m08-x31",
+          "b11-m08-x32",
+          "b11-m08-x33",
+          "b11-m08-x34",
+          "b11-m08-x35",
+          "b11-m08-x36",
+          "b11-m08-x37",
+          "b11-m08-x38",
+          "b11-m08-x39",
+          "b11-m08-x40"
+        ]
+      }
+    ]
+  }
+}

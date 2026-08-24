@@ -1,0 +1,3283 @@
+{
+  "id": "b11-m05",
+  "tier": "b11",
+  "titleFr": "Comparer et choisir",
+  "titleEn": "Comparing and choosing",
+  "grammarPoints": [
+    "comparatifs",
+    "adj-place"
+  ],
+  "canDoFr": "Je peux comparer des produits et des magasins, dire lequel est le meilleur ou le moins cher, et placer correctement l'adjectif quand je fais mes achats.",
+  "canDoEn": "I can compare products and shops, say which one is the best or the cheapest, and place adjectives correctly when I go shopping.",
+  "domain": "achats",
+  "lesson": [
+    {
+      "kind": "pretest",
+      "titleFr": "Test préalable",
+      "titleEn": "Quick pretest",
+      "itemIds": [
+        "b11-m05-i01",
+        "b11-m05-i02",
+        "b11-m05-i03",
+        "b11-m05-i04"
+      ]
+    },
+    {
+      "kind": "rule",
+      "titleFr": "Comparer : plus, moins, aussi… que",
+      "titleEn": "Comparing: plus, moins, aussi… que",
+      "bodyEn": "French builds every comparison the same way: a marker + what you compare + que + the second term. With an ADJECTIVE or an ADVERB, use plus / moins / aussi: « ce sac est plus léger que l'autre », « il marche aussi vite que moi ». With a NOUN, the marker changes and de is obligatory: plus de / moins de / autant de + noun + que: « j'ai moins de temps que toi ». With a VERB, the marker goes after the verb and de disappears: « je dépense autant que lui ». The second term is always introduced by que, never by de — that transfer error is one of the most frequent at B1. After que, use a stressed pronoun: que moi, que toi, que lui, que nous, que vous, que eux.",
+      "bodyFr": "En français, une comparaison se construit toujours de la même façon : un marqueur, l'élément comparé, puis « que » et le deuxième élément. Avec un adjectif ou un adverbe : plus / moins / aussi (« ce sac est plus léger que l'autre »). Avec un nom, il faut « de » : plus de / moins de / autant de + nom (« j'ai moins de temps que toi »). Avec un verbe, le marqueur se place après le verbe, sans « de » (« je dépense autant que lui »). Le deuxième élément est toujours introduit par « que », jamais par « de ». Après « que », on emploie un pronom tonique : que moi, que toi, que lui.",
+      "examples": [
+        {
+          "fr": "Cette veste est plus chaude que mon vieux manteau.",
+          "en": "This jacket is warmer than my old coat.",
+          "highlight": "plus … que"
+        },
+        {
+          "fr": "Il y a moins de choix ici que dans l'autre magasin.",
+          "en": "There is less choice here than in the other shop.",
+          "highlight": "moins de … que"
+        },
+        {
+          "fr": "Ce vendeur est aussi patient que sa collègue.",
+          "en": "This salesperson is as patient as his colleague.",
+          "highlight": "aussi … que"
+        },
+        {
+          "fr": "Je dépense autant que ma sœur.",
+          "en": "I spend as much as my sister.",
+          "highlight": "autant que"
+        }
+      ],
+      "visual": "table"
+    },
+    {
+      "kind": "practice",
+      "titleFr": "Pratique 1 — comparer",
+      "titleEn": "Practice 1 — comparing",
+      "itemIds": [
+        "b11-m05-i01",
+        "b11-m05-i02",
+        "b11-m05-i05",
+        "b11-m05-i06",
+        "b11-m05-i07",
+        "b11-m05-i08",
+        "b11-m05-i09",
+        "b11-m05-i10"
+      ]
+    },
+    {
+      "kind": "rule",
+      "titleFr": "Le superlatif et les irréguliers : meilleur / mieux",
+      "titleEn": "Superlatives and the irregulars: meilleur vs mieux",
+      "bodyEn": "To say “the most / the least”, add the definite article to the comparative: le / la / les + plus / moins + adjective. The article agrees with the noun: « la boutique la plus chère », « les prix les plus bas ». When the adjective normally follows the noun, the article is repeated (« le sac le plus léger »); when it comes before the noun, one article is enough (« le plus grand magasin »). The group you compare inside is introduced by de: « le moins cher du quartier », « la meilleure vendeuse de l'équipe ». Two irregulars matter most: bon → meilleur, an ADJECTIVE that agrees (meilleure, meilleurs, meilleures), and bien → mieux, an ADVERB that never changes. Also mauvais → pire and, for abstract things, petit → moindre.",
+      "bodyFr": "Pour dire « le plus » ou « le moins », on ajoute l'article défini au comparatif : le / la / les + plus / moins + adjectif. L'article s'accorde avec le nom : « la boutique la plus chère », « les prix les plus bas ». Si l'adjectif se place après le nom, on répète l'article (« le sac le plus léger ») ; s'il se place avant, un seul article suffit (« le plus grand magasin »). Le groupe de comparaison est introduit par « de » : « le moins cher du quartier ». Deux irréguliers sont essentiels : bon → meilleur (adjectif : il s'accorde) et bien → mieux (adverbe : il ne change jamais). Retiens aussi mauvais → pire : « ce service est pire que l'autre » ; ici, « plus mauvais » reste correct. Enfin, pour les choses abstraites, petit → moindre (« un moindre problème »).",
+      "examples": [
+        {
+          "fr": "C'est le magasin le moins cher du quartier.",
+          "en": "It's the cheapest shop in the neighbourhood.",
+          "highlight": "le moins cher du"
+        },
+        {
+          "fr": "Cette marque est meilleure que l'autre.",
+          "en": "This brand is better than the other one.",
+          "highlight": "meilleure"
+        },
+        {
+          "fr": "Ici, on est mieux conseillé qu'en ligne.",
+          "en": "Here you get better advice than online.",
+          "highlight": "mieux"
+        },
+        {
+          "fr": "C'est la plus belle vitrine de la rue.",
+          "en": "It's the nicest shop window on the street.",
+          "highlight": "la plus belle"
+        },
+        {
+          "fr": "Le service de cette boutique est pire que l'année dernière.",
+          "en": "The service in this shop is worse than last year.",
+          "highlight": "pire"
+        }
+      ],
+      "visual": "table"
+    },
+    {
+      "kind": "practice",
+      "titleFr": "Pratique 2 — superlatifs et irréguliers",
+      "titleEn": "Practice 2 — superlatives and irregulars",
+      "itemIds": [
+        "b11-m05-i03",
+        "b11-m05-i11",
+        "b11-m05-i12",
+        "b11-m05-i13",
+        "b11-m05-i14",
+        "b11-m05-i15",
+        "b11-m05-i16",
+        "b11-m05-i24"
+      ]
+    },
+    {
+      "kind": "rule",
+      "titleFr": "La place de l'adjectif",
+      "titleEn": "Where the adjective goes",
+      "bodyEn": "Most French adjectives FOLLOW the noun: « une veste rouge », « un vendeur patient », « un produit italien » — colours, shapes, nationalities and all longer adjectives. A small but very frequent group comes BEFORE the noun, the BAGS group: Beauty (beau, joli), Age (jeune, vieux, nouveau), Good/bad (bon, mauvais), Size (grand, petit, gros, long). So you say « une jolie petite boutique ». A handful of adjectives change meaning with position: mon ancien téléphone (my former phone) vs un téléphone ancien (an antique phone); ma propre chambre (my own room) vs une chambre propre (a clean room); un cher ami (a dear friend) vs un sac cher (an expensive bag); un grand homme (a great man) vs un homme grand (a tall man).",
+      "bodyFr": "La plupart des adjectifs se placent après le nom : « une veste rouge », « un vendeur patient », « un produit italien ». Un petit groupe très fréquent se place avant le nom : beau, joli, jeune, vieux, nouveau, bon, mauvais, grand, petit, gros, long (« une jolie petite boutique »). Quelques adjectifs changent de sens selon leur place : « mon ancien téléphone » (celui d'avant) et « un téléphone ancien » (très vieux) ; « ma propre chambre » (à moi) et « une chambre propre » (nettoyée) ; « un cher ami » (que j'aime beaucoup) et « un sac cher » (qui coûte beaucoup) ; « un grand homme » (important, admirable) et « un homme grand » (de grande taille).",
+      "examples": [
+        {
+          "fr": "J'ai trouvé une jolie robe rouge.",
+          "en": "I found a pretty red dress.",
+          "highlight": "jolie … rouge"
+        },
+        {
+          "fr": "C'est mon ancien ordinateur, pas un ordinateur ancien.",
+          "en": "It's my former computer, not an antique computer.",
+          "highlight": "ancien"
+        },
+        {
+          "fr": "Elle a ouvert sa propre boutique.",
+          "en": "She opened her own shop.",
+          "highlight": "propre"
+        },
+        {
+          "fr": "C'est un grand homme, mais ce n'est pas un homme grand.",
+          "en": "He is a great man, but he is not a tall man.",
+          "highlight": "grand"
+        }
+      ],
+      "visual": "table"
+    },
+    {
+      "kind": "practice",
+      "titleFr": "Pratique 3 — place de l'adjectif",
+      "titleEn": "Practice 3 — adjective placement",
+      "itemIds": [
+        "b11-m05-i04",
+        "b11-m05-i17",
+        "b11-m05-i18",
+        "b11-m05-i19",
+        "b11-m05-i20",
+        "b11-m05-i21",
+        "b11-m05-i22",
+        "b11-m05-i23"
+      ]
+    },
+    {
+      "kind": "practice",
+      "titleFr": "Pratique 4 — compréhension orale",
+      "titleEn": "Practice 4 — listening",
+      "itemIds": [
+        "b11-m05-i25",
+        "b11-m05-i26",
+        "b11-m05-i27",
+        "b11-m05-i28",
+        "b11-m05-i29",
+        "b11-m05-i30"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "b11-m05-i01",
+      "type": "cloze",
+      "point": "comparatifs",
+      "difficulty": 1,
+      "pretest": true,
+      "instructionFr": "Complète avec le comparatif qui convient.",
+      "instructionEn": "Fill in the blank with the right comparative marker.",
+      "promptFr": "Ce pull coûte quarante euros et ce tee-shirt en coûte quinze : le pull est ___ cher que le tee-shirt.",
+      "answer": "plus",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "lexical",
+        "tagFr": "Supériorité : plus + adjectif + que",
+        "tagEn": "Superiority: plus + adjective + que",
+        "whyEn": "The two prices are given, so the comparison is fixed: forty euros is more than fifteen, and the pullover is therefore “plus cher”. With an adjective, the marker of superiority is plus, placed directly before the adjective, and the second term follows que. Nothing else fits here: moins would contradict the prices and aussi would claim they cost the same.",
+        "whyFr": "Les deux prix sont donnés : quarante euros, c'est plus que quinze, donc le pull est « plus cher ». Avec un adjectif, le marqueur de supériorité est « plus », placé juste devant l'adjectif, et le deuxième élément suit « que ». Aucun autre mot ne marche ici : « moins » contredirait les prix et « aussi » dirait que les deux coûtent la même chose.",
+        "moreExamples": [
+          {
+            "fr": "Ce modèle est plus léger que l'ancien.",
+            "noteEn": "superiority with an adjective → plus … que",
+            "noteFr": "supériorité avec un adjectif → plus … que"
+          },
+          {
+            "fr": "Ce modèle est moins léger que l'ancien.",
+            "noteEn": "the opposite direction → moins … que",
+            "noteFr": "sens inverse → moins … que"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-i02",
+      "type": "cloze",
+      "point": "comparatifs",
+      "difficulty": 1,
+      "pretest": true,
+      "instructionFr": "Complète avec le comparatif qui convient.",
+      "instructionEn": "Fill in the blank with the right comparative marker.",
+      "promptFr": "Ici, il y a trois modèles de sacs ; dans l'autre boutique, il y en a dix. Il y a donc ___ de choix ici que là-bas.",
+      "answer": "moins",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "lexical",
+        "tagFr": "Infériorité avec un nom : moins de + nom + que",
+        "tagEn": "Inferiority with a noun: moins de + noun + que",
+        "whyEn": "Three models against ten: this shop offers less, so the marker is moins. Because the comparison bears on a NOUN (le choix), French inserts de between the marker and the noun — moins de choix — and only then adds que for the second term. Plus would reverse the figures, and autant would mean the two shops offer exactly the same range.",
+        "whyFr": "Trois modèles contre dix : ce magasin offre moins, donc le marqueur est « moins ». Comme la comparaison porte sur un nom (le choix), le français ajoute « de » entre le marqueur et le nom : « moins de choix », puis « que » pour le deuxième élément. « Plus » inverserait les chiffres et « autant » signifierait que les deux magasins proposent exactement la même chose.",
+        "moreExamples": [
+          {
+            "fr": "J'ai moins de temps que toi le samedi.",
+            "noteEn": "noun comparison → moins de + noun",
+            "noteFr": "comparaison sur un nom → moins de + nom"
+          },
+          {
+            "fr": "Cette boutique a plus de clients que la nôtre.",
+            "noteEn": "same structure, opposite direction",
+            "noteFr": "même structure, sens inverse"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-i03",
+      "type": "cloze",
+      "point": "comparatifs",
+      "difficulty": 2,
+      "pretest": true,
+      "instructionFr": "Complète avec « meilleur(e) » ou « mieux », à la forme qui convient.",
+      "instructionEn": "Fill in with “meilleur(e)” or “mieux”, in the right form.",
+      "promptFr": "Cette veste est de ___ qualité que l'autre : le tissu est plus solide et les coutures sont parfaites.",
+      "answer": "meilleure",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "lexical",
+        "tagFr": "bon → meilleur (adjectif, il s'accorde)",
+        "tagEn": "bon → meilleur (adjective, it agrees)",
+        "whyEn": "The blank sits directly in front of the noun qualité, so a qualifying ADJECTIVE is needed, and the irregular comparative of bon is meilleur. Qualité is feminine singular, hence meilleure. Mieux is impossible here: it is the comparative of the adverb bien and an adverb cannot qualify a noun.",
+        "whyFr": "Le blanc est juste devant le nom « qualité » : il faut donc un adjectif, et le comparatif irrégulier de « bon » est « meilleur ». « Qualité » est féminin singulier, d'où « meilleure ». « Mieux » est impossible ici : c'est le comparatif de l'adverbe « bien », et un adverbe ne peut pas qualifier un nom.",
+        "moreExamples": [
+          {
+            "fr": "Ce café a un meilleur goût que l'autre.",
+            "noteEn": "adjective before a masculine noun → meilleur",
+            "noteFr": "adjectif devant un nom masculin → meilleur"
+          },
+          {
+            "fr": "Ce café passe mieux le matin.",
+            "noteEn": "adverb modifying a verb → mieux",
+            "noteFr": "adverbe qui modifie un verbe → mieux"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-i04",
+      "type": "transform",
+      "point": "adj-place",
+      "difficulty": 1,
+      "pretest": true,
+      "instructionFr": "Ajoute l'adjectif entre parenthèses à la bonne place dans la phrase.",
+      "instructionEn": "Add the adjective in brackets in the right place in the sentence.",
+      "promptFr": "Transforme : « J'ai acheté un sac en cuir. » (grand)",
+      "keyword": "grand",
+      "answer": "J'ai acheté un grand sac en cuir.",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "word-order",
+        "tagFr": "Taille → adjectif avant le nom",
+        "tagEn": "Size → adjective before the noun",
+        "whyEn": "Grand belongs to the small BAGS group (Beauty, Age, Good/bad, Size) whose members are placed BEFORE the noun: un grand sac. The complement en cuir stays attached to the noun, so the adjective slots in between the article and the noun, never after cuir. “Un sac grand” would sound wrong to a French ear here.",
+        "whyFr": "« Grand » fait partie du petit groupe d'adjectifs qui se placent avant le nom (beauté, âge, bon/mauvais, taille) : « un grand sac ». Le complément « en cuir » reste collé au nom, donc l'adjectif se glisse entre l'article et le nom, jamais après « cuir ». « Un sac grand » ne se dit pas dans cette phrase.",
+        "moreExamples": [
+          {
+            "fr": "Elle porte une petite montre dorée.",
+            "noteEn": "size before the noun, colour after",
+            "noteFr": "taille avant le nom, couleur après"
+          },
+          {
+            "fr": "C'est un gros carton très lourd.",
+            "noteEn": "gros is a BAGS adjective too",
+            "noteFr": "« gros » appartient aussi au groupe qui précède le nom"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-i05",
+      "type": "cloze",
+      "point": "comparatifs",
+      "difficulty": 1,
+      "instructionFr": "Complète avec le comparatif qui convient.",
+      "instructionEn": "Fill in the blank with the right comparative marker.",
+      "promptFr": "Les deux paires de chaussures coûtent exactement soixante euros : la première est ___ chère que la seconde.",
+      "answer": "aussi",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "lexical",
+        "tagFr": "Égalité avec un adjectif : aussi + adjectif + que",
+        "tagEn": "Equality with an adjective: aussi + adjective + que",
+        "whyEn": "The word exactement makes the two prices identical, so the comparison is one of equality. With an adjective, equality is expressed by aussi … que — never by autant, which is reserved for nouns (autant de) and verbs. Plus or moins would contradict the fact that both pairs cost sixty euros.",
+        "whyFr": "Le mot « exactement » rend les deux prix identiques : c'est donc une comparaison d'égalité. Avec un adjectif, l'égalité s'exprime par « aussi … que », jamais par « autant », qui est réservé aux noms (« autant de ») et aux verbes. « Plus » ou « moins » contrediraient les soixante euros.",
+        "moreExamples": [
+          {
+            "fr": "Ce vendeur est aussi rapide que sa collègue.",
+            "noteEn": "equality + adjective → aussi … que",
+            "noteFr": "égalité + adjectif → aussi … que"
+          },
+          {
+            "fr": "Il gagne autant que sa collègue.",
+            "noteEn": "equality + verb → autant que",
+            "noteFr": "égalité + verbe → autant que"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-i06",
+      "type": "cloze",
+      "point": "comparatifs",
+      "difficulty": 2,
+      "instructionFr": "Complète avec le comparatif qui convient.",
+      "instructionEn": "Fill in the blank with the right comparative marker.",
+      "promptFr": "J'ai dépensé cinquante euros aux soldes et toi aussi : tu as dépensé ___ d'argent que moi.",
+      "answer": "autant",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "lexical",
+        "tagFr": "Égalité avec un nom : autant de + nom + que",
+        "tagEn": "Equality with a noun: autant de + noun + que",
+        "whyEn": "Both people spent fifty euros, so the comparison is one of equality; and it bears on a NOUN (argent), which rules out aussi. The equality marker for nouns is autant, followed by de: autant d'argent que moi. Note the stressed pronoun after que — que moi, never que je.",
+        "whyFr": "Les deux personnes ont dépensé cinquante euros : c'est une égalité. Mais la comparaison porte sur un nom (« argent »), ce qui exclut « aussi ». Le marqueur d'égalité devant un nom est « autant », suivi de « de » : « autant d'argent que moi ». Après « que », on emploie un pronom tonique : « que moi », jamais « que je ».",
+        "moreExamples": [
+          {
+            "fr": "Elle a autant de patience que son frère.",
+            "noteEn": "equality + noun → autant de",
+            "noteFr": "égalité + nom → autant de"
+          },
+          {
+            "fr": "Elle est aussi patiente que son frère.",
+            "noteEn": "same idea, but with an adjective → aussi",
+            "noteFr": "même idée, mais avec un adjectif → aussi"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-i07",
+      "type": "cloze",
+      "point": "comparatifs",
+      "difficulty": 2,
+      "instructionFr": "Complète avec le comparatif qui convient.",
+      "instructionEn": "Fill in the blank with the right comparative marker.",
+      "promptFr": "Mon frère dépense ___ que moi : chaque mois, il vide son compte, alors que j'économise la moitié de mon salaire.",
+      "answer": "plus",
+      "accepted": [
+        "davantage"
+      ],
+      "feedback": {
+        "errorClass": "lexical",
+        "tagFr": "Comparer un verbe : verbe + plus / moins / autant + que",
+        "tagEn": "Comparing a verb: verb + plus / moins / autant + que",
+        "whyEn": "Here the comparison bears on the VERB dépense, not on an adjective or a noun, so the marker comes AFTER the verb and takes no de: il dépense plus que moi. The context settles the direction — he empties his account while the speaker saves half a salary. Writing “plus de que moi” would be wrong: de only appears when a noun follows. In this exact slot the adverb davantage is an equally correct, slightly more formal alternative: il dépense davantage que moi.",
+        "whyFr": "Ici, la comparaison porte sur le verbe « dépense », pas sur un adjectif ni sur un nom : le marqueur se place donc après le verbe, sans « de » (« il dépense plus que moi »). Le contexte impose le sens : il vide son compte alors que l'autre économise. « Plus de que moi » serait faux : « de » n'apparaît que devant un nom. À cette place, l'adverbe « davantage » convient tout aussi bien, dans un registre un peu plus soutenu : « il dépense davantage que moi ».",
+        "moreExamples": [
+          {
+            "fr": "Je travaille moins que l'année dernière.",
+            "noteEn": "verb + moins que, no de",
+            "noteFr": "verbe + moins que, sans « de »"
+          },
+          {
+            "fr": "Je fais moins d'heures que l'année dernière.",
+            "noteEn": "with a noun, de comes back",
+            "noteFr": "avec un nom, « de » revient"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-i08",
+      "type": "clozeLemma",
+      "point": "comparatifs",
+      "difficulty": 2,
+      "lemma": "bien",
+      "instructionFr": "Complète avec le comparatif de l'adverbe entre parenthèses.",
+      "instructionEn": "Fill in with the comparative of the adverb in brackets.",
+      "promptFr": "Dans cette boutique, on est ___ (bien) conseillé que sur Internet : les vendeurs connaissent vraiment leurs produits.",
+      "answer": "mieux",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "lexical",
+        "tagFr": "bien → mieux (adverbe, invariable)",
+        "tagEn": "bien → mieux (adverb, invariable)",
+        "whyEn": "The word modifies the past participle conseillé, so it is an ADVERB, and the comparative of bien is the irregular form mieux. It never changes shape — no -e, no -s — because adverbs do not agree. Meilleur would be wrong here: it is the comparative of the adjective bon and would have to qualify a noun, as in “un meilleur conseil”.",
+        "whyFr": "Le mot modifie le participe « conseillé » : c'est donc un adverbe, et le comparatif de « bien » est la forme irrégulière « mieux ». Elle ne change jamais : pas de -e, pas de -s, car les adverbes ne s'accordent pas. « Meilleur » serait faux ici : c'est le comparatif de l'adjectif « bon », et il devrait accompagner un nom, comme dans « un meilleur conseil ».",
+        "moreExamples": [
+          {
+            "fr": "Ce site fonctionne mieux depuis la mise à jour.",
+            "noteEn": "adverb after a verb → mieux",
+            "noteFr": "adverbe après un verbe → mieux"
+          },
+          {
+            "fr": "Ce site propose de meilleurs prix.",
+            "noteEn": "adjective before a noun → meilleurs",
+            "noteFr": "adjectif devant un nom → meilleurs"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-i09",
+      "type": "transform",
+      "point": "comparatifs",
+      "difficulty": 2,
+      "instructionFr": "Récris l'information sous forme de comparaison, en une seule phrase.",
+      "instructionEn": "Rewrite the information as a single comparative sentence.",
+      "promptFr": "Transforme : « Ce modèle coûte trois cents euros. Celui-là coûte cinq cents euros. » (comparatif d'infériorité)",
+      "keyword": "moins",
+      "answer": "Ce modèle est moins cher que celui-là.",
+      "accepted": [
+        "Ce modèle coûte moins cher que celui-là.",
+        "Ce modèle coûte moins que celui-là."
+      ],
+      "feedback": {
+        "errorClass": "lexical",
+        "tagFr": "Infériorité : moins + adjectif + que",
+        "tagEn": "Inferiority: moins + adjective + que",
+        "whyEn": "Three hundred euros against five hundred: the first model costs less, so the sentence needs the marker of inferiority moins before the adjective cher, with que introducing the second term. Both « est moins cher que » and « coûte moins cher que » are natural French; what you cannot do is replace que with de.",
+        "whyFr": "Trois cents euros contre cinq cents : le premier modèle coûte moins, il faut donc le marqueur d'infériorité « moins » devant l'adjectif « cher », puis « que » pour introduire le deuxième élément. « Est moins cher que » et « coûte moins cher que » sont tous les deux naturels ; en revanche, on ne remplace jamais « que » par « de ».",
+        "moreExamples": [
+          {
+            "fr": "Cette imprimante est moins rapide que la précédente.",
+            "noteEn": "moins + adjective + que",
+            "noteFr": "moins + adjectif + que"
+          },
+          {
+            "fr": "Cette imprimante consomme moins que la précédente.",
+            "noteEn": "with a verb, the marker follows it",
+            "noteFr": "avec un verbe, le marqueur le suit"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-i10",
+      "type": "cloze",
+      "point": "comparatifs",
+      "difficulty": 2,
+      "strictAccents": true,
+      "instructionFr": "Complète avec l'article qui convient pour former le superlatif.",
+      "instructionEn": "Fill in with the article needed to form the superlative.",
+      "promptFr": "Sur tout le site, c'est la veste ___ plus chère : elle coûte quatre cents euros.",
+      "answer": "la",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "agreement",
+        "tagFr": "Superlatif : l'article s'accorde avec le nom",
+        "tagEn": "Superlative: the article agrees with the noun",
+        "whyEn": "A superlative is simply the comparative preceded by the definite article, and that article agrees with the noun it refers to. Veste is feminine singular, so the form is la plus chère. Because chère follows the noun here, the article is repeated: la veste la plus chère. Le or les would break the agreement with veste.",
+        "whyFr": "Le superlatif, c'est le comparatif précédé de l'article défini, et cet article s'accorde avec le nom. « Veste » est féminin singulier : on écrit donc « la plus chère ». Comme l'adjectif se place après le nom, l'article est répété : « la veste la plus chère ». « Le » ou « les » casseraient l'accord avec « veste ».",
+        "moreExamples": [
+          {
+            "fr": "Ce sont les chaussures les plus confortables du magasin.",
+            "noteEn": "feminine plural → les … les plus",
+            "noteFr": "féminin pluriel → les … les plus"
+          },
+          {
+            "fr": "C'est le pull le moins cher du rayon.",
+            "noteEn": "masculine singular → le … le moins",
+            "noteFr": "masculin singulier → le … le moins"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-i11",
+      "type": "cloze",
+      "point": "comparatifs",
+      "difficulty": 2,
+      "strictAccents": true,
+      "instructionFr": "Complète pour indiquer le groupe dans lequel on compare.",
+      "instructionEn": "Fill in to introduce the group the comparison is made within.",
+      "promptFr": "Tout le monde l'apprécie : c'est le vendeur le plus sympathique ___ magasin.",
+      "answer": "du",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Superlatif + de pour le groupe (du magasin)",
+        "tagEn": "Superlative + de for the group (du magasin)",
+        "whyEn": "After a superlative, the group inside which you compare is introduced by de, never by dans or en: le plus sympathique du magasin. De + le contracts into du, hence « du magasin ». English “in the shop” pushes learners towards dans le magasin, which is exactly the error to avoid here.",
+        "whyFr": "Après un superlatif, le groupe dans lequel on compare est introduit par « de », jamais par « dans » ou « en » : « le plus sympathique du magasin ». « De » + « le » se contracte en « du ». L'anglais « in the shop » pousse à dire « dans le magasin » : c'est justement l'erreur à éviter.",
+        "moreExamples": [
+          {
+            "fr": "C'est la meilleure boulangerie de la ville.",
+            "noteEn": "de + la, no contraction",
+            "noteFr": "« de » + « la », sans contraction"
+          },
+          {
+            "fr": "Ce sont les prix les plus bas des environs.",
+            "noteEn": "de + les → des",
+            "noteFr": "« de » + « les » → « des »"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-i12",
+      "type": "transform",
+      "point": "comparatifs",
+      "difficulty": 3,
+      "spiral": [
+        "conditionnel"
+      ],
+      "instructionFr": "Récris la demande poliment, au conditionnel présent, en gardant le comparatif.",
+      "instructionEn": "Rewrite the request politely, in the present conditional, keeping the comparative.",
+      "promptFr": "Transforme : « Je veux un modèle de meilleure qualité. »",
+      "keyword": "voudrais",
+      "answer": "Je voudrais un modèle de meilleure qualité.",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "lexical",
+        "tagFr": "Comparatif conservé + conditionnel de politesse",
+        "tagEn": "Comparative kept + polite conditional",
+        "whyEn": "Only the verb changes: « je veux » becomes « je voudrais », the conditional form used to soften a request in a shop. The comparative block « de meilleure qualité » is untouched — meilleure still agrees with the feminine noun qualité, and de is part of the fixed expression « de bonne / meilleure qualité ». Switching to mieux would break the phrase, since it needs an adjective, not an adverb.",
+        "whyFr": "Seul le verbe change : « je veux » devient « je voudrais », la forme du conditionnel qui adoucit une demande dans un magasin. Le groupe comparatif « de meilleure qualité » ne bouge pas : « meilleure » s'accorde toujours avec le nom féminin « qualité », et « de » fait partie de l'expression figée « de bonne / meilleure qualité ». « Mieux » casserait la phrase, car il faut ici un adjectif.",
+        "moreExamples": [
+          {
+            "fr": "Je voudrais une taille plus grande, s'il vous plaît.",
+            "noteEn": "polite conditional + comparative",
+            "noteFr": "conditionnel de politesse + comparatif"
+          },
+          {
+            "fr": "Est-ce que vous auriez un modèle moins cher ?",
+            "noteEn": "another polite conditional in a shop",
+            "noteFr": "autre conditionnel de politesse en magasin"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-i13",
+      "type": "cloze",
+      "point": "comparatifs",
+      "difficulty": 3,
+      "spiral": [
+        "fut-simple"
+      ],
+      "instructionFr": "Complète avec le comparatif qui convient.",
+      "instructionEn": "Fill in the blank with the right comparative marker.",
+      "promptFr": "Attends encore une semaine : pendant les soldes, cette veste coûtera ___ cher qu'aujourd'hui, environ trente pour cent de réduction.",
+      "answer": "moins",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "lexical",
+        "tagFr": "Infériorité : coûter moins cher que",
+        "tagEn": "Inferiority: coûter moins cher que",
+        "whyEn": "The thirty percent reduction makes the direction unambiguous: during the sales the jacket will cost less than today, so the marker is moins. Notice that the future coûtera does not change the comparative structure at all — the marker still sits before cher and que still introduces the second term.",
+        "whyFr": "La réduction de trente pour cent rend le sens évident : pendant les soldes, la veste coûtera moins qu'aujourd'hui, donc le marqueur est « moins ». Le futur « coûtera » ne change rien à la structure : le marqueur reste devant « cher » et « que » introduit toujours le deuxième élément.",
+        "moreExamples": [
+          {
+            "fr": "L'an prochain, ce forfait coûtera plus cher.",
+            "noteEn": "future tense, same comparative structure",
+            "noteFr": "futur simple, même structure comparative"
+          },
+          {
+            "fr": "En ligne, tu paieras moins de frais de livraison.",
+            "noteEn": "with a noun → moins de",
+            "noteFr": "avec un nom → moins de"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-i14",
+      "type": "dictation",
+      "point": "comparatifs",
+      "difficulty": 3,
+      "spiral": [
+        "fut-proche"
+      ],
+      "homophoneStrict": true,
+      "audio": "audio/b11-m05/b11-m05-i14.mp3",
+      "audioSlow": "audio/b11-m05/b11-m05-i14-slow.mp3",
+      "maxReplays": 3,
+      "tts": {
+        "text": "Tu vas payer moins cher si tu attends les soldes de janvier.",
+        "voice": "denise",
+        "slow": true
+      },
+      "instructionFr": "Écoute et écris la phrase exactement.",
+      "instructionEn": "Listen and write the sentence exactly.",
+      "promptFr": "Écoute l'enregistrement et transcris la phrase.",
+      "answer": "Tu vas payer moins cher si tu attends les soldes de janvier.",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "lexical",
+        "tagFr": "payer (infinitif) après « vas » + moins cher",
+        "tagEn": "payer (infinitive) after “vas” + moins cher",
+        "whyEn": "Two traps sit in this sentence. First, « vas payer » is a near future, so the second verb stays in the INFINITIVE: payer, spelt -er, not payé. Second, the comparative is « moins cher », with no de: cher works here as an adverb after payer, and adding de would be wrong. The final -s of attends is silent but required after tu.",
+        "whyFr": "Deux pièges dans cette phrase. D'abord, « vas payer » est un futur proche : le deuxième verbe reste à l'infinitif, écrit « payer » et non « payé ». Ensuite, le comparatif est « moins cher », sans « de » : ici, « cher » fonctionne comme un adverbe après « payer ». Enfin, le -s de « attends » ne s'entend pas, mais il est obligatoire après « tu ».",
+        "moreExamples": [
+          {
+            "fr": "Je vais commander en ligne : c'est moins cher.",
+            "noteEn": "near future + infinitive",
+            "noteFr": "futur proche + infinitif"
+          },
+          {
+            "fr": "J'ai payé moins cher que prévu.",
+            "noteEn": "past participle payé, with an auxiliary",
+            "noteFr": "participe passé « payé », avec un auxiliaire"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-i15",
+      "type": "errorCorrect",
+      "point": "comparatifs",
+      "difficulty": 2,
+      "instructionFr": "Clique sur le mot incorrect, puis écris la forme correcte.",
+      "instructionEn": "Click the incorrect word, then type the correct form.",
+      "promptFr": "Elle s'habille meilleur que moi.",
+      "errorSpan": 2,
+      "fix": "mieux",
+      "fixAccepted": [],
+      "feedback": {
+        "errorClass": "lexical",
+        "tagFr": "Après un verbe, c'est « mieux », pas « meilleur »",
+        "tagEn": "After a verb it's “mieux”, not “meilleur”",
+        "whyEn": "The comparative here modifies the verb s'habille — how she dresses — so it must be an adverb: mieux. Meilleur is an adjective and would need a noun to qualify, as in « une meilleure robe ». This pair is the single most frequent comparative error at B1, because English uses “better” for both.",
+        "whyFr": "Le comparatif porte ici sur le verbe « s'habille » : il faut donc un adverbe, « mieux ». « Meilleur » est un adjectif et devrait accompagner un nom, comme dans « une meilleure robe ». C'est l'erreur de comparatif la plus fréquente au niveau B1, car l'anglais utilise « better » dans les deux cas.",
+        "moreExamples": [
+          {
+            "fr": "Il conduit mieux que son frère.",
+            "noteEn": "verb → mieux",
+            "noteFr": "verbe → mieux"
+          },
+          {
+            "fr": "Il a une meilleure voiture que son frère.",
+            "noteEn": "noun → meilleure",
+            "noteFr": "nom → meilleure"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-i16",
+      "type": "translate",
+      "point": "comparatifs",
+      "difficulty": 3,
+      "strictAccents": true,
+      "instructionFr": "Traduis la phrase en français.",
+      "instructionEn": "Translate the sentence into French.",
+      "promptFr": "The blue jacket is less expensive than the black one, but the quality is better.",
+      "answer": "La veste bleue est moins chère que la noire, mais la qualité est meilleure.",
+      "accepted": [
+        "La veste bleue est moins chère que la veste noire, mais la qualité est meilleure.",
+        "La veste bleue coûte moins cher que la noire, mais la qualité est meilleure.",
+        "La veste bleue coûte moins cher que la veste noire, mais la qualité est meilleure."
+      ],
+      "feedback": {
+        "errorClass": "lexical",
+        "tagFr": "moins chère que + « meilleure » pour un nom",
+        "tagEn": "moins chère que + “meilleure” for a noun",
+        "whyEn": "Two things have to be right at once. The first half needs the inferiority marker before the adjective and que for the second term: moins chère que la noire, with chère agreeing with veste. The second half compares the quality, a noun, so “better” is the adjective meilleure, agreeing with qualité — mieux would be impossible after est here. Note also that French never translates “one”: you either repeat the article alone (la noire) or repeat the whole noun (la veste noire) — both are correct.",
+        "whyFr": "Deux points à réussir en même temps. La première partie demande le marqueur d'infériorité devant l'adjectif, puis « que » : « moins chère que la noire », avec « chère » accordé avec « veste ». La deuxième partie compare la qualité, un nom : « better » devient l'adjectif « meilleure », accordé avec « qualité » ; « mieux » serait impossible après « est ». Enfin, le français ne traduit pas « one » : on reprend l'article seul (« la noire ») ou le nom entier (« la veste noire »), les deux sont corrects.",
+        "moreExamples": [
+          {
+            "fr": "Ce sac est moins lourd que l'autre.",
+            "noteEn": "moins + adjective + que",
+            "noteFr": "moins + adjectif + que"
+          },
+          {
+            "fr": "Le service après-vente est meilleur ici.",
+            "noteEn": "adjective agreeing with a masculine noun",
+            "noteFr": "adjectif accordé avec un nom masculin"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-i17",
+      "type": "transform",
+      "point": "adj-place",
+      "difficulty": 1,
+      "instructionFr": "Ajoute l'adjectif entre parenthèses à la bonne place dans la phrase.",
+      "instructionEn": "Add the adjective in brackets in the right place in the sentence.",
+      "promptFr": "Transforme : « J'ai trouvé une robe dans une petite boutique. » (belle)",
+      "keyword": "belle",
+      "answer": "J'ai trouvé une belle robe dans une petite boutique.",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "word-order",
+        "tagFr": "Beauté → adjectif avant le nom",
+        "tagEn": "Beauty → adjective before the noun",
+        "whyEn": "Beau / belle belongs to the small group of adjectives placed BEFORE the noun (beauty, age, good/bad, size), exactly like petite later in the sentence. So the adjective slips between the article and the noun: une belle robe. Putting it after — « une robe belle » — is not natural French in this neutral, descriptive context.",
+        "whyFr": "« Beau / belle » fait partie du petit groupe d'adjectifs placés avant le nom (beauté, âge, bon/mauvais, taille), exactement comme « petite » plus loin dans la phrase. L'adjectif se glisse donc entre l'article et le nom : « une belle robe ». « Une robe belle » n'est pas naturel dans ce contexte descriptif.",
+        "moreExamples": [
+          {
+            "fr": "Il m'a montré un joli portefeuille en cuir.",
+            "noteEn": "joli before the noun, en cuir after",
+            "noteFr": "« joli » avant le nom, « en cuir » après"
+          },
+          {
+            "fr": "C'est une vieille marque française.",
+            "noteEn": "age before, nationality after",
+            "noteFr": "âge avant, nationalité après"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-i18",
+      "type": "transform",
+      "point": "adj-place",
+      "difficulty": 3,
+      "instructionFr": "Place l'adjectif de façon à obtenir le sens indiqué entre parenthèses.",
+      "instructionEn": "Place the adjective so that it gives the meaning shown in brackets.",
+      "promptFr": "Transforme : « J'ai vendu mon vélo. » (ancien = celui que j'avais avant, pas celui d'aujourd'hui)",
+      "keyword": "ancien",
+      "answer": "J'ai vendu mon ancien vélo.",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "word-order",
+        "tagFr": "« ancien » avant le nom = d'avant, précédent",
+        "tagEn": "“ancien” before the noun = former, previous",
+        "whyEn": "Ancien changes meaning with its position. Before the noun it means “former, the one from before”: mon ancien vélo is the bike I used to have. After the noun it means “old, antique”: un vélo ancien would be a vintage bike, which is not the meaning asked for here. Position is the only signal — the form of the word never changes.",
+        "whyFr": "« Ancien » change de sens selon sa place. Devant le nom, il signifie « d'avant, précédent » : « mon ancien vélo », c'est celui que j'avais avant. Après le nom, il signifie « très vieux, d'époque » : « un vélo ancien » serait un vélo de collection, ce qui n'est pas le sens demandé. Seule la place donne l'information : le mot, lui, ne change pas.",
+        "moreExamples": [
+          {
+            "fr": "C'est mon ancien patron.",
+            "noteEn": "before the noun → my former boss",
+            "noteFr": "avant le nom → celui d'avant"
+          },
+          {
+            "fr": "Il collectionne les montres anciennes.",
+            "noteEn": "after the noun → antique watches",
+            "noteFr": "après le nom → très vieilles, d'époque"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-i19",
+      "type": "transform",
+      "point": "adj-place",
+      "difficulty": 3,
+      "spiral": [
+        "conditionnel"
+      ],
+      "instructionFr": "Place l'adjectif de façon à obtenir le sens indiqué entre parenthèses.",
+      "instructionEn": "Place the adjective so that it gives the meaning shown in brackets.",
+      "promptFr": "Transforme : « Ce serait un cadeau. » (cher = qui coûte beaucoup d'argent)",
+      "keyword": "cher",
+      "answer": "Ce serait un cadeau cher.",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "word-order",
+        "tagFr": "« cher » après le nom = qui coûte beaucoup",
+        "tagEn": "“cher” after the noun = expensive",
+        "whyEn": "Cher is another position-sensitive adjective. After the noun it keeps its concrete, financial meaning: un cadeau cher costs a lot of money. Before the noun it becomes affectionate — un cher ami is a dear friend, nothing to do with price. The conditional « ce serait » does not affect the adjective's position at all.",
+        "whyFr": "« Cher » change lui aussi de sens selon sa place. Après le nom, il garde son sens concret, financier : « un cadeau cher » coûte beaucoup d'argent. Avant le nom, il devient affectueux : « un cher ami » est un ami qu'on aime, sans rapport avec le prix. Le conditionnel « ce serait » ne change rien à la place de l'adjectif.",
+        "moreExamples": [
+          {
+            "fr": "C'est un restaurant cher, mais excellent.",
+            "noteEn": "after the noun → expensive",
+            "noteFr": "après le nom → qui coûte beaucoup"
+          },
+          {
+            "fr": "Mes chers voisins m'ont aidé à déménager.",
+            "noteEn": "before the noun → dear, beloved",
+            "noteFr": "avant le nom → qu'on aime bien"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-i20",
+      "type": "reorder",
+      "point": "adj-place",
+      "difficulty": 2,
+      "instructionFr": "Remets les mots dans l'ordre pour former une phrase correcte.",
+      "instructionEn": "Put the words back in order to form a correct sentence.",
+      "promptFr": "robe / rouge / C'est / jolie / une",
+      "options": [
+        {
+          "id": "t1",
+          "textFr": "C'est"
+        },
+        {
+          "id": "t2",
+          "textFr": "une"
+        },
+        {
+          "id": "t3",
+          "textFr": "jolie"
+        },
+        {
+          "id": "t4",
+          "textFr": "robe"
+        },
+        {
+          "id": "t5",
+          "textFr": "rouge"
+        }
+      ],
+      "order": [
+        "t1",
+        "t2",
+        "t3",
+        "t4",
+        "t5"
+      ],
+      "feedback": {
+        "errorClass": "word-order",
+        "tagFr": "jolie avant le nom, rouge après",
+        "tagEn": "jolie before the noun, rouge after",
+        "whyEn": "Two adjectives, two positions. Joli belongs to the small pre-noun group (beauty), so it stands between the article and the noun. Rouge is a colour, and colours always follow the noun. The result is the fixed order article + pre-noun adjective + noun + colour: une jolie robe rouge.",
+        "whyFr": "Deux adjectifs, deux places différentes. « Joli » appartient au petit groupe qui précède le nom (la beauté) : il se met donc entre l'article et le nom. « Rouge » est une couleur, et les couleurs suivent toujours le nom. On obtient l'ordre fixe : article + adjectif court + nom + couleur, soit « une jolie robe rouge ».",
+        "moreExamples": [
+          {
+            "fr": "Il a mis un vieux pull gris.",
+            "noteEn": "age before, colour after",
+            "noteFr": "âge avant, couleur après"
+          },
+          {
+            "fr": "Elle cherche un grand sac noir.",
+            "noteEn": "size before, colour after",
+            "noteFr": "taille avant, couleur après"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-i21",
+      "type": "reorder",
+      "point": "adj-place",
+      "difficulty": 3,
+      "spiral": [
+        "fut-simple"
+      ],
+      "instructionFr": "Remets les mots dans l'ordre pour former une phrase correcte.",
+      "instructionEn": "Put the words back in order to form a correct sentence.",
+      "promptFr": "modèle / prendrai / rouge / Je / grand / le",
+      "options": [
+        {
+          "id": "t1",
+          "textFr": "Je"
+        },
+        {
+          "id": "t2",
+          "textFr": "prendrai"
+        },
+        {
+          "id": "t3",
+          "textFr": "le"
+        },
+        {
+          "id": "t4",
+          "textFr": "grand"
+        },
+        {
+          "id": "t5",
+          "textFr": "modèle"
+        },
+        {
+          "id": "t6",
+          "textFr": "rouge"
+        }
+      ],
+      "order": [
+        "t1",
+        "t2",
+        "t3",
+        "t4",
+        "t5",
+        "t6"
+      ],
+      "feedback": {
+        "errorClass": "word-order",
+        "tagFr": "Taille avant le nom, couleur après, futur simple",
+        "tagEn": "Size before the noun, colour after, simple future",
+        "whyEn": "Grand is a size adjective, so it comes before modèle, while rouge is a colour and stays after it: le grand modèle rouge. The verb prendrai is a simple future — one word, endings added to the infinitive stem — and it keeps its normal place right after the subject. No comparative marker is involved here, only word order.",
+        "whyFr": "« Grand » est un adjectif de taille : il se place avant « modèle ». « Rouge » est une couleur : elle reste après. On obtient « le grand modèle rouge ». Le verbe « prendrai » est un futur simple, en un seul mot, et il garde sa place normale juste après le sujet. Il n'y a pas de comparatif ici, seulement une question d'ordre des mots.",
+        "moreExamples": [
+          {
+            "fr": "Nous choisirons la petite table blanche.",
+            "noteEn": "future + size before, colour after",
+            "noteFr": "futur + taille avant, couleur après"
+          },
+          {
+            "fr": "Tu recevras un nouveau catalogue gratuit.",
+            "noteEn": "nouveau before, gratuit after",
+            "noteFr": "« nouveau » avant, « gratuit » après"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-i22",
+      "type": "transform",
+      "point": "adj-place",
+      "difficulty": 2,
+      "strictAccents": true,
+      "instructionFr": "Place l'adjectif de façon à obtenir le sens indiqué entre parenthèses.",
+      "instructionEn": "Place the adjective so that it gives the meaning shown in brackets.",
+      "promptFr": "Transforme : « Elle a créé sa marque. » (propre = qui appartient à elle, à elle seule)",
+      "keyword": "propre",
+      "answer": "Elle a créé sa propre marque.",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "word-order",
+        "tagFr": "« propre » avant le nom = à moi, à elle",
+        "tagEn": "“propre” before the noun = one's own",
+        "whyEn": "Placed before the noun, propre reinforces the possessive and means “one's own”: sa propre marque = a brand that belongs to her alone. Placed after the noun it means “clean”: une marque propre would be absurd here. The possessive determiner sa stays in front, and propre slides between it and the noun.",
+        "whyFr": "Placé avant le nom, « propre » renforce le possessif et signifie « à elle, à elle seule » : « sa propre marque ». Placé après le nom, il signifie « nettoyé » : « une marque propre » n'aurait aucun sens ici. Le déterminant possessif « sa » reste devant, et « propre » se glisse entre lui et le nom.",
+        "moreExamples": [
+          {
+            "fr": "Il a ouvert son propre magasin à vingt-cinq ans.",
+            "noteEn": "before the noun → his own shop",
+            "noteFr": "avant le nom → son magasin à lui"
+          },
+          {
+            "fr": "La cabine d'essayage est très propre.",
+            "noteEn": "after the verb → clean",
+            "noteFr": "après le verbe → nettoyé"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-i23",
+      "type": "translate",
+      "point": "adj-place",
+      "difficulty": 3,
+      "spiral": [
+        "conditionnel"
+      ],
+      "instructionFr": "Traduis la phrase en français.",
+      "instructionEn": "Translate the sentence into French.",
+      "promptFr": "It's an expensive brand, but I would buy a nice little bag during the sales.",
+      "answer": "C'est une marque chère, mais j'achèterais un joli petit sac pendant les soldes.",
+      "accepted": [
+        "C'est une marque chère, mais j'achèterais un joli petit sac durant les soldes.",
+        "C'est une marque chère, mais j'achèterais un beau petit sac pendant les soldes.",
+        "C'est une marque chère, mais j'achèterais un beau petit sac durant les soldes."
+      ],
+      "feedback": {
+        "errorClass": "word-order",
+        "tagFr": "chère après le nom, joli petit avant",
+        "tagEn": "chère after the noun, joli petit before",
+        "whyEn": "Three placement decisions in one sentence. Chère follows marque, because in this financial sense it always comes after the noun. Joli and petit both belong to the pre-noun group and stack up in front: un joli petit sac — and beau renders “nice” just as naturally as joli here. The conditional j'achèterais expresses what the speaker would do, and does not change any position.",
+        "whyFr": "Trois décisions de place dans une seule phrase. « Chère » suit « marque », car dans ce sens financier l'adjectif se met après le nom. « Joli » et « petit » appartiennent tous les deux au groupe qui précède le nom et s'accumulent devant : « un joli petit sac » — et « beau » traduit « nice » aussi naturellement que « joli ». Le conditionnel « j'achèterais » exprime ce que la personne ferait ; il ne change aucune place.",
+        "moreExamples": [
+          {
+            "fr": "C'est un beau petit magasin de quartier.",
+            "noteEn": "two pre-noun adjectives in a row",
+            "noteFr": "deux adjectifs courts qui se suivent avant le nom"
+          },
+          {
+            "fr": "J'aimerais une valise légère et solide.",
+            "noteEn": "longer adjectives stay after the noun",
+            "noteFr": "les adjectifs plus longs restent après le nom"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-i24",
+      "type": "dictation",
+      "point": "comparatifs",
+      "difficulty": 3,
+      "strictAccents": true,
+      "homophoneStrict": true,
+      "audio": "audio/b11-m05/b11-m05-i24.mp3",
+      "audioSlow": "audio/b11-m05/b11-m05-i24-slow.mp3",
+      "maxReplays": 3,
+      "tts": {
+        "text": "J'ai trouvé un pull moins cher dans une petite boutique du centre.",
+        "voice": "henri",
+        "slow": true
+      },
+      "instructionFr": "Écoute et écris la phrase exactement.",
+      "instructionEn": "Listen and write the sentence exactly.",
+      "promptFr": "Écoute l'enregistrement et transcris la phrase.",
+      "answer": "J'ai trouvé un pull moins cher dans une petite boutique du centre.",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "lexical",
+        "tagFr": "« moins cher » après le nom, « petite » avant",
+        "tagEn": "“moins cher” after the noun, “petite” before",
+        "whyEn": "The comparative group moins cher qualifies pull and therefore follows it, exactly as a plain adjective would: un pull moins cher. Petite, on the other hand, is a size adjective and slips in before boutique. Watch the spelling of trouvé: after j'ai it is a past participle in -é, not the infinitive trouver.",
+        "whyFr": "Le groupe comparatif « moins cher » qualifie « pull » : il se place donc après le nom, comme un adjectif ordinaire. « Petite », au contraire, est un adjectif de taille et se glisse devant « boutique ». Attention à l'orthographe de « trouvé » : après « j'ai », c'est un participe passé en -é, pas l'infinitif « trouver ».",
+        "moreExamples": [
+          {
+            "fr": "J'ai vu un manteau plus chaud dans un grand magasin.",
+            "noteEn": "comparative after the noun, size before",
+            "noteFr": "comparatif après le nom, taille avant"
+          },
+          {
+            "fr": "Je vais trouver une solution moins chère.",
+            "noteEn": "infinitive trouver after aller",
+            "noteFr": "infinitif « trouver » après « aller »"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-i25",
+      "type": "cloze",
+      "point": "comparatifs",
+      "difficulty": 2,
+      "audio": "audio/b11-m05/b11-m05-l1.mp3",
+      "audioSlow": "audio/b11-m05/b11-m05-l1-slow.mp3",
+      "audioSource": "b11-m05-l1",
+      "maxReplays": 3,
+      "tts": {
+        "text": "Oui, la laine est plus épaisse. Le gris est moins chaud, mais il se lave beaucoup mieux.",
+        "voice": "henri",
+        "slow": true
+      },
+      "instructionFr": "Écoute le dialogue, puis complète la phrase.",
+      "instructionEn": "Listen to the dialogue, then complete the sentence.",
+      "promptFr": "D'après le vendeur, le manteau gris se lave beaucoup ___ que le manteau bleu.",
+      "answer": "mieux",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "comprehension",
+        "tagFr": "bien → mieux après un verbe",
+        "tagEn": "bien → mieux after a verb",
+        "whyEn": "The salesman says « il se lave beaucoup mieux ». The comparative modifies the verb se lave, so the adverb mieux is required, and beaucoup simply intensifies it. Meilleur is impossible: it is an adjective and there is no noun for it to qualify here.",
+        "whyFr": "Le vendeur dit : « il se lave beaucoup mieux ». Le comparatif porte sur le verbe « se lave », il faut donc l'adverbe « mieux », renforcé par « beaucoup ». « Meilleur » est impossible : c'est un adjectif, et il n'y a aucun nom à qualifier dans cette phrase.",
+        "moreExamples": [
+          {
+            "fr": "Ce tissu se repasse mieux que le coton.",
+            "noteEn": "verb + mieux",
+            "noteFr": "verbe + mieux"
+          },
+          {
+            "fr": "Ce tissu est de meilleure qualité que le coton.",
+            "noteEn": "noun + meilleure",
+            "noteFr": "nom + meilleure"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-i26",
+      "type": "cloze",
+      "point": "comparatifs",
+      "difficulty": 2,
+      "audio": "audio/b11-m05/b11-m05-l1.mp3",
+      "audioSlow": "audio/b11-m05/b11-m05-l1-slow.mp3",
+      "audioSource": "b11-m05-l1",
+      "maxReplays": 3,
+      "tts": {
+        "text": "Le bleu est plus élégant, mais il est nettement plus cher.",
+        "voice": "denise",
+        "slow": true
+      },
+      "instructionFr": "Écoute le dialogue, puis complète la phrase.",
+      "instructionEn": "Listen to the dialogue, then complete the sentence.",
+      "promptFr": "Pour la cliente, le manteau bleu est plus élégant, mais il est nettement ___ cher : cent quatre-vingts euros contre cent vingt.",
+      "answer": "plus",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "comprehension",
+        "tagFr": "Supériorité renforcée : nettement plus cher",
+        "tagEn": "Reinforced superiority: nettement plus cher",
+        "whyEn": "The two prices in the dialogue settle it: one hundred and eighty against one hundred and twenty, so the blue coat is more expensive — plus cher. The adverb nettement (“clearly, distinctly”) reinforces the comparative and always sits before it, never between plus and the adjective.",
+        "whyFr": "Les deux prix du dialogue tranchent : cent quatre-vingts contre cent vingt, donc le manteau bleu est « plus cher ». L'adverbe « nettement » renforce le comparatif et se place toujours avant lui, jamais entre « plus » et l'adjectif.",
+        "moreExamples": [
+          {
+            "fr": "Ce modèle est beaucoup plus léger.",
+            "noteEn": "beaucoup reinforces plus",
+            "noteFr": "« beaucoup » renforce « plus »"
+          },
+          {
+            "fr": "Ce modèle est un peu moins solide.",
+            "noteEn": "un peu softens moins",
+            "noteFr": "« un peu » atténue « moins »"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-i27",
+      "type": "errorCorrect",
+      "point": "comparatifs",
+      "difficulty": 3,
+      "audio": "audio/b11-m05/b11-m05-l1.mp3",
+      "audioSlow": "audio/b11-m05/b11-m05-l1-slow.mp3",
+      "audioSource": "b11-m05-l1",
+      "maxReplays": 3,
+      "tts": {
+        "text": "Non, je vais prendre le gris. C'est le plus pratique des deux, et mon budget est petit ce mois-ci.",
+        "voice": "denise",
+        "slow": true
+      },
+      "instructionFr": "Écoute le dialogue. Une information est fausse : clique sur le mot incorrect, puis écris le mot correct.",
+      "instructionEn": "Listen to the dialogue. One piece of information is wrong: click the incorrect word, then type the correct one.",
+      "promptFr": "La cliente achète le manteau bleu parce qu'il est le plus pratique.",
+      "errorSpan": 5,
+      "fix": "gris",
+      "fixAccepted": [],
+      "feedback": {
+        "errorClass": "comprehension",
+        "tagFr": "Superlatif : « le plus pratique des deux »",
+        "tagEn": "Superlative: “le plus pratique des deux”",
+        "whyEn": "At the end of the dialogue the customer says « je vais prendre le gris. C'est le plus pratique des deux », so the coat she buys is the grey one, not the blue one. The rest of the sentence is accurate: the superlative le plus pratique is correctly formed, with the group of comparison introduced by de — des deux.",
+        "whyFr": "À la fin du dialogue, la cliente dit : « je vais prendre le gris. C'est le plus pratique des deux. » Le manteau acheté est donc le gris, pas le bleu. Le reste de la phrase est correct : le superlatif « le plus pratique » est bien formé, et le groupe de comparaison est introduit par « de » — « des deux ».",
+        "moreExamples": [
+          {
+            "fr": "C'est le moins cher des trois modèles.",
+            "noteEn": "superlative + de for the group",
+            "noteFr": "superlatif + « de » pour le groupe"
+          },
+          {
+            "fr": "C'est la plus pratique de mes valises.",
+            "noteEn": "agreement with a feminine noun",
+            "noteFr": "accord avec un nom féminin"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-i28",
+      "type": "cloze",
+      "point": "comparatifs",
+      "difficulty": 2,
+      "audio": "audio/b11-m05/b11-m05-l2.mp3",
+      "audioSlow": "audio/b11-m05/b11-m05-l2-slow.mp3",
+      "audioSource": "b11-m05-l2",
+      "maxReplays": 3,
+      "tts": {
+        "text": "Attention : les articles du rayon électroménager sont moins réduits que les vêtements.",
+        "voice": "henri",
+        "slow": true
+      },
+      "instructionFr": "Écoute l'annonce, puis complète la phrase.",
+      "instructionEn": "Listen to the announcement, then complete the sentence.",
+      "promptFr": "D'après l'annonce, les articles du rayon électroménager sont ___ réduits que les vêtements.",
+      "answer": "moins",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "comprehension",
+        "tagFr": "Infériorité devant un participe : moins réduits que",
+        "tagEn": "Inferiority before a participle: moins réduits que",
+        "whyEn": "The announcement warns that appliances get smaller discounts than clothes, so the marker is moins. Réduits behaves like an adjective here and agrees with articles, but the comparative marker itself never changes: it stays moins, placed in front, with que introducing the second term.",
+        "whyFr": "L'annonce prévient que l'électroménager est moins réduit que les vêtements : le marqueur est donc « moins ». « Réduits » fonctionne ici comme un adjectif et s'accorde avec « articles », mais le marqueur du comparatif, lui, ne change jamais : il reste « moins », placé devant, suivi de « que ».",
+        "moreExamples": [
+          {
+            "fr": "Ces produits sont moins demandés en hiver.",
+            "noteEn": "moins + participle used as an adjective",
+            "noteFr": "moins + participe employé comme adjectif"
+          },
+          {
+            "fr": "Ces produits sont plus vendus au printemps.",
+            "noteEn": "same structure, opposite direction",
+            "noteFr": "même structure, sens inverse"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-i29",
+      "type": "transform",
+      "point": "adj-place",
+      "difficulty": 3,
+      "spiral": [
+        "fut-simple"
+      ],
+      "audio": "audio/b11-m05/b11-m05-l2.mp3",
+      "audioSlow": "audio/b11-m05/b11-m05-l2-slow.mp3",
+      "audioSource": "b11-m05-l2",
+      "maxReplays": 3,
+      "tts": {
+        "text": "Au premier étage, vous trouverez les nouvelles collections.",
+        "voice": "henri",
+        "slow": true
+      },
+      "instructionFr": "Écoute l'annonce, puis ajoute l'adjectif entre parenthèses à la bonne place.",
+      "instructionEn": "Listen to the announcement, then add the adjective in brackets in the right place.",
+      "promptFr": "Transforme : « Vous trouverez les collections d'été au premier étage. » (nouvelles)",
+      "keyword": "nouvelles",
+      "answer": "Vous trouverez les nouvelles collections d'été au premier étage.",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "word-order",
+        "tagFr": "« nouveau / nouvelle » se place avant le nom",
+        "tagEn": "“nouveau / nouvelle” goes before the noun",
+        "whyEn": "Nouveau is one of the age adjectives that stand BEFORE the noun, so it slots between les and collections, exactly as in the recording: les nouvelles collections. The complement d'été stays attached to the noun and comes after it. Note the agreement: collections is feminine plural, hence nouvelles.",
+        "whyFr": "« Nouveau » fait partie des adjectifs d'âge qui se placent avant le nom : il se glisse donc entre « les » et « collections », comme dans l'enregistrement. Le complément « d'été » reste collé au nom et se met après. Attention à l'accord : « collections » est féminin pluriel, d'où « nouvelles ».",
+        "moreExamples": [
+          {
+            "fr": "Le magasin propose une nouvelle carte de fidélité.",
+            "noteEn": "nouvelle before a feminine singular noun",
+            "noteFr": "« nouvelle » devant un nom féminin singulier"
+          },
+          {
+            "fr": "Voici notre nouveau catalogue de printemps.",
+            "noteEn": "masculine form before the noun",
+            "noteFr": "forme masculine devant le nom"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-i30",
+      "type": "cloze",
+      "point": "adj-place",
+      "difficulty": 2,
+      "audio": "audio/b11-m05/b11-m05-l2.mp3",
+      "audioSlow": "audio/b11-m05/b11-m05-l2-slow.mp3",
+      "audioSource": "b11-m05-l2",
+      "maxReplays": 3,
+      "tts": {
+        "text": "Pour les grandes tailles, le meilleur choix se trouve au deuxième étage.",
+        "voice": "henri",
+        "slow": true
+      },
+      "instructionFr": "Écoute l'annonce, puis complète avec l'adjectif entendu.",
+      "instructionEn": "Listen to the announcement, then fill in with the adjective you heard.",
+      "promptFr": "D'après l'annonce, pour les ___ tailles, le meilleur choix se trouve au deuxième étage.",
+      "answer": "grandes",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "word-order",
+        "tagFr": "Taille → avant le nom, avec accord",
+        "tagEn": "Size → before the noun, with agreement",
+        "whyEn": "Grand is a size adjective, so it comes before the noun: les grandes tailles. It agrees with tailles, feminine plural, hence grandes with -es. Saying « les tailles grandes » would be understood but is not the natural French phrase, and it is not what the announcement says.",
+        "whyFr": "« Grand » est un adjectif de taille : il se place avant le nom, « les grandes tailles ». Il s'accorde avec « tailles », féminin pluriel, d'où « grandes » avec -es. « Les tailles grandes » se comprendrait, mais ce n'est pas l'expression naturelle en français, et ce n'est pas ce que dit l'annonce.",
+        "moreExamples": [
+          {
+            "fr": "Ce rayon est réservé aux petites tailles.",
+            "noteEn": "same structure with petit",
+            "noteFr": "même structure avec « petit »"
+          },
+          {
+            "fr": "Nous avons reçu de grandes quantités de chaussures.",
+            "noteEn": "grandes before a feminine plural noun",
+            "noteFr": "« grandes » devant un nom féminin pluriel"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-x01",
+      "type": "mcq",
+      "point": "comparatifs",
+      "difficulty": 2,
+      "instructionFr": "Choisis la forme qui convient.",
+      "instructionEn": "Choose the right form.",
+      "promptFr": "Ce téléphone est ___ cher que l'autre : il coûte cent euros de moins.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "aussi"
+        },
+        {
+          "id": "b",
+          "textFr": "moins"
+        },
+        {
+          "id": "c",
+          "textFr": "moindre"
+        }
+      ],
+      "correctOption": "b",
+      "feedback": {
+        "errorClass": "lexical",
+        "tagFr": "Infériorité : moins + adjectif + que",
+        "tagEn": "Inferiority: moins + adjective + que",
+        "whyEn": "“Cent euros de moins” fixes the direction of the comparison: this phone costs less, so the marker before the adjective is moins. Aussi would claim the two prices are equal, which the sentence itself contradicts. Moindre is not a marker at all — it is already a comparative adjective and cannot stand in front of cher.",
+        "whyFr": "« Cent euros de moins » fixe le sens de la comparaison : ce téléphone coûte moins, donc le marqueur devant l'adjectif est « moins ». « Aussi » dirait que les deux prix sont identiques, ce que la phrase contredit. « Moindre » n'est pas un marqueur : c'est déjà un adjectif comparatif, il ne peut pas se placer devant « cher ».",
+        "optionWhy": {
+          "a": {
+            "en": "“Aussi cher que” means the two phones cost the same, which the hundred-euro difference rules out.",
+            "fr": "« Aussi cher que » signifie que les deux téléphones coûtent la même chose, ce que la différence de cent euros exclut."
+          },
+          "c": {
+            "en": "“Moindre” is itself a comparative adjective (a smaller degree of something abstract); “moindre cher” is not possible French.",
+            "fr": "« Moindre » est lui-même un adjectif comparatif (un degré plus faible, pour des choses abstraites) : « moindre cher » n'existe pas en français."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Ce forfait est moins intéressant que le précédent.",
+            "noteEn": "moins + adjective + que",
+            "noteFr": "moins + adjectif + que"
+          },
+          {
+            "fr": "Nous avons choisi la solution la moins chère.",
+            "noteEn": "the same marker in a superlative",
+            "noteFr": "le même marqueur dans un superlatif"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-x02",
+      "type": "mcq",
+      "point": "comparatifs",
+      "difficulty": 2,
+      "instructionFr": "Choisis la forme qui convient.",
+      "instructionEn": "Choose the right form.",
+      "promptFr": "Ce vendeur explique ___ que son collègue : tout le monde le comprend du premier coup.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "mieux"
+        },
+        {
+          "id": "b",
+          "textFr": "meilleur"
+        },
+        {
+          "id": "c",
+          "textFr": "meilleurs"
+        }
+      ],
+      "correctOption": "a",
+      "feedback": {
+        "errorClass": "lexical",
+        "tagFr": "Le comparatif d'un verbe : mieux",
+        "tagEn": "Comparing a verb: mieux",
+        "whyEn": "The comparison bears on the verb explique — the manner in which he explains — so an adverb is needed, and the comparative of bien is mieux, which never changes form. Meilleur is the comparative of the adjective bon and requires a noun to qualify; there is none here.",
+        "whyFr": "La comparaison porte sur le verbe « explique », c'est-à-dire sur la manière : il faut donc un adverbe, et le comparatif de « bien » est « mieux », qui ne change jamais de forme. « Meilleur » est le comparatif de l'adjectif « bon » et demande un nom à qualifier ; il n'y en a aucun ici.",
+        "optionWhy": {
+          "b": {
+            "en": "“Meilleur” is an adjective: it would need a noun (un meilleur conseil), and it cannot modify the verb explique.",
+            "fr": "« Meilleur » est un adjectif : il lui faudrait un nom (« un meilleur conseil ») et il ne peut pas modifier le verbe « explique »."
+          },
+          "c": {
+            "en": "Same problem as “meilleur”, with an added plural -s that agrees with nothing in the sentence.",
+            "fr": "Même problème que « meilleur », avec en plus un -s de pluriel qui ne s'accorde avec rien dans la phrase."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Elle range mieux que moi.",
+            "noteEn": "verb → mieux",
+            "noteFr": "verbe → mieux"
+          },
+          {
+            "fr": "Elle a un meilleur système de rangement.",
+            "noteEn": "noun → meilleur",
+            "noteFr": "nom → meilleur"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-x03",
+      "type": "mcq",
+      "point": "comparatifs",
+      "difficulty": 3,
+      "instructionFr": "Choisis la forme qui convient.",
+      "instructionEn": "Choose the right form.",
+      "promptFr": "Regarde les avis en ligne : c'est le magasin le mieux noté ___ quartier.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "dans le"
+        },
+        {
+          "id": "b",
+          "textFr": "au"
+        },
+        {
+          "id": "c",
+          "textFr": "du"
+        }
+      ],
+      "correctOption": "c",
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Après un superlatif : de (+ article)",
+        "tagEn": "After a superlative: de (+ article)",
+        "whyEn": "After a superlative, the group inside which the comparison is made is introduced by de, and de + le contracts into du. English “in the neighbourhood” pushes learners towards dans le, which is the classic transfer error here. Au (à + le) marks a place you go to or are at, not the set you are comparing within.",
+        "whyFr": "Après un superlatif, le groupe dans lequel on compare est introduit par « de », et « de » + « le » se contracte en « du ». L'anglais « in the neighbourhood » pousse à dire « dans le », c'est l'erreur typique. « Au » (à + le) indique un lieu où l'on va ou où l'on est, pas l'ensemble dans lequel on compare.",
+        "optionWhy": {
+          "a": {
+            "en": "“Dans le” is a direct translation of “in the”; French superlatives take de, not dans.",
+            "fr": "« Dans le » traduit directement « in the » ; le superlatif français demande « de », pas « dans »."
+          },
+          "b": {
+            "en": "“Au” means “at the / to the” and marks location or destination, not the group of comparison.",
+            "fr": "« Au » marque le lieu où l'on se trouve ou où l'on va, pas le groupe de comparaison."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "C'est la plus grande librairie de la région.",
+            "noteEn": "de + la",
+            "noteFr": "« de » + « la »"
+          },
+          {
+            "fr": "C'est le meilleur prix des trois sites.",
+            "noteEn": "de + les → des",
+            "noteFr": "« de » + « les » → « des »"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-x04",
+      "type": "mcq",
+      "point": "comparatifs",
+      "difficulty": 3,
+      "instructionFr": "Choisis la forme qui convient.",
+      "instructionEn": "Choose the right form.",
+      "promptFr": "Il y a ___ clients aujourd'hui qu'hier : la queue est deux fois plus longue.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "plus que"
+        },
+        {
+          "id": "b",
+          "textFr": "plus de"
+        },
+        {
+          "id": "c",
+          "textFr": "plus des"
+        }
+      ],
+      "correctOption": "b",
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Comparer un nom : plus de + nom",
+        "tagEn": "Comparing a noun: plus de + noun",
+        "whyEn": "The comparison bears on a noun, clients, and in that case French inserts de between the marker and the noun: plus de clients. Que then introduces the second term, at the end: plus de clients aujourd'hui qu'hier. Que cannot come straight after plus here, and no article follows de in this structure.",
+        "whyFr": "La comparaison porte sur un nom, « clients » : le français place alors « de » entre le marqueur et le nom (« plus de clients »). « Que » introduit ensuite le deuxième élément, à la fin : « plus de clients aujourd'hui qu'hier ». « Que » ne peut pas suivre « plus » directement ici, et « de » n'est pas suivi d'un article dans cette structure.",
+        "optionWhy": {
+          "a": {
+            "en": "“Plus que” is used when the comparison bears on a verb (il travaille plus que moi); before a noun, de is required.",
+            "fr": "« Plus que » s'emploie quand la comparaison porte sur un verbe (« il travaille plus que moi ») ; devant un nom, « de » est obligatoire."
+          },
+          "c": {
+            "en": "“Des” is de + les, but in this quantity structure the noun follows de with no article: plus de clients.",
+            "fr": "« Des » est « de » + « les », mais dans cette structure de quantité le nom suit « de » sans article : « plus de clients »."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Cette boutique fait plus de bénéfices que l'autre.",
+            "noteEn": "plus de + noun",
+            "noteFr": "plus de + nom"
+          },
+          {
+            "fr": "Cette boutique vend plus que l'autre.",
+            "noteEn": "plus que + verb",
+            "noteFr": "plus que + verbe"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-x05",
+      "type": "mcq",
+      "point": "adj-place",
+      "difficulty": 2,
+      "instructionFr": "Choisis le groupe qui convient.",
+      "instructionEn": "Choose the right phrase.",
+      "promptFr": "J'ai trouvé ___ dans une brocante : il date de mille huit cents.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "un ancien meuble"
+        },
+        {
+          "id": "b",
+          "textFr": "un meuble ancienne"
+        },
+        {
+          "id": "c",
+          "textFr": "un meuble ancien"
+        }
+      ],
+      "correctOption": "c",
+      "feedback": {
+        "errorClass": "word-order",
+        "tagFr": "« ancien » après le nom = d'époque",
+        "tagEn": "“ancien” after the noun = antique",
+        "whyEn": "The date tells us the piece is genuinely old, and that meaning requires ancien AFTER the noun: un meuble ancien. Before the noun, the same word means “former”, which makes no sense with a date from 1800. The option « un meuble ancienne » adds a feminine ending to an adjective describing the masculine noun meuble.",
+        "whyFr": "La date montre qu'il s'agit d'un meuble vraiment très vieux, et ce sens exige « ancien » après le nom : « un meuble ancien ». Devant le nom, le même mot signifie « d'avant, précédent », ce qui n'a aucun sens avec une date de 1800. L'option « un meuble ancienne » ajoute une terminaison féminine à un adjectif qui décrit le nom masculin « meuble ».",
+        "optionWhy": {
+          "a": {
+            "en": "Before the noun, “ancien” means “former”: un ancien meuble would be a piece of furniture I no longer own — impossible with “il date de 1800”.",
+            "fr": "Devant le nom, « ancien » signifie « d'avant » : « un ancien meuble » serait un meuble que je ne possède plus, ce qui est impossible avec « il date de 1800 »."
+          },
+          "b": {
+            "en": "“Ancienne” is the feminine form, but meuble is masculine, so the agreement is wrong.",
+            "fr": "« Ancienne » est la forme féminine, or « meuble » est masculin : l'accord est faux."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Elle restaure des tableaux anciens.",
+            "noteEn": "after the noun → old, antique",
+            "noteFr": "après le nom → très vieux, d'époque"
+          },
+          {
+            "fr": "C'est mon ancienne voisine.",
+            "noteEn": "before the noun → former",
+            "noteFr": "avant le nom → celle d'avant"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-x06",
+      "type": "mcq",
+      "point": "adj-place",
+      "difficulty": 3,
+      "instructionFr": "Choisis le groupe qui convient.",
+      "instructionEn": "Choose the right phrase.",
+      "promptFr": "Elle a économisé pendant cinq ans pour ouvrir ___ : elle ne travaille plus pour personne.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "sa propre boutique"
+        },
+        {
+          "id": "b",
+          "textFr": "sa boutique propre"
+        },
+        {
+          "id": "c",
+          "textFr": "sa boutique proprement"
+        }
+      ],
+      "correctOption": "a",
+      "feedback": {
+        "errorClass": "word-order",
+        "tagFr": "« propre » avant le nom = à elle",
+        "tagEn": "“propre” before the noun = her own",
+        "whyEn": "The second half of the sentence — she no longer works for anyone — shows the shop belongs to her, and that meaning needs propre BEFORE the noun: sa propre boutique. After the noun, propre means “clean”, a completely different idea. Proprement is an adverb and cannot qualify a noun at all.",
+        "whyFr": "La deuxième partie de la phrase — elle ne travaille plus pour personne — montre que la boutique lui appartient : ce sens demande « propre » avant le nom, « sa propre boutique ». Après le nom, « propre » signifie « nettoyé », une idée totalement différente. « Proprement » est un adverbe et ne peut pas qualifier un nom.",
+        "optionWhy": {
+          "b": {
+            "en": "After the noun, “propre” means “clean”: this would say her shop is tidy, not that it belongs to her.",
+            "fr": "Après le nom, « propre » signifie « nettoyé » : la phrase dirait que sa boutique est bien nettoyée, pas qu'elle lui appartient."
+          },
+          "c": {
+            "en": "“Proprement” is an adverb (in a clean way); an adverb can never qualify a noun such as boutique.",
+            "fr": "« Proprement » est un adverbe (de façon propre) ; un adverbe ne peut jamais qualifier un nom comme « boutique »."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Il veut créer sa propre marque de vêtements.",
+            "noteEn": "before the noun → his own",
+            "noteFr": "avant le nom → à lui"
+          },
+          {
+            "fr": "Les cabines d'essayage sont propres.",
+            "noteEn": "after the verb → clean",
+            "noteFr": "après le verbe → nettoyées"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-x07",
+      "type": "vfn",
+      "point": "comparatifs",
+      "difficulty": 2,
+      "instructionFr": "Dis si la phrase proposée est correcte.",
+      "instructionEn": "Say whether the sentence is correct.",
+      "promptFr": "« Cette marque est plus meilleure que l'autre. » Cette phrase est-elle correcte ?",
+      "options": [
+        {
+          "id": "v",
+          "textFr": "Vrai"
+        },
+        {
+          "id": "f",
+          "textFr": "Faux"
+        }
+      ],
+      "correctOption": "f",
+      "feedback": {
+        "errorClass": "lexical",
+        "tagFr": "« meilleur » contient déjà l'idée de « plus »",
+        "tagEn": "“meilleur” already contains the idea of “plus”",
+        "whyEn": "Meilleur is the irregular comparative of bon: it already means “more good”. Adding plus in front doubles the comparative, which French never does. The correct sentence is simply « Cette marque est meilleure que l'autre. »",
+        "whyFr": "« Meilleur » est le comparatif irrégulier de « bon » : il contient déjà l'idée de « plus ». Ajouter « plus » devant double le comparatif, ce que le français ne fait jamais. La phrase correcte est simplement : « Cette marque est meilleure que l'autre. »",
+        "optionWhy": {
+          "v": {
+            "en": "The sentence is not correct: plus and meilleur cannot be stacked, exactly as English does not say “more better”.",
+            "fr": "La phrase n'est pas correcte : on ne cumule pas « plus » et « meilleur », comme l'anglais ne dit pas « more better »."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Ce modèle est meilleur que l'ancien.",
+            "noteEn": "meilleur alone, never plus meilleur",
+            "noteFr": "« meilleur » seul, jamais « plus meilleur »"
+          },
+          {
+            "fr": "Ce modèle est plus solide que l'ancien.",
+            "noteEn": "a regular adjective does take plus",
+            "noteFr": "un adjectif régulier prend bien « plus »"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-x08",
+      "type": "vfn",
+      "point": "adj-place",
+      "difficulty": 2,
+      "instructionFr": "Dis si l'affirmation est vraie ou fausse.",
+      "instructionEn": "Say whether the statement is true or false.",
+      "promptFr": "Dans « mon ancien patron », l'adjectif « ancien » signifie « très vieux ».",
+      "options": [
+        {
+          "id": "v",
+          "textFr": "Vrai"
+        },
+        {
+          "id": "f",
+          "textFr": "Faux"
+        }
+      ],
+      "correctOption": "f",
+      "feedback": {
+        "errorClass": "word-order",
+        "tagFr": "Avant le nom, « ancien » = précédent",
+        "tagEn": "Before the noun, “ancien” = former",
+        "whyEn": "Placed before the noun, ancien means “former, previous”: mon ancien patron is the boss I used to work for, and he may be very young. The meaning “very old, antique” only appears when the adjective follows the noun, as in un bâtiment ancien.",
+        "whyFr": "Placé avant le nom, « ancien » signifie « précédent, d'avant » : « mon ancien patron », c'est celui pour qui je travaillais avant, et il peut être très jeune. Le sens « très vieux, d'époque » n'apparaît que lorsque l'adjectif suit le nom, comme dans « un bâtiment ancien ».",
+        "optionWhy": {
+          "v": {
+            "en": "That reading only works after the noun: un patron ancien is not what the phrase says.",
+            "fr": "Ce sens n'apparaît qu'après le nom : « un patron ancien » n'est pas ce que dit l'expression."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "C'est mon ancien numéro de téléphone.",
+            "noteEn": "before the noun → the previous one",
+            "noteFr": "avant le nom → celui d'avant"
+          },
+          {
+            "fr": "Ils vendent des bijoux anciens.",
+            "noteEn": "after the noun → antique",
+            "noteFr": "après le nom → d'époque"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-x09",
+      "type": "cloze",
+      "point": "comparatifs",
+      "difficulty": 2,
+      "instructionFr": "Complète avec le comparatif qui convient.",
+      "instructionEn": "Fill in the blank with the right comparative marker.",
+      "promptFr": "Le tee-shirt blanc coûte douze euros et le noir aussi : ils sont ___ chers l'un que l'autre.",
+      "answer": "aussi",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "lexical",
+        "tagFr": "Égalité + adjectif : aussi … que",
+        "tagEn": "Equality + adjective: aussi … que",
+        "whyEn": "The two prices are identical, so the comparison is one of equality, and the adjective chers requires aussi. Autant is impossible in front of an adjective: it works with nouns (autant de) and with verbs. Plus or moins would contradict the twelve euros stated for both shirts.",
+        "whyFr": "Les deux prix sont identiques : c'est une égalité, et l'adjectif « chers » demande « aussi ». « Autant » est impossible devant un adjectif : il fonctionne avec les noms (« autant de ») et avec les verbes. « Plus » ou « moins » contrediraient les douze euros annoncés pour les deux tee-shirts.",
+        "moreExamples": [
+          {
+            "fr": "Les deux marques sont aussi connues l'une que l'autre.",
+            "noteEn": "equality + adjective",
+            "noteFr": "égalité + adjectif"
+          },
+          {
+            "fr": "Les deux marques vendent autant de produits.",
+            "noteEn": "equality + noun → autant de",
+            "noteFr": "égalité + nom → autant de"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-x10",
+      "type": "cloze",
+      "point": "comparatifs",
+      "difficulty": 2,
+      "instructionFr": "Complète avec le comparatif qui convient.",
+      "instructionEn": "Fill in the blank with the right comparative marker.",
+      "promptFr": "Cette année, j'ai dépensé ___ d'argent que l'an dernier : deux cents euros au lieu de quatre cents.",
+      "answer": "moins",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "lexical",
+        "tagFr": "Infériorité + nom : moins de + nom",
+        "tagEn": "Inferiority + noun: moins de + noun",
+        "whyEn": "Two hundred euros against four hundred: the amount went down, so the marker is moins. The comparison bears on the noun argent, which is why de appears between the marker and the noun, and que introduces the second term at the end.",
+        "whyFr": "Deux cents euros contre quatre cents : la somme a baissé, donc le marqueur est « moins ». La comparaison porte sur le nom « argent », d'où le « de » entre le marqueur et le nom, puis « que » pour introduire le deuxième élément.",
+        "moreExamples": [
+          {
+            "fr": "J'ai reçu moins de réductions que prévu.",
+            "noteEn": "moins de + noun",
+            "noteFr": "moins de + nom"
+          },
+          {
+            "fr": "J'ai payé moins que prévu.",
+            "noteEn": "with a verb, no de",
+            "noteFr": "avec un verbe, pas de « de »"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-x11",
+      "type": "cloze",
+      "point": "comparatifs",
+      "difficulty": 3,
+      "spiral": [
+        "fut-simple"
+      ],
+      "instructionFr": "Complète avec le comparatif qui convient.",
+      "instructionEn": "Fill in the blank with the right comparative marker.",
+      "promptFr": "Prends la carte de fidélité : à partir de demain, tu paieras ___ cher que les autres clients, dix pour cent de réduction sur tout.",
+      "answer": "moins",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "lexical",
+        "tagFr": "payer moins cher que (futur simple)",
+        "tagEn": "payer moins cher que (simple future)",
+        "whyEn": "A ten percent discount means paying less, so the marker is moins. The future tense paieras describes what will happen from tomorrow but changes nothing in the comparative structure: the marker still sits in front of cher, and que introduces the people compared.",
+        "whyFr": "Une réduction de dix pour cent signifie payer moins : le marqueur est donc « moins ». Le futur « paieras » indique ce qui se passera à partir de demain, mais ne change rien à la structure : le marqueur reste devant « cher » et « que » introduit les personnes comparées.",
+        "moreExamples": [
+          {
+            "fr": "Avec ce code, tu paieras moins de frais de port.",
+            "noteEn": "with a noun → moins de",
+            "noteFr": "avec un nom → moins de"
+          },
+          {
+            "fr": "Sans la carte, tu paieras plus cher.",
+            "noteEn": "opposite direction, same structure",
+            "noteFr": "sens inverse, même structure"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-x12",
+      "type": "cloze",
+      "point": "comparatifs",
+      "difficulty": 3,
+      "audio": "audio/b11-m05/b11-m05-l1.mp3",
+      "audioSlow": "audio/b11-m05/b11-m05-l1-slow.mp3",
+      "audioSource": "b11-m05-l1",
+      "maxReplays": 3,
+      "tts": {
+        "text": "Bonjour, je cherche un manteau chaud, mais je ne voudrais pas dépenser plus de cent cinquante euros.",
+        "voice": "denise",
+        "slow": true
+      },
+      "instructionFr": "Écoute le dialogue, puis complète la phrase.",
+      "instructionEn": "Listen to the dialogue, then complete the sentence.",
+      "promptFr": "Au début du dialogue, la cliente annonce qu'elle ne veut pas dépenser ___ de cent cinquante euros.",
+      "answer": "plus",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "comprehension",
+        "tagFr": "plus de + nombre = limite supérieure",
+        "tagEn": "plus de + number = an upper limit",
+        "whyEn": "The customer sets a maximum budget: « je ne voudrais pas dépenser plus de cent cinquante euros ». Before a number, French uses plus de / moins de, never plus que — the figure behaves like a quantity, exactly as it does with a noun.",
+        "whyFr": "La cliente fixe un budget maximum : « je ne voudrais pas dépenser plus de cent cinquante euros ». Devant un nombre, le français emploie « plus de » ou « moins de », jamais « plus que » : le chiffre se comporte comme une quantité, exactement comme un nom.",
+        "moreExamples": [
+          {
+            "fr": "Ce sac coûte moins de cinquante euros.",
+            "noteEn": "moins de + number",
+            "noteFr": "moins de + nombre"
+          },
+          {
+            "fr": "La livraison prend plus de trois jours.",
+            "noteEn": "plus de + number",
+            "noteFr": "plus de + nombre"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-x13",
+      "type": "cloze",
+      "point": "adj-place",
+      "difficulty": 3,
+      "audio": "audio/b11-m05/b11-m05-l2.mp3",
+      "audioSlow": "audio/b11-m05/b11-m05-l2-slow.mp3",
+      "audioSource": "b11-m05-l2",
+      "maxReplays": 3,
+      "tts": {
+        "text": "La caisse centrale ouvrira une demi-heure plus tôt que d'habitude.",
+        "voice": "henri",
+        "slow": true
+      },
+      "instructionFr": "Écoute l'annonce, puis complète avec l'adjectif entendu.",
+      "instructionEn": "Listen to the announcement, then fill in with the adjective you heard.",
+      "promptFr": "D'après l'annonce, la caisse ___ ouvrira une demi-heure plus tôt que d'habitude.",
+      "answer": "centrale",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "word-order",
+        "tagFr": "Adjectif de classement → après le nom",
+        "tagEn": "Classifying adjective → after the noun",
+        "whyEn": "Adjectives that classify or situate something — centrale, principale, municipale — always follow the noun: la caisse centrale. Only the short BAGS adjectives (beau, vieux, bon, grand…) go in front, and centrale is not one of them. It agrees with caisse, feminine singular, hence the -e.",
+        "whyFr": "Les adjectifs qui classent ou situent — « centrale », « principale », « municipale » — se placent toujours après le nom : « la caisse centrale ». Seuls les adjectifs courts du groupe beau/vieux/bon/grand se mettent devant, et « central » n'en fait pas partie. Il s'accorde avec « caisse », féminin singulier, d'où le -e.",
+        "moreExamples": [
+          {
+            "fr": "Adressez-vous au service client.",
+            "noteEn": "classifying complement after the noun",
+            "noteFr": "complément de classement après le nom"
+          },
+          {
+            "fr": "La gare centrale est à dix minutes.",
+            "noteEn": "same adjective, same position",
+            "noteFr": "même adjectif, même place"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-x14",
+      "type": "transform",
+      "point": "comparatifs",
+      "difficulty": 2,
+      "instructionFr": "Récris l'information en une seule phrase, avec le comparatif irrégulier de « bon ».",
+      "instructionEn": "Rewrite the information as one sentence, using the irregular comparative of “bon”.",
+      "promptFr": "Transforme : « Ce fromage est bon. Celui-là est moins bon. »",
+      "keyword": "meilleur",
+      "answer": "Ce fromage est meilleur que celui-là.",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "lexical",
+        "tagFr": "bon → meilleur, jamais « plus bon »",
+        "tagEn": "bon → meilleur, never “plus bon”",
+        "whyEn": "French has no “plus bon”: the comparative of superiority of bon is the single word meilleur. It is an adjective, so it agrees with the noun it describes — here fromage, masculine singular, hence meilleur with no ending. Que then introduces the second term.",
+        "whyFr": "« Plus bon » n'existe pas : le comparatif de supériorité de « bon » est le mot unique « meilleur ». C'est un adjectif, il s'accorde donc avec le nom qu'il décrit — ici « fromage », masculin singulier, d'où « meilleur » sans terminaison. « Que » introduit ensuite le deuxième élément.",
+        "moreExamples": [
+          {
+            "fr": "Cette confiture est meilleure que la mienne.",
+            "noteEn": "feminine agreement → meilleure",
+            "noteFr": "accord féminin → meilleure"
+          },
+          {
+            "fr": "Ces prix sont meilleurs qu'en ville.",
+            "noteEn": "masculine plural → meilleurs",
+            "noteFr": "masculin pluriel → meilleurs"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-x15",
+      "type": "transform",
+      "point": "comparatifs",
+      "difficulty": 3,
+      "spiral": [
+        "conditionnel"
+      ],
+      "instructionFr": "Récris la demande poliment, au conditionnel présent, en gardant le comparatif.",
+      "instructionEn": "Rewrite the request politely, in the present conditional, keeping the comparative.",
+      "promptFr": "Transforme : « Je veux une valise plus légère. »",
+      "keyword": "voudrais",
+      "answer": "Je voudrais une valise plus légère.",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "lexical",
+        "tagFr": "Conditionnel de politesse + comparatif inchangé",
+        "tagEn": "Polite conditional + unchanged comparative",
+        "whyEn": "In a shop, « je veux » sounds blunt; the conditional « je voudrais » is the standard polite form. The comparative group stays exactly as it is: plus légère follows the noun valise and agrees with it, because a comparative adjective keeps the position and the agreement a plain adjective would have.",
+        "whyFr": "Dans un magasin, « je veux » est brusque : le conditionnel « je voudrais » est la forme polie habituelle. Le groupe comparatif ne bouge pas : « plus légère » suit le nom « valise » et s'accorde avec lui, car un adjectif au comparatif garde la place et l'accord de l'adjectif simple.",
+        "moreExamples": [
+          {
+            "fr": "Je voudrais une chambre plus calme.",
+            "noteEn": "comparative after the noun",
+            "noteFr": "comparatif après le nom"
+          },
+          {
+            "fr": "Nous voudrions des places moins chères.",
+            "noteEn": "plural agreement on the adjective",
+            "noteFr": "accord de l'adjectif au pluriel"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-x16",
+      "type": "transform",
+      "point": "adj-place",
+      "difficulty": 2,
+      "instructionFr": "Ajoute l'adjectif entre parenthèses à la bonne place dans la phrase.",
+      "instructionEn": "Add the adjective in brackets in the right place in the sentence.",
+      "promptFr": "Transforme : « J'ai visité une boutique sympathique. » (petite)",
+      "keyword": "petite",
+      "answer": "J'ai visité une petite boutique sympathique.",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "word-order",
+        "tagFr": "Taille avant le nom, adjectif long après",
+        "tagEn": "Size before the noun, longer adjective after",
+        "whyEn": "Petit is a size adjective and therefore goes before the noun, while sympathique is a longer, evaluative adjective that stays after it. The two positions coexist peacefully in the same phrase: une petite boutique sympathique. Note that petite agrees with boutique, feminine singular.",
+        "whyFr": "« Petit » est un adjectif de taille : il se place avant le nom. « Sympathique » est un adjectif plus long, qui reste après. Les deux places cohabitent sans problème : « une petite boutique sympathique ». Attention à l'accord : « petite » s'accorde avec « boutique », féminin singulier.",
+        "moreExamples": [
+          {
+            "fr": "C'est un grand magasin très agréable.",
+            "noteEn": "size before, evaluation after",
+            "noteFr": "taille avant, appréciation après"
+          },
+          {
+            "fr": "Ils ont un vieux catalogue papier.",
+            "noteEn": "age before, classifying word after",
+            "noteFr": "âge avant, mot de classement après"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-x17",
+      "type": "translate",
+      "point": "comparatifs",
+      "difficulty": 3,
+      "strictAccents": true,
+      "instructionFr": "Traduis la phrase en français.",
+      "instructionEn": "Translate the sentence into French.",
+      "promptFr": "This shop is the cheapest in the neighbourhood, but the service is worse.",
+      "answer": "Ce magasin est le moins cher du quartier, mais le service est pire.",
+      "accepted": [
+        "Ce magasin est le moins cher du quartier, mais le service est plus mauvais.",
+        "Ce magasin est le moins cher du quartier, mais le service est moins bon."
+      ],
+      "feedback": {
+        "errorClass": "lexical",
+        "tagFr": "Superlatif + du quartier ; mauvais → pire",
+        "tagEn": "Superlative + du quartier; mauvais → pire",
+        "whyEn": "“The cheapest” is a superlative: definite article + moins + adjective, agreeing with magasin — le moins cher. The group of comparison takes de, contracted to du before quartier, not dans. “Worse” is the irregular comparative of mauvais, pire; the regular plus mauvais is also accepted in everyday French, and so is the very common moins bon, literally “less good”.",
+        "whyFr": "« The cheapest » est un superlatif : article défini + « moins » + adjectif, accordé avec « magasin » — « le moins cher ». Le groupe de comparaison est introduit par « de », contracté en « du » devant « quartier », et non par « dans ». « Worse » correspond au comparatif irrégulier de « mauvais », « pire » ; la forme régulière « plus mauvais » reste possible à l'oral, tout comme « moins bon », très courant.",
+        "moreExamples": [
+          {
+            "fr": "C'est le site le plus rapide du marché.",
+            "noteEn": "superlative + du",
+            "noteFr": "superlatif + « du »"
+          },
+          {
+            "fr": "Cette version est pire que la précédente.",
+            "noteEn": "pire = irregular comparative of mauvais",
+            "noteFr": "« pire » = comparatif irrégulier de « mauvais »"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-x18",
+      "type": "errorCorrect",
+      "point": "comparatifs",
+      "difficulty": 2,
+      "instructionFr": "Clique sur le mot incorrect, puis écris la forme correcte.",
+      "instructionEn": "Click the incorrect word, then type the correct form.",
+      "promptFr": "Cette imprimante marche meilleur que l'ancienne.",
+      "errorSpan": 3,
+      "fix": "mieux",
+      "fixAccepted": [],
+      "feedback": {
+        "errorClass": "lexical",
+        "tagFr": "Après « marche », il faut l'adverbe « mieux »",
+        "tagEn": "After “marche” you need the adverb “mieux”",
+        "whyEn": "The comparative describes how the printer works, so it modifies the verb marche and must be an adverb: mieux. Meilleur is an adjective and would need a noun, as in « une meilleure imprimante ». Everything else in the sentence is correct, including que before the second term.",
+        "whyFr": "Le comparatif décrit la façon dont l'imprimante fonctionne : il porte donc sur le verbe « marche » et doit être un adverbe, « mieux ». « Meilleur » est un adjectif et demanderait un nom, comme dans « une meilleure imprimante ». Le reste de la phrase est correct, y compris « que » devant le deuxième élément.",
+        "moreExamples": [
+          {
+            "fr": "Ce téléphone fonctionne mieux depuis la réparation.",
+            "noteEn": "verb → mieux",
+            "noteFr": "verbe → mieux"
+          },
+          {
+            "fr": "C'est un meilleur téléphone que le mien.",
+            "noteEn": "noun → meilleur",
+            "noteFr": "nom → meilleur"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-x19",
+      "type": "dictation",
+      "point": "comparatifs",
+      "difficulty": 3,
+      "strictAccents": true,
+      "homophoneStrict": true,
+      "audio": "audio/b11-m05/b11-m05-x19.mp3",
+      "audioSlow": "audio/b11-m05/b11-m05-x19-slow.mp3",
+      "maxReplays": 3,
+      "tts": {
+        "text": "Le petit magasin du coin est moins cher que le supermarché.",
+        "voice": "henri",
+        "slow": true
+      },
+      "instructionFr": "Écoute et écris la phrase exactement.",
+      "instructionEn": "Listen and write the sentence exactly.",
+      "promptFr": "Écoute l'enregistrement et transcris la phrase.",
+      "answer": "Le petit magasin du coin est moins cher que le supermarché.",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "lexical",
+        "tagFr": "« petit » avant le nom, comparatif après",
+        "tagEn": "“petit” before the noun, comparative after",
+        "whyEn": "Two structures to hear correctly. Petit precedes magasin, as size adjectives always do, while the comparative group moins cher follows the verb est. Watch du: it is de + le, one single word, and dropping the accent-free spelling for « dû » would change the word completely.",
+        "whyFr": "Deux structures à bien entendre. « Petit » précède « magasin », comme tous les adjectifs de taille, tandis que le groupe comparatif « moins cher » suit le verbe « est ». Attention à « du » : c'est « de » + « le », en un seul mot ; écrit « dû », ce serait un mot totalement différent.",
+        "moreExamples": [
+          {
+            "fr": "La boutique du centre est plus chère.",
+            "noteEn": "du = de + le",
+            "noteFr": "« du » = « de » + « le »"
+          },
+          {
+            "fr": "J'ai dû rendre le pull trop petit.",
+            "noteEn": "dû with a circumflex = past participle of devoir",
+            "noteFr": "« dû » avec accent = participe passé de « devoir »"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-x20",
+      "type": "reorder",
+      "point": "adj-place",
+      "difficulty": 2,
+      "instructionFr": "Remets les mots dans l'ordre pour former une phrase correcte.",
+      "instructionEn": "Put the words back in order to form a correct sentence.",
+      "promptFr": "veste / porte / noire / Elle / belle / une",
+      "options": [
+        {
+          "id": "t1",
+          "textFr": "Elle"
+        },
+        {
+          "id": "t2",
+          "textFr": "porte"
+        },
+        {
+          "id": "t3",
+          "textFr": "une"
+        },
+        {
+          "id": "t4",
+          "textFr": "belle"
+        },
+        {
+          "id": "t5",
+          "textFr": "veste"
+        },
+        {
+          "id": "t6",
+          "textFr": "noire"
+        }
+      ],
+      "order": [
+        "t1",
+        "t2",
+        "t3",
+        "t4",
+        "t5",
+        "t6"
+      ],
+      "feedback": {
+        "errorClass": "word-order",
+        "tagFr": "belle avant le nom, noire après",
+        "tagEn": "belle before the noun, noire after",
+        "whyEn": "Beau / belle belongs to the pre-noun group, so it sits between the article and the noun, while noire is a colour and colours always follow the noun. The order is therefore article + belle + veste + noire, with both adjectives agreeing in the feminine.",
+        "whyFr": "« Beau / belle » appartient au groupe qui précède le nom : il se place entre l'article et le nom. « Noire » est une couleur, et les couleurs suivent toujours le nom. On obtient donc « une belle veste noire », les deux adjectifs étant accordés au féminin.",
+        "moreExamples": [
+          {
+            "fr": "Il a choisi un beau pull bleu.",
+            "noteEn": "beau before, colour after",
+            "noteFr": "« beau » avant, couleur après"
+          },
+          {
+            "fr": "Elle range ses jolies chaussures vertes.",
+            "noteEn": "plural agreement on both sides",
+            "noteFr": "accord au pluriel des deux côtés"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-x21",
+      "type": "mcq",
+      "point": "comparatifs",
+      "difficulty": 2,
+      "instructionFr": "Choisis la forme qui convient.",
+      "instructionEn": "Choose the right form.",
+      "promptFr": "Ces baskets sont ___ confortables que mes vieilles chaussures : avec les anciennes, j'avais mal après dix minutes.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "aussi"
+        },
+        {
+          "id": "b",
+          "textFr": "plus de"
+        },
+        {
+          "id": "c",
+          "textFr": "plus"
+        }
+      ],
+      "correctOption": "c",
+      "feedback": {
+        "errorClass": "lexical",
+        "tagFr": "Supériorité : plus + adjectif + que",
+        "tagEn": "Superiority: plus + adjective + que",
+        "whyEn": "The second half of the sentence says the old shoes hurt after ten minutes, so the new ones are more comfortable: the marker of superiority plus goes straight in front of the adjective. Aussi would claim the two pairs are equally comfortable, which the context denies, and plus de only appears before a noun.",
+        "whyFr": "La deuxième partie de la phrase indique que les anciennes chaussures faisaient mal après dix minutes : les nouvelles sont donc plus confortables, et le marqueur de supériorité « plus » se place juste devant l'adjectif. « Aussi » dirait que les deux paires se valent, ce que le contexte contredit, et « plus de » ne s'emploie que devant un nom.",
+        "optionWhy": {
+          "a": {
+            "en": "“Aussi confortables que” states the two pairs are equally comfortable, which contradicts the pain described.",
+            "fr": "« Aussi confortables que » signifie que les deux paires se valent, ce qui contredit la douleur décrite."
+          },
+          "b": {
+            "en": "“Plus de” introduces a noun (plus de confort); before an adjective, French uses plus alone.",
+            "fr": "« Plus de » introduit un nom (« plus de confort ») ; devant un adjectif, le français emploie « plus » seul."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Ce sac est plus pratique que l'ancien.",
+            "noteEn": "plus + adjective + que",
+            "noteFr": "plus + adjectif + que"
+          },
+          {
+            "fr": "Ce sac a plus de poches que l'ancien.",
+            "noteEn": "plus de + noun",
+            "noteFr": "plus de + nom"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-x22",
+      "type": "mcq",
+      "point": "comparatifs",
+      "difficulty": 2,
+      "instructionFr": "Choisis la forme qui convient.",
+      "instructionEn": "Choose the right form.",
+      "promptFr": "Le tissu de cette chemise est de ___ qualité que celui de l'autre : il ne se déforme pas au lavage.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "mieux"
+        },
+        {
+          "id": "b",
+          "textFr": "meilleure"
+        },
+        {
+          "id": "c",
+          "textFr": "meilleur"
+        }
+      ],
+      "correctOption": "b",
+      "feedback": {
+        "errorClass": "agreement",
+        "tagFr": "meilleur s'accorde avec le nom qualité",
+        "tagEn": "meilleur agrees with the noun qualité",
+        "whyEn": "The word qualifies the noun qualité, so it must be the adjective meilleur, and it agrees: qualité is feminine singular, hence meilleure. Mieux is the adverb form and can only modify a verb. The masculine meilleur leaves the agreement unfinished.",
+        "whyFr": "Le mot qualifie le nom « qualité » : il faut donc l'adjectif « meilleur », qui s'accorde. « Qualité » est féminin singulier, d'où « meilleure ». « Mieux » est la forme adverbiale et ne peut modifier qu'un verbe. Le masculin « meilleur » laisse l'accord incomplet.",
+        "optionWhy": {
+          "a": {
+            "en": "“Mieux” is an adverb: it modifies verbs (il lave mieux) and can never qualify a noun like qualité.",
+            "fr": "« Mieux » est un adverbe : il modifie un verbe (« il lave mieux ») et ne peut jamais qualifier un nom comme « qualité »."
+          },
+          "c": {
+            "en": "Right word, wrong ending: qualité is feminine, so the adjective needs the -e of meilleure.",
+            "fr": "Bon mot, mauvaise terminaison : « qualité » est féminin, l'adjectif prend donc le -e de « meilleure »."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Ce site propose de meilleures conditions de livraison.",
+            "noteEn": "feminine plural → meilleures",
+            "noteFr": "féminin pluriel → meilleures"
+          },
+          {
+            "fr": "Ce site livre mieux que l'autre.",
+            "noteEn": "verb → mieux",
+            "noteFr": "verbe → mieux"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-x23",
+      "type": "mcq",
+      "point": "comparatifs",
+      "difficulty": 3,
+      "instructionFr": "Choisis la forme qui convient.",
+      "instructionEn": "Choose the right form.",
+      "promptFr": "Ne rate pas ça : c'est la promotion la plus intéressante ___ semaine.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "de la"
+        },
+        {
+          "id": "b",
+          "textFr": "dans la"
+        },
+        {
+          "id": "c",
+          "textFr": "à la"
+        }
+      ],
+      "correctOption": "a",
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Superlatif + de pour délimiter le groupe",
+        "tagEn": "Superlative + de to delimit the group",
+        "whyEn": "A superlative is always followed by de to name the set the comparison is made within — here the week: la plus intéressante de la semaine. There is no contraction before la, so the form stays de la. Dans la is the English “in the” transfer, and à la marks place or manner, not the set compared.",
+        "whyFr": "Un superlatif est toujours suivi de « de » pour indiquer l'ensemble dans lequel on compare — ici la semaine : « la plus intéressante de la semaine ». Devant « la », il n'y a pas de contraction : on garde « de la ». « Dans la » vient de l'anglais « in the », et « à la » marque le lieu ou la manière, pas l'ensemble comparé.",
+        "optionWhy": {
+          "b": {
+            "en": "“Dans la semaine” means “during the week”; a superlative needs de to name its group.",
+            "fr": "« Dans la semaine » signifie « au cours de la semaine » ; le superlatif demande « de » pour désigner son groupe."
+          },
+          "c": {
+            "en": "“À la” marks place or manner and never introduces the group after a superlative.",
+            "fr": "« À la » marque le lieu ou la manière et n'introduit jamais le groupe après un superlatif."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "C'est l'offre la plus courte de l'année.",
+            "noteEn": "de + l'",
+            "noteFr": "« de » + « l' »"
+          },
+          {
+            "fr": "C'est le rayon le plus visité du magasin.",
+            "noteEn": "de + le → du",
+            "noteFr": "« de » + « le » → « du »"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-x24",
+      "type": "mcq",
+      "point": "comparatifs",
+      "difficulty": 3,
+      "instructionFr": "Choisis la forme qui convient.",
+      "instructionEn": "Choose the right form.",
+      "promptFr": "J'ai ___ patience que toi quand je fais les magasins : au bout d'une heure, je veux rentrer.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "moins que"
+        },
+        {
+          "id": "b",
+          "textFr": "moins des"
+        },
+        {
+          "id": "c",
+          "textFr": "moins de"
+        }
+      ],
+      "correctOption": "c",
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Comparer un nom : moins de + nom",
+        "tagEn": "Comparing a noun: moins de + noun",
+        "whyEn": "Patience is a noun, so the comparative marker must be followed by de: moins de patience. Que then introduces the person compared, at the end of the group. With no noun — for instance « je patiente moins que toi » — de would disappear, but that is not the structure here.",
+        "whyFr": "« Patience » est un nom : le marqueur du comparatif doit donc être suivi de « de » — « moins de patience ». « Que » introduit ensuite la personne comparée, à la fin du groupe. Sans nom, par exemple « je patiente moins que toi », le « de » disparaîtrait, mais ce n'est pas la structure ici.",
+        "optionWhy": {
+          "a": {
+            "en": "“Moins que” works when the comparison bears on a verb; before the noun patience, de is required.",
+            "fr": "« Moins que » fonctionne quand la comparaison porte sur un verbe ; devant le nom « patience », « de » est obligatoire."
+          },
+          "b": {
+            "en": "“Des” is de + les, but this quantity structure takes a bare noun after de: moins de patience.",
+            "fr": "« Des » est « de » + « les », or cette structure de quantité prend un nom sans article : « moins de patience »."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Elle a moins de temps libre que moi.",
+            "noteEn": "moins de + noun",
+            "noteFr": "moins de + nom"
+          },
+          {
+            "fr": "Elle sort moins que moi.",
+            "noteEn": "moins que + verb",
+            "noteFr": "moins que + verbe"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-x25",
+      "type": "mcq",
+      "point": "adj-place",
+      "difficulty": 2,
+      "instructionFr": "Choisis le groupe qui convient.",
+      "instructionEn": "Choose the right phrase.",
+      "promptFr": "Nous cherchons ___ pour la chambre du bébé.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "un blanc petit lit"
+        },
+        {
+          "id": "b",
+          "textFr": "un petit lit blanc"
+        },
+        {
+          "id": "c",
+          "textFr": "un lit petit blanc"
+        }
+      ],
+      "correctOption": "b",
+      "feedback": {
+        "errorClass": "word-order",
+        "tagFr": "Taille avant le nom, couleur après",
+        "tagEn": "Size before the noun, colour after",
+        "whyEn": "Two adjectives, two fixed positions: petit is a size adjective and comes before the noun, blanc is a colour and comes after it. French therefore says un petit lit blanc. Colours never move in front of the noun in ordinary descriptive language.",
+        "whyFr": "Deux adjectifs, deux places fixes : « petit » est un adjectif de taille et se met avant le nom ; « blanc » est une couleur et se met après. On dit donc « un petit lit blanc ». Les couleurs ne passent jamais devant le nom dans une description ordinaire.",
+        "optionWhy": {
+          "a": {
+            "en": "The colour blanc cannot be placed before the noun; only the short BAGS adjectives can.",
+            "fr": "La couleur « blanc » ne peut pas se placer avant le nom ; seuls les adjectifs courts du groupe beau/vieux/bon/petit le peuvent."
+          },
+          "c": {
+            "en": "Petit belongs before the noun; piling both adjectives after it is not natural French.",
+            "fr": "« Petit » doit précéder le nom ; accumuler les deux adjectifs après lui n'est pas du français naturel."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Ils ont acheté une grande table ronde.",
+            "noteEn": "size before, shape after",
+            "noteFr": "taille avant, forme après"
+          },
+          {
+            "fr": "Elle a pris un joli tapis gris.",
+            "noteEn": "beauty before, colour after",
+            "noteFr": "beauté avant, couleur après"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-x26",
+      "type": "mcq",
+      "point": "adj-place",
+      "difficulty": 3,
+      "instructionFr": "Choisis le groupe qui convient.",
+      "instructionEn": "Choose the right phrase.",
+      "promptFr": "Il a créé des centaines d'emplois dans la région : c'est vraiment ___.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "un grand homme"
+        },
+        {
+          "id": "b",
+          "textFr": "un homme grand"
+        },
+        {
+          "id": "c",
+          "textFr": "un homme grande"
+        }
+      ],
+      "correctOption": "a",
+      "feedback": {
+        "errorClass": "word-order",
+        "tagFr": "« grand » avant le nom = important, admirable",
+        "tagEn": "“grand” before the noun = great, admirable",
+        "whyEn": "The sentence praises what the man achieved, so grand must come BEFORE the noun, where it means “great, remarkable”. After the noun, the same adjective describes physical height: un homme grand is simply a tall man, which has nothing to do with creating jobs. The third option adds a feminine ending to a masculine noun.",
+        "whyFr": "La phrase salue ce que cet homme a accompli : « grand » doit donc se placer avant le nom, où il signifie « important, remarquable ». Après le nom, le même adjectif décrit la taille physique : « un homme grand » est simplement un homme de grande taille, ce qui n'a rien à voir avec la création d'emplois. La troisième option met une terminaison féminine sur un nom masculin.",
+        "optionWhy": {
+          "b": {
+            "en": "After the noun, “grand” means physically tall — irrelevant to creating hundreds of jobs.",
+            "fr": "Après le nom, « grand » désigne la taille physique, ce qui n'a aucun rapport avec la création de centaines d'emplois."
+          },
+          "c": {
+            "en": "“Grande” is feminine, but homme is masculine, so the agreement is wrong whatever the position.",
+            "fr": "« Grande » est féminin, or « homme » est masculin : l'accord est faux, quelle que soit la place."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "C'est une grande dame de la mode.",
+            "noteEn": "before the noun → admirable",
+            "noteFr": "avant le nom → admirable"
+          },
+          {
+            "fr": "Le vendeur est un homme très grand.",
+            "noteEn": "after the noun → physically tall",
+            "noteFr": "après le nom → de grande taille"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-x27",
+      "type": "vfn",
+      "point": "comparatifs",
+      "difficulty": 2,
+      "instructionFr": "Dis si l'affirmation est vraie ou fausse.",
+      "instructionEn": "Say whether the statement is true or false.",
+      "promptFr": "Dans la phrase « Il chante mieux que son frère », « mieux » est le comparatif de l'adverbe « bien ».",
+      "options": [
+        {
+          "id": "v",
+          "textFr": "Vrai"
+        },
+        {
+          "id": "f",
+          "textFr": "Faux"
+        }
+      ],
+      "correctOption": "v",
+      "feedback": {
+        "errorClass": "lexical",
+        "tagFr": "bien → mieux (adverbe)",
+        "tagEn": "bien → mieux (adverb)",
+        "whyEn": "Mieux is indeed the irregular comparative of the adverb bien, and here it modifies the verb chante — it says how he sings. The parallel adjective pair is bon → meilleur, which would be used with a noun, as in « il a une meilleure voix ».",
+        "whyFr": "« Mieux » est bien le comparatif irrégulier de l'adverbe « bien », et il modifie ici le verbe « chante » : il dit comment il chante. Le couple parallèle du côté des adjectifs est « bon → meilleur », qu'on emploierait avec un nom, comme dans « il a une meilleure voix ».",
+        "optionWhy": {
+          "f": {
+            "en": "It is not false: mieux modifies the verb chante, which is exactly what an adverb does.",
+            "fr": "Ce n'est pas faux : « mieux » modifie le verbe « chante », ce qui est précisément le rôle d'un adverbe."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Elle négocie mieux que moi.",
+            "noteEn": "adverb after a verb",
+            "noteFr": "adverbe après un verbe"
+          },
+          {
+            "fr": "Elle a de meilleurs arguments que moi.",
+            "noteEn": "adjective before a noun",
+            "noteFr": "adjectif devant un nom"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-x28",
+      "type": "vfn",
+      "point": "adj-place",
+      "difficulty": 2,
+      "instructionFr": "Dis si l'affirmation est vraie ou fausse.",
+      "instructionEn": "Say whether the statement is true or false.",
+      "promptFr": "Dans « une chambre propre », l'adjectif « propre » signifie « qui m'appartient ».",
+      "options": [
+        {
+          "id": "v",
+          "textFr": "Vrai"
+        },
+        {
+          "id": "f",
+          "textFr": "Faux"
+        }
+      ],
+      "correctOption": "f",
+      "feedback": {
+        "errorClass": "word-order",
+        "tagFr": "Après le nom, « propre » = nettoyé",
+        "tagEn": "After the noun, “propre” = clean",
+        "whyEn": "Placed after the noun, propre keeps its ordinary meaning “clean”: une chambre propre is a tidy, clean room. The possessive meaning “my own” appears only before the noun and only with a possessive determiner: ma propre chambre.",
+        "whyFr": "Placé après le nom, « propre » garde son sens ordinaire « nettoyé » : « une chambre propre » est une chambre bien nettoyée. Le sens « à moi » n'apparaît que devant le nom et uniquement avec un déterminant possessif : « ma propre chambre ».",
+        "optionWhy": {
+          "v": {
+            "en": "That meaning requires the pre-noun position with a possessive: ma propre chambre, not une chambre propre.",
+            "fr": "Ce sens exige la position avant le nom avec un possessif : « ma propre chambre », et non « une chambre propre »."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Il a sa propre voiture depuis un an.",
+            "noteEn": "before the noun → his own",
+            "noteFr": "avant le nom → à lui"
+          },
+          {
+            "fr": "Sa voiture est toujours propre.",
+            "noteEn": "after the verb → clean",
+            "noteFr": "après le verbe → nettoyée"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-x29",
+      "type": "cloze",
+      "point": "comparatifs",
+      "difficulty": 2,
+      "instructionFr": "Complète avec le comparatif qui convient.",
+      "instructionEn": "Fill in the blank with the right comparative marker.",
+      "promptFr": "Les deux vestes coûtent soixante euros pièce : la bleue est ___ chère que la verte.",
+      "answer": "aussi",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "lexical",
+        "tagFr": "Égalité + adjectif : aussi … que",
+        "tagEn": "Equality + adjective: aussi … que",
+        "whyEn": "Both jackets cost sixty euros each, so the comparison is one of equality, and equality before an adjective is expressed by aussi … que. Autant belongs with nouns and verbs, never with an adjective, and plus or moins would contradict the identical prices.",
+        "whyFr": "Les deux vestes coûtent soixante euros pièce : c'est une égalité, et l'égalité devant un adjectif s'exprime par « aussi … que ». « Autant » s'emploie avec les noms et les verbes, jamais avec un adjectif, et « plus » ou « moins » contrediraient les prix identiques.",
+        "moreExamples": [
+          {
+            "fr": "Ce modèle est aussi solide que l'autre.",
+            "noteEn": "equality + adjective",
+            "noteFr": "égalité + adjectif"
+          },
+          {
+            "fr": "Ce modèle dure autant que l'autre.",
+            "noteEn": "equality + verb",
+            "noteFr": "égalité + verbe"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-x30",
+      "type": "cloze",
+      "point": "comparatifs",
+      "difficulty": 2,
+      "instructionFr": "Complète avec le comparatif qui convient.",
+      "instructionEn": "Fill in the blank with the right comparative marker.",
+      "promptFr": "Ce mois-ci, j'ai fait ___ d'achats que le mois dernier : deux commandes seulement, au lieu de six.",
+      "answer": "moins",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "lexical",
+        "tagFr": "Infériorité + nom : moins de + nom",
+        "tagEn": "Inferiority + noun: moins de + noun",
+        "whyEn": "Two orders instead of six: the quantity went down, so the marker is moins. The comparison bears on the noun achats, which is why de sits between the marker and the noun, and que introduces the period compared at the end.",
+        "whyFr": "Deux commandes au lieu de six : la quantité a baissé, donc le marqueur est « moins ». La comparaison porte sur le nom « achats », d'où le « de » entre le marqueur et le nom, puis « que » qui introduit la période comparée.",
+        "moreExamples": [
+          {
+            "fr": "J'ai fait moins de dépenses cette année.",
+            "noteEn": "moins de + noun",
+            "noteFr": "moins de + nom"
+          },
+          {
+            "fr": "J'ai dépensé moins que l'an dernier.",
+            "noteEn": "verb comparison, no de",
+            "noteFr": "comparaison sur un verbe, sans « de »"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-x31",
+      "type": "cloze",
+      "point": "comparatifs",
+      "difficulty": 3,
+      "spiral": [
+        "conditionnel"
+      ],
+      "instructionFr": "Complète avec le comparatif qui convient.",
+      "instructionEn": "Fill in the blank with the right comparative marker.",
+      "promptFr": "Tu as de la chance d'avoir la réduction : sans elle, ce manteau coûterait ___ cher, presque cent euros de différence.",
+      "answer": "plus",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "lexical",
+        "tagFr": "Supériorité dans une hypothèse au conditionnel",
+        "tagEn": "Superiority inside a conditional hypothesis",
+        "whyEn": "Without the discount the price would go up by nearly a hundred euros, so the marker is plus. The conditional coûterait presents an imaginary situation, but it leaves the comparative structure untouched: the marker still precedes cher.",
+        "whyFr": "Sans la réduction, le prix monterait de près de cent euros : le marqueur est donc « plus ». Le conditionnel « coûterait » présente une situation imaginaire, mais il ne change rien à la structure du comparatif : le marqueur reste devant « cher ».",
+        "moreExamples": [
+          {
+            "fr": "Sans les soldes, je paierais plus cher.",
+            "noteEn": "conditional + comparative",
+            "noteFr": "conditionnel + comparatif"
+          },
+          {
+            "fr": "Avec la carte, ce serait moins cher.",
+            "noteEn": "same structure, opposite direction",
+            "noteFr": "même structure, sens inverse"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-x32",
+      "type": "cloze",
+      "point": "comparatifs",
+      "difficulty": 3,
+      "audio": "audio/b11-m05/b11-m05-l1.mp3",
+      "audioSlow": "audio/b11-m05/b11-m05-l1-slow.mp3",
+      "audioSource": "b11-m05-l1",
+      "maxReplays": 3,
+      "tts": {
+        "text": "Le gris, oui : on l'a dans toutes les tailles. Pour le bleu, il ne me reste que du quarante. Je pourrais le commander, si vous voulez.",
+        "voice": "henri",
+        "slow": true
+      },
+      "instructionFr": "Écoute le dialogue, puis complète la phrase.",
+      "instructionEn": "Listen to the dialogue, then complete the sentence.",
+      "promptFr": "D'après le vendeur, il y a ___ de tailles disponibles en gris qu'en bleu : le bleu n'existe plus qu'en une seule taille.",
+      "answer": "plus",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "comprehension",
+        "tagFr": "Supériorité avec un nom : plus de + nom + que",
+        "tagEn": "Superiority with a noun: plus de + noun + que",
+        "whyEn": "The salesman states that the grey coat is available « dans toutes les tailles », whereas for the blue one « il ne me reste que du quarante » — a single size left. Grey therefore offers more sizes than blue, so the marker is plus. Because the comparison bears on the noun tailles, de sits between the marker and the noun, and que introduces the second term at the end.",
+        "whyFr": "Le vendeur précise que le manteau gris existe « dans toutes les tailles », alors que, pour le bleu, « il ne me reste que du quarante », c'est-à-dire une seule taille. Le gris propose donc plus de tailles que le bleu, et le marqueur est « plus ». Comme la comparaison porte sur le nom « tailles », « de » se place entre le marqueur et le nom, et « que » introduit le deuxième élément à la fin.",
+        "moreExamples": [
+          {
+            "fr": "Ce rayon propose plus de modèles que celui du fond.",
+            "noteEn": "comparison on a noun → plus de",
+            "noteFr": "comparaison sur un nom → plus de"
+          },
+          {
+            "fr": "Ce rayon se renouvelle plus que celui du fond.",
+            "noteEn": "comparison on a verb → plus, no de",
+            "noteFr": "comparaison sur un verbe → plus, sans « de »"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-x33",
+      "type": "cloze",
+      "point": "adj-place",
+      "difficulty": 3,
+      "audio": "audio/b11-m05/b11-m05-l2.mp3",
+      "audioSlow": "audio/b11-m05/b11-m05-l2-slow.mp3",
+      "audioSource": "b11-m05-l2",
+      "maxReplays": 3,
+      "tts": {
+        "text": "Chers clients, bonjour. Notre magasin vous informe que les soldes d'été commencent demain matin à neuf heures.",
+        "voice": "henri",
+        "slow": true
+      },
+      "instructionFr": "Écoute l'annonce, puis complète avec l'adjectif entendu.",
+      "instructionEn": "Listen to the announcement, then fill in with the adjective you heard.",
+      "promptFr": "L'annonce s'ouvre sur une formule de politesse : « ___ clients, bonjour. »",
+      "answer": "Chers",
+      "accepted": [
+        "chers"
+      ],
+      "feedback": {
+        "errorClass": "word-order",
+        "tagFr": "« cher » avant le nom = qu'on apprécie",
+        "tagEn": "“cher” before the noun = dear, valued",
+        "whyEn": "The announcement opens with the set formula « Chers clients », where cher stands BEFORE the noun. In that position it has nothing to do with money: it means “dear, valued”, exactly like « Chère madame » at the top of a letter. After the noun the same adjective keeps its financial sense — « un article cher » costs a lot. It agrees with clients, masculine plural, hence chers.",
+        "whyFr": "L'annonce commence par la formule « Chers clients », où « cher » se place avant le nom. À cette place, il n'a rien à voir avec l'argent : il signifie « qu'on apprécie », comme « Chère madame » en haut d'une lettre. Après le nom, le même adjectif garde son sens financier : « un article cher » coûte beaucoup. Il s'accorde avec « clients », masculin pluriel, d'où « chers ».",
+        "moreExamples": [
+          {
+            "fr": "Chère madame, votre commande est prête.",
+            "noteEn": "before the noun → a polite, warm form of address",
+            "noteFr": "avant le nom → formule polie et chaleureuse"
+          },
+          {
+            "fr": "Ce parfum est vraiment trop cher pour moi.",
+            "noteEn": "after the verb → expensive",
+            "noteFr": "après le verbe → qui coûte beaucoup"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-x34",
+      "type": "transform",
+      "point": "comparatifs",
+      "difficulty": 2,
+      "instructionFr": "Récris la phrase avec le comparatif irrégulier de « mauvais ».",
+      "instructionEn": "Rewrite the sentence with the irregular comparative of “mauvais”.",
+      "promptFr": "Transforme : « Le service de ce magasin est plus mauvais que celui d'avant. »",
+      "keyword": "pire",
+      "answer": "Le service de ce magasin est pire que celui d'avant.",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "lexical",
+        "tagFr": "mauvais → pire (comparatif irrégulier)",
+        "tagEn": "mauvais → pire (irregular comparative)",
+        "whyEn": "Mauvais has an irregular comparative, pire, which already carries the idea of “more”: you therefore drop plus. Unlike meilleur, the regular form plus mauvais also survives in everyday French, but pire is the form expected when a task asks for the irregular comparative. Que still introduces the second term.",
+        "whyFr": "« Mauvais » possède un comparatif irrégulier, « pire », qui contient déjà l'idée de « plus » : on supprime donc « plus ». Contrairement à « meilleur », la forme régulière « plus mauvais » reste courante à l'oral, mais « pire » est la forme attendue quand on demande le comparatif irrégulier. « Que » introduit toujours le deuxième élément.",
+        "moreExamples": [
+          {
+            "fr": "La deuxième version est pire que la première.",
+            "noteEn": "pire + que",
+            "noteFr": "pire + que"
+          },
+          {
+            "fr": "C'est le pire achat de l'année.",
+            "noteEn": "the same word in a superlative",
+            "noteFr": "le même mot dans un superlatif"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-x35",
+      "type": "transform",
+      "point": "comparatifs",
+      "difficulty": 3,
+      "spiral": [
+        "conditionnel"
+      ],
+      "instructionFr": "Récris la demande poliment, au conditionnel présent, avec le verbe « aimer ».",
+      "instructionEn": "Rewrite the request politely, in the present conditional, using the verb “aimer”.",
+      "promptFr": "Transforme : « Je veux voir un modèle plus léger. »",
+      "keyword": "aimerais",
+      "answer": "J'aimerais voir un modèle plus léger.",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "lexical",
+        "tagFr": "Conditionnel de politesse, comparatif inchangé",
+        "tagEn": "Polite conditional, comparative unchanged",
+        "whyEn": "« J'aimerais » is the polite conditional of aimer and softens a request just as « je voudrais » does. The comparative group is untouched: plus léger follows the noun modèle, keeping the position a simple adjective would occupy, and no que is needed because the second term is left implicit.",
+        "whyFr": "« J'aimerais » est le conditionnel de politesse du verbe « aimer » : il adoucit la demande, comme « je voudrais ». Le groupe comparatif ne change pas : « plus léger » suit le nom « modèle » et garde la place d'un adjectif simple. Aucun « que » n'est nécessaire, car le deuxième élément reste sous-entendu.",
+        "moreExamples": [
+          {
+            "fr": "J'aimerais essayer une taille plus grande.",
+            "noteEn": "polite conditional + comparative",
+            "noteFr": "conditionnel de politesse + comparatif"
+          },
+          {
+            "fr": "Je voudrais quelque chose de moins cher.",
+            "noteEn": "same function, different verb",
+            "noteFr": "même fonction, autre verbe"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-x36",
+      "type": "transform",
+      "point": "adj-place",
+      "difficulty": 2,
+      "instructionFr": "Ajoute l'adjectif entre parenthèses à la bonne place dans la phrase.",
+      "instructionEn": "Add the adjective in brackets in the right place in the sentence.",
+      "promptFr": "Transforme : « J'ai essayé une paire de baskets. » (nouvelle)",
+      "keyword": "nouvelle",
+      "answer": "J'ai essayé une nouvelle paire de baskets.",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "word-order",
+        "tagFr": "« nouvelle » avant le nom principal",
+        "tagEn": "“nouvelle” before the head noun",
+        "whyEn": "Nouveau belongs to the pre-noun group, so it comes before the head noun paire — not before baskets, which is only a complement introduced by de. The adjective agrees with paire, feminine singular: une nouvelle paire de baskets.",
+        "whyFr": "« Nouveau » appartient au groupe qui précède le nom : il se place donc devant le nom principal « paire », et non devant « baskets », qui n'est qu'un complément introduit par « de ». L'adjectif s'accorde avec « paire », féminin singulier : « une nouvelle paire de baskets ».",
+        "moreExamples": [
+          {
+            "fr": "Il a acheté un nouveau lot de chaussettes.",
+            "noteEn": "adjective agrees with the head noun lot",
+            "noteFr": "l'adjectif s'accorde avec le nom principal « lot »"
+          },
+          {
+            "fr": "Elle a reçu une belle boîte de chocolats.",
+            "noteEn": "same structure with belle",
+            "noteFr": "même structure avec « belle »"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-x37",
+      "type": "translate",
+      "point": "comparatifs",
+      "difficulty": 3,
+      "strictAccents": true,
+      "instructionFr": "Traduis la phrase en français.",
+      "instructionEn": "Translate the sentence into French.",
+      "promptFr": "Her bag is nicer than mine, but mine was less expensive.",
+      "answer": "Son sac est plus joli que le mien, mais le mien était moins cher.",
+      "accepted": [
+        "Son sac est plus beau que le mien, mais le mien était moins cher.",
+        "Son sac est plus joli que le mien, mais le mien coûtait moins cher.",
+        "Son sac est plus beau que le mien, mais le mien coûtait moins cher."
+      ],
+      "feedback": {
+        "errorClass": "lexical",
+        "tagFr": "plus joli que + le mien ; moins cher",
+        "tagEn": "plus joli que + le mien; moins cher",
+        "whyEn": "“Nicer” is a regular comparative: plus joli (or plus beau) followed by que. “Mine” becomes the possessive pronoun le mien, which agrees with sac, masculine singular — not with the owner, as English “her” might suggest. The second half simply reverses the direction with moins cher, and French offers two equally natural verbs in the imperfect: « le mien était moins cher » or « le mien coûtait moins cher ».",
+        "whyFr": "« Nicer » est un comparatif régulier : « plus joli » (ou « plus beau ») suivi de « que ». « Mine » devient le pronom possessif « le mien », qui s'accorde avec « sac », masculin singulier — et non avec la personne, contrairement à ce que suggère l'anglais « her ». La deuxième partie inverse simplement le sens avec « moins cher », et deux verbes à l'imparfait conviennent aussi bien : « le mien était moins cher » ou « le mien coûtait moins cher ».",
+        "moreExamples": [
+          {
+            "fr": "Ta veste est plus chaude que la mienne.",
+            "noteEn": "feminine possessive pronoun",
+            "noteFr": "pronom possessif au féminin"
+          },
+          {
+            "fr": "Mes chaussures sont moins confortables que les tiennes.",
+            "noteEn": "plural forms on both sides",
+            "noteFr": "formes au pluriel des deux côtés"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-x38",
+      "type": "errorCorrect",
+      "point": "comparatifs",
+      "difficulty": 2,
+      "instructionFr": "Clique sur le mot incorrect, puis écris la forme correcte.",
+      "instructionEn": "Click the incorrect word, then type the correct form.",
+      "promptFr": "Ces chaussures sont plus chères comme les miennes.",
+      "errorSpan": 5,
+      "fix": "que",
+      "fixAccepted": [],
+      "feedback": {
+        "errorClass": "lexical",
+        "tagFr": "Le deuxième élément se relie par « que »",
+        "tagEn": "The second term is introduced by “que”",
+        "whyEn": "In French the second term of a comparison is introduced by que, never by comme. Comme expresses resemblance (« elle est habillée comme moi ») but cannot follow a comparative marker. Everything else in the sentence is correct, including the feminine plural agreement of chères.",
+        "whyFr": "En français, le deuxième élément d'une comparaison est introduit par « que », jamais par « comme ». « Comme » exprime la ressemblance (« elle est habillée comme moi ») mais ne peut pas suivre un marqueur de comparatif. Le reste de la phrase est correct, y compris l'accord au féminin pluriel de « chères ».",
+        "moreExamples": [
+          {
+            "fr": "Ce sac est plus grand que le tien.",
+            "noteEn": "comparative → que",
+            "noteFr": "comparatif → que"
+          },
+          {
+            "fr": "Ce sac est fait comme le tien.",
+            "noteEn": "resemblance → comme",
+            "noteFr": "ressemblance → comme"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-x39",
+      "type": "dictation",
+      "point": "comparatifs",
+      "difficulty": 3,
+      "strictAccents": true,
+      "homophoneStrict": true,
+      "audio": "audio/b11-m05/b11-m05-x39.mp3",
+      "audioSlow": "audio/b11-m05/b11-m05-x39-slow.mp3",
+      "maxReplays": 3,
+      "tts": {
+        "text": "Tu vas trouver des prix plus bas sur ce site que dans le magasin.",
+        "voice": "denise",
+        "slow": true
+      },
+      "instructionFr": "Écoute et écris la phrase exactement.",
+      "instructionEn": "Listen and write the sentence exactly.",
+      "promptFr": "Écoute l'enregistrement et transcris la phrase.",
+      "answer": "Tu vas trouver des prix plus bas sur ce site que dans le magasin.",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "lexical",
+        "tagFr": "trouver (infinitif) + plus bas … que",
+        "tagEn": "trouver (infinitive) + plus bas … que",
+        "whyEn": "After vas, the second verb stays in the infinitive: trouver, spelt -er even though it sounds like trouvé. The comparative group plus bas follows the noun prix, and the second term is introduced by que — here « que dans le magasin », where dans marks the place, not the comparison.",
+        "whyFr": "Après « vas », le deuxième verbe reste à l'infinitif : « trouver », écrit -er même si l'on entend le même son que « trouvé ». Le groupe comparatif « plus bas » suit le nom « prix », et le deuxième élément est introduit par « que » — ici « que dans le magasin », où « dans » indique le lieu, pas la comparaison.",
+        "moreExamples": [
+          {
+            "fr": "Tu vas payer moins cher sur Internet.",
+            "noteEn": "near future + infinitive",
+            "noteFr": "futur proche + infinitif"
+          },
+          {
+            "fr": "J'ai trouvé un prix plus bas hier.",
+            "noteEn": "past participle trouvé after j'ai",
+            "noteFr": "participe passé « trouvé » après « j'ai »"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-x40",
+      "type": "reorder",
+      "point": "adj-place",
+      "difficulty": 2,
+      "instructionFr": "Remets les mots dans l'ordre pour former une phrase correcte.",
+      "instructionEn": "Put the words back in order to form a correct sentence.",
+      "promptFr": "cuir / un / C'est / en / vieux / sac",
+      "options": [
+        {
+          "id": "t1",
+          "textFr": "C'est"
+        },
+        {
+          "id": "t2",
+          "textFr": "un"
+        },
+        {
+          "id": "t3",
+          "textFr": "vieux"
+        },
+        {
+          "id": "t4",
+          "textFr": "sac"
+        },
+        {
+          "id": "t5",
+          "textFr": "en"
+        },
+        {
+          "id": "t6",
+          "textFr": "cuir"
+        }
+      ],
+      "order": [
+        "t1",
+        "t2",
+        "t3",
+        "t4",
+        "t5",
+        "t6"
+      ],
+      "feedback": {
+        "errorClass": "word-order",
+        "tagFr": "vieux avant le nom, complément en cuir après",
+        "tagEn": "vieux before the noun, en cuir after",
+        "whyEn": "Vieux is an age adjective, so it goes between the article and the noun: un vieux sac. The material complement en cuir is not an adjective but a prepositional phrase, and it always follows the noun it describes. The two never swap places.",
+        "whyFr": "« Vieux » est un adjectif d'âge : il se place entre l'article et le nom, « un vieux sac ». Le complément de matière « en cuir » n'est pas un adjectif mais un groupe prépositionnel, et il suit toujours le nom qu'il décrit. Les deux ne changent jamais de place.",
+        "moreExamples": [
+          {
+            "fr": "J'ai gardé un petit carnet en papier recyclé.",
+            "noteEn": "size before, material after",
+            "noteFr": "taille avant, matière après"
+          },
+          {
+            "fr": "Elle porte une jolie montre en argent.",
+            "noteEn": "beauty before, material after",
+            "noteFr": "beauté avant, matière après"
+          }
+        ]
+      }
+    }
+  ],
+  "production": {
+    "promptFr": "Ton ami français hésite entre deux magasins pour acheter un ordinateur portable : « Micro-Plus », en centre-ville, et « Techno-Ville », dans la zone commerciale. Écris-lui un message (80 mots minimum). Compare les deux magasins (les prix, le choix, le service, la livraison), dis lequel est le meilleur selon toi et explique pourquoi. Utilise des comparatifs et au moins un superlatif.",
+    "promptEn": "Your French friend can't decide between two shops for buying a laptop: “Micro-Plus” downtown and “Techno-Ville” in the retail park. Write him a message (80 words minimum). Compare the two shops (prices, choice, service, delivery), say which one you think is best and explain why. Use comparatives and at least one superlative.",
+    "minWords": 80,
+    "format": "message",
+    "rubric": [
+      {
+        "criterionFr": "Réalisation de la tâche : les deux magasins sont comparés et un choix est justifié",
+        "criterionEn": "Task completion: both shops compared and a choice justified",
+        "points": 5
+      },
+      {
+        "criterionFr": "Cohérence et cohésion : message organisé, connecteurs simples",
+        "criterionEn": "Coherence and cohesion: organised message, simple connectors",
+        "points": 5
+      },
+      {
+        "criterionFr": "Lexique des achats : prix, choix, service, livraison",
+        "criterionEn": "Shopping vocabulary: price, choice, service, delivery",
+        "points": 5
+      },
+      {
+        "criterionFr": "Morphosyntaxe : comparatifs, superlatifs et place de l'adjectif",
+        "criterionEn": "Grammar accuracy: comparatives, superlatives and adjective placement",
+        "points": 5
+      }
+    ],
+    "modelAnswerFr": "Salut Théo ! Alors, pour ton ordinateur, je te conseille vraiment Micro-Plus. Les prix y sont un peu plus élevés que chez Techno-Ville, mais il y a beaucoup plus de choix et les vendeurs connaissent mieux les produits. La livraison est aussi plus rapide : deux jours au lieu d'une semaine. Chez Techno-Ville, le seul avantage, c'est le prix. À mon avis, c'est le meilleur magasin de la ville pour ce genre d'achat. Et si tu attends les soldes, tu paieras encore moins cher. Ce serait plus simple d'y aller ensemble samedi, non ? Dis-moi ! Bises, Léa",
+    "modelNotes": "Hits every comparative structure the module teaches, in a natural order: adjective comparison (plus élevés que), noun comparison with de (beaucoup plus de choix), the irregular adverb mieux (connaissent mieux), a superlative with its de-group (le meilleur magasin de la ville), and a pre-noun adjective whose position matters (le seul avantage). Spirals forward with a futur simple (tu paieras) and a conditionnel de politesse/suggestion (ce serait plus simple). Register is consistently informal — tutoiement, Salut/Bises, short elliptical sentences — which is what a B1.1 message to a friend requires, and the recommendation is explicitly justified rather than just stated.",
+    "checklistFr": [
+      "J'ai comparé au moins trois aspects des deux magasins.",
+      "J'ai utilisé « plus de / moins de » avec un nom.",
+      "J'ai utilisé au moins un superlatif (le plus, le moins, le meilleur).",
+      "J'ai vérifié la place de mes adjectifs.",
+      "J'ai écrit au moins 80 mots."
+    ],
+    "checklistEn": [
+      "I compared at least three aspects of the two shops.",
+      "I used “plus de / moins de” with a noun.",
+      "I used at least one superlative (le plus, le moins, le meilleur).",
+      "I checked where my adjectives go.",
+      "I wrote at least 80 words."
+    ]
+  },
+  "listening": [
+    {
+      "id": "b11-m05-l1",
+      "kind": "dialogue",
+      "titleFr": "Deux manteaux, deux prix",
+      "titleEn": "Two coats, two prices",
+      "audio": "audio/b11-m05/b11-m05-l1.mp3",
+      "audioSlow": "audio/b11-m05/b11-m05-l1-slow.mp3",
+      "maxReplays": 3,
+      "transcript": "— Bonjour, je cherche un manteau chaud, mais je ne voudrais pas dépenser plus de cent cinquante euros.\n— Bonjour madame. Nous avons ce modèle gris à cent vingt euros et ce modèle bleu à cent quatre-vingts.\n— Le bleu est plus élégant, mais il est nettement plus cher. Est-ce qu'il est de meilleure qualité ?\n— Oui, la laine est plus épaisse. Le gris est moins chaud, mais il se lave beaucoup mieux.\n— Et en taille trente-huit, vous avez les deux ?\n— Le gris, oui : on l'a dans toutes les tailles. Pour le bleu, il ne me reste que du quarante. Je pourrais le commander, si vous voulez.\n— Non, je vais prendre le gris. C'est le plus pratique des deux, et mon budget est petit ce mois-ci.\n— Très bien. La caisse est au fond du magasin, à droite.",
+      "itemIds": [
+        "b11-m05-i25",
+        "b11-m05-i26",
+        "b11-m05-i27"
+      ],
+      "tts": {
+        "slow": true,
+        "lines": [
+          {
+            "voice": "denise",
+            "text": "Bonjour, je cherche un manteau chaud, mais je ne voudrais pas dépenser plus de cent cinquante euros."
+          },
+          {
+            "voice": "henri",
+            "text": "Bonjour madame. Nous avons ce modèle gris à cent vingt euros et ce modèle bleu à cent quatre-vingts."
+          },
+          {
+            "voice": "denise",
+            "text": "Le bleu est plus élégant, mais il est nettement plus cher. Est-ce qu'il est de meilleure qualité ?"
+          },
+          {
+            "voice": "henri",
+            "text": "Oui, la laine est plus épaisse. Le gris est moins chaud, mais il se lave beaucoup mieux."
+          },
+          {
+            "voice": "denise",
+            "text": "Et en taille trente-huit, vous avez les deux ?"
+          },
+          {
+            "voice": "henri",
+            "text": "Le gris, oui : on l'a dans toutes les tailles. Pour le bleu, il ne me reste que du quarante. Je pourrais le commander, si vous voulez."
+          },
+          {
+            "voice": "denise",
+            "text": "Non, je vais prendre le gris. C'est le plus pratique des deux, et mon budget est petit ce mois-ci."
+          },
+          {
+            "voice": "henri",
+            "text": "Très bien. La caisse est au fond du magasin, à droite."
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m05-l2",
+      "kind": "monologue",
+      "titleFr": "Annonce : demain, les soldes",
+      "titleEn": "Announcement: the sales start tomorrow",
+      "audio": "audio/b11-m05/b11-m05-l2.mp3",
+      "audioSlow": "audio/b11-m05/b11-m05-l2-slow.mp3",
+      "maxReplays": 3,
+      "transcript": "Chers clients, bonjour. Notre magasin vous informe que les soldes d'été commencent demain matin à neuf heures. Au premier étage, vous trouverez les nouvelles collections, avec des remises allant jusqu'à cinquante pour cent. Attention : les articles du rayon électroménager sont moins réduits que les vêtements, mais ils restent garantis deux ans. La caisse centrale ouvrira une demi-heure plus tôt que d'habitude. Pour les grandes tailles, le meilleur choix se trouve au deuxième étage. Bonne journée et bons achats !",
+      "itemIds": [
+        "b11-m05-i28",
+        "b11-m05-i29",
+        "b11-m05-i30"
+      ],
+      "tts": {
+        "slow": true,
+        "lines": [
+          {
+            "voice": "henri",
+            "text": "Chers clients, bonjour. Notre magasin vous informe que les soldes d'été commencent demain matin à neuf heures."
+          },
+          {
+            "voice": "henri",
+            "text": "Au premier étage, vous trouverez les nouvelles collections, avec des remises allant jusqu'à cinquante pour cent."
+          },
+          {
+            "voice": "henri",
+            "text": "Attention : les articles du rayon électroménager sont moins réduits que les vêtements, mais ils restent garantis deux ans."
+          },
+          {
+            "voice": "henri",
+            "text": "La caisse centrale ouvrira une demi-heure plus tôt que d'habitude. Pour les grandes tailles, le meilleur choix se trouve au deuxième étage. Bonne journée et bons achats !"
+          }
+        ]
+      }
+    }
+  ],
+  "vocab": [
+    {
+      "fr": "soldes",
+      "en": "sales (seasonal)",
+      "gender": "m",
+      "exampleFr": "Pendant les soldes, les vêtements sont beaucoup moins chers qu'en décembre.",
+      "domain": "achats"
+    },
+    {
+      "fr": "caisse",
+      "en": "checkout, till",
+      "gender": "f",
+      "exampleFr": "La caisse du fond est toujours la plus rapide.",
+      "domain": "achats"
+    },
+    {
+      "fr": "rayon",
+      "en": "department, aisle",
+      "gender": "m",
+      "exampleFr": "Le rayon des chaussures est plus grand que celui des sacs.",
+      "domain": "achats"
+    },
+    {
+      "fr": "remise",
+      "en": "discount",
+      "gender": "f",
+      "exampleFr": "Avec cette carte, tu obtiens une remise de dix pour cent.",
+      "domain": "achats"
+    },
+    {
+      "fr": "reçu",
+      "en": "receipt",
+      "gender": "m",
+      "exampleFr": "Garde le reçu : sans lui, l'échange est impossible.",
+      "domain": "achats"
+    },
+    {
+      "fr": "panier",
+      "en": "basket",
+      "gender": "m",
+      "exampleFr": "Mon panier est moins rempli que le tien.",
+      "domain": "achats"
+    },
+    {
+      "fr": "taille",
+      "en": "size (clothes)",
+      "gender": "f",
+      "exampleFr": "Cette taille est trop petite ; je voudrais la taille au-dessus.",
+      "domain": "achats"
+    },
+    {
+      "fr": "pointure",
+      "en": "shoe size",
+      "gender": "f",
+      "exampleFr": "Ma pointure est plus grande que la sienne.",
+      "domain": "achats"
+    },
+    {
+      "fr": "marque",
+      "en": "brand",
+      "gender": "f",
+      "exampleFr": "Cette marque est meilleure, mais elle coûte deux fois plus cher.",
+      "domain": "achats"
+    },
+    {
+      "fr": "qualité",
+      "en": "quality",
+      "gender": "f",
+      "exampleFr": "À prix égal, je choisis toujours la meilleure qualité.",
+      "domain": "achats"
+    },
+    {
+      "fr": "livraison",
+      "en": "delivery",
+      "gender": "f",
+      "exampleFr": "La livraison sera plus rapide si tu commandes avant midi.",
+      "domain": "achats"
+    },
+    {
+      "fr": "échange",
+      "en": "exchange",
+      "gender": "m",
+      "exampleFr": "L'échange est gratuit pendant trente jours.",
+      "domain": "achats"
+    },
+    {
+      "fr": "remboursement",
+      "en": "refund",
+      "gender": "m",
+      "exampleFr": "Le remboursement prend moins d'une semaine.",
+      "domain": "achats"
+    },
+    {
+      "fr": "garantie",
+      "en": "warranty, guarantee",
+      "gender": "f",
+      "exampleFr": "Mon ancien ordinateur n'a plus de garantie.",
+      "domain": "achats"
+    },
+    {
+      "fr": "vendeur",
+      "en": "salesperson",
+      "gender": "m",
+      "exampleFr": "Le nouveau vendeur explique mieux que l'ancien.",
+      "domain": "achats"
+    },
+    {
+      "fr": "occasion",
+      "en": "second-hand item, bargain",
+      "gender": "f",
+      "exampleFr": "J'ai acheté un beau vélo d'occasion, moins cher qu'un vélo neuf.",
+      "domain": "achats"
+    },
+    {
+      "fr": "étiquette",
+      "en": "label, price tag",
+      "gender": "f",
+      "exampleFr": "Regarde l'étiquette : le prix est plus bas que sur l'affiche.",
+      "domain": "achats"
+    },
+    {
+      "fr": "budget",
+      "en": "budget",
+      "gender": "m",
+      "exampleFr": "Mon budget est plus petit ce mois-ci.",
+      "domain": "achats"
+    },
+    {
+      "fr": "cabine d'essayage",
+      "en": "fitting room",
+      "gender": "f",
+      "exampleFr": "La cabine d'essayage la plus proche est au fond, à gauche.",
+      "domain": "achats"
+    },
+    {
+      "fr": "promotion",
+      "en": "special offer",
+      "gender": "f",
+      "exampleFr": "C'est la promotion la plus intéressante du magasin.",
+      "domain": "achats"
+    }
+  ],
+  "exam": {
+    "variants": [
+      {
+        "id": "b11-m05-ex-a",
+        "itemIds": [
+          "b11-m05-x01",
+          "b11-m05-x02",
+          "b11-m05-x03",
+          "b11-m05-x04",
+          "b11-m05-x05",
+          "b11-m05-x06",
+          "b11-m05-x07",
+          "b11-m05-x08",
+          "b11-m05-x09",
+          "b11-m05-x10",
+          "b11-m05-x11",
+          "b11-m05-x12",
+          "b11-m05-x13",
+          "b11-m05-x14",
+          "b11-m05-x15",
+          "b11-m05-x16",
+          "b11-m05-x17",
+          "b11-m05-x18",
+          "b11-m05-x19",
+          "b11-m05-x20"
+        ]
+      },
+      {
+        "id": "b11-m05-ex-b",
+        "itemIds": [
+          "b11-m05-x21",
+          "b11-m05-x22",
+          "b11-m05-x23",
+          "b11-m05-x24",
+          "b11-m05-x25",
+          "b11-m05-x26",
+          "b11-m05-x27",
+          "b11-m05-x28",
+          "b11-m05-x29",
+          "b11-m05-x30",
+          "b11-m05-x31",
+          "b11-m05-x32",
+          "b11-m05-x33",
+          "b11-m05-x34",
+          "b11-m05-x35",
+          "b11-m05-x36",
+          "b11-m05-x37",
+          "b11-m05-x38",
+          "b11-m05-x39",
+          "b11-m05-x40"
+        ]
+      }
+    ]
+  }
+}

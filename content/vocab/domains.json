@@ -1,0 +1,16 @@
+{
+  "famille":       {"labelFr":"Famille et relations","labelEn":"Family and relationships","tier":"b11","module":"b11-m01"},
+  "logement":      {"labelFr":"Logement et vie quotidienne","labelEn":"Housing and daily life","tier":"b11","module":"b11-m02"},
+  "travail":       {"labelFr":"Travail et études","labelEn":"Work and studies","tier":"b11","module":"b11-m03"},
+  "voyages":       {"labelFr":"Voyages et transports","labelEn":"Travel and transport","tier":"b11","module":"b11-m04"},
+  "achats":        {"labelFr":"Achats et consommation","labelEn":"Shopping and consumption","tier":"b11","module":"b11-m05"},
+  "sante":         {"labelFr":"Santé et corps","labelEn":"Health and body","tier":"b11","module":"b11-m06"},
+  "nourriture":    {"labelFr":"Nourriture et restaurant","labelEn":"Food and dining","tier":"b11","module":"b11-m07"},
+  "loisirs":       {"labelFr":"Loisirs et sport","labelEn":"Leisure and sport","tier":"b11","module":"b11-m08"},
+  "medias":        {"labelFr":"Médias et actualité","labelEn":"Media and news","tier":"b12","module":null},
+  "environnement": {"labelFr":"Environnement","labelEn":"Environment","tier":"b12","module":null},
+  "societe":       {"labelFr":"Société et opinions","labelEn":"Society and opinions","tier":"b12","module":null},
+  "administration":{"labelFr":"Vie administrative et services","labelEn":"Admin life and services","tier":"b12","module":null},
+  "faits-divers":  {"labelFr":"Faits divers","labelEn":"News-in-brief","tier":"b12","module":null},
+  "argumentation": {"labelFr":"Argumentation","labelEn":"Argumentation","tier":"b12","module":null}
+}

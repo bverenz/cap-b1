@@ -1,0 +1,3429 @@
+{
+  "id": "b11-m03",
+  "tier": "b11",
+  "titleFr": "Parler de l'avenir",
+  "titleEn": "Talking about the future",
+  "grammarPoints": [
+    "fut-simple",
+    "fut-proche",
+    "fut-anterieur-rec"
+  ],
+  "canDoFr": "Je peux parler de mes projets professionnels, faire des prévisions et des promesses, et comprendre quand une action future sera déjà terminée.",
+  "canDoEn": "I can talk about my work plans, make predictions and promises, and understand when a future action will already be finished.",
+  "domain": "travail",
+  "lesson": [
+    {
+      "kind": "pretest",
+      "titleFr": "Ce que tu sais déjà",
+      "titleEn": "What you already know",
+      "itemIds": [
+        "b11-m03-i01",
+        "b11-m03-i02",
+        "b11-m03-i03",
+        "b11-m03-i04"
+      ]
+    },
+    {
+      "kind": "rule",
+      "titleFr": "Futur proche ou futur simple ?",
+      "titleEn": "Near future or simple future?",
+      "bodyEn": "French has two everyday ways of talking about what comes next. The near future — aller in the present + infinitive (je vais signer) — presents the event as already decided, close at hand, or visibly on its way: you can almost see it coming. It dominates spoken French. The simple future — a stem ending in -r plus the endings -ai, -as, -a, -ons, -ez, -ont (je signerai) — presents the event as a prediction, a promise, or a plan set further away; it is also the normal tense in writing and after quand, dès que and after si + present. Both forms can describe the same event, but they colour it differently: je vais telephoner means I am about to, right now; je telephonerai means I will, at some point, I promise.",
+      "bodyFr": "En français, on parle de l'avenir de deux façons. Le futur proche (aller au présent + infinitif) présente l'action comme décidée, proche ou déjà en route : « Je vais signer le contrat. » C'est la forme la plus fréquente à l'oral. Le futur simple (radical en -r + -ai, -as, -a, -ons, -ez, -ont) sert aux prévisions, aux promesses et aux projets plus lointains. C'est aussi le temps de l'écrit et de la langue formelle, et on l'emploie après « quand », « dès que » et après « si + présent ».",
+      "examples": [
+        {
+          "fr": "Attention, tu vas renverser ton café sur le clavier !",
+          "en": "Careful, you're going to spill your coffee on the keyboard!",
+          "highlight": "vas renverser"
+        },
+        {
+          "fr": "Dans dix ans, cette entreprise emploiera mille personnes.",
+          "en": "In ten years, this company will employ a thousand people.",
+          "highlight": "emploiera"
+        },
+        {
+          "fr": "Je vais appeler le client : il attend depuis ce matin.",
+          "en": "I'm going to call the client: he's been waiting since this morning.",
+          "highlight": "vais appeler"
+        },
+        {
+          "fr": "Quand tu seras prêt, tu m'enverras ton dossier.",
+          "en": "When you're ready, you'll send me your file.",
+          "highlight": "seras / enverras"
+        }
+      ],
+      "visual": "timeline"
+    },
+    {
+      "kind": "practice",
+      "titleFr": "Pratique 1 — proche ou simple ?",
+      "titleEn": "Practice 1 — near or simple?",
+      "itemIds": [
+        "b11-m03-i05",
+        "b11-m03-i06",
+        "b11-m03-i07",
+        "b11-m03-i08",
+        "b11-m03-i09",
+        "b11-m03-i10",
+        "b11-m03-i11",
+        "b11-m03-i12"
+      ]
+    },
+    {
+      "kind": "rule",
+      "titleFr": "Les radicaux irréguliers et « si + présent »",
+      "titleEn": "Irregular stems and \"si + present\"",
+      "bodyEn": "Every simple-future form contains an -r- before its ending, and the endings -ai, -as, -a, -ons, -ez, -ont never change. About fifteen very common verbs, however, replace the infinitive with a special stem that has to be learnt: être → ser-, avoir → aur-, faire → fer-, aller → ir-, venir → viendr-, pouvoir → pourr-, devoir → devr-, savoir → saur-, voir → verr-, vouloir → voudr-, envoyer → enverr-, falloir → faudr-, tenir → tiendr-, recevoir → recevr-. A second rule matters just as much: after si meaning if, French uses the PRESENT, never the future. The future goes in the other half of the sentence: Si tu acceptes, tu commenceras lundi.",
+      "bodyFr": "Au futur simple, toutes les formes contiennent un -r- avant la terminaison, et les terminaisons -ai, -as, -a, -ons, -ez, -ont ne changent jamais. Mais une quinzaine de verbes très fréquents changent de radical : être → ser-, avoir → aur-, faire → fer-, aller → ir-, venir → viendr-, pouvoir → pourr-, devoir → devr-, savoir → saur-, voir → verr-, vouloir → voudr-, envoyer → enverr-, falloir → faudr-, tenir → tiendr-, recevoir → recevr-. Attention aussi : après « si » de condition, on emploie le présent, jamais le futur. Le futur se met dans l'autre partie de la phrase : « Si tu acceptes, tu commenceras lundi. »",
+      "examples": [
+        {
+          "fr": "Je serai au bureau à huit heures.",
+          "en": "I'll be at the office at eight.",
+          "highlight": "serai"
+        },
+        {
+          "fr": "Vous aurez une réponse avant vendredi.",
+          "en": "You'll have an answer before Friday.",
+          "highlight": "aurez"
+        },
+        {
+          "fr": "Nous ferons le point lundi prochain.",
+          "en": "We'll take stock next Monday.",
+          "highlight": "ferons"
+        },
+        {
+          "fr": "Si le train a du retard, je préviendrai le service.",
+          "en": "If the train is late, I'll let the department know.",
+          "highlight": "a / préviendrai"
+        }
+      ],
+      "visual": "table"
+    },
+    {
+      "kind": "practice",
+      "titleFr": "Pratique 2 — radicaux irréguliers",
+      "titleEn": "Practice 2 — irregular stems",
+      "itemIds": [
+        "b11-m03-i13",
+        "b11-m03-i14",
+        "b11-m03-i15",
+        "b11-m03-i16",
+        "b11-m03-i17",
+        "b11-m03-i18",
+        "b11-m03-i19",
+        "b11-m03-i20"
+      ]
+    },
+    {
+      "kind": "rule",
+      "titleFr": "Reconnaître le futur antérieur",
+      "titleEn": "Recognizing the future perfect",
+      "bodyEn": "You will often meet a form built like this: avoir or être in the SIMPLE FUTURE + past participle — j'aurai fini, elle sera partie. This is the futur antérieur, and at B1 you only need to understand it, not to produce it. Its job is to show that one future action is already finished when another future action happens: Quand j'aurai fini ce rapport, je prendrai des vacances means first the report gets finished, then the holiday starts. You will see it mostly after quand, dès que and une fois que. Read it as English once I have finished, not as a past tense: nothing here has happened yet.",
+      "bodyFr": "Tu rencontreras souvent cette forme : « avoir » ou « être » au futur simple + participe passé (j'aurai fini, elle sera partie). C'est le futur antérieur. Au niveau B1, il suffit de le comprendre. Il montre qu'une action future sera déjà terminée quand une autre action future arrivera : « Quand j'aurai fini ce rapport, je prendrai des vacances » : d'abord le rapport, ensuite les vacances. On le trouve surtout après « quand », « dès que » et « une fois que ». Attention : ce n'est pas un temps du passé, rien n'est encore arrivé.",
+      "examples": [
+        {
+          "fr": "Dès que nous aurons reçu ta réponse, nous réserverons la salle.",
+          "en": "As soon as we have received your answer, we'll book the room.",
+          "highlight": "aurons reçu"
+        },
+        {
+          "fr": "Quand elle sera arrivée, nous commencerons la réunion.",
+          "en": "When she has arrived, we'll start the meeting.",
+          "highlight": "sera arrivée"
+        },
+        {
+          "fr": "Dans un an, tu auras terminé ta formation.",
+          "en": "In a year, you'll have finished your training.",
+          "highlight": "auras terminé"
+        }
+      ],
+      "visual": "timeline"
+    },
+    {
+      "kind": "practice",
+      "titleFr": "Pratique 3 — comprendre l'ordre des actions",
+      "titleEn": "Practice 3 — understanding the order of actions",
+      "itemIds": [
+        "b11-m03-i21",
+        "b11-m03-i22",
+        "b11-m03-i23",
+        "b11-m03-i24",
+        "b11-m03-i25",
+        "b11-m03-i26",
+        "b11-m03-i27",
+        "b11-m03-i28"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "b11-m03-i01",
+      "type": "clozeLemma",
+      "point": "fut-simple",
+      "difficulty": 1,
+      "pretest": true,
+      "instructionFr": "Complète avec le verbe entre parenthèses au futur simple.",
+      "instructionEn": "Complete with the verb in brackets in the simple future.",
+      "promptFr": "Demain matin, je (passer) ___ mon entretien chez Delaunay.",
+      "lemma": "passer",
+      "answer": "passerai",
+      "accepted": [
+        "je passerai"
+      ],
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "Futur simple : infinitif + -ai à la première personne",
+        "tagEn": "Simple future: infinitive + -ai for 'je'",
+        "whyEn": "For regular -er verbs the simple future is built on the full infinitive: passer + ai = passerai. The ending -ai belongs to je and never loses its -r-, which is the audible mark of the future. Demain matin places the action in a fixed future moment, so the future tense is required, not the present.",
+        "whyFr": "Pour les verbes en -er, le futur simple se forme sur l'infinitif entier : passer + ai = passerai. La terminaison -ai correspond à « je », et le -r- reste toujours : c'est lui qu'on entend et qui signale le futur. « Demain matin » situe l'action dans un moment futur précis : le présent ne convient pas ici.",
+        "moreExamples": [
+          {
+            "fr": "Je déjeunerai avec le directeur jeudi.",
+            "noteEn": "-er verb + -ai for je",
+            "noteFr": "verbe en -er + -ai pour « je »"
+          },
+          {
+            "fr": "Tu commenceras ton stage en avril.",
+            "noteEn": "same stem, ending -as for tu",
+            "noteFr": "même radical, terminaison -as pour « tu »"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-i02",
+      "type": "cloze",
+      "point": "fut-proche",
+      "difficulty": 1,
+      "pretest": true,
+      "instructionFr": "Complète au futur proche (aller au présent + infinitif).",
+      "instructionEn": "Complete with the near future (present of 'aller' + infinitive).",
+      "promptFr": "Dépêche-toi ! La réunion ___ commencer dans deux minutes.",
+      "answer": "va",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "Futur proche : aller au présent + infinitif",
+        "tagEn": "Near future: present of 'aller' + infinitive",
+        "whyEn": "The near future is aller in the present plus a bare infinitive. The subject la réunion is third person singular, so aller becomes va: la réunion va commencer. Nothing comes between the two verbs — no de, no à. Dans deux minutes shows the event is imminent, which is exactly what this form expresses.",
+        "whyFr": "Le futur proche, c'est « aller » au présent suivi de l'infinitif. Le sujet « la réunion » est à la troisième personne du singulier, donc « aller » devient « va » : la réunion va commencer. Rien ne s'intercale entre les deux verbes : ni « de », ni « à ». « Dans deux minutes » montre que l'action est imminente, et c'est justement le sens de cette forme.",
+        "moreExamples": [
+          {
+            "fr": "Le train va partir, monte vite !",
+            "noteEn": "imminent event → futur proche",
+            "noteFr": "action imminente → futur proche"
+          },
+          {
+            "fr": "Nous allons répondre au client avant midi.",
+            "noteEn": "nous → allons + infinitive",
+            "noteFr": "« nous » → allons + infinitif"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-i03",
+      "type": "clozeLemma",
+      "point": "fut-simple",
+      "difficulty": 2,
+      "pretest": true,
+      "instructionFr": "Complète avec le verbe entre parenthèses au futur simple.",
+      "instructionEn": "Complete with the verb in brackets in the simple future.",
+      "promptFr": "Quand tu (être) ___ prêt, envoie-moi ton dossier de candidature.",
+      "lemma": "être",
+      "answer": "seras",
+      "accepted": [
+        "tu seras"
+      ],
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "Après « quand », le futur simple : être → ser-",
+        "tagEn": "After 'quand', the simple future: être → ser-",
+        "whyEn": "French puts the future tense after quand when the clause refers to a future moment — unlike English, which uses the present ('when you are ready'). Être has the irregular stem ser-, so tu + ser- + as gives seras. The main clause here is an imperative (envoie-moi), which still points to the future.",
+        "whyFr": "Après « quand », le français emploie le futur quand la phrase parle d'un moment à venir : c'est différent de l'anglais, qui utilise le présent. « Être » a un radical irrégulier : ser-. On ajoute la terminaison de « tu » : ser- + as = seras. La deuxième partie de la phrase est à l'impératif, mais elle parle bien de l'avenir.",
+        "moreExamples": [
+          {
+            "fr": "Quand vous serez au bureau, appelez-moi.",
+            "noteEn": "quand + future, even with an imperative after it",
+            "noteFr": "« quand » + futur, même suivi d'un impératif"
+          },
+          {
+            "fr": "Quand il sera libre, il te répondra.",
+            "noteEn": "future in both halves of the sentence",
+            "noteFr": "futur dans les deux parties de la phrase"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-i04",
+      "type": "transform",
+      "point": "fut-simple",
+      "difficulty": 2,
+      "pretest": true,
+      "instructionFr": "Réécris la phrase au futur simple.",
+      "instructionEn": "Rewrite the sentence in the simple future.",
+      "promptFr": "Réécris : « Nous allons recruter deux stagiaires en juin. »",
+      "keyword": "recruterons",
+      "answer": "Nous recruterons deux stagiaires en juin.",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Du futur proche au futur simple : un seul verbe conjugué",
+        "tagEn": "From near future to simple future: one conjugated verb",
+        "whyEn": "The near future uses two verbs (allons + recruter); the simple future uses only one, built on the infinitive: recruter + ons = recruterons. Changing the form also changes the colour of the sentence — from a decision already taken to a plan announced for June — but the meaning stays 'in the future'.",
+        "whyFr": "Le futur proche utilise deux verbes (allons + recruter). Le futur simple n'en utilise qu'un seul, formé sur l'infinitif : recruter + ons = recruterons. Le sens général reste le même, mais la phrase devient plus neutre : on annonce un projet pour juin au lieu d'une décision déjà prise.",
+        "moreExamples": [
+          {
+            "fr": "Nous allons publier l'annonce. → Nous publierons l'annonce.",
+            "noteEn": "two verbs → one verb",
+            "noteFr": "deux verbes → un seul verbe"
+          },
+          {
+            "fr": "Ils vont augmenter les salaires. → Ils augmenteront les salaires.",
+            "noteEn": "-ont is the ils ending",
+            "noteFr": "« -ont » est la terminaison de « ils »"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-i05",
+      "type": "cloze",
+      "point": "fut-proche",
+      "difficulty": 1,
+      "instructionFr": "Complète au futur proche (aller au présent + infinitif).",
+      "instructionEn": "Complete with the near future (present of 'aller' + infinitive).",
+      "promptFr": "Regarde, les candidats ___ arriver : ils sont déjà dans le hall.",
+      "answer": "vont",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "Futur proche, sujet pluriel : ils vont + infinitif",
+        "tagEn": "Near future, plural subject: ils vont + infinitive",
+        "whyEn": "Les candidats is plural, so aller takes the form vont: vont arriver. The near future is the natural choice here because the event is visibly about to happen — the candidates are already in the lobby. A simple future (arriveront) would sound like a neutral prediction and would clash with ils sont déjà dans le hall.",
+        "whyFr": "« Les candidats » est un sujet pluriel : « aller » devient « vont ». Le futur proche s'impose parce que l'action est sur le point de se produire, et on en voit déjà la preuve : ils sont dans le hall. Un futur simple (« arriveront ») donnerait une simple prévision, ce qui ne va pas avec « déjà ».",
+        "moreExamples": [
+          {
+            "fr": "Ferme la fenêtre, les dossiers vont s'envoler !",
+            "noteEn": "visible, imminent → futur proche",
+            "noteFr": "visible et imminent → futur proche"
+          },
+          {
+            "fr": "Les clients arriveront vers dix heures.",
+            "noteEn": "neutral prediction → futur simple",
+            "noteFr": "simple prévision → futur simple"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-i06",
+      "type": "cloze",
+      "point": "fut-simple",
+      "difficulty": 1,
+      "instructionFr": "Complète au futur simple avec le même verbe qu'au début de la phrase.",
+      "instructionEn": "Complete in the simple future using the same verb as at the start of the sentence.",
+      "promptFr": "Aujourd'hui, je travaille à Lille, mais dans deux ans je ___ à Paris.",
+      "answer": "travaillerai",
+      "accepted": [
+        "je travaillerai"
+      ],
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "Présent aujourd'hui / futur simple dans deux ans",
+        "tagEn": "Present today / simple future in two years",
+        "whyEn": "The two halves of the sentence are deliberately parallel: aujourd'hui je travaille against dans deux ans je... The time marker dans deux ans points to a distant, non-imminent moment, which is the natural territory of the simple future: travailler + ai = travaillerai. The full infinitive is kept, including its -er.",
+        "whyFr": "Les deux parties de la phrase se répondent : « aujourd'hui, je travaille » et « dans deux ans, je... ». L'expression « dans deux ans » indique un moment lointain : c'est le domaine du futur simple. On garde l'infinitif complet : travailler + ai = travaillerai.",
+        "moreExamples": [
+          {
+            "fr": "Cette année, il habite à Nice ; l'an prochain, il habitera à Lyon.",
+            "noteEn": "same verb, present then future",
+            "noteFr": "même verbe, présent puis futur"
+          },
+          {
+            "fr": "Aujourd'hui je gagne peu, mais un jour je gagnerai mieux ma vie.",
+            "noteEn": "distant future → futur simple",
+            "noteFr": "futur lointain → futur simple"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-i07",
+      "type": "clozeLemma",
+      "point": "fut-simple",
+      "difficulty": 2,
+      "instructionFr": "Complète avec le verbe entre parenthèses au futur simple.",
+      "instructionEn": "Complete with the verb in brackets in the simple future.",
+      "promptFr": "Dans cinq ans, cette start-up (embaucher) ___ plus de cent personnes.",
+      "lemma": "embaucher",
+      "answer": "embauchera",
+      "accepted": [
+        "elle embauchera"
+      ],
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "Prévision lointaine → futur simple, terminaison -a",
+        "tagEn": "Distant prediction → simple future, ending -a",
+        "whyEn": "Dans cinq ans announces a prediction about a distant moment, which the near future would not express well. Cette start-up is third person singular, so the ending is -a: embaucher + a = embauchera. Notice that the -er of the infinitive stays in place; only the ending is added after it.",
+        "whyFr": "« Dans cinq ans » annonce une prévision lointaine : le futur proche ne conviendrait pas. « Cette start-up » est à la troisième personne du singulier, donc la terminaison est -a : embaucher + a = embauchera. Le « -er » de l'infinitif reste : on ajoute simplement la terminaison après lui.",
+        "moreExamples": [
+          {
+            "fr": "Dans dix ans, l'usine fermera ses portes.",
+            "noteEn": "prediction about a distant date",
+            "noteFr": "prévision pour une date lointaine"
+          },
+          {
+            "fr": "Ce projet coûtera très cher à l'entreprise.",
+            "noteEn": "-a ending for il/elle",
+            "noteFr": "terminaison -a pour « il/elle »"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-i08",
+      "type": "transform",
+      "point": "fut-simple",
+      "difficulty": 2,
+      "instructionFr": "Réécris la phrase au futur simple.",
+      "instructionEn": "Rewrite the sentence in the simple future.",
+      "promptFr": "Réécris : « Je vais téléphoner au recruteur cet après-midi. »",
+      "keyword": "téléphonerai",
+      "answer": "Je téléphonerai au recruteur cet après-midi.",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Futur proche → futur simple : je vais téléphoner / je téléphonerai",
+        "tagEn": "Near future → simple future: je vais téléphoner / je téléphonerai",
+        "whyEn": "Drop aller and conjugate the infinitive itself: téléphoner + ai = téléphonerai. Both sentences talk about this afternoon, but the near future presents the call as a decision already taken, while the simple future presents it more neutrally, as a commitment or an announcement.",
+        "whyFr": "On supprime « aller » et on conjugue l'infinitif lui-même : téléphoner + ai = téléphonerai. Les deux phrases parlent de cet après-midi, mais le futur proche présente l'appel comme une décision déjà prise, alors que le futur simple sonne plus neutre : c'est un engagement, une annonce.",
+        "moreExamples": [
+          {
+            "fr": "Je vais réserver la salle. → Je réserverai la salle.",
+            "noteEn": "same event, more neutral colouring",
+            "noteFr": "même action, ton plus neutre"
+          },
+          {
+            "fr": "Tu vas travailler tard ? → Tu travailleras tard ?",
+            "noteEn": "question keeps the same structure",
+            "noteFr": "la question garde la même structure"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-i09",
+      "type": "cloze",
+      "point": "fut-proche",
+      "difficulty": 2,
+      "instructionFr": "Complète au futur proche (aller au présent + infinitif).",
+      "instructionEn": "Complete with the near future (present of 'aller' + infinitive).",
+      "promptFr": "Attention, tu ___ renverser ton café sur le clavier !",
+      "answer": "vas",
+      "accepted": [
+        "tu vas"
+      ],
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Danger immédiat, visible → futur proche",
+        "tagEn": "Immediate, visible danger → near future",
+        "whyEn": "Attention warns about something that is on the point of happening, right in front of the speaker. That is the core use of the near future: aller in the present + infinitive, here tu vas renverser. A simple future (tu renverseras) would turn the warning into a calm prediction about later, which does not fit.",
+        "whyFr": "« Attention ! » signale un danger immédiat, que la personne voit devant elle. C'est l'emploi typique du futur proche : « aller » au présent + infinitif, ici « tu vas renverser ». Avec le futur simple (« tu renverseras »), l'avertissement deviendrait une prévision tranquille pour plus tard : cela ne correspond pas à la situation.",
+        "moreExamples": [
+          {
+            "fr": "Recule, le camion va reculer !",
+            "noteEn": "happening now → futur proche",
+            "noteFr": "c'est en train d'arriver → futur proche"
+          },
+          {
+            "fr": "Un jour, tu regretteras cette décision.",
+            "noteEn": "distant prediction → futur simple",
+            "noteFr": "prévision lointaine → futur simple"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-i10",
+      "type": "errorCorrect",
+      "point": "fut-simple",
+      "difficulty": 2,
+      "instructionFr": "Trouve le mot incorrect et corrige-le.",
+      "instructionEn": "Find the incorrect word and correct it.",
+      "promptFr": "Corrige : « Lundi prochain, nous prendrerons une décision sur ton contrat. »",
+      "errorSpan": "prendrerons",
+      "fix": "prendrons",
+      "fixAccepted": [
+        "nous prendrons"
+      ],
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "Verbes en -re : on enlève le -e avant la terminaison",
+        "tagEn": "-re verbs: drop the final -e before the ending",
+        "whyEn": "The future stem is the infinitive, but verbs ending in -re lose that final -e first: prendre → prendr-. Adding the nous ending gives prendrons, not prendrerons. Every future form has exactly one -r- before the ending; prendrerons has an extra syllable that does not exist.",
+        "whyFr": "Le radical du futur, c'est l'infinitif, mais les verbes en -re perdent d'abord leur « -e » final : prendre → prendr-. On ajoute ensuite la terminaison de « nous » : prendrons, et non « prendrerons ». Toutes les formes du futur contiennent un seul « -r- » avant la terminaison.",
+        "moreExamples": [
+          {
+            "fr": "Je vous écrirai dès mon retour.",
+            "noteEn": "écrire → écrir- + ai",
+            "noteFr": "écrire → écrir- + ai"
+          },
+          {
+            "fr": "Ils attendront votre réponse jusqu'à vendredi.",
+            "noteEn": "attendre → attendr- + ont",
+            "noteFr": "attendre → attendr- + ont"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-i11",
+      "type": "dictation",
+      "point": "fut-simple",
+      "difficulty": 2,
+      "instructionFr": "Écoute et écris la phrase que tu entends.",
+      "instructionEn": "Listen and write down the sentence you hear.",
+      "promptFr": "Écoute l'enregistrement, puis écris la phrase complète.",
+      "answer": "Le mois prochain, je changerai de service et je travaillerai à Rennes.",
+      "accepted": [],
+      "strictAccents": true,
+      "homophoneStrict": true,
+      "audio": "audio/b11-m03/b11-m03-i11.mp3",
+      "audioSlow": "audio/b11-m03/b11-m03-i11-slow.mp3",
+      "tts": {
+        "text": "Le mois prochain, je changerai de service et je travaillerai à Rennes.",
+        "voice": "denise",
+        "slow": true
+      },
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "-erai (futur) et non -erais : écoute la fin du verbe",
+        "tagEn": "-erai (future), not -erais: listen to the verb ending",
+        "whyEn": "Both verbs are first-person simple futures built on the full infinitive: changer + ai, travailler + ai. The written ending is -ai with no final -s; -ais would be the imparfait or the conditional, a different meaning altogether. Note also the accent on à Rennes: without it, a would be the verb avoir.",
+        "whyFr": "Les deux verbes sont au futur simple, première personne, formés sur l'infinitif complet : changer + ai, travailler + ai. On écrit « -ai », sans « -s » final : « -ais » serait de l'imparfait ou du conditionnel, donc un autre sens. Attention aussi à l'accent de « à Rennes » : sans accent, « a » serait le verbe « avoir ».",
+        "moreExamples": [
+          {
+            "fr": "L'année prochaine, je déménagerai à Lyon.",
+            "noteEn": "-erai = future, one clear decision",
+            "noteFr": "-erai = futur, une décision claire"
+          },
+          {
+            "fr": "Avant, je travaillais à Rennes.",
+            "noteEn": "-ais = imparfait, a past habit",
+            "noteFr": "-ais = imparfait, une habitude passée"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-i12",
+      "type": "cloze",
+      "point": "fut-simple",
+      "difficulty": 3,
+      "spiral": [
+        "pc-vs-imp"
+      ],
+      "instructionFr": "Complète au futur simple avec le verbe déjà employé dans la phrase.",
+      "instructionEn": "Complete in the simple future using the verb already used in the sentence.",
+      "promptFr": "L'an dernier, l'entreprise a ouvert une agence à Lyon ; à l'époque, elle employait vingt personnes. L'an prochain, elle ___ une deuxième agence à Toulouse.",
+      "answer": "ouvrira",
+      "accepted": [
+        "elle ouvrira"
+      ],
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Trois temps, trois rôles : action passée, décor passé, projet futur",
+        "tagEn": "Three tenses, three jobs: past event, past background, future plan",
+        "whyEn": "The sentence moves through three time zones. A ouvert is a passé composé: one completed event on the timeline. Employait is an imparfait: the background situation around that event, not a new action. L'an prochain then jumps forward, so the third verb must be a simple future, built on the infinitive minus its -e: ouvrir → ouvrir + a = ouvrira.",
+        "whyFr": "La phrase traverse trois moments. « A ouvert » est un passé composé : un événement terminé, un point sur la ligne du temps. « Employait » est un imparfait : la situation autour de cet événement, le décor. Avec « l'an prochain », on avance dans le temps : il faut donc le futur simple, formé sur l'infinitif : ouvrir + a = ouvrira.",
+        "moreExamples": [
+          {
+            "fr": "Il a signé le contrat pendant qu'il travaillait encore à Nantes.",
+            "noteEn": "completed event + background situation",
+            "noteFr": "événement terminé + situation de fond"
+          },
+          {
+            "fr": "Elle finira le rapport demain, comme elle l'a fait la semaine dernière.",
+            "noteEn": "future plan next to a past event",
+            "noteFr": "projet futur à côté d'un fait passé"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-i13",
+      "type": "clozeLemma",
+      "point": "fut-simple",
+      "difficulty": 1,
+      "instructionFr": "Complète avec le verbe entre parenthèses au futur simple.",
+      "instructionEn": "Complete with the verb in brackets in the simple future.",
+      "promptFr": "Le nouveau bureau (être) ___ prêt à la fin du mois.",
+      "lemma": "être",
+      "answer": "sera",
+      "accepted": [
+        "il sera"
+      ],
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "être → radical ser- au futur simple",
+        "tagEn": "être → stem ser- in the simple future",
+        "whyEn": "Être does not build its future on the infinitive: the stem is ser-. With a third-person singular subject the ending is -a, giving sera. The endings themselves are completely regular — only the stem has to be memorised, and it is the same one in serai, seras, sera, serons, serez, seront.",
+        "whyFr": "« Être » ne forme pas son futur sur l'infinitif : son radical est « ser- ». Avec un sujet à la troisième personne du singulier, la terminaison est « -a » : sera. Les terminaisons, elles, sont tout à fait régulières. On retrouve le même radical dans serai, seras, sera, serons, serez, seront.",
+        "moreExamples": [
+          {
+            "fr": "Nous serons cinq à la réunion de jeudi.",
+            "noteEn": "same stem ser-, nous ending",
+            "noteFr": "même radical ser-, terminaison de « nous »"
+          },
+          {
+            "fr": "Tu seras en congé la semaine prochaine ?",
+            "noteEn": "ser- + as for tu",
+            "noteFr": "ser- + as pour « tu »"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-i14",
+      "type": "clozeLemma",
+      "point": "fut-simple",
+      "difficulty": 2,
+      "instructionFr": "Complète avec le verbe entre parenthèses au futur simple.",
+      "instructionEn": "Complete with the verb in brackets in the simple future.",
+      "promptFr": "Si tu réussis cet entretien, tu (avoir) ___ un contrat de deux ans.",
+      "lemma": "avoir",
+      "answer": "auras",
+      "accepted": [
+        "tu auras"
+      ],
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "si + présent → futur simple ; avoir → radical aur-",
+        "tagEn": "si + present → simple future; avoir → stem aur-",
+        "whyEn": "In a si clause expressing a real condition, French keeps the PRESENT (si tu réussis) and puts the future in the other half of the sentence. Avoir has the irregular stem aur-, so with tu the form is auras. Writing si tu réussiras would be a double mistake: wrong tense after si, and no future left where it belongs.",
+        "whyFr": "Après « si » qui exprime une condition réelle, on garde le présent (« si tu réussis ») et on met le futur dans l'autre partie de la phrase. « Avoir » a un radical irrégulier : aur-. Avec « tu », cela donne « auras ». Écrire « si tu réussiras » serait une double erreur : mauvais temps après « si », et plus de futur là où il faut.",
+        "moreExamples": [
+          {
+            "fr": "Si vous arrivez avant midi, vous aurez le temps de déjeuner.",
+            "noteEn": "si + present, then future",
+            "noteFr": "si + présent, puis futur"
+          },
+          {
+            "fr": "Nous aurons les résultats mardi matin.",
+            "noteEn": "aur- + ons for nous",
+            "noteFr": "aur- + ons pour « nous »"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-i15",
+      "type": "cloze",
+      "point": "fut-simple",
+      "difficulty": 2,
+      "spiral": [
+        "pc-vs-imp"
+      ],
+      "instructionFr": "Complète au futur simple avec le même verbe que dans la question.",
+      "instructionEn": "Complete in the simple future using the same verb as in the question.",
+      "promptFr": "— L'année dernière, vous avez fait un stage à Lyon. Et après votre contrat, qu'est-ce que vous ferez ? — Nous ___ une formation de six mois.",
+      "answer": "ferons",
+      "accepted": [
+        "nous ferons"
+      ],
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "faire → radical fer- ; « nous » → -ons",
+        "tagEn": "faire → stem fer-; 'nous' → -ons",
+        "whyEn": "The question already gives the verb in the future: vous ferez. The answer keeps the same stem fer- and only changes the ending to match nous: ferons. Notice the contrast with vous avez fait, a passé composé describing a finished event last year, while ferons announces what comes after the contract.",
+        "whyFr": "La question donne déjà le verbe au futur : « vous ferez ». La réponse garde le même radical « fer- » et change seulement la terminaison pour « nous » : ferons. Remarque le contraste avec « vous avez fait », un passé composé qui raconte un fait terminé l'an dernier, alors que « ferons » annonce la suite.",
+        "moreExamples": [
+          {
+            "fr": "Que feras-tu après ton stage ? — Je ferai une année à l'étranger.",
+            "noteEn": "same stem fer-, different endings",
+            "noteFr": "même radical fer-, terminaisons différentes"
+          },
+          {
+            "fr": "Ils ont fait le bilan hier ; ils feront le point demain.",
+            "noteEn": "passé composé then futur simple",
+            "noteFr": "passé composé puis futur simple"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-i16",
+      "type": "clozeLemma",
+      "point": "fut-simple",
+      "difficulty": 2,
+      "instructionFr": "Complète avec le verbe entre parenthèses au futur simple.",
+      "instructionEn": "Complete with the verb in brackets in the simple future.",
+      "promptFr": "Si tout se passe bien, elle (aller) ___ à Genève au mois de juin.",
+      "lemma": "aller",
+      "answer": "ira",
+      "accepted": [
+        "elle ira"
+      ],
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "aller → radical ir- au futur simple",
+        "tagEn": "aller → stem ir- in the simple future",
+        "whyEn": "Aller has the shortest irregular stem of all: ir-. With elle the ending is -a, so the form is ira. Do not confuse this simple future with the near future va aller, which does not exist as such: aller is the verb being conjugated here, not the auxiliary. The si clause stays in the present (si tout se passe bien).",
+        "whyFr": "« Aller » a le radical irrégulier le plus court : ir-. Avec « elle », la terminaison est « -a » : ira. Ne confonds pas ce futur simple avec le futur proche : ici, « aller » est le verbe conjugué, pas l'auxiliaire. Et après « si », on garde le présent : « si tout se passe bien ».",
+        "moreExamples": [
+          {
+            "fr": "J'irai à la réunion de Bruxelles à ta place.",
+            "noteEn": "ir- + ai for je",
+            "noteFr": "ir- + ai pour « je »"
+          },
+          {
+            "fr": "Nous irons voir les nouveaux locaux vendredi.",
+            "noteEn": "ir- + ons for nous",
+            "noteFr": "ir- + ons pour « nous »"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-i17",
+      "type": "errorCorrect",
+      "point": "fut-simple",
+      "difficulty": 2,
+      "instructionFr": "Trouve le mot incorrect et corrige-le.",
+      "instructionEn": "Find the incorrect word and correct it.",
+      "promptFr": "Corrige : « Si tu accepteras ce poste, tu devras déménager à Lille. »",
+      "errorSpan": "accepteras",
+      "fix": "acceptes",
+      "fixAccepted": [
+        "tu acceptes"
+      ],
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Jamais de futur après « si » de condition",
+        "tagEn": "Never a future tense after conditional 'si'",
+        "whyEn": "French does not allow the future tense inside a si clause that states a real condition: the verb stays in the present, si tu acceptes. The future belongs in the result clause, and it is already there — tu devras. English says 'if you accept, you will have to move', with the same split, so the second half of the sentence was right all along.",
+        "whyFr": "En français, on ne met jamais le futur dans une proposition avec « si » qui exprime une condition réelle : le verbe reste au présent, « si tu acceptes ». Le futur se place dans l'autre partie, et il y est déjà : « tu devras ». La deuxième moitié de la phrase était donc correcte.",
+        "moreExamples": [
+          {
+            "fr": "Si le client signe demain, nous commencerons lundi.",
+            "noteEn": "present after si, future after it",
+            "noteFr": "présent après « si », futur ensuite"
+          },
+          {
+            "fr": "Si vous avez un problème, appelez le service technique.",
+            "noteEn": "present after si, imperative in the other half",
+            "noteFr": "présent après « si », impératif dans l'autre partie"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-i18",
+      "type": "clozeLemma",
+      "point": "fut-simple",
+      "difficulty": 3,
+      "spiral": [
+        "pqp",
+        "pc-vs-imp"
+      ],
+      "instructionFr": "Complète avec le verbe entre parenthèses au futur simple.",
+      "instructionEn": "Complete with the verb in brackets in the simple future.",
+      "promptFr": "Nous avions déjà envoyé le devis quand le client a changé d'avis ; la prochaine fois, nous ne (pouvoir) ___ pas accepter ce genre de retard.",
+      "lemma": "pouvoir",
+      "answer": "pourrons",
+      "accepted": [
+        "nous pourrons"
+      ],
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "pouvoir → radical pourr- (deux r) au futur simple",
+        "tagEn": "pouvoir → stem pourr- (double r) in the simple future",
+        "whyEn": "The first half of the sentence stacks two past tenses: avions envoyé is a plus-que-parfait, an action already finished before another past action, a changé. La prochaine fois then switches to the future. Pouvoir takes the stem pourr- with a double r, so with nous the form is pourrons; the negation wraps the conjugated verb only: ne pourrons pas.",
+        "whyFr": "La première partie de la phrase superpose deux passés : « avions envoyé » est un plus-que-parfait, une action déjà terminée avant une autre action passée, « a changé ». Avec « la prochaine fois », on passe au futur. « Pouvoir » a le radical « pourr- », avec deux r : nous pourrons. La négation entoure seulement le verbe conjugué : « ne pourrons pas ».",
+        "moreExamples": [
+          {
+            "fr": "Il avait déjà signé quand nous avons reçu la meilleure offre.",
+            "noteEn": "plus-que-parfait before a passé composé",
+            "noteFr": "plus-que-parfait avant un passé composé"
+          },
+          {
+            "fr": "Vous pourrez consulter le dossier dès demain.",
+            "noteEn": "pourr- + ez for vous",
+            "noteFr": "pourr- + ez pour « vous »"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-i19",
+      "type": "transform",
+      "point": "fut-simple",
+      "difficulty": 3,
+      "instructionFr": "Réécris toute la phrase au futur simple.",
+      "instructionEn": "Rewrite the whole sentence in the simple future.",
+      "promptFr": "Réécris : « Le directeur régional va venir vendredi et il va rester deux jours. »",
+      "keyword": "viendra",
+      "answer": "Le directeur régional viendra vendredi et il restera deux jours.",
+      "accepted": [
+        "Le directeur régional viendra vendredi et restera deux jours."
+      ],
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "venir → viendr- ; rester est régulier",
+        "tagEn": "venir → viendr-; rester is regular",
+        "whyEn": "Two verbs have to change. Venir is irregular: its future stem is viendr-, giving viendra. Rester is regular, so its stem is the whole infinitive: rester + a = restera. Both keep the -a ending because the subject is third person singular in each clause.",
+        "whyFr": "Deux verbes changent. « Venir » est irrégulier : son radical du futur est « viendr- », donc « viendra ». « Rester » est régulier : le radical est l'infinitif entier, rester + a = restera. Les deux gardent la terminaison « -a », car le sujet est à la troisième personne du singulier dans les deux propositions.",
+        "moreExamples": [
+          {
+            "fr": "Ils viendront visiter l'atelier au printemps.",
+            "noteEn": "viendr- + ont for ils",
+            "noteFr": "viendr- + ont pour « ils »"
+          },
+          {
+            "fr": "Tu resteras combien de temps à Marseille ?",
+            "noteEn": "regular stem: rester + as",
+            "noteFr": "radical régulier : rester + as"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-i20",
+      "type": "reorder",
+      "point": "fut-simple",
+      "difficulty": 2,
+      "instructionFr": "Remets les mots dans l'ordre pour former une phrase correcte.",
+      "instructionEn": "Put the words in the right order to make a correct sentence.",
+      "promptFr": "Remets dans l'ordre : enverrons / une / Nous / réponse / vous / avant vendredi",
+      "order": [
+        "Nous",
+        "vous",
+        "enverrons",
+        "une",
+        "réponse",
+        "avant vendredi"
+      ],
+      "feedback": {
+        "errorClass": "word-order",
+        "tagFr": "Le pronom COI se place avant le verbe au futur simple",
+        "tagEn": "The indirect object pronoun goes before the simple-future verb",
+        "whyEn": "The simple future is a one-word tense, so the object pronoun sits directly in front of it: nous vous enverrons. There is no auxiliary to slip between them, unlike the passé composé (nous vous avons envoyé). The time expression avant vendredi goes at the end, after the direct object une réponse.",
+        "whyFr": "Le futur simple est un temps simple, en un seul mot : le pronom complément se place juste devant lui, « nous vous enverrons ». Il n'y a pas d'auxiliaire entre les deux, contrairement au passé composé (« nous vous avons envoyé »). L'expression de temps « avant vendredi » se met à la fin, après le complément « une réponse ».",
+        "moreExamples": [
+          {
+            "fr": "Je te rappellerai demain matin.",
+            "noteEn": "pronoun directly before the future verb",
+            "noteFr": "pronom juste avant le verbe au futur"
+          },
+          {
+            "fr": "Nous leur donnerons une réponse la semaine prochaine.",
+            "noteEn": "same slot for leur",
+            "noteFr": "même place pour « leur »"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-i21",
+      "type": "translate",
+      "point": "fut-anterieur-rec",
+      "difficulty": 2,
+      "instructionFr": "Traduis la phrase en anglais.",
+      "instructionEn": "Translate the sentence into English.",
+      "promptFr": "Traduis en anglais : « Quand j'aurai fini ce rapport, je prendrai une semaine de vacances. »",
+      "answer": "When I have finished this report, I will take a week of holiday.",
+      "accepted": [
+        "When I have finished this report, I will take a week off.",
+        "When I have finished this report, I'll take a week off.",
+        "Once I have finished this report, I will take a week off.",
+        "When I've finished this report, I will take a week of holiday.",
+        "When I finish this report, I will take a week of holiday.",
+        "When I finish this report, I will take a week off.",
+        "When I finish this report, I'll take a week off.",
+        "When I have finished this report, I will take a week of vacation.",
+        "When I have finished this report, I'll take a week of vacation.",
+        "When I have finished this report, I will take a week's vacation.",
+        "When I have finished this report, I will take a week's holiday.",
+        "When I've finished this report, I will take a week of vacation.",
+        "When I've finished this report, I will take a week off.",
+        "Once I have finished this report, I will take a week of holiday.",
+        "Once I have finished this report, I will take a week of vacation.",
+        "When I finish this report, I will take a week of vacation.",
+        "When I finish this report, I'll take a week of vacation."
+      ],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "comprehension",
+        "tagFr": "aurai fini = action terminée avant l'autre action future",
+        "tagEn": "aurai fini = action completed before the other future action",
+        "whyEn": "J'aurai fini is a futur antérieur: avoir in the simple future plus a past participle. Despite the participle, nothing has happened yet — it says that by the time the holiday starts, the report will already be done. English expresses this with 'when I have finished', a present perfect, never with a plain past. The second verb, prendrai, is an ordinary simple future.",
+        "whyFr": "« J'aurai fini » est un futur antérieur : « avoir » au futur simple + participe passé. Malgré le participe, rien n'est encore arrivé : la phrase dit que le rapport sera terminé avant le début des vacances. En anglais, on traduit par « when I have finished », jamais par un passé. Le second verbe, « prendrai », est un futur simple ordinaire.",
+        "moreExamples": [
+          {
+            "fr": "Quand tu auras lu le contrat, tu comprendras mieux.",
+            "noteEn": "reading comes first, understanding after",
+            "noteFr": "on lit d'abord, on comprend ensuite"
+          },
+          {
+            "fr": "Quand tu liras le contrat, tu poseras des questions.",
+            "noteEn": "two simple futures = same moment",
+            "noteFr": "deux futurs simples = même moment"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-i22",
+      "type": "reorder",
+      "point": "fut-anterieur-rec",
+      "difficulty": 2,
+      "instructionFr": "Remets les deux actions dans l'ordre chronologique.",
+      "instructionEn": "Put the two actions in chronological order.",
+      "promptFr": "« Quand nous aurons signé le contrat, nous préviendrons toute l'équipe. » Remets dans l'ordre : prévenir toute l'équipe / signer le contrat",
+      "order": [
+        "signer le contrat",
+        "prévenir toute l'équipe"
+      ],
+      "feedback": {
+        "errorClass": "comprehension",
+        "tagFr": "Le futur antérieur marque l'action qui vient en premier",
+        "tagEn": "The future perfect marks the action that comes first",
+        "whyEn": "Aurons signé is a futur antérieur, and its job is precisely to place one future action before another. So the signing happens first; only once it is done does the team get the news. Word order in the sentence does not decide this — the tense does. If both verbs were simple futures, the two actions would sit at the same moment.",
+        "whyFr": "« Aurons signé » est un futur antérieur : son rôle est justement de placer une action future avant une autre. La signature vient donc en premier ; l'équipe est prévenue seulement après. Ce n'est pas l'ordre des mots qui décide, c'est le temps du verbe. Avec deux futurs simples, les deux actions seraient au même moment.",
+        "moreExamples": [
+          {
+            "fr": "Dès que j'aurai reçu la facture, je la transmettrai.",
+            "noteEn": "receiving first, forwarding after",
+            "noteFr": "on reçoit d'abord, on transmet ensuite"
+          },
+          {
+            "fr": "Je recevrai la facture et je la transmettrai.",
+            "noteEn": "two simple futures: simple succession",
+            "noteFr": "deux futurs simples : simple succession"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-i23",
+      "type": "match",
+      "point": "fut-anterieur-rec",
+      "difficulty": 3,
+      "instructionFr": "Associe chaque phrase à l'action qui se passe en premier.",
+      "instructionEn": "Match each sentence with the action that happens first.",
+      "promptFr": "Pour chaque phrase, indique l'action qui a lieu avant l'autre.",
+      "pairs": {
+        "Dès que j'aurai reçu ta réponse, je réserverai le billet.": "recevoir la réponse",
+        "Je te rappellerai quand la réunion sera terminée.": "la fin de la réunion",
+        "Nous déjeunerons ensemble quand tu auras signé ton contrat.": "signer le contrat"
+      },
+      "feedback": {
+        "errorClass": "comprehension",
+        "tagFr": "Cherche le verbe au futur antérieur : c'est lui qui vient en premier",
+        "tagEn": "Look for the future perfect verb: that is the one that comes first",
+        "whyEn": "In each sentence one verb is a futur antérieur — aurai reçu, sera terminée, auras signé — and one is an ordinary simple future. The futur antérieur always names the action that will already be over when the other one happens, whatever position it occupies in the sentence. Note that sera terminée uses être because terminer is used here with a passive value.",
+        "whyFr": "Dans chaque phrase, un verbe est au futur antérieur — « aurai reçu », « sera terminée », « auras signé » — et l'autre au futur simple. Le futur antérieur désigne toujours l'action déjà finie au moment de l'autre, quelle que soit sa place dans la phrase. Remarque « sera terminée » : on emploie « être » parce que le sens est passif.",
+        "moreExamples": [
+          {
+            "fr": "Une fois que tu auras rendu ton dossier, tu seras plus tranquille.",
+            "noteEn": "handing in the file comes first",
+            "noteFr": "rendre le dossier vient d'abord"
+          },
+          {
+            "fr": "Quand le chantier sera fini, les bureaux rouvriront.",
+            "noteEn": "the end of the works comes first",
+            "noteFr": "la fin du chantier vient d'abord"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-i24",
+      "type": "translate",
+      "point": "fut-anterieur-rec",
+      "difficulty": 3,
+      "spiral": [
+        "pqp"
+      ],
+      "instructionFr": "Lis le contexte, puis traduis en anglais la phrase entre guillemets.",
+      "instructionEn": "Read the context, then translate the sentence in quotation marks into English.",
+      "promptFr": "Contexte : Marc avait déjà quitté le bureau quand tu as appelé. Traduis : « Demain, quand il aura lu ton message, il te rappellera. »",
+      "answer": "Tomorrow, when he has read your message, he will call you back.",
+      "accepted": [
+        "Tomorrow, when he has read your message, he'll call you back.",
+        "Tomorrow, once he has read your message, he will call you back.",
+        "Tomorrow, when he's read your message, he will call you back.",
+        "Tomorrow, when he reads your message, he will call you back.",
+        "Tomorrow, when he reads your message, he'll call you back."
+      ],
+      "feedback": {
+        "errorClass": "comprehension",
+        "tagFr": "avait quitté = passé ; aura lu = futur, rien n'est fait",
+        "tagEn": "avait quitté = past; aura lu = future, nothing done yet",
+        "whyEn": "The two forms look alike but sit on opposite sides of now. Avait quitté is a plus-que-parfait: Marc had already left before your call, so both events are over. Aura lu is a futur antérieur: the reading has not happened yet, it will simply be finished before he calls back. In English, past perfect for the first, present perfect for the second.",
+        "whyFr": "Les deux formes se ressemblent, mais elles sont de chaque côté du présent. « Avait quitté » est un plus-que-parfait : Marc était déjà parti avant ton appel, tout est terminé. « Aura lu » est un futur antérieur : la lecture n'a pas encore eu lieu, elle sera simplement finie avant qu'il rappelle. En anglais : past perfect d'un côté, present perfect de l'autre.",
+        "moreExamples": [
+          {
+            "fr": "Elle avait envoyé le dossier avant la réunion.",
+            "noteEn": "plus-que-parfait: done before a past moment",
+            "noteFr": "plus-que-parfait : fait avant un moment passé"
+          },
+          {
+            "fr": "Elle aura envoyé le dossier avant la réunion de lundi.",
+            "noteEn": "futur antérieur: done before a future moment",
+            "noteFr": "futur antérieur : fait avant un moment futur"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-i25",
+      "type": "cloze",
+      "point": "fut-proche",
+      "difficulty": 2,
+      "instructionFr": "Complète au futur proche (aller au présent + infinitif).",
+      "instructionEn": "Complete with the near future (present of 'aller' + infinitive).",
+      "promptFr": "— Tu as pris ta décision ? — Oui, c'est fait : je ___ accepter leur offre. J'appellerai le recruteur demain matin.",
+      "answer": "vais",
+      "accepted": [
+        "je vais"
+      ],
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Décision déjà prise → futur proche ; promesse → futur simple",
+        "tagEn": "Decision already taken → near future; promise → simple future",
+        "whyEn": "C'est fait shows the decision is already made, and the near future is what French uses for a settled, imminent intention: je vais accepter. The next sentence then switches to the simple future, j'appellerai, because the call is a promise fixed for another day. The two forms are doing two different jobs inside the same short answer.",
+        "whyFr": "« C'est fait » montre que la décision est déjà prise : c'est exactement le rôle du futur proche, une intention arrêtée et proche, « je vais accepter ». La phrase suivante passe au futur simple, « j'appellerai », parce que l'appel est une promesse fixée pour un autre jour. Les deux formes ont donc deux rôles différents.",
+        "moreExamples": [
+          {
+            "fr": "Je vais démissionner : ma lettre est prête.",
+            "noteEn": "decision taken, evidence given → futur proche",
+            "noteFr": "décision prise, preuve à l'appui → futur proche"
+          },
+          {
+            "fr": "Je démissionnerai peut-être un jour.",
+            "noteEn": "vague, distant → futur simple",
+            "noteFr": "vague et lointain → futur simple"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-i26",
+      "type": "cloze",
+      "point": "fut-simple",
+      "difficulty": 3,
+      "spiral": [
+        "pqp",
+        "pc-vs-imp"
+      ],
+      "instructionFr": "Complète au futur simple avec le verbe déjà employé dans la phrase.",
+      "instructionEn": "Complete in the simple future using the verb already used in the sentence.",
+      "promptFr": "Quand elle est arrivée à Lyon, la réunion avait déjà commencé. La prochaine fois, elle ___ la veille au soir.",
+      "answer": "arrivera",
+      "accepted": [
+        "elle arrivera"
+      ],
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Passé composé + plus-que-parfait, puis futur simple",
+        "tagEn": "Passé composé + plus-que-parfait, then simple future",
+        "whyEn": "Est arrivée is a passé composé, the reference point in the past; avait commencé is a plus-que-parfait, showing the meeting had started before she got there. La prochaine fois moves the story into the future, so the same verb arriver reappears as a simple future: arriver + a = arrivera, with the -a ending for elle.",
+        "whyFr": "« Est arrivée » est un passé composé : c'est le point de repère dans le passé. « Avait commencé » est un plus-que-parfait : la réunion avait démarré avant son arrivée. « La prochaine fois » déplace la scène dans l'avenir : le même verbe revient au futur simple, arriver + a = arrivera, avec la terminaison « -a » pour « elle ».",
+        "moreExamples": [
+          {
+            "fr": "Quand nous sommes entrés, le client était déjà parti.",
+            "noteEn": "passé composé + plus-que-parfait",
+            "noteFr": "passé composé + plus-que-parfait"
+          },
+          {
+            "fr": "La prochaine fois, nous partirons une heure plus tôt.",
+            "noteEn": "la prochaine fois → futur simple",
+            "noteFr": "« la prochaine fois » → futur simple"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-i27",
+      "type": "dictation",
+      "point": "fut-simple",
+      "difficulty": 3,
+      "instructionFr": "Écoute et écris la phrase que tu entends.",
+      "instructionEn": "Listen and write down the sentence you hear.",
+      "promptFr": "Écoute l'enregistrement, puis écris la phrase complète.",
+      "answer": "Dès que nous aurons les résultats, nous vous appellerons pour fixer un rendez-vous.",
+      "accepted": [],
+      "strictAccents": true,
+      "homophoneStrict": true,
+      "audio": "audio/b11-m03/b11-m03-i27.mp3",
+      "audioSlow": "audio/b11-m03/b11-m03-i27-slow.mp3",
+      "tts": {
+        "text": "Dès que nous aurons les résultats, nous vous appellerons pour fixer un rendez-vous.",
+        "voice": "henri",
+        "slow": true
+      },
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "Deux futurs simples après « dès que » ; fixer reste à l'infinitif",
+        "tagEn": "Two simple futures after 'dès que'; fixer stays an infinitive",
+        "whyEn": "After dès que French uses the future, so aurons is a simple future of avoir, not a futur antérieur — there is no past participle after it. Appellerons doubles its l, like the present appelle. The last verb follows the preposition pour and therefore stays in the infinitive: fixer, spelt -er, not -é.",
+        "whyFr": "Après « dès que », le français emploie le futur : « aurons » est donc un futur simple d'« avoir », et non un futur antérieur, puisqu'aucun participe passé ne suit. « Appellerons » double son « l », comme au présent « il appelle ». Le dernier verbe vient après « pour » : il reste à l'infinitif, « fixer », avec « -er » et non « -é ».",
+        "moreExamples": [
+          {
+            "fr": "Dès que j'aurai le devis, je vous écrirai.",
+            "noteEn": "dès que + simple future of avoir",
+            "noteFr": "« dès que » + futur simple d'« avoir »"
+          },
+          {
+            "fr": "Dès que j'aurai reçu le devis, je vous écrirai.",
+            "noteEn": "with a participle it becomes a futur antérieur",
+            "noteFr": "avec un participe, cela devient un futur antérieur"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-i28",
+      "type": "transform",
+      "point": "fut-proche",
+      "difficulty": 3,
+      "instructionFr": "Réécris la phrase au futur proche.",
+      "instructionEn": "Rewrite the sentence in the near future.",
+      "promptFr": "Réécris : « Je préviendrai le service comptable dès mon retour. »",
+      "keyword": "vais prévenir",
+      "answer": "Je vais prévenir le service comptable dès mon retour.",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Futur simple → futur proche : aller + infinitif",
+        "tagEn": "Simple future → near future: aller + infinitive",
+        "whyEn": "Going the other way, you put aller in the present and give the main verb back its infinitive form: préviendrai becomes vais prévenir. Watch the stem: the future préviendrai hides the infinitive prévenir, which is the form you need after vais. The sentence now sounds more spoken and more immediate.",
+        "whyFr": "Dans l'autre sens, on met « aller » au présent et on rend au verbe principal sa forme d'infinitif : « préviendrai » devient « vais prévenir ». Attention au radical : derrière le futur « préviendrai » se cache l'infinitif « prévenir », et c'est lui qu'il faut après « vais ». La phrase devient plus orale et plus immédiate.",
+        "moreExamples": [
+          {
+            "fr": "Je viendrai. → Je vais venir.",
+            "noteEn": "viendr- hides the infinitive venir",
+            "noteFr": "« viendr- » cache l'infinitif « venir »"
+          },
+          {
+            "fr": "Nous verrons le client. → Nous allons voir le client.",
+            "noteEn": "verr- hides the infinitive voir",
+            "noteFr": "« verr- » cache l'infinitif « voir »"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-i29",
+      "type": "cloze",
+      "point": "fut-simple",
+      "difficulty": 2,
+      "listeningSet": "b11-m03-l1",
+      "instructionFr": "Écoute le dialogue, puis complète la phrase de Marc.",
+      "instructionEn": "Listen to the dialogue, then complete Marc's sentence.",
+      "promptFr": "Marc : « Oui, je viens de signer. Je ___ le premier lundi de septembre. »",
+      "answer": "commencerai",
+      "accepted": [
+        "je commencerai"
+      ],
+      "audio": "audio/b11-m03/b11-m03-l1.mp3",
+      "audioSlow": "audio/b11-m03/b11-m03-l1-slow.mp3",
+      "tts": null,
+      "ttsFrom": "b11-m03-l1",
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "Une date fixée à l'avance → futur simple",
+        "tagEn": "A date fixed in advance → simple future",
+        "whyEn": "Marc announces the exact day he starts, a fixed point some weeks away, so French uses the simple future: commencer + ai = commencerai. The near future would suggest he is starting any moment now, which contradicts le premier lundi de septembre. Note the contrast with je viens de signer, a recent past for what has just happened.",
+        "whyFr": "Marc annonce le jour précis de son arrivée, un moment fixé pour dans quelques semaines : le français emploie donc le futur simple, commencer + ai = commencerai. Le futur proche donnerait l'idée d'un début imminent, ce qui ne va pas avec « le premier lundi de septembre ». Remarque aussi « je viens de signer », un passé récent.",
+        "moreExamples": [
+          {
+            "fr": "Je commencerai ma formation le trois octobre.",
+            "noteEn": "precise, distant date → futur simple",
+            "noteFr": "date précise et lointaine → futur simple"
+          },
+          {
+            "fr": "Je vais commencer, donne-moi deux minutes.",
+            "noteEn": "starting right now → futur proche",
+            "noteFr": "on commence tout de suite → futur proche"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-i30",
+      "type": "cloze",
+      "point": "fut-proche",
+      "difficulty": 1,
+      "listeningSet": "b11-m03-l1",
+      "instructionFr": "Écoute le dialogue, puis complète la question de Claire.",
+      "instructionEn": "Listen to the dialogue, then complete Claire's question.",
+      "promptFr": "Claire : « Tu ___ garder le même salaire ? »",
+      "answer": "vas",
+      "accepted": [
+        "tu vas"
+      ],
+      "audio": "audio/b11-m03/b11-m03-l1.mp3",
+      "audioSlow": "audio/b11-m03/b11-m03-l1-slow.mp3",
+      "tts": null,
+      "ttsFrom": "b11-m03-l1",
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "Question orale sur une situation déjà décidée → futur proche",
+        "tagEn": "Spoken question about an already-settled situation → near future",
+        "whyEn": "Claire is asking about a job Marc has already signed for, so the change of salary is settled and close: spoken French naturally uses aller + infinitive here, tu vas garder. The form vas is the tu person of aller in the present, and the second verb stays an infinitive with nothing between them.",
+        "whyFr": "Claire pose une question sur un poste que Marc a déjà accepté : la question du salaire est donc proche et concrète. À l'oral, on emploie naturellement « aller » + infinitif, « tu vas garder ». « Vas » est la forme de « tu » au présent, et le second verbe reste à l'infinitif, sans rien entre les deux.",
+        "moreExamples": [
+          {
+            "fr": "Tu vas rester dans la même équipe ?",
+            "noteEn": "everyday spoken question",
+            "noteFr": "question courante à l'oral"
+          },
+          {
+            "fr": "Garderas-tu le même salaire ?",
+            "noteEn": "simple future, clearly more formal",
+            "noteFr": "futur simple, nettement plus formel"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-i31",
+      "type": "translate",
+      "point": "fut-anterieur-rec",
+      "difficulty": 3,
+      "listeningSet": "b11-m03-l1",
+      "instructionFr": "Écoute le dialogue, puis traduis en anglais la phrase de Marc.",
+      "instructionEn": "Listen to the dialogue, then translate Marc's sentence into English.",
+      "promptFr": "Traduis en anglais : « Quand j'aurai trouvé un appartement, je préviendrai le service du personnel. »",
+      "answer": "When I have found an apartment, I will tell the personnel department.",
+      "accepted": [
+        "When I have found a flat, I will tell the personnel department.",
+        "Once I have found an apartment, I will tell the personnel department.",
+        "When I have found an apartment, I will inform the personnel department.",
+        "When I find an apartment, I will tell the personnel department.",
+        "When I find an apartment, I will inform the personnel department.",
+        "When I find a flat, I will tell the personnel department.",
+        "When I have found an apartment, I will tell the HR department.",
+        "When I have found a flat, I will tell the HR department.",
+        "When I have found an apartment, I will inform the HR department.",
+        "When I've found an apartment, I will tell the personnel department.",
+        "When I've found a flat, I will tell the personnel department.",
+        "When I've found an apartment, I will tell the HR department.",
+        "Once I have found an apartment, I will tell the HR department.",
+        "When I find an apartment, I will tell the HR department.",
+        "When I have found an apartment, I will tell HR.",
+        "When I've found an apartment, I will tell HR."
+      ],
+      "strictAccents": true,
+      "audio": "audio/b11-m03/b11-m03-l1.mp3",
+      "audioSlow": "audio/b11-m03/b11-m03-l1-slow.mp3",
+      "tts": null,
+      "ttsFrom": "b11-m03-l1",
+      "feedback": {
+        "errorClass": "comprehension",
+        "tagFr": "aurai trouvé : chercher d'abord, prévenir ensuite",
+        "tagEn": "aurai trouvé: find first, then inform",
+        "whyEn": "J'aurai trouvé is a futur antérieur: avoir in the simple future plus the past participle trouvé. It sets the flat-hunting before the phone call, even though neither has happened yet. English uses a present perfect here, 'when I have found', and keeps a plain future for the second verb, préviendrai — I will tell.",
+        "whyFr": "« J'aurai trouvé » est un futur antérieur : « avoir » au futur simple + le participe passé « trouvé ». Cette forme place la recherche du logement avant l'appel, même si rien n'a encore eu lieu. En anglais, on utilise « when I have found », et un futur simple pour le second verbe, « préviendrai ».",
+        "moreExamples": [
+          {
+            "fr": "Quand j'aurai signé le bail, je te donnerai l'adresse.",
+            "noteEn": "signing first, address after",
+            "noteFr": "on signe d'abord, on donne l'adresse ensuite"
+          },
+          {
+            "fr": "Quand je chercherai un appartement, je te demanderai conseil.",
+            "noteEn": "two simple futures: same period",
+            "noteFr": "deux futurs simples : même période"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-i32",
+      "type": "cloze",
+      "point": "fut-simple",
+      "difficulty": 3,
+      "listeningSet": "b11-m03-l1",
+      "instructionFr": "Écoute la dernière phrase du dialogue, puis complète.",
+      "instructionEn": "Listen to the last line of the dialogue, then complete it.",
+      "promptFr": "Marc : « Je t'enverrai un message dès que j'___ la date exacte. »",
+      "answer": "aurai",
+      "accepted": [
+        "j'aurai"
+      ],
+      "audio": "audio/b11-m03/b11-m03-l1.mp3",
+      "audioSlow": "audio/b11-m03/b11-m03-l1-slow.mp3",
+      "tts": null,
+      "ttsFrom": "b11-m03-l1",
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Pas de participe après « j'aurai » : c'est un futur simple",
+        "tagEn": "No participle after 'j'aurai': this is a simple future",
+        "whyEn": "After dès que French uses a future tense, so the present j'ai is impossible. Here avoir is the main verb — Marc will have the date — and no past participle follows, so aurai is an ordinary simple future, not a futur antérieur. Compare dès que j'aurai reçu la date, where the participle turns it into a future perfect.",
+        "whyFr": "Après « dès que », le français emploie le futur : le présent « j'ai » est impossible. Ici, « avoir » est le verbe principal — Marc aura la date — et aucun participe passé ne suit : « aurai » est donc un futur simple ordinaire, pas un futur antérieur. Compare avec « dès que j'aurai reçu la date », où le participe change tout.",
+        "moreExamples": [
+          {
+            "fr": "Dès que j'aurai ton numéro, je t'appellerai.",
+            "noteEn": "avoir as the main verb → simple future",
+            "noteFr": "« avoir » verbe principal → futur simple"
+          },
+          {
+            "fr": "Dès que j'aurai reçu ton numéro, je t'appellerai.",
+            "noteEn": "avoir + participle → futur antérieur",
+            "noteFr": "« avoir » + participe → futur antérieur"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-i33",
+      "type": "cloze",
+      "point": "fut-simple",
+      "difficulty": 2,
+      "listeningSet": "b11-m03-l2",
+      "instructionFr": "Écoute l'annonce, puis complète la phrase.",
+      "instructionEn": "Listen to the announcement, then complete the sentence.",
+      "promptFr": "« Les travaux ___ lundi prochain et dureront environ deux semaines. »",
+      "answer": "commenceront",
+      "accepted": [],
+      "audio": "audio/b11-m03/b11-m03-l2.mp3",
+      "audioSlow": "audio/b11-m03/b11-m03-l2-slow.mp3",
+      "tts": null,
+      "ttsFrom": "b11-m03-l2",
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "Sujet pluriel : -ont au futur simple",
+        "tagEn": "Plural subject: -ont in the simple future",
+        "whyEn": "Les travaux is a plural subject, so the ending is -ont: commencer + ont = commenceront. The verb next to it, dureront, has exactly the same ending, which is a useful check when you listen. A written announcement of this kind almost always uses the simple future rather than the near future.",
+        "whyFr": "« Les travaux » est un sujet pluriel : la terminaison est « -ont », commencer + ont = commenceront. Le verbe suivant, « dureront », porte la même terminaison : c'est un bon repère à l'écoute. Dans ce type d'annonce officielle, on emploie presque toujours le futur simple plutôt que le futur proche.",
+        "moreExamples": [
+          {
+            "fr": "Les nouveaux horaires entreront en vigueur en avril.",
+            "noteEn": "-ont for a plural subject",
+            "noteFr": "« -ont » pour un sujet pluriel"
+          },
+          {
+            "fr": "Le chantier commencera lundi.",
+            "noteEn": "singular subject → -a",
+            "noteFr": "sujet singulier → « -a »"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-i34",
+      "type": "cloze",
+      "point": "fut-simple",
+      "difficulty": 2,
+      "listeningSet": "b11-m03-l2",
+      "instructionFr": "Écoute l'annonce, puis complète la phrase.",
+      "instructionEn": "Listen to the announcement, then complete the sentence.",
+      "promptFr": "« Si vous avez des questions, vous ___ venir me voir jeudi matin. »",
+      "answer": "pourrez",
+      "accepted": [
+        "vous pourrez"
+      ],
+      "audio": "audio/b11-m03/b11-m03-l2.mp3",
+      "audioSlow": "audio/b11-m03/b11-m03-l2-slow.mp3",
+      "tts": null,
+      "ttsFrom": "b11-m03-l2",
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "si + présent → futur simple ; pouvoir → pourr-",
+        "tagEn": "si + present → simple future; pouvoir → pourr-",
+        "whyEn": "The si clause stays in the present, si vous avez, and the future goes in the second half. Pouvoir builds its future on pourr-, with a double r, so with vous the form is pourrez. The infinitive venir follows directly, because pouvoir is used here as a modal verb before another verb.",
+        "whyFr": "Après « si », le verbe reste au présent, « si vous avez », et le futur se place dans la deuxième partie. « Pouvoir » forme son futur sur « pourr- », avec deux r : avec « vous », cela donne « pourrez ». L'infinitif « venir » suit directement, car « pouvoir » sert ici de verbe modal devant un autre verbe.",
+        "moreExamples": [
+          {
+            "fr": "Si le dossier est complet, vous pourrez signer tout de suite.",
+            "noteEn": "si + present, then pourrez",
+            "noteFr": "si + présent, puis « pourrez »"
+          },
+          {
+            "fr": "Nous pourrons visiter les locaux vendredi.",
+            "noteEn": "pourr- + ons for nous",
+            "noteFr": "pourr- + ons pour « nous »"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-i35",
+      "type": "cloze",
+      "point": "fut-proche",
+      "difficulty": 1,
+      "listeningSet": "b11-m03-l2",
+      "instructionFr": "Écoute le début de l'annonce, puis complète.",
+      "instructionEn": "Listen to the beginning of the announcement, then complete it.",
+      "promptFr": "« Je vous informe que notre service ___ déménager au deuxième étage. »",
+      "answer": "va",
+      "accepted": [],
+      "audio": "audio/b11-m03/b11-m03-l2.mp3",
+      "audioSlow": "audio/b11-m03/b11-m03-l2-slow.mp3",
+      "tts": null,
+      "ttsFrom": "b11-m03-l2",
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "Un changement déjà décidé et proche → futur proche",
+        "tagEn": "An already-decided, close change → near future",
+        "whyEn": "The move is already planned and starts in a few weeks, so the speaker presents it as a settled fact with aller + infinitive: notre service va déménager. Notre service is singular, hence va. The rest of the announcement then switches to simple futures for the details that follow.",
+        "whyFr": "Le déménagement est déjà décidé et commence dans quelques semaines : l'oratrice le présente comme un fait acquis avec « aller » + infinitif, « notre service va déménager ». « Notre service » est singulier, donc « va ». La suite de l'annonce passe ensuite au futur simple pour les détails.",
+        "moreExamples": [
+          {
+            "fr": "L'entreprise va changer de nom au printemps.",
+            "noteEn": "decided change → futur proche",
+            "noteFr": "changement décidé → futur proche"
+          },
+          {
+            "fr": "L'entreprise changera peut-être de nom un jour.",
+            "noteEn": "uncertain, distant → futur simple",
+            "noteFr": "incertain et lointain → futur simple"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-i36",
+      "type": "translate",
+      "point": "fut-simple",
+      "difficulty": 3,
+      "listeningSet": "b11-m03-l2",
+      "instructionFr": "Écoute l'annonce, puis traduis la phrase en anglais.",
+      "instructionEn": "Listen to the announcement, then translate the sentence into English.",
+      "promptFr": "Traduis en anglais : « Dès que les nouveaux bureaux seront prêts, la direction enverra un message à tout le monde. »",
+      "answer": "As soon as the new offices are ready, management will send a message to everyone.",
+      "accepted": [
+        "As soon as the new offices are ready, the management will send a message to everyone.",
+        "As soon as the new offices are ready, management will send everyone a message.",
+        "Once the new offices are ready, management will send a message to everyone.",
+        "Once the new offices are ready, the management will send a message to everyone."
+      ],
+      "strictAccents": true,
+      "audio": "audio/b11-m03/b11-m03-l2.mp3",
+      "audioSlow": "audio/b11-m03/b11-m03-l2-slow.mp3",
+      "tts": null,
+      "ttsFrom": "b11-m03-l2",
+      "feedback": {
+        "errorClass": "comprehension",
+        "tagFr": "Français : futur après « dès que ». Anglais : présent.",
+        "tagEn": "French: future after 'dès que'. English: present.",
+        "whyEn": "This is the classic trap for English speakers. French requires a future tense after dès que, quand and lorsque — seront, enverra — while English uses a present in the time clause: 'as soon as the new offices are ready'. Only the main clause keeps 'will'. Translating seront as 'will be' here would sound wrong in English.",
+        "whyFr": "C'est le piège classique entre les deux langues. Le français demande un futur après « dès que », « quand » et « lorsque » : « seront », « enverra ». L'anglais, lui, met un présent dans la proposition de temps : « as soon as the new offices are ready ». Seule la proposition principale garde « will ».",
+        "moreExamples": [
+          {
+            "fr": "Quand tu arriveras, appelle-moi.",
+            "noteEn": "French future, English present: 'when you arrive'",
+            "noteFr": "futur en français, présent en anglais"
+          },
+          {
+            "fr": "Lorsque nous connaîtrons la date, nous vous préviendrons.",
+            "noteEn": "future in both halves in French",
+            "noteFr": "futur dans les deux parties en français"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-x01",
+      "type": "mcq",
+      "point": "fut-simple",
+      "difficulty": 2,
+      "instructionFr": "Choisis la forme correcte.",
+      "instructionEn": "Choose the correct form.",
+      "promptFr": "Dès que le budget sera voté, nous ___ recruter deux techniciens.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "pourrons"
+        },
+        {
+          "id": "b",
+          "textFr": "pouvons"
+        },
+        {
+          "id": "c",
+          "textFr": "pouvions"
+        }
+      ],
+      "correctOption": "a",
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Après « dès que », futur simple : pouvoir → pourr-",
+        "tagEn": "After 'dès que', simple future: pouvoir → pourr-",
+        "whyEn": "The first clause is already in the future (sera voté), so the main clause must be in the future too: pourrons, built on the irregular stem pourr-. A present or an imparfait would place the recruitment now or in the past, which contradicts dès que le budget sera voté.",
+        "whyFr": "La première partie est déjà au futur (« sera voté ») : la principale doit l'être aussi. Il faut donc « pourrons », formé sur le radical irrégulier « pourr- ». Un présent ou un imparfait situerait le recrutement maintenant ou dans le passé, ce qui contredit « dès que le budget sera voté ».",
+        "optionWhy": {
+          "b": {
+            "en": "'Pouvons' is the present tense: it says we can do it now, but the budget has not been voted yet.",
+            "fr": "« Pouvons » est un présent : cela signifie que nous le pouvons maintenant, alors que le budget n'est pas encore voté."
+          },
+          "c": {
+            "en": "'Pouvions' is an imparfait, a past tense; the sentence is entirely about what will happen later.",
+            "fr": "« Pouvions » est un imparfait, donc un temps du passé ; or la phrase parle uniquement de l'avenir."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Dès que tu auras ton badge, tu pourras entrer seul.",
+            "noteEn": "future in both halves",
+            "noteFr": "futur dans les deux parties"
+          },
+          {
+            "fr": "Nous pouvons recruter dès maintenant : le budget est voté.",
+            "noteEn": "present: the condition is already met",
+            "noteFr": "présent : la condition est déjà remplie"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-x02",
+      "type": "mcq",
+      "point": "fut-simple",
+      "difficulty": 3,
+      "instructionFr": "Choisis la forme correcte.",
+      "instructionEn": "Choose the correct form.",
+      "promptFr": "Si les ventes augmentent, la direction ___ les salaires en janvier.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "augmentera"
+        },
+        {
+          "id": "b",
+          "textFr": "augmenterait"
+        },
+        {
+          "id": "c",
+          "textFr": "augmenterais"
+        }
+      ],
+      "correctOption": "a",
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "si + présent → futur simple (et non conditionnel)",
+        "tagEn": "si + present → simple future (not conditional)",
+        "whyEn": "When the si clause is in the present, the other clause takes the simple future: si les ventes augmentent, la direction augmentera. The conditional belongs to a different pattern, si + imparfait (si les ventes augmentaient, la direction augmenterait), which presents the situation as hypothetical rather than likely.",
+        "whyFr": "Quand la proposition avec « si » est au présent, l'autre partie se met au futur simple : « si les ventes augmentent, la direction augmentera ». Le conditionnel appartient à une autre structure, « si + imparfait » (« si les ventes augmentaient, la direction augmenterait »), qui présente la situation comme hypothétique.",
+        "optionWhy": {
+          "b": {
+            "en": "'Augmenterait' is a conditional; it would require 'si les ventes augmentaient' in the first clause, not the present.",
+            "fr": "« Augmenterait » est un conditionnel : il faudrait « si les ventes augmentaient » dans la première partie, pas un présent."
+          },
+          "c": {
+            "en": "'Augmenterais' is a conditional with the je/tu ending, so it does not even agree with 'la direction'.",
+            "fr": "« Augmenterais » est un conditionnel avec la terminaison de « je/tu » : il ne s'accorde donc pas avec « la direction »."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Si le client accepte, nous commencerons lundi.",
+            "noteEn": "si + present → simple future",
+            "noteFr": "si + présent → futur simple"
+          },
+          {
+            "fr": "Si les ventes augmentaient, la direction augmenterait les salaires.",
+            "noteEn": "si + imparfait → conditional, a hypothesis",
+            "noteFr": "si + imparfait → conditionnel, une hypothèse"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-x03",
+      "type": "mcq",
+      "point": "fut-proche",
+      "difficulty": 2,
+      "instructionFr": "Choisis la forme correcte.",
+      "instructionEn": "Choose the correct form.",
+      "promptFr": "Ne quittez pas, je ___ vous passer le service technique tout de suite.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "vais"
+        },
+        {
+          "id": "b",
+          "textFr": "irai"
+        },
+        {
+          "id": "c",
+          "textFr": "vas"
+        }
+      ],
+      "correctOption": "a",
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "Futur proche : aller au PRÉSENT + infinitif",
+        "tagEn": "Near future: aller in the PRESENT + infinitive",
+        "whyEn": "Tout de suite makes the action immediate, and the near future is built with aller in the present, not in the future: je vais vous passer. The subject je requires the form vais.",
+        "whyFr": "« Tout de suite » indique une action immédiate, et le futur proche se construit avec « aller » au présent, jamais au futur : « je vais vous passer ». Le sujet « je » impose la forme « vais ».",
+        "optionWhy": {
+          "b": {
+            "en": "'Irai' is the simple future of aller; the near future needs the present of aller, so 'irai vous passer' is impossible.",
+            "fr": "« Irai » est le futur simple d'« aller » : le futur proche demande le présent, donc « irai vous passer » est impossible."
+          },
+          "c": {
+            "en": "'Vas' is the tu form; with the subject je the verb must be 'vais'.",
+            "fr": "« Vas » est la forme de « tu » : avec le sujet « je », il faut « vais »."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Je vais te rappeler dans deux minutes.",
+            "noteEn": "immediate → present of aller",
+            "noteFr": "immédiat → présent d'« aller »"
+          },
+          {
+            "fr": "J'irai voir le service technique demain matin.",
+            "noteEn": "simple future of aller: a real trip, later",
+            "noteFr": "futur simple d'« aller » : un déplacement, plus tard"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-x04",
+      "type": "mcq",
+      "point": "fut-anterieur-rec",
+      "difficulty": 2,
+      "instructionFr": "Lis la phrase et choisis la bonne réponse.",
+      "instructionEn": "Read the sentence and choose the right answer.",
+      "promptFr": "« Quand j'aurai envoyé le devis, je téléphonerai au client. » Quelle action se passe en premier ?",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "envoyer le devis"
+        },
+        {
+          "id": "b",
+          "textFr": "téléphoner au client"
+        },
+        {
+          "id": "c",
+          "textFr": "les deux en même temps"
+        }
+      ],
+      "correctOption": "a",
+      "feedback": {
+        "errorClass": "comprehension",
+        "tagFr": "Le futur antérieur désigne l'action déjà terminée",
+        "tagEn": "The future perfect marks the action already completed",
+        "whyEn": "Aurai envoyé is a futur antérieur, which exists precisely to show that one future action is finished before another. So the quote goes out first, and the call comes afterwards.",
+        "whyFr": "« Aurai envoyé » est un futur antérieur : cette forme sert justement à montrer qu'une action future est terminée avant une autre. Le devis part donc d'abord, et l'appel vient ensuite.",
+        "optionWhy": {
+          "b": {
+            "en": "The call is in the simple future, so it happens after the action marked by the future perfect.",
+            "fr": "L'appel est au futur simple : il a donc lieu après l'action marquée par le futur antérieur."
+          },
+          "c": {
+            "en": "Two simple futures would mean the same moment; here the future perfect deliberately separates them.",
+            "fr": "Deux futurs simples indiqueraient le même moment ; ici, le futur antérieur les sépare volontairement."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Quand j'aurai rangé le bureau, je partirai.",
+            "noteEn": "tidying first, leaving after",
+            "noteFr": "on range d'abord, on part ensuite"
+          },
+          {
+            "fr": "J'enverrai le devis et je téléphonerai au client.",
+            "noteEn": "two simple futures: no order imposed",
+            "noteFr": "deux futurs simples : aucun ordre imposé"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-x05",
+      "type": "mcq",
+      "point": "fut-anterieur-rec",
+      "difficulty": 3,
+      "instructionFr": "Choisis la phrase qui a le même sens.",
+      "instructionEn": "Choose the sentence with the same meaning.",
+      "promptFr": "« Elle aura terminé son rapport avant vendredi. » Que signifie cette phrase ?",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "Le rapport sera fini avant vendredi."
+        },
+        {
+          "id": "b",
+          "textFr": "Elle a fini son rapport vendredi dernier."
+        },
+        {
+          "id": "c",
+          "textFr": "Elle commencera son rapport vendredi."
+        }
+      ],
+      "correctOption": "a",
+      "feedback": {
+        "errorClass": "comprehension",
+        "tagFr": "Futur antérieur : terminé avant un moment futur",
+        "tagEn": "Future perfect: completed before a future moment",
+        "whyEn": "Aura terminé places the end of the work before a future deadline: by Friday, the report will be done. The past participle does not turn the sentence into a past tense — the auxiliary avoir is in the simple future, and that is what fixes the time.",
+        "whyFr": "« Aura terminé » situe la fin du travail avant une échéance future : vendredi, le rapport sera prêt. Le participe passé ne transforme pas la phrase en passé : c'est l'auxiliaire « avoir », au futur simple, qui fixe le moment.",
+        "optionWhy": {
+          "b": {
+            "en": "This is a past event; the original sentence uses 'aura', a future auxiliary, so nothing has happened yet.",
+            "fr": "Cette phrase raconte un fait passé ; or « aura » est un auxiliaire au futur : rien n'a encore eu lieu."
+          },
+          "c": {
+            "en": "The original talks about finishing, not starting, and 'avant vendredi' is a deadline, not a start date.",
+            "fr": "La phrase d'origine parle de la fin du rapport, pas du début, et « avant vendredi » est une échéance, pas une date de départ."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Dans un mois, nous aurons déménagé.",
+            "noteEn": "done before a future point",
+            "noteFr": "terminé avant un moment futur"
+          },
+          {
+            "fr": "Elle a terminé son rapport vendredi dernier.",
+            "noteEn": "passé composé: genuinely finished, in the past",
+            "noteFr": "passé composé : vraiment terminé, dans le passé"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-x06",
+      "type": "vfn",
+      "point": "fut-anterieur-rec",
+      "difficulty": 2,
+      "instructionFr": "Vrai ou faux ?",
+      "instructionEn": "True or false?",
+      "promptFr": "« Quand vous aurez signé le contrat, vous recevrez votre badge. » Vrai ou faux : on reçoit le badge avant de signer.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "Vrai"
+        },
+        {
+          "id": "b",
+          "textFr": "Faux"
+        }
+      ],
+      "correctOption": "b",
+      "feedback": {
+        "errorClass": "comprehension",
+        "tagFr": "Signature d'abord, badge ensuite",
+        "tagEn": "Signature first, badge afterwards",
+        "whyEn": "Aurez signé is a futur antérieur and therefore names the action that is already finished when the other one happens. The badge is handed over only after the contract is signed, so the statement is false.",
+        "whyFr": "« Aurez signé » est un futur antérieur : il désigne l'action déjà terminée au moment de l'autre. Le badge est remis seulement après la signature du contrat : l'affirmation est donc fausse.",
+        "optionWhy": {
+          "a": {
+            "en": "That would reverse the order the future perfect imposes: signing is completed before the badge is given.",
+            "fr": "Ce serait inverser l'ordre imposé par le futur antérieur : la signature est terminée avant la remise du badge."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Quand tu auras payé, tu recevras la facture.",
+            "noteEn": "payment first, invoice after",
+            "noteFr": "on paie d'abord, la facture arrive après"
+          },
+          {
+            "fr": "Vous signerez le contrat et vous recevrez votre badge.",
+            "noteEn": "two simple futures: mere succession",
+            "noteFr": "deux futurs simples : simple succession"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-x07",
+      "type": "vfn",
+      "point": "fut-simple",
+      "difficulty": 2,
+      "instructionFr": "Cette phrase est-elle correcte ?",
+      "instructionEn": "Is this sentence correct?",
+      "promptFr": "« S'il fera beau demain, nous mangerons dehors. » Cette phrase est-elle correcte ?",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "Vrai, elle est correcte"
+        },
+        {
+          "id": "b",
+          "textFr": "Faux, elle est incorrecte"
+        }
+      ],
+      "correctOption": "b",
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Après « si » de condition : présent, jamais futur",
+        "tagEn": "After conditional 'si': present, never future",
+        "whyEn": "French never puts the future tense in a si clause expressing a real condition. The correct sentence is s'il fait beau demain, nous mangerons dehors: present after si, future in the other half.",
+        "whyFr": "En français, on ne met jamais le futur dans une proposition avec « si » de condition. La phrase correcte est : « S'il fait beau demain, nous mangerons dehors. » Présent après « si », futur dans l'autre partie.",
+        "optionWhy": {
+          "a": {
+            "en": "The sentence looks natural in English word for word, but 'si + futur' is impossible in French.",
+            "fr": "La phrase semble naturelle si on traduit mot à mot de l'anglais, mais « si + futur » est impossible en français."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "S'il pleut, la visite sera annulée.",
+            "noteEn": "present after si, future after it",
+            "noteFr": "présent après « si », futur ensuite"
+          },
+          {
+            "fr": "S'il fait beau demain, nous mangerons dehors.",
+            "noteEn": "the corrected version: present after si",
+            "noteFr": "la version corrigée : présent après « si »"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-x08",
+      "type": "mcq",
+      "point": "fut-simple",
+      "difficulty": 2,
+      "instructionFr": "Choisis la forme correcte.",
+      "instructionEn": "Choose the correct form.",
+      "promptFr": "Nous ___ le nouveau catalogue à tous nos clients la semaine prochaine.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "enverrons"
+        },
+        {
+          "id": "b",
+          "textFr": "envoierons"
+        },
+        {
+          "id": "c",
+          "textFr": "envoyerons"
+        }
+      ],
+      "correctOption": "a",
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "envoyer → radical enverr- (double r)",
+        "tagEn": "envoyer → stem enverr- (double r)",
+        "whyEn": "Envoyer is one of the irregular verbs: its future stem is enverr-, with a double r, giving nous enverrons. The infinitive is not used as a stem here, so any form keeping -oy- or -oi- before the ending is wrong.",
+        "whyFr": "« Envoyer » fait partie des verbes irréguliers : son radical du futur est « enverr- », avec deux r, d'où « nous enverrons ». On n'utilise pas l'infinitif comme radical : toute forme qui garde « -oy- » ou « -oi- » devant la terminaison est fautive.",
+        "optionWhy": {
+          "b": {
+            "en": "'Envoierons' keeps the -oi- of the present; the future of envoyer replaces the whole ending with enverr-.",
+            "fr": "« Envoierons » garde le « -oi- » du présent ; au futur, « envoyer » remplace toute la fin par « enverr- »."
+          },
+          "c": {
+            "en": "'Envoyerons' simply adds the ending to the infinitive, which works for regular verbs only.",
+            "fr": "« Envoyerons » ajoute la terminaison à l'infinitif, ce qui ne marche que pour les verbes réguliers."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Je vous enverrai le devis ce soir.",
+            "noteEn": "enverr- + ai for je",
+            "noteFr": "enverr- + ai pour « je »"
+          },
+          {
+            "fr": "Nous envoyons le catalogue chaque année en janvier.",
+            "noteEn": "the present keeps -oy-; only the future uses enverr-",
+            "noteFr": "le présent garde « -oy- » ; seul le futur utilise « enverr- »"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-x09",
+      "type": "cloze",
+      "point": "fut-simple",
+      "difficulty": 1,
+      "instructionFr": "Complète au futur simple avec le même verbe qu'au début de la phrase.",
+      "instructionEn": "Complete in the simple future using the same verb as at the start of the sentence.",
+      "promptFr": "Cette semaine, le magasin ferme à dix-neuf heures ; à partir de juin, il ___ à vingt et une heures.",
+      "answer": "fermera",
+      "accepted": [
+        "il fermera"
+      ],
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "Présent maintenant / futur simple à partir de juin",
+        "tagEn": "Present now / simple future from June",
+        "whyEn": "The two halves are parallel: cette semaine with a present, à partir de juin with a future. Fermer is regular, so the stem is the whole infinitive and the third-person ending is -a: fermera.",
+        "whyFr": "Les deux parties se répondent : « cette semaine » avec un présent, « à partir de juin » avec un futur. « Fermer » est régulier : le radical est l'infinitif entier, et la terminaison de la troisième personne est « -a » : fermera.",
+        "moreExamples": [
+          {
+            "fr": "Aujourd'hui la cantine ouvre à midi ; en septembre, elle ouvrira à onze heures trente.",
+            "noteEn": "present then future, same verb",
+            "noteFr": "présent puis futur, même verbe"
+          },
+          {
+            "fr": "En juillet, le magasin fermera pendant deux semaines.",
+            "noteEn": "same future form, fresh context",
+            "noteFr": "même forme du futur, autre contexte"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-x10",
+      "type": "cloze",
+      "point": "fut-simple",
+      "difficulty": 2,
+      "spiral": [
+        "pc-vs-imp"
+      ],
+      "instructionFr": "Complète au futur simple avec le verbe déjà employé dans la phrase.",
+      "instructionEn": "Complete in the simple future using the verb already used in the sentence.",
+      "promptFr": "L'an dernier, la réunion a eu lieu à Paris ; cette année, elle ___ lieu à Lyon.",
+      "answer": "aura",
+      "accepted": [
+        "elle aura"
+      ],
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "avoir lieu : « avoir » au futur → aura",
+        "tagEn": "avoir lieu: 'avoir' in the future → aura",
+        "whyEn": "The fixed expression avoir lieu means 'to take place'. In the first half it appears in the passé composé, a eu lieu, for a completed past event; in the second half the moment is still to come, so avoir goes into the simple future with the irregular stem aur-: aura lieu.",
+        "whyFr": "L'expression figée « avoir lieu » signifie « se dérouler ». Dans la première partie, elle est au passé composé, « a eu lieu », pour un fait passé et terminé ; dans la seconde, le moment est à venir, donc « avoir » passe au futur simple, avec le radical « aur- » : aura lieu.",
+        "moreExamples": [
+          {
+            "fr": "Le salon aura lieu en mars, comme l'an dernier.",
+            "noteEn": "future of the fixed expression",
+            "noteFr": "futur de l'expression figée"
+          },
+          {
+            "fr": "La formation a lieu tous les mardis matin.",
+            "noteEn": "present for a repeated arrangement",
+            "noteFr": "présent pour un fait répété"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-x11",
+      "type": "cloze",
+      "point": "fut-simple",
+      "difficulty": 2,
+      "instructionFr": "Complète au futur simple avec le verbe « être ».",
+      "instructionEn": "Complete in the simple future with the verb 'être'.",
+      "promptFr": "Tu es fatigué aujourd'hui, mais après quelques jours de repos tu ___ en pleine forme.",
+      "answer": "seras",
+      "accepted": [
+        "tu seras"
+      ],
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "être → ser- ; terminaison -as pour « tu »",
+        "tagEn": "être → ser-; ending -as for 'tu'",
+        "whyEn": "The sentence contrasts a present state (tu es fatigué aujourd'hui) with a later one. Être uses the stem ser-, and the tu ending is -as, so the form is seras.",
+        "whyFr": "La phrase oppose un état présent (« tu es fatigué aujourd'hui ») à un état plus tard. « Être » utilise le radical « ser- », et la terminaison de « tu » est « -as » : seras.",
+        "moreExamples": [
+          {
+            "fr": "Dans deux mois, vous serez complètement autonome.",
+            "noteEn": "ser- + ez for vous",
+            "noteFr": "ser- + ez pour « vous »"
+          },
+          {
+            "fr": "Elle est stagiaire aujourd'hui ; elle sera titulaire en juin.",
+            "noteEn": "present state against future state",
+            "noteFr": "état présent contre état futur"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-x12",
+      "type": "clozeLemma",
+      "point": "fut-simple",
+      "difficulty": 2,
+      "instructionFr": "Complète avec le verbe entre parenthèses au futur simple.",
+      "instructionEn": "Complete with the verb in brackets in the simple future.",
+      "promptFr": "Le mois prochain, nous (faire) ___ le point sur tes objectifs.",
+      "lemma": "faire",
+      "answer": "ferons",
+      "accepted": [
+        "nous ferons"
+      ],
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "faire → radical fer- au futur simple",
+        "tagEn": "faire → stem fer- in the simple future",
+        "whyEn": "Faire has the irregular stem fer-. With nous the ending is -ons, giving ferons. Do not build the form on the infinitive: faireons does not exist.",
+        "whyFr": "« Faire » a le radical irrégulier « fer- ». Avec « nous », la terminaison est « -ons » : ferons. Il ne faut pas partir de l'infinitif : « faireons » n'existe pas.",
+        "moreExamples": [
+          {
+            "fr": "Je ferai le bilan avec toi vendredi.",
+            "noteEn": "fer- + ai for je",
+            "noteFr": "fer- + ai pour « je »"
+          },
+          {
+            "fr": "Nous faisons le point tous les lundis.",
+            "noteEn": "present stem fais-, not the future stem fer-",
+            "noteFr": "radical du présent « fais- », pas « fer- »"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-x13",
+      "type": "clozeLemma",
+      "point": "fut-simple",
+      "difficulty": 2,
+      "instructionFr": "Complète avec le verbe entre parenthèses au futur simple.",
+      "instructionEn": "Complete with the verb in brackets in the simple future.",
+      "promptFr": "Quand il (venir) ___ à Paris, il logera chez son frère.",
+      "lemma": "venir",
+      "answer": "viendra",
+      "accepted": [
+        "il viendra"
+      ],
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "Après « quand », futur simple ; venir → viendr-",
+        "tagEn": "After 'quand', simple future; venir → viendr-",
+        "whyEn": "French uses a future after quand when the clause refers to the future, unlike English. Venir has the irregular stem viendr-, so with il the form is viendra.",
+        "whyFr": "Après « quand », le français emploie le futur quand la phrase parle de l'avenir, contrairement à l'anglais. « Venir » a le radical irrégulier « viendr- » : avec « il », cela donne « viendra ».",
+        "moreExamples": [
+          {
+            "fr": "Quand tu viendras au bureau, apporte ton badge.",
+            "noteEn": "viendr- + as for tu",
+            "noteFr": "viendr- + as pour « tu »"
+          },
+          {
+            "fr": "Quand il vient à Paris, il loge chez son frère.",
+            "noteEn": "present in both halves = a habit, not a plan",
+            "noteFr": "présent dans les deux parties = une habitude"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-x14",
+      "type": "transform",
+      "point": "fut-simple",
+      "difficulty": 2,
+      "instructionFr": "Réécris la phrase au futur simple.",
+      "instructionEn": "Rewrite the sentence in the simple future.",
+      "promptFr": "Réécris : « Nous allons organiser une réunion jeudi. »",
+      "keyword": "organiserons",
+      "answer": "Nous organiserons une réunion jeudi.",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Un seul verbe au futur simple : organiser + ons",
+        "tagEn": "One verb only in the simple future: organiser + ons",
+        "whyEn": "The near future uses two verbs, allons organiser; the simple future uses one, built on the infinitive with the nous ending: organiserons. The meeting stays on Thursday, but the announcement sounds more neutral and more formal.",
+        "whyFr": "Le futur proche utilise deux verbes, « allons organiser » ; le futur simple n'en garde qu'un, formé sur l'infinitif avec la terminaison de « nous » : organiserons. La réunion reste jeudi, mais l'annonce devient plus neutre et plus formelle.",
+        "moreExamples": [
+          {
+            "fr": "Nous allons publier l'offre. → Nous publierons l'offre.",
+            "noteEn": "same change of form",
+            "noteFr": "même changement de forme"
+          },
+          {
+            "fr": "Nous allons organiser une réunion : la salle est déjà réservée.",
+            "noteEn": "futur proche when the decision is visible",
+            "noteFr": "futur proche quand la décision est visible"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-x15",
+      "type": "transform",
+      "point": "fut-proche",
+      "difficulty": 2,
+      "instructionFr": "Réécris la phrase au futur proche.",
+      "instructionEn": "Rewrite the sentence in the near future.",
+      "promptFr": "Réécris : « Je téléphonerai au client dans cinq minutes. »",
+      "keyword": "vais téléphoner",
+      "answer": "Je vais téléphoner au client dans cinq minutes.",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Futur simple → futur proche : vais + infinitif",
+        "tagEn": "Simple future → near future: vais + infinitive",
+        "whyEn": "Put aller in the present and restore the infinitive: téléphonerai becomes vais téléphoner. With dans cinq minutes the near future is in fact the more natural choice, because the action is imminent.",
+        "whyFr": "On met « aller » au présent et on rend au verbe son infinitif : « téléphonerai » devient « vais téléphoner ». Avec « dans cinq minutes », le futur proche est d'ailleurs plus naturel, car l'action est imminente.",
+        "moreExamples": [
+          {
+            "fr": "Je partirai bientôt. → Je vais partir bientôt.",
+            "noteEn": "same transformation",
+            "noteFr": "même transformation"
+          },
+          {
+            "fr": "Je téléphonerai au client la semaine prochaine.",
+            "noteEn": "a distant date keeps the simple future",
+            "noteFr": "une date lointaine garde le futur simple"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-x16",
+      "type": "errorCorrect",
+      "point": "fut-simple",
+      "difficulty": 2,
+      "instructionFr": "Trouve le mot incorrect et corrige-le.",
+      "instructionEn": "Find the incorrect word and correct it.",
+      "promptFr": "Corrige : « S'il pleuvra demain, nous annulerons la visite du chantier. »",
+      "errorSpan": "pleuvra",
+      "fix": "pleut",
+      "fixAccepted": [
+        "il pleut"
+      ],
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Pas de futur après « si » de condition",
+        "tagEn": "No future tense after conditional 'si'",
+        "whyEn": "The si clause keeps the present: s'il pleut. The future stays where it belongs, in the result clause, nous annulerons. Note the elision s'il, which happens only before il and ils.",
+        "whyFr": "La proposition avec « si » garde le présent : « s'il pleut ». Le futur reste dans l'autre partie, « nous annulerons ». Remarque l'élision « s'il », qui se fait uniquement devant « il » et « ils ».",
+        "moreExamples": [
+          {
+            "fr": "Si le camion arrive en retard, nous préviendrons le client.",
+            "noteEn": "present after si",
+            "noteFr": "présent après « si »"
+          },
+          {
+            "fr": "Il pleuvra sans doute demain après-midi.",
+            "noteEn": "the future is fine outside a si clause",
+            "noteFr": "le futur est correct hors d'une proposition avec « si »"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-x17",
+      "type": "dictation",
+      "point": "fut-simple",
+      "difficulty": 2,
+      "instructionFr": "Écoute et écris la phrase que tu entends.",
+      "instructionEn": "Listen and write down the sentence you hear.",
+      "promptFr": "Écoute l'enregistrement, puis écris la phrase complète.",
+      "answer": "Le mois prochain, nous déménagerons à Toulouse et tout ira mieux.",
+      "accepted": [],
+      "strictAccents": true,
+      "homophoneStrict": true,
+      "audio": "audio/b11-m03/b11-m03-x17.mp3",
+      "audioSlow": "audio/b11-m03/b11-m03-x17-slow.mp3",
+      "tts": {
+        "text": "Le mois prochain, nous déménagerons à Toulouse et tout ira mieux.",
+        "voice": "denise",
+        "slow": true
+      },
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "déménagerons (régulier) et ira (aller → ir-)",
+        "tagEn": "déménagerons (regular) and ira (aller → ir-)",
+        "whyEn": "Déménager is regular, so the whole infinitive serves as the stem: déménager + ons. Aller is irregular and reduces to ir-, giving ira. Keep the accent on à Toulouse: without it, a would be the verb avoir.",
+        "whyFr": "« Déménager » est régulier : l'infinitif entier sert de radical, déménager + ons. « Aller » est irrégulier et se réduit à « ir- », d'où « ira ». Garde l'accent de « à Toulouse » : sans accent, « a » serait le verbe « avoir ».",
+        "moreExamples": [
+          {
+            "fr": "Tout ira bien, ne t'inquiète pas.",
+            "noteEn": "ir- + a, very frequent phrase",
+            "noteFr": "ir- + a, expression très fréquente"
+          },
+          {
+            "fr": "Nous déménagions souvent quand j'étais enfant.",
+            "noteEn": "-ions = imparfait, a past habit",
+            "noteFr": "« -ions » = imparfait, une habitude passée"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-x18",
+      "type": "translate",
+      "point": "fut-simple",
+      "difficulty": 3,
+      "instructionFr": "Traduis la phrase en français, en employant le futur simple.",
+      "instructionEn": "Translate the sentence into French, using the simple future.",
+      "promptFr": "Traduis en français : « Next year I will work in a bigger office. »",
+      "answer": "L'année prochaine, je travaillerai dans un bureau plus grand.",
+      "accepted": [
+        "L'an prochain, je travaillerai dans un bureau plus grand.",
+        "L'année prochaine, je travaillerai dans un plus grand bureau.",
+        "L'an prochain, je travaillerai dans un plus grand bureau."
+      ],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "will + verbe → futur simple en un seul mot",
+        "tagEn": "will + verb → one-word simple future",
+        "whyEn": "English builds the future with an auxiliary, will work; French does not — it conjugates the verb itself: travailler + ai = travaillerai. There is no word for 'will'. The comparative goes after the noun here: un bureau plus grand.",
+        "whyFr": "L'anglais construit le futur avec un auxiliaire, « will work ». Le français, lui, conjugue directement le verbe : travailler + ai = travaillerai. Aucun mot ne traduit « will ». Le comparatif se place ici après le nom : « un bureau plus grand ».",
+        "moreExamples": [
+          {
+            "fr": "Je changerai d'entreprise l'année prochaine.",
+            "noteEn": "one word, no auxiliary",
+            "noteFr": "un seul mot, sans auxiliaire"
+          },
+          {
+            "fr": "Je travaille dans un petit bureau en ce moment.",
+            "noteEn": "English 'I work' becomes a French present",
+            "noteFr": "« I work » devient un présent en français"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-x19",
+      "type": "cloze",
+      "point": "fut-proche",
+      "difficulty": 2,
+      "instructionFr": "Écoute le dialogue, puis complète la première question de Claire.",
+      "instructionEn": "Listen to the dialogue, then complete Claire's first question.",
+      "promptFr": "Claire : « Alors Marc, c'est décidé ? Tu ___ accepter le poste à Nantes ? »",
+      "answer": "vas",
+      "accepted": [
+        "tu vas"
+      ],
+      "audio": "audio/b11-m03/b11-m03-l1.mp3",
+      "audioSlow": "audio/b11-m03/b11-m03-l1-slow.mp3",
+      "tts": null,
+      "ttsFrom": "b11-m03-l1",
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "c'est décidé → futur proche : tu vas + infinitif",
+        "tagEn": "c'est décidé → near future: tu vas + infinitive",
+        "whyEn": "C'est décidé signals a choice that is already made, which is exactly what the near future expresses. With the subject tu, aller takes the form vas, followed directly by the infinitive accepter.",
+        "whyFr": "« C'est décidé » signale un choix déjà fait, et c'est précisément le sens du futur proche. Avec le sujet « tu », « aller » prend la forme « vas », suivie directement de l'infinitif « accepter ».",
+        "moreExamples": [
+          {
+            "fr": "C'est décidé, je vais changer de service.",
+            "noteEn": "settled decision → futur proche",
+            "noteFr": "décision arrêtée → futur proche"
+          },
+          {
+            "fr": "Tu accepteras leur offre ?",
+            "noteEn": "simple future: more distant, more formal",
+            "noteFr": "futur simple : plus lointain, plus formel"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-x20",
+      "type": "cloze",
+      "point": "fut-simple",
+      "difficulty": 2,
+      "instructionFr": "Écoute l'annonce, puis complète la phrase.",
+      "instructionEn": "Listen to the announcement, then complete the sentence.",
+      "promptFr": "« Pendant cette période, vous ___ depuis chez vous. »",
+      "answer": "travaillerez",
+      "accepted": [
+        "vous travaillerez"
+      ],
+      "audio": "audio/b11-m03/b11-m03-l2.mp3",
+      "audioSlow": "audio/b11-m03/b11-m03-l2-slow.mp3",
+      "tts": null,
+      "ttsFrom": "b11-m03-l2",
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "« vous » au futur simple : terminaison -ez",
+        "tagEn": "'vous' in the simple future: ending -ez",
+        "whyEn": "The announcement addresses the staff as vous, so the ending is -ez: travailler + ez = travaillerez. Careful when writing it down: -ez is the future ending, while -er would be an infinitive, which cannot follow a subject pronoun on its own.",
+        "whyFr": "L'annonce s'adresse aux salariés avec « vous » : la terminaison est « -ez », travailler + ez = travaillerez. Attention à l'écrit : « -ez » est la terminaison du futur, alors que « -er » serait un infinitif, impossible juste après un pronom sujet.",
+        "moreExamples": [
+          {
+            "fr": "Vous recevrez le plan par courriel.",
+            "noteEn": "-ez ending for vous",
+            "noteFr": "terminaison « -ez » pour « vous »"
+          },
+          {
+            "fr": "Vous travaillez déjà depuis chez vous le vendredi.",
+            "noteEn": "present -ez for a current arrangement",
+            "noteFr": "présent en « -ez » pour une situation actuelle"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-x21",
+      "type": "mcq",
+      "point": "fut-simple",
+      "difficulty": 2,
+      "instructionFr": "Choisis la forme correcte.",
+      "instructionEn": "Choose the correct form.",
+      "promptFr": "Quand tu auras lu le dossier, tu ___ quoi répondre au client.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "sauras"
+        },
+        {
+          "id": "b",
+          "textFr": "savais"
+        },
+        {
+          "id": "c",
+          "textFr": "sais"
+        }
+      ],
+      "correctOption": "a",
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Après « quand » + futur antérieur, futur simple : savoir → saur-",
+        "tagEn": "After 'quand' + future perfect, simple future: savoir → saur-",
+        "whyEn": "The first clause is a futur antérieur (auras lu), so everything in the sentence is still ahead of us; the main clause therefore takes the simple future. Savoir has the irregular stem saur-, giving sauras with the tu ending.",
+        "whyFr": "La première partie est au futur antérieur (« auras lu ») : tout se situe donc dans l'avenir, et la principale se met au futur simple. « Savoir » a le radical irrégulier « saur- », d'où « sauras » avec la terminaison de « tu ».",
+        "optionWhy": {
+          "b": {
+            "en": "'Savais' is an imparfait, a past tense, which cannot follow a clause set in the future.",
+            "fr": "« Savais » est un imparfait, donc un passé : il ne peut pas suivre une proposition située dans l'avenir."
+          },
+          "c": {
+            "en": "'Sais' is the present: it would mean you already know now, before reading the file.",
+            "fr": "« Sais » est un présent : cela voudrait dire que tu sais déjà maintenant, avant d'avoir lu le dossier."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Quand tu auras vu le contrat, tu sauras quoi faire.",
+            "noteEn": "future perfect then simple future",
+            "noteFr": "futur antérieur puis futur simple"
+          },
+          {
+            "fr": "Tu sais déjà quoi répondre au client ?",
+            "noteEn": "present: you know it now",
+            "noteFr": "présent : tu le sais déjà maintenant"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-x22",
+      "type": "mcq",
+      "point": "fut-simple",
+      "difficulty": 3,
+      "instructionFr": "Choisis la forme correcte.",
+      "instructionEn": "Choose the correct form.",
+      "promptFr": "Si le client accepte notre devis, nous ___ le chantier en avril.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "commencerons"
+        },
+        {
+          "id": "b",
+          "textFr": "commencerions"
+        },
+        {
+          "id": "c",
+          "textFr": "commencions"
+        }
+      ],
+      "correctOption": "a",
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "si + présent → futur simple (et non conditionnel)",
+        "tagEn": "si + present → simple future (not conditional)",
+        "whyEn": "The si clause is in the present (accepte), which is the pattern of a likely condition; the other clause must therefore be a simple future: commencerons. The conditional would need si + imparfait, si le client acceptait, and would make the whole thing hypothetical.",
+        "whyFr": "La proposition avec « si » est au présent (« accepte ») : c'est le schéma d'une condition probable, et l'autre partie doit être au futur simple, « commencerons ». Le conditionnel demanderait « si le client acceptait » et rendrait la phrase hypothétique.",
+        "optionWhy": {
+          "b": {
+            "en": "'Commencerions' is a conditional; it needs 'si le client acceptait', not the present.",
+            "fr": "« Commencerions » est un conditionnel : il demande « si le client acceptait », pas un présent."
+          },
+          "c": {
+            "en": "'Commencions' is an imparfait, a past tense, and cannot announce work starting in April.",
+            "fr": "« Commencions » est un imparfait, un temps du passé : il ne peut pas annoncer un chantier en avril."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Si tu signes aujourd'hui, nous livrerons avant Noël.",
+            "noteEn": "si + present → simple future",
+            "noteFr": "si + présent → futur simple"
+          },
+          {
+            "fr": "Si le client acceptait, nous commencerions en avril.",
+            "noteEn": "si + imparfait → conditional",
+            "noteFr": "si + imparfait → conditionnel"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-x23",
+      "type": "mcq",
+      "point": "fut-proche",
+      "difficulty": 2,
+      "instructionFr": "Choisis la forme correcte.",
+      "instructionEn": "Choose the correct form.",
+      "promptFr": "Attention, les cartons ___ tomber de l'étagère !",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "vont"
+        },
+        {
+          "id": "b",
+          "textFr": "iront"
+        },
+        {
+          "id": "c",
+          "textFr": "va"
+        }
+      ],
+      "correctOption": "a",
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "Danger immédiat + sujet pluriel → ils vont + infinitif",
+        "tagEn": "Immediate danger + plural subject → ils vont + infinitive",
+        "whyEn": "The warning describes something about to happen right now, so the near future is required, built with the present of aller. Les cartons is plural, so the form is vont, followed by the bare infinitive tomber.",
+        "whyFr": "L'avertissement décrit une action sur le point de se produire : il faut donc le futur proche, construit avec le présent d'« aller ». « Les cartons » est pluriel, d'où « vont », suivi de l'infinitif « tomber ».",
+        "optionWhy": {
+          "b": {
+            "en": "'Iront' is the simple future of aller; the near future needs the present, and this is happening now.",
+            "fr": "« Iront » est le futur simple d'« aller » : le futur proche demande le présent, et la scène se passe maintenant."
+          },
+          "c": {
+            "en": "'Va' is singular; the subject 'les cartons' is plural and requires 'vont'.",
+            "fr": "« Va » est au singulier ; le sujet « les cartons » est pluriel et demande « vont »."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Vite, les portes vont se fermer !",
+            "noteEn": "imminent → present of aller",
+            "noteFr": "imminent → présent d'« aller »"
+          },
+          {
+            "fr": "Les cartons tomberont si tu les empiles comme ça.",
+            "noteEn": "simple future: a prediction, not a warning",
+            "noteFr": "futur simple : une prévision, pas une alerte"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-x24",
+      "type": "mcq",
+      "point": "fut-anterieur-rec",
+      "difficulty": 2,
+      "instructionFr": "Lis la phrase et choisis la bonne réponse.",
+      "instructionEn": "Read the sentence and choose the right answer.",
+      "promptFr": "« Nous partirons dès que nous aurons rangé l'atelier. » Quelle action se passe en premier ?",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "partir du bureau"
+        },
+        {
+          "id": "b",
+          "textFr": "ranger l'atelier"
+        },
+        {
+          "id": "c",
+          "textFr": "les deux en même temps"
+        }
+      ],
+      "correctOption": "b",
+      "feedback": {
+        "errorClass": "comprehension",
+        "tagFr": "Le futur antérieur vient avant, même s'il est écrit après",
+        "tagEn": "The future perfect comes first, even when it is written second",
+        "whyEn": "Aurons rangé is a futur antérieur, so the tidying up is finished before the other action happens. Its position at the end of the sentence changes nothing: it is the tense, not the word order, that fixes the sequence.",
+        "whyFr": "« Aurons rangé » est un futur antérieur : le rangement est terminé avant l'autre action. Sa place à la fin de la phrase ne change rien : c'est le temps du verbe, et non l'ordre des mots, qui fixe la chronologie.",
+        "optionWhy": {
+          "a": {
+            "en": "'Partirons' is a simple future, so leaving happens after the action marked by the future perfect.",
+            "fr": "« Partirons » est un futur simple : le départ a donc lieu après l'action marquée par le futur antérieur."
+          },
+          "c": {
+            "en": "Two simple futures would put both actions at the same moment; the future perfect exists to separate them.",
+            "fr": "Deux futurs simples placeraient les deux actions au même moment ; le futur antérieur sert justement à les séparer."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Je te rejoindrai dès que j'aurai fermé le magasin.",
+            "noteEn": "closing first, joining after",
+            "noteFr": "on ferme d'abord, on rejoint ensuite"
+          },
+          {
+            "fr": "Nous rangerons l'atelier et nous partirons.",
+            "noteEn": "two simple futures: no order imposed",
+            "noteFr": "deux futurs simples : aucun ordre imposé"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-x25",
+      "type": "mcq",
+      "point": "fut-anterieur-rec",
+      "difficulty": 3,
+      "instructionFr": "Choisis la phrase qui a le même sens.",
+      "instructionEn": "Choose the sentence with the same meaning.",
+      "promptFr": "« Dans deux ans, il aura fini ses études. » Que signifie cette phrase ?",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "Il a terminé ses études il y a deux ans."
+        },
+        {
+          "id": "b",
+          "textFr": "Ses études seront terminées dans deux ans."
+        },
+        {
+          "id": "c",
+          "textFr": "Il commencera ses études dans deux ans."
+        }
+      ],
+      "correctOption": "b",
+      "feedback": {
+        "errorClass": "comprehension",
+        "tagFr": "Futur antérieur : ce sera fini à ce moment-là",
+        "tagEn": "Future perfect: it will be over by then",
+        "whyEn": "Aura fini looks backwards from a future point: two years from now, the studies will already be behind him. The auxiliary avoir is in the simple future, which is what places the whole thing ahead of us, not in the past.",
+        "whyFr": "« Aura fini » regarde en arrière depuis un moment futur : dans deux ans, les études seront déjà derrière lui. C'est l'auxiliaire « avoir », au futur simple, qui situe toute la phrase dans l'avenir et non dans le passé.",
+        "optionWhy": {
+          "a": {
+            "en": "'Il y a deux ans' points to the past, but 'aura' is a future auxiliary: nothing is finished yet.",
+            "fr": "« Il y a deux ans » renvoie au passé, alors que « aura » est un auxiliaire au futur : rien n'est encore terminé."
+          },
+          "c": {
+            "en": "The sentence is about finishing, not starting; 'dans deux ans' is the deadline, not the beginning.",
+            "fr": "La phrase parle de la fin des études, pas du début ; « dans deux ans » est l'échéance, pas le commencement."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Dans six mois, nous aurons remboursé le prêt.",
+            "noteEn": "done by a future date",
+            "noteFr": "terminé à une date future"
+          },
+          {
+            "fr": "Il finira ses études dans deux ans.",
+            "noteEn": "simple future: the end happens at that moment",
+            "noteFr": "futur simple : la fin arrive à ce moment-là"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-x26",
+      "type": "vfn",
+      "point": "fut-anterieur-rec",
+      "difficulty": 2,
+      "instructionFr": "Vrai ou faux ?",
+      "instructionEn": "True or false?",
+      "promptFr": "« Dès qu'ils auront terminé la formation, ils travailleront seuls. » Vrai ou faux : ils travailleront seuls après la fin de la formation.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "Vrai"
+        },
+        {
+          "id": "b",
+          "textFr": "Faux"
+        }
+      ],
+      "correctOption": "a",
+      "feedback": {
+        "errorClass": "comprehension",
+        "tagFr": "Formation d'abord, travail en autonomie ensuite",
+        "tagEn": "Training first, working alone afterwards",
+        "whyEn": "Auront terminé is a futur antérieur, so the training is over before the second action starts. The statement matches the sentence exactly, so it is true.",
+        "whyFr": "« Auront terminé » est un futur antérieur : la formation est finie avant le début de la seconde action. L'affirmation correspond donc exactement à la phrase : elle est vraie.",
+        "optionWhy": {
+          "b": {
+            "en": "Saying it is false would reverse the order that the future perfect makes explicit.",
+            "fr": "Répondre « faux » reviendrait à inverser l'ordre que le futur antérieur exprime clairement."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Dès que j'aurai fini le stage, je postulerai ailleurs.",
+            "noteEn": "internship first, applications after",
+            "noteFr": "le stage d'abord, les candidatures ensuite"
+          },
+          {
+            "fr": "Ils termineront la formation et travailleront seuls.",
+            "noteEn": "two simple futures: mere succession",
+            "noteFr": "deux futurs simples : simple succession"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-x27",
+      "type": "vfn",
+      "point": "fut-simple",
+      "difficulty": 2,
+      "instructionFr": "Cette phrase est-elle correcte ?",
+      "instructionEn": "Is this sentence correct?",
+      "promptFr": "« Si vous acceptez notre offre, nous commencerons lundi. » Cette phrase est-elle correcte ?",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "Vrai, elle est correcte"
+        },
+        {
+          "id": "b",
+          "textFr": "Faux, elle est incorrecte"
+        }
+      ],
+      "correctOption": "a",
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "si + présent, puis futur simple : schéma correct",
+        "tagEn": "si + present, then simple future: correct pattern",
+        "whyEn": "This is exactly the pattern French requires: present after si (vous acceptez), simple future in the other clause (nous commencerons). Nothing needs changing.",
+        "whyFr": "C'est exactement le schéma qu'exige le français : présent après « si » (« vous acceptez »), futur simple dans l'autre partie (« nous commencerons »). Il n'y a rien à corriger.",
+        "optionWhy": {
+          "b": {
+            "en": "Nothing is wrong here: the mistake to look out for is 'si vous accepterez', which is not the case.",
+            "fr": "Il n'y a aucune faute : l'erreur à surveiller serait « si vous accepterez », ce qui n'est pas le cas ici."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Si tu es d'accord, je préviendrai l'équipe.",
+            "noteEn": "same correct pattern",
+            "noteFr": "même schéma correct"
+          },
+          {
+            "fr": "Si vous acceptiez notre offre, nous commencerions lundi.",
+            "noteEn": "the other correct pattern: imparfait + conditional",
+            "noteFr": "l'autre schéma correct : imparfait + conditionnel"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-x28",
+      "type": "mcq",
+      "point": "fut-simple",
+      "difficulty": 2,
+      "instructionFr": "Choisis la forme correcte.",
+      "instructionEn": "Choose the correct form.",
+      "promptFr": "Est-ce que tu ___ à la réunion de lundi prochain ?",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "viendras"
+        },
+        {
+          "id": "b",
+          "textFr": "veniras"
+        },
+        {
+          "id": "c",
+          "textFr": "venais"
+        }
+      ],
+      "correctOption": "a",
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "venir → radical viendr- au futur simple",
+        "tagEn": "venir → stem viendr- in the simple future",
+        "whyEn": "Venir does not use its infinitive as a future stem: the stem is viendr-, so with tu the form is viendras. Lundi prochain places the meeting in the future, which rules out any past tense.",
+        "whyFr": "« Venir » n'utilise pas son infinitif comme radical du futur : le radical est « viendr- », d'où « viendras » avec « tu ». « Lundi prochain » situe la réunion dans l'avenir, ce qui exclut tout temps du passé.",
+        "optionWhy": {
+          "b": {
+            "en": "'Veniras' builds the future on the infinitive, which only works for regular verbs; venir is irregular.",
+            "fr": "« Veniras » forme le futur sur l'infinitif, ce qui ne fonctionne que pour les verbes réguliers ; « venir » est irrégulier."
+          },
+          "c": {
+            "en": "'Venais' is an imparfait and describes the past, not a meeting next Monday.",
+            "fr": "« Venais » est un imparfait et décrit le passé, pas une réunion de lundi prochain."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Ils viendront signer mardi matin.",
+            "noteEn": "viendr- + ont for ils",
+            "noteFr": "viendr- + ont pour « ils »"
+          },
+          {
+            "fr": "Tu viens à la réunion tous les lundis ?",
+            "noteEn": "present of venir, no viendr- stem",
+            "noteFr": "présent de « venir », sans le radical « viendr- »"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-x29",
+      "type": "cloze",
+      "point": "fut-simple",
+      "difficulty": 1,
+      "instructionFr": "Complète au futur simple avec le même verbe qu'au début de la phrase.",
+      "instructionEn": "Complete in the simple future using the same verb as at the start of the sentence.",
+      "promptFr": "Cette année, la formation dure trois mois ; l'année prochaine, elle ___ six mois.",
+      "answer": "durera",
+      "accepted": [
+        "elle durera"
+      ],
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "Présent cette année / futur simple l'année prochaine",
+        "tagEn": "Present this year / simple future next year",
+        "whyEn": "The two halves are parallel: cette année with the present dure, l'année prochaine with the future. Durer is regular, so the stem is the full infinitive and the elle ending is -a: durera.",
+        "whyFr": "Les deux parties se répondent : « cette année » avec le présent « dure », « l'année prochaine » avec le futur. « Durer » est régulier : le radical est l'infinitif entier et la terminaison de « elle » est « -a » : durera.",
+        "moreExamples": [
+          {
+            "fr": "Le stage dure un mois ; l'an prochain, il durera deux mois.",
+            "noteEn": "present then future, same verb",
+            "noteFr": "présent puis futur, même verbe"
+          },
+          {
+            "fr": "Le contrat durera deux ans.",
+            "noteEn": "same regular future, fresh context",
+            "noteFr": "même futur régulier, autre contexte"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-x30",
+      "type": "cloze",
+      "point": "fut-simple",
+      "difficulty": 2,
+      "spiral": [
+        "pc-vs-imp"
+      ],
+      "instructionFr": "Complète au futur simple avec le verbe déjà employé dans la phrase.",
+      "instructionEn": "Complete in the simple future using the verb already used in the sentence.",
+      "promptFr": "La semaine dernière, le train est arrivé avec une heure de retard ; demain, j'espère qu'il ___ à l'heure.",
+      "answer": "arrivera",
+      "accepted": [
+        "il arrivera"
+      ],
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "Passé composé pour le fait passé, futur simple pour demain",
+        "tagEn": "Passé composé for the past event, simple future for tomorrow",
+        "whyEn": "Est arrivé is a passé composé reporting one completed event last week. Demain moves the sentence forward, so the same verb reappears in the simple future: arriver + a = arrivera. After j'espère que French uses the future quite naturally.",
+        "whyFr": "« Est arrivé » est un passé composé : un fait terminé, la semaine dernière. « Demain » déplace la phrase vers l'avenir, et le même verbe revient au futur simple : arriver + a = arrivera. Après « j'espère que », le futur est tout à fait naturel.",
+        "moreExamples": [
+          {
+            "fr": "Hier, la livraison est arrivée en retard ; demain, elle arrivera à l'heure.",
+            "noteEn": "past event then future plan",
+            "noteFr": "fait passé puis projet futur"
+          },
+          {
+            "fr": "Cette année-là, le train arrivait toujours en retard.",
+            "noteEn": "imparfait: a repeated past situation",
+            "noteFr": "imparfait : une situation passée répétée"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-x31",
+      "type": "cloze",
+      "point": "fut-simple",
+      "difficulty": 2,
+      "instructionFr": "Complète au futur simple avec le verbe « être ».",
+      "instructionEn": "Complete in the simple future with the verb 'être'.",
+      "promptFr": "Aujourd'hui, Julien est stagiaire ; dans deux ans, il ___ chef de projet.",
+      "answer": "sera",
+      "accepted": [
+        "il sera"
+      ],
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "être → ser- ; terminaison -a pour « il »",
+        "tagEn": "être → ser-; ending -a for 'il'",
+        "whyEn": "The sentence contrasts what Julien is today with what he will be in two years. Être uses the stem ser-, and the il ending is -a, so the form is sera.",
+        "whyFr": "La phrase oppose ce que Julien est aujourd'hui à ce qu'il sera dans deux ans. « Être » utilise le radical « ser- » et la terminaison de « il » est « -a » : sera.",
+        "moreExamples": [
+          {
+            "fr": "Dans un an, tu seras responsable de l'équipe.",
+            "noteEn": "ser- + as for tu",
+            "noteFr": "ser- + as pour « tu »"
+          },
+          {
+            "fr": "Nous serons trois à l'entretien de jeudi.",
+            "noteEn": "ser- + ons for nous",
+            "noteFr": "ser- + ons pour « nous »"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-x32",
+      "type": "clozeLemma",
+      "point": "fut-simple",
+      "difficulty": 2,
+      "instructionFr": "Complète avec le verbe entre parenthèses au futur simple.",
+      "instructionEn": "Complete with the verb in brackets in the simple future.",
+      "promptFr": "Dans quinze jours, vous (devoir) ___ rendre votre rapport de stage.",
+      "lemma": "devoir",
+      "answer": "devrez",
+      "accepted": [
+        "vous devrez"
+      ],
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "devoir → radical devr- au futur simple",
+        "tagEn": "devoir → stem devr- in the simple future",
+        "whyEn": "Devoir loses the -oi- of the present and takes the stem devr-. With vous the ending is -ez, giving devrez, followed directly by the infinitive rendre.",
+        "whyFr": "« Devoir » perd le « -oi- » du présent et prend le radical « devr- ». Avec « vous », la terminaison est « -ez » : devrez, suivi directement de l'infinitif « rendre ».",
+        "moreExamples": [
+          {
+            "fr": "Je devrai partir plus tôt vendredi.",
+            "noteEn": "devr- + ai for je",
+            "noteFr": "devr- + ai pour « je »"
+          },
+          {
+            "fr": "Vous devez rendre votre rapport avant midi.",
+            "noteEn": "the present of devoir keeps -oi-",
+            "noteFr": "au présent, « devoir » garde « -oi- »"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-x33",
+      "type": "clozeLemma",
+      "point": "fut-simple",
+      "difficulty": 2,
+      "instructionFr": "Complète avec le verbe entre parenthèses au futur simple.",
+      "instructionEn": "Complete with the verb in brackets in the simple future.",
+      "promptFr": "Quand elle (avoir) ___ le temps, elle relira ton dossier.",
+      "lemma": "avoir",
+      "answer": "aura",
+      "accepted": [
+        "elle aura"
+      ],
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "Après « quand », futur simple ; avoir → aur-",
+        "tagEn": "After 'quand', simple future; avoir → aur-",
+        "whyEn": "The quand clause refers to a future moment, so French uses the future there too, unlike English. Avoir has the stem aur-, and with elle the ending is -a: aura. No past participle follows, so this is a plain simple future, not a futur antérieur.",
+        "whyFr": "La proposition avec « quand » parle d'un moment à venir : le français y met donc le futur, contrairement à l'anglais. « Avoir » a le radical « aur- » et, avec « elle », la terminaison « -a » : aura. Aucun participe passé ne suit : c'est un futur simple, pas un futur antérieur.",
+        "moreExamples": [
+          {
+            "fr": "Quand nous aurons le budget, nous lancerons le projet.",
+            "noteEn": "aur- + ons for nous",
+            "noteFr": "aur- + ons pour « nous »"
+          },
+          {
+            "fr": "Quand elle a le temps, elle relit ton dossier.",
+            "noteEn": "present in both halves = a habit",
+            "noteFr": "présent dans les deux parties = une habitude"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-x34",
+      "type": "transform",
+      "point": "fut-simple",
+      "difficulty": 2,
+      "instructionFr": "Réécris la phrase au futur simple.",
+      "instructionEn": "Rewrite the sentence in the simple future.",
+      "promptFr": "Réécris : « Ils vont partir en formation lundi. »",
+      "keyword": "partiront",
+      "answer": "Ils partiront en formation lundi.",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Un seul verbe au futur simple : partir + ont",
+        "tagEn": "One verb only in the simple future: partir + ont",
+        "whyEn": "Drop aller and conjugate partir itself. It is a regular -ir verb here, so the whole infinitive is the stem and the ils ending is -ont: partiront. The date lundi stays where it is.",
+        "whyFr": "On supprime « aller » et on conjugue « partir » lui-même. Le radical est l'infinitif entier et la terminaison de « ils » est « -ont » : partiront. La date « lundi » ne bouge pas.",
+        "moreExamples": [
+          {
+            "fr": "Elles vont finir le rapport. → Elles finiront le rapport.",
+            "noteEn": "same change, -ir verb",
+            "noteFr": "même changement, verbe en -ir"
+          },
+          {
+            "fr": "Ils partent en formation demain matin.",
+            "noteEn": "present used for a fixed timetable",
+            "noteFr": "présent employé pour un horaire fixé"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-x35",
+      "type": "transform",
+      "point": "fut-proche",
+      "difficulty": 2,
+      "instructionFr": "Réécris la phrase au futur proche.",
+      "instructionEn": "Rewrite the sentence in the near future.",
+      "promptFr": "Réécris : « Nous signerons le contrat tout de suite. »",
+      "keyword": "allons signer",
+      "answer": "Nous allons signer le contrat tout de suite.",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "Futur simple → futur proche : allons + infinitif",
+        "tagEn": "Simple future → near future: allons + infinitive",
+        "whyEn": "Put aller in the present with nous, allons, and give the verb back its infinitive form, signer. With tout de suite the near future is the more natural choice anyway, since the action is immediate.",
+        "whyFr": "On met « aller » au présent avec « nous », donc « allons », et on rend au verbe sa forme d'infinitif, « signer ». Avec « tout de suite », le futur proche est d'ailleurs plus naturel, car l'action est immédiate.",
+        "moreExamples": [
+          {
+            "fr": "Nous commencerons bientôt. → Nous allons commencer bientôt.",
+            "noteEn": "same transformation",
+            "noteFr": "même transformation"
+          },
+          {
+            "fr": "Nous signerons le contrat le mois prochain.",
+            "noteEn": "a distant date keeps the simple future",
+            "noteFr": "une date lointaine garde le futur simple"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-x36",
+      "type": "errorCorrect",
+      "point": "fut-simple",
+      "difficulty": 2,
+      "instructionFr": "Trouve le mot incorrect et corrige-le.",
+      "instructionEn": "Find the incorrect word and correct it.",
+      "promptFr": "Corrige : « La semaine prochaine, vous recevrez votre badge et vous pouvrez entrer seul. »",
+      "errorSpan": "pouvrez",
+      "fix": "pourrez",
+      "fixAccepted": [
+        "vous pourrez"
+      ],
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "pouvoir → pourr-, avec deux r",
+        "tagEn": "pouvoir → pourr-, with a double r",
+        "whyEn": "The future stem of pouvoir is pourr-, not pouvr-. The correct form with vous is therefore pourrez. The other verb, recevrez, was already right: recevoir gives recevr-.",
+        "whyFr": "Le radical du futur de « pouvoir » est « pourr- », et non « pouvr- ». La forme correcte avec « vous » est donc « pourrez ». L'autre verbe, « recevrez », était déjà juste : « recevoir » donne « recevr- ».",
+        "moreExamples": [
+          {
+            "fr": "Tu pourras me joindre après dix-huit heures.",
+            "noteEn": "pourr- + as for tu",
+            "noteFr": "pourr- + as pour « tu »"
+          },
+          {
+            "fr": "Vous pouvez entrer, la porte est ouverte.",
+            "noteEn": "the present of pouvoir uses the stem pouv-",
+            "noteFr": "le présent de « pouvoir » utilise le radical « pouv- »"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-x37",
+      "type": "dictation",
+      "point": "fut-simple",
+      "difficulty": 2,
+      "instructionFr": "Écoute et écris la phrase que tu entends.",
+      "instructionEn": "Listen and write down the sentence you hear.",
+      "promptFr": "Écoute l'enregistrement, puis écris la phrase complète.",
+      "answer": "Dès la semaine prochaine, vous travaillerez à distance deux jours par semaine.",
+      "accepted": [],
+      "strictAccents": true,
+      "homophoneStrict": true,
+      "audio": "audio/b11-m03/b11-m03-x37.mp3",
+      "audioSlow": "audio/b11-m03/b11-m03-x37-slow.mp3",
+      "tts": {
+        "text": "Dès la semaine prochaine, vous travaillerez à distance deux jours par semaine.",
+        "voice": "henri",
+        "slow": true
+      },
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "travaillerez : -ez et non -er",
+        "tagEn": "travaillerez: -ez, not -er",
+        "whyEn": "The verb follows the subject pronoun vous, so it must be conjugated: travailler + ez = travaillerez. The infinitive travailler sounds identical but would be impossible here. Keep the accents on Dès and à distance.",
+        "whyFr": "Le verbe suit le pronom sujet « vous » : il doit donc être conjugué, travailler + ez = travaillerez. L'infinitif « travailler » se prononce pareil, mais serait impossible ici. Garde les accents de « Dès » et de « à distance ».",
+        "moreExamples": [
+          {
+            "fr": "Vous recevrez les nouveaux horaires par courriel.",
+            "noteEn": "-ez ending after vous",
+            "noteFr": "terminaison « -ez » après « vous »"
+          },
+          {
+            "fr": "Il faut travailler à distance deux jours par semaine.",
+            "noteEn": "after il faut the infinitive -er is correct",
+            "noteFr": "après « il faut », l'infinitif en « -er » est correct"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-x38",
+      "type": "translate",
+      "point": "fut-simple",
+      "difficulty": 3,
+      "instructionFr": "Traduis la phrase en français, en employant le futur simple.",
+      "instructionEn": "Translate the sentence into French, using the simple future.",
+      "promptFr": "Traduis en français : « If it rains, we will cancel the visit. »",
+      "answer": "S'il pleut, nous annulerons la visite.",
+      "accepted": [
+        "S'il pleut, on annulera la visite.",
+        "Nous annulerons la visite s'il pleut.",
+        "On annulera la visite s'il pleut."
+      ],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "aspect",
+        "tagFr": "« if it rains » → « s'il pleut » : présent après « si »",
+        "tagEn": "'if it rains' → 's'il pleut': present after 'si'",
+        "whyEn": "English and French agree here: both keep a present tense in the if clause. The future goes only in the main clause, annulerons. Note the elision s'il, which is compulsory before il, and that French has no separate word for 'will'.",
+        "whyFr": "L'anglais et le français se rejoignent ici : les deux gardent un présent après « si ». Le futur se met uniquement dans la principale, « annulerons ». Attention à l'élision « s'il », obligatoire devant « il », et rappelle-toi qu'aucun mot ne traduit « will ».",
+        "moreExamples": [
+          {
+            "fr": "S'il neige, nous reporterons la livraison.",
+            "noteEn": "same structure",
+            "noteFr": "même structure"
+          },
+          {
+            "fr": "S'il pleuvait, nous annulerions la visite.",
+            "noteEn": "si + imparfait → conditional",
+            "noteFr": "si + imparfait → conditionnel"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-x39",
+      "type": "cloze",
+      "point": "fut-proche",
+      "difficulty": 2,
+      "instructionFr": "Écoute le dialogue, puis complète la proposition de Claire.",
+      "instructionEn": "Listen to the dialogue, then complete Claire's offer.",
+      "promptFr": "Claire : « Si tu as besoin d'aide pour le déménagement, appelle-moi : je ___ te trouver un camion. »",
+      "answer": "vais",
+      "accepted": [
+        "je vais"
+      ],
+      "audio": "audio/b11-m03/b11-m03-l1.mp3",
+      "audioSlow": "audio/b11-m03/b11-m03-l1-slow.mp3",
+      "tts": null,
+      "ttsFrom": "b11-m03-l1",
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "Offre spontanée à l'oral → je vais + infinitif",
+        "tagEn": "Spontaneous spoken offer → je vais + infinitive",
+        "whyEn": "Claire is offering to do something concrete and soon, which spoken French expresses with aller in the present plus an infinitive: je vais te trouver. The pronoun te slips between vais and the infinitive, which is normal in this construction.",
+        "whyFr": "Claire propose une aide concrète et prochaine : à l'oral, le français l'exprime avec « aller » au présent + infinitif, « je vais te trouver ». Le pronom « te » se glisse entre « vais » et l'infinitif : c'est la place normale dans cette construction.",
+        "moreExamples": [
+          {
+            "fr": "Je vais te rappeler ce soir, promis.",
+            "noteEn": "pronoun before the infinitive",
+            "noteFr": "pronom devant l'infinitif"
+          },
+          {
+            "fr": "Je te trouverai un camion pour samedi.",
+            "noteEn": "simple future: a promise for a set day",
+            "noteFr": "futur simple : une promesse pour un jour précis"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-x40",
+      "type": "cloze",
+      "point": "fut-simple",
+      "difficulty": 2,
+      "instructionFr": "Écoute l'annonce, puis complète la phrase.",
+      "instructionEn": "Listen to the announcement, then complete the sentence.",
+      "promptFr": "« Les techniciens ___ vos ordinateurs pendant le week-end. »",
+      "answer": "installeront",
+      "accepted": [],
+      "audio": "audio/b11-m03/b11-m03-l2.mp3",
+      "audioSlow": "audio/b11-m03/b11-m03-l2-slow.mp3",
+      "tts": null,
+      "ttsFrom": "b11-m03-l2",
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "Sujet pluriel → terminaison -ont au futur simple",
+        "tagEn": "Plural subject → -ont ending in the simple future",
+        "whyEn": "Les techniciens is a plural subject, so the simple future ending is -ont: installer + ont = installeront. Installer is regular, so the whole infinitive stays as the stem and its -er is kept in front of the ending. The announcement looks ahead to the coming weekend, which rules out the present installent.",
+        "whyFr": "« Les techniciens » est un sujet pluriel : au futur simple, la terminaison est « -ont », installer + ont = installeront. « Installer » est régulier : l'infinitif entier sert de radical et le « -er » reste devant la terminaison. L'annonce parle du week-end à venir : le présent « installent » est donc impossible.",
+        "moreExamples": [
+          {
+            "fr": "Les déménageurs videront les bureaux samedi matin.",
+            "noteEn": "-ont for a plural subject",
+            "noteFr": "« -ont » pour un sujet pluriel"
+          },
+          {
+            "fr": "Le technicien installera ton poste lundi.",
+            "noteEn": "singular subject → -a",
+            "noteFr": "sujet singulier → « -a »"
+          }
+        ]
+      }
+    }
+  ],
+  "production": {
+    "promptFr": "Tu viens d'accepter un nouveau poste dans une autre ville. Écris un message à un ami francophone : annonce-lui la nouvelle, explique ce que tu vas faire dans les prochaines semaines, puis ce que tu feras une fois installé(e) là-bas. (80 mots minimum)",
+    "promptEn": "You have just accepted a new job in another city. Write a message to a French-speaking friend: announce the news, explain what you are going to do over the next few weeks, then what you will do once you have settled in there. (80 words minimum)",
+    "minWords": 80,
+    "format": "message",
+    "rubric": [
+      {
+        "criterionFr": "Réalisation de la tâche (les trois points sont traités)",
+        "criterionEn": "Task completion (all three points covered)",
+        "points": 6
+      },
+      {
+        "criterionFr": "Cohérence et cohésion",
+        "criterionEn": "Coherence and cohesion",
+        "points": 4
+      },
+      {
+        "criterionFr": "Lexique du travail",
+        "criterionEn": "Work-related vocabulary",
+        "points": 5
+      },
+      {
+        "criterionFr": "Morphosyntaxe (futur proche / futur simple)",
+        "criterionEn": "Grammar accuracy (near future / simple future)",
+        "points": 5
+      }
+    ],
+    "modelAnswerFr": "Salut Léa ! Grande nouvelle : j'ai accepté le poste à Nantes ! Je vais signer mon contrat vendredi et je commencerai le deux septembre. Dans les prochaines semaines, je vais chercher un appartement près du centre. Quand j'aurai trouvé quelque chose, je te préviendrai tout de suite. Au début, ce sera un peu difficile : je devrai gérer une équipe et je ne connaîtrai personne. Mais le salaire sera meilleur et l'entreprise paiera ma formation. Si tu as un week-end libre en octobre, viens me voir : je te ferai visiter la ville ! Bises, Sofia",
+    "modelNotes": "About 100 words, informal register throughout (salut, bises, tu), which is what a B1.1 message to a friend needs. The two future forms are used for different jobs, exactly as the module teaches: futur proche for the decided, imminent steps (je vais signer, je vais chercher) and futur simple for the more distant plans and promises (je commencerai, je te préviendrai, je te ferai visiter). It also shows the si + présent → futur pattern (si tu as un week-end libre... viens me voir), three irregular stems (sera, devrai, ferai) and one recognisable futur antérieur (quand j'aurai trouvé), plus work vocabulary from the module list (poste, contrat, équipe, salaire, formation)."
+  },
+  "listening": [
+    {
+      "id": "b11-m03-l1",
+      "kind": "dialogue",
+      "titleFr": "Un nouveau poste à Nantes",
+      "titleEn": "A new job in Nantes",
+      "instructionFr": "Écoute la conversation entre Claire et Marc, puis réponds aux questions.",
+      "instructionEn": "Listen to the conversation between Claire and Marc, then answer the questions.",
+      "maxReplays": 3,
+      "audio": "audio/b11-m03/b11-m03-l1.mp3",
+      "audioSlow": "audio/b11-m03/b11-m03-l1-slow.mp3",
+      "transcript": [
+        {
+          "speaker": "Claire",
+          "fr": "Alors Marc, c'est décidé ? Tu vas accepter le poste à Nantes ?"
+        },
+        {
+          "speaker": "Marc",
+          "fr": "Oui, je viens de signer. Je commencerai le premier lundi de septembre."
+        },
+        {
+          "speaker": "Claire",
+          "fr": "Félicitations ! Et tu déménageras avant ou après ?"
+        },
+        {
+          "speaker": "Marc",
+          "fr": "Avant. Quand j'aurai trouvé un appartement, je préviendrai le service du personnel."
+        },
+        {
+          "speaker": "Claire",
+          "fr": "Tu vas garder le même salaire ?"
+        },
+        {
+          "speaker": "Marc",
+          "fr": "Non, il sera un peu plus élevé, mais je devrai gérer une équipe de six personnes."
+        },
+        {
+          "speaker": "Claire",
+          "fr": "Si tu as besoin d'aide pour le déménagement, appelle-moi : je vais te trouver un camion."
+        },
+        {
+          "speaker": "Marc",
+          "fr": "Merci ! Je t'enverrai un message dès que j'aurai la date exacte."
+        }
+      ],
+      "itemIds": [
+        "b11-m03-i29",
+        "b11-m03-i30",
+        "b11-m03-i31",
+        "b11-m03-i32"
+      ],
+      "tts": {
+        "slow": true,
+        "lines": [
+          {
+            "voice": "denise",
+            "text": "Alors Marc, c'est décidé ? Tu vas accepter le poste à Nantes ?"
+          },
+          {
+            "voice": "henri",
+            "text": "Oui, je viens de signer. Je commencerai le premier lundi de septembre."
+          },
+          {
+            "voice": "denise",
+            "text": "Félicitations ! Et tu déménageras avant ou après ?"
+          },
+          {
+            "voice": "henri",
+            "text": "Avant. Quand j'aurai trouvé un appartement, je préviendrai le service du personnel."
+          },
+          {
+            "voice": "denise",
+            "text": "Tu vas garder le même salaire ?"
+          },
+          {
+            "voice": "henri",
+            "text": "Non, il sera un peu plus élevé, mais je devrai gérer une équipe de six personnes."
+          },
+          {
+            "voice": "denise",
+            "text": "Si tu as besoin d'aide pour le déménagement, appelle-moi : je vais te trouver un camion."
+          },
+          {
+            "voice": "henri",
+            "text": "Merci ! Je t'enverrai un message dès que j'aurai la date exacte."
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m03-l2",
+      "kind": "monologue",
+      "titleFr": "Annonce interne : le déménagement du service",
+      "titleEn": "Internal announcement: the department is moving",
+      "instructionFr": "Écoute l'annonce de la responsable, puis réponds aux questions.",
+      "instructionEn": "Listen to the manager's announcement, then answer the questions.",
+      "maxReplays": 3,
+      "audio": "audio/b11-m03/b11-m03-l2.mp3",
+      "audioSlow": "audio/b11-m03/b11-m03-l2-slow.mp3",
+      "transcript": [
+        {
+          "speaker": "La responsable",
+          "fr": "Chers collègues, bonjour. Je vous informe que notre service va déménager au deuxième étage à partir du quinze mars."
+        },
+        {
+          "speaker": "La responsable",
+          "fr": "Les travaux commenceront lundi prochain et dureront environ deux semaines. Pendant cette période, vous travaillerez depuis chez vous."
+        },
+        {
+          "speaker": "La responsable",
+          "fr": "Dès que les nouveaux bureaux seront prêts, la direction enverra un message à tout le monde. Si vous avez des questions, vous pourrez venir me voir jeudi matin."
+        },
+        {
+          "speaker": "La responsable",
+          "fr": "Quand vous aurez reçu le plan des nouveaux locaux, choisissez votre place. Les techniciens installeront vos ordinateurs pendant le week-end. Merci de votre patience."
+        }
+      ],
+      "itemIds": [
+        "b11-m03-i33",
+        "b11-m03-i34",
+        "b11-m03-i35",
+        "b11-m03-i36"
+      ],
+      "tts": {
+        "slow": true,
+        "lines": [
+          {
+            "voice": "denise",
+            "text": "Chers collègues, bonjour. Je vous informe que notre service va déménager au deuxième étage à partir du quinze mars."
+          },
+          {
+            "voice": "denise",
+            "text": "Les travaux commenceront lundi prochain et dureront environ deux semaines. Pendant cette période, vous travaillerez depuis chez vous."
+          },
+          {
+            "voice": "denise",
+            "text": "Dès que les nouveaux bureaux seront prêts, la direction enverra un message à tout le monde. Si vous avez des questions, vous pourrez venir me voir jeudi matin."
+          },
+          {
+            "voice": "denise",
+            "text": "Quand vous aurez reçu le plan des nouveaux locaux, choisissez votre place. Les techniciens installeront vos ordinateurs pendant le week-end. Merci de votre patience."
+          }
+        ]
+      }
+    }
+  ],
+  "vocab": [
+    {
+      "fr": "entretien",
+      "en": "job interview",
+      "gender": "m",
+      "exampleFr": "J'aurai un entretien d'embauche vendredi matin.",
+      "domain": "travail"
+    },
+    {
+      "fr": "poste",
+      "en": "position, job",
+      "gender": "m",
+      "exampleFr": "Ce poste demandera beaucoup d'organisation.",
+      "domain": "travail"
+    },
+    {
+      "fr": "entreprise",
+      "en": "company",
+      "gender": "f",
+      "exampleFr": "L'entreprise ouvrira une nouvelle agence en septembre.",
+      "domain": "travail"
+    },
+    {
+      "fr": "salaire",
+      "en": "salary, pay",
+      "gender": "m",
+      "exampleFr": "Ton salaire sera versé le cinq de chaque mois.",
+      "domain": "travail"
+    },
+    {
+      "fr": "réunion",
+      "en": "meeting",
+      "gender": "f",
+      "exampleFr": "La réunion commencera à neuf heures précises.",
+      "domain": "travail"
+    },
+    {
+      "fr": "collègue",
+      "en": "colleague (un collègue / une collègue)",
+      "gender": "m",
+      "exampleFr": "Mon collègue va prendre ma place pendant les vacances.",
+      "domain": "travail"
+    },
+    {
+      "fr": "stage",
+      "en": "internship, work placement",
+      "gender": "m",
+      "exampleFr": "Quand j'aurai fini mon stage, je chercherai un vrai contrat.",
+      "domain": "travail"
+    },
+    {
+      "fr": "contrat",
+      "en": "contract",
+      "gender": "m",
+      "exampleFr": "Nous signerons le contrat dès que possible.",
+      "domain": "travail"
+    },
+    {
+      "fr": "patron",
+      "en": "boss",
+      "gender": "m",
+      "exampleFr": "Le patron viendra visiter l'atelier lundi.",
+      "domain": "travail"
+    },
+    {
+      "fr": "chômage",
+      "en": "unemployment",
+      "gender": "m",
+      "exampleFr": "Après six mois de chômage, il vient de retrouver un emploi.",
+      "domain": "travail"
+    },
+    {
+      "fr": "emploi",
+      "en": "job, employment",
+      "gender": "m",
+      "exampleFr": "Elle trouvera facilement un emploi dans ce secteur.",
+      "domain": "travail"
+    },
+    {
+      "fr": "candidature",
+      "en": "job application",
+      "gender": "f",
+      "exampleFr": "J'enverrai ma candidature avant la fin de la semaine.",
+      "domain": "travail"
+    },
+    {
+      "fr": "formation",
+      "en": "training course",
+      "gender": "f",
+      "exampleFr": "Cette formation durera trois mois.",
+      "domain": "travail"
+    },
+    {
+      "fr": "horaire",
+      "en": "working hours, schedule",
+      "gender": "m",
+      "exampleFr": "Les nouveaux horaires seront affichés demain.",
+      "domain": "travail"
+    },
+    {
+      "fr": "bureau",
+      "en": "office, desk",
+      "gender": "m",
+      "exampleFr": "Mon bureau sera au deuxième étage.",
+      "domain": "travail"
+    },
+    {
+      "fr": "équipe",
+      "en": "team",
+      "gender": "f",
+      "exampleFr": "Tu dirigeras une équipe de six personnes.",
+      "domain": "travail"
+    },
+    {
+      "fr": "augmentation",
+      "en": "pay rise",
+      "gender": "f",
+      "exampleFr": "Si les résultats sont bons, tu auras une augmentation.",
+      "domain": "travail"
+    },
+    {
+      "fr": "démission",
+      "en": "resignation",
+      "gender": "f",
+      "exampleFr": "Sa démission surprendra tout le monde.",
+      "domain": "travail"
+    },
+    {
+      "fr": "syndicat",
+      "en": "trade union",
+      "gender": "m",
+      "exampleFr": "Le syndicat organisera une réunion jeudi soir.",
+      "domain": "travail"
+    },
+    {
+      "fr": "compétence",
+      "en": "skill",
+      "gender": "f",
+      "exampleFr": "Ces compétences seront très utiles pour le poste.",
+      "domain": "travail"
+    }
+  ],
+  "exam": {
+    "variants": [
+      {
+        "id": "b11-m03-ex-a",
+        "itemIds": [
+          "b11-m03-x01",
+          "b11-m03-x02",
+          "b11-m03-x03",
+          "b11-m03-x04",
+          "b11-m03-x05",
+          "b11-m03-x06",
+          "b11-m03-x07",
+          "b11-m03-x08",
+          "b11-m03-x09",
+          "b11-m03-x10",
+          "b11-m03-x11",
+          "b11-m03-x12",
+          "b11-m03-x13",
+          "b11-m03-x14",
+          "b11-m03-x15",
+          "b11-m03-x16",
+          "b11-m03-x17",
+          "b11-m03-x18",
+          "b11-m03-x19",
+          "b11-m03-x20"
+        ]
+      },
+      {
+        "id": "b11-m03-ex-b",
+        "itemIds": [
+          "b11-m03-x21",
+          "b11-m03-x22",
+          "b11-m03-x23",
+          "b11-m03-x24",
+          "b11-m03-x25",
+          "b11-m03-x26",
+          "b11-m03-x27",
+          "b11-m03-x28",
+          "b11-m03-x29",
+          "b11-m03-x30",
+          "b11-m03-x31",
+          "b11-m03-x32",
+          "b11-m03-x33",
+          "b11-m03-x34",
+          "b11-m03-x35",
+          "b11-m03-x36",
+          "b11-m03-x37",
+          "b11-m03-x38",
+          "b11-m03-x39",
+          "b11-m03-x40"
+        ]
+      }
+    ]
+  }
+}

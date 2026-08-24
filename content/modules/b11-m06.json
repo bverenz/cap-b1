@@ -1,0 +1,3089 @@
+{
+  "id": "b11-m06",
+  "tier": "b11",
+  "titleFr": "Les pronoms compléments",
+  "titleEn": "Object pronouns",
+  "grammarPoints": [
+    "cod-coi",
+    "y-en"
+  ],
+  "canDoFr": "Je peux parler de ma santé, d'un rendez-vous médical et d'un traitement en évitant les répétitions grâce aux pronoms compléments.",
+  "canDoEn": "I can talk about my health, a medical appointment and a treatment without repeating myself, by using object pronouns.",
+  "domain": "sante",
+  "lesson": [
+    {
+      "kind": "pretest",
+      "titleFr": "Ce que tu sais déjà",
+      "titleEn": "What you already know",
+      "itemIds": [
+        "b11-m06-i01",
+        "b11-m06-i02",
+        "b11-m06-i03",
+        "b11-m06-i04"
+      ]
+    },
+    {
+      "kind": "rule",
+      "titleFr": "COD ou COI ? C'est le verbe qui décide",
+      "titleEn": "COD or COI? The verb decides",
+      "bodyEn": "A direct object (COD) follows the verb with no preposition: “J'appelle le médecin.” It is replaced by le, la, l' or les. An indirect object (COI) is a person introduced by “à”: “Je parle au médecin.” It is replaced by lui (one person) or leur (several). The trap is that French and English do not draw the line in the same place. “Téléphoner à quelqu'un”, “répondre à quelqu'un”, “demander à quelqu'un” all take lui/leur, even though English says “phone her”, “answer him”, “ask him”. “Aider quelqu'un”, “attendre quelqu'un”, “écouter quelqu'un” take le/la/les, with no preposition at all. So never translate the meaning: check how the French verb builds its complement.",
+      "bodyFr": "Le COD suit le verbe sans préposition : « J'appelle le médecin. » On le remplace par le, la, l' ou les. Le COI est une personne introduite par « à » : « Je parle au médecin. » On le remplace par lui (une personne) ou leur (plusieurs). Attention : le français et l'anglais ne coupent pas au même endroit. On dit « téléphoner à quelqu'un », « répondre à quelqu'un » : donc lui ou leur. Mais on dit « aider quelqu'un », « attendre quelqu'un », « écouter quelqu'un » : donc le, la ou les. Regarde toujours la construction du verbe, jamais le sens seul.",
+      "examples": [
+        {
+          "fr": "J'attends l'infirmière. → Je l'attends.",
+          "en": "I'm waiting for the nurse. → I'm waiting for her.",
+          "highlight": "l'"
+        },
+        {
+          "fr": "Je téléphone à l'infirmière. → Je lui téléphone.",
+          "en": "I'm phoning the nurse. → I'm phoning her.",
+          "highlight": "lui"
+        },
+        {
+          "fr": "J'aide mes parents. → Je les aide.",
+          "en": "I help my parents. → I help them.",
+          "highlight": "les"
+        },
+        {
+          "fr": "Je réponds à mes parents. → Je leur réponds.",
+          "en": "I answer my parents. → I answer them.",
+          "highlight": "leur"
+        }
+      ],
+      "visual": "table"
+    },
+    {
+      "kind": "practice",
+      "titleFr": "Pratique 1 — COD et COI",
+      "titleEn": "Practice 1 — COD and COI",
+      "itemIds": [
+        "b11-m06-i05",
+        "b11-m06-i06",
+        "b11-m06-i07",
+        "b11-m06-i08",
+        "b11-m06-i09",
+        "b11-m06-i10",
+        "b11-m06-i11",
+        "b11-m06-i12"
+      ]
+    },
+    {
+      "kind": "rule",
+      "titleFr": "« Y » remplace « à + chose », « en » remplace « de + chose »",
+      "titleEn": "“Y” replaces “à + thing”, “en” replaces “de + thing”",
+      "bodyEn": "“Y” stands for a thing or a place introduced by “à” or by another place preposition: “Je pense à mon rendez-vous → J'y pense”; “Je vais à la pharmacie → J'y vais.” “En” stands for a complement introduced by “de”, and for quantities: “J'ai besoin de repos → J'en ai besoin”; “Je prends des vitamines → J'en prends.” Two limits matter. With a person, “à” normally gives lui or leur, not y: “Je téléphone à ma sœur → Je lui téléphone.” And when “en” replaces a counted noun, the number or the quantity word stays at the end: “J'en prends deux”, “Il en reste trois.”",
+      "bodyFr": "« Y » remplace une chose ou un lieu introduit par « à » ou par une autre préposition de lieu : « Je pense à mon rendez-vous → J'y pense » ; « Je vais à la pharmacie → J'y vais ». « En » remplace un complément introduit par « de » et les quantités : « J'ai besoin de repos → J'en ai besoin » ; « Je prends des vitamines → J'en prends ». Deux limites : avec une personne, « à » donne normalement lui ou leur, pas « y ». Et quand « en » remplace un nom compté, le nombre reste à la fin : « J'en prends deux. »",
+      "examples": [
+        {
+          "fr": "Tu as besoin de ton ordonnance ? — Oui, j'en ai besoin.",
+          "en": "Do you need your prescription? — Yes, I need it.",
+          "highlight": "en"
+        },
+        {
+          "fr": "Tu vas au laboratoire ? — Oui, j'y vais à huit heures.",
+          "en": "Are you going to the lab? — Yes, I'm going there at eight.",
+          "highlight": "y"
+        },
+        {
+          "fr": "Combien de comprimés ? — J'en prends trois.",
+          "en": "How many tablets? — I take three of them.",
+          "highlight": "en… trois"
+        },
+        {
+          "fr": "Je pense à mon frère. → Je pense à lui.",
+          "en": "I'm thinking about my brother. → I'm thinking about him. (a person, so not “y”)",
+          "highlight": "à lui"
+        }
+      ],
+      "visual": "table"
+    },
+    {
+      "kind": "practice",
+      "titleFr": "Pratique 2 — Y et en",
+      "titleEn": "Practice 2 — Y and en",
+      "itemIds": [
+        "b11-m06-i13",
+        "b11-m06-i14",
+        "b11-m06-i15",
+        "b11-m06-i16",
+        "b11-m06-i17",
+        "b11-m06-i18",
+        "b11-m06-i19",
+        "b11-m06-i20"
+      ]
+    },
+    {
+      "kind": "rule",
+      "titleFr": "La place des pronoms : négation, infinitif, passé composé",
+      "titleEn": "Where the pronouns go: negation, infinitives, passé composé",
+      "bodyEn": "The object pronoun goes immediately before the verb it belongs to. With negation it stays inside the “ne … pas” sandwich: “Je ne les prends pas.” With a two-verb group it goes before the INFINITIVE, not before the conjugated verb: “Je vais lui téléphoner.” In the passé composé it goes before the auxiliary: “Je lui ai parlé.” And when a direct-object pronoun (me, te, le, la, nous, vous, les) comes BEFORE the auxiliary “avoir”, the past participle agrees with it: “Je l'ai appelée.” There is no agreement with lui, leur, y or en. The one exception to all of this is the AFFIRMATIVE imperative: there the pronoun follows the verb with a hyphen (“Prends-les !”) and “me” becomes “moi” (“Dis-le-moi !”). A negative imperative puts it straight back in front: “Ne les prends pas.” When two pronouns meet, the order is: me/te/se/nous/vous — le/la/les — lui/leur — y — en.",
+      "bodyFr": "Le pronom se place juste devant son verbe et il y reste à la forme négative : « Je ne les prends pas. » Avec deux verbes, il passe devant l'infinitif : « Je vais lui téléphoner. » Au passé composé, il précède l'auxiliaire. Si un pronom COD est placé avant « avoir », le participe s'accorde : « Je l'ai appelée. » Pas d'accord avec lui, leur, y ni en. Seule exception : à l'impératif affirmatif, le pronom suit le verbe avec un trait d'union, et « me » devient « moi » : « Dis-le-moi ! » À l'impératif négatif, il revient devant le verbe. Ordre : me/te/se/nous/vous — le/la/les — lui/leur — y — en.",
+      "examples": [
+        {
+          "fr": "Cette pilule ? Je ne l'ai pas encore prise.",
+          "en": "That pill? I haven't taken it yet.",
+          "highlight": "ne l'ai pas… prise"
+        },
+        {
+          "fr": "Le pharmacien va te les expliquer.",
+          "en": "The pharmacist is going to explain them to you.",
+          "highlight": "te les"
+        },
+        {
+          "fr": "Ne lui donne pas ce sirop avant le repas.",
+          "en": "Don't give him that syrup before the meal.",
+          "highlight": "lui"
+        },
+        {
+          "fr": "Des analyses ? Le laboratoire nous en a envoyé deux.",
+          "en": "Test results? The lab sent us two of them.",
+          "highlight": "nous en"
+        },
+        {
+          "fr": "Tu as ton ordonnance ? Donne-la-moi, je m'en occupe.",
+          "en": "Have you got your prescription? Give it to me, I'll take care of it.",
+          "highlight": "Donne-la-moi"
+        }
+      ],
+      "visual": "table"
+    },
+    {
+      "kind": "practice",
+      "titleFr": "Pratique 3 — Place et ordre des pronoms",
+      "titleEn": "Practice 3 — Placement and order",
+      "itemIds": [
+        "b11-m06-i21",
+        "b11-m06-i22",
+        "b11-m06-i23",
+        "b11-m06-i24",
+        "b11-m06-i25",
+        "b11-m06-i26",
+        "b11-m06-i01",
+        "b11-m06-i02",
+        "b11-m06-i03",
+        "b11-m06-i04"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "b11-m06-i01",
+      "type": "cloze",
+      "point": "cod-coi",
+      "difficulty": 1,
+      "isPretest": true,
+      "instructionFr": "Complète avec le pronom COD qui convient.",
+      "instructionEn": "Fill in the gap with the right direct object pronoun.",
+      "promptFr": "— Tu prends tes comprimés ? — Oui, je ___ prends après le dîner.",
+      "answer": "les",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Prendre quelque chose : COD pluriel → les",
+        "tagEn": "Prendre + direct object, plural → les",
+        "whyEn": "“Prendre” takes a direct object with no preposition, so the pronoun that replaces “tes comprimés” is a COD. The noun is masculine plural, which gives “les”. “Leur” would be an indirect pronoun, and “prendre” never builds its complement with “à”.",
+        "whyFr": "« Prendre » se construit sans préposition : le complément est donc un COD. « Tes comprimés » est au masculin pluriel, on emploie « les ». « Leur » est un pronom COI, impossible ici, car on ne dit pas « prendre à quelque chose ».",
+        "moreExamples": [
+          {
+            "fr": "Ces gouttes ? Je les mets le soir.",
+            "noteEn": "mettre + direct object → les",
+            "noteFr": "mettre + COD → les"
+          },
+          {
+            "fr": "Mon médecin ? Je lui raconte tout pendant la consultation.",
+            "noteEn": "raconter quelque chose à quelqu'un → COI lui",
+            "noteFr": "raconter quelque chose à quelqu'un → COI lui"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-i02",
+      "type": "cloze",
+      "point": "cod-coi",
+      "difficulty": 1,
+      "isPretest": true,
+      "instructionFr": "Complète avec le pronom qui convient.",
+      "instructionEn": "Fill in the gap with the right pronoun.",
+      "promptFr": "— Tu as parlé au médecin ? — Oui, je ___ ai parlé ce matin.",
+      "answer": "lui",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Parler à quelqu'un → lui / leur",
+        "tagEn": "Parler à someone → lui / leur",
+        "whyEn": "The question itself shows the construction: “parler AU médecin”. The complement is a person introduced by “à”, so it is a COI and becomes “lui” for one person. “L'” would only work if the verb took a direct object, which “parler” does not when the complement is the listener.",
+        "whyFr": "La question donne la construction : « parler AU médecin ». Le complément est une personne introduite par « à » : c'est un COI, donc « lui » pour une seule personne. « L' » serait un COD, impossible avec « parler à quelqu'un ».",
+        "moreExamples": [
+          {
+            "fr": "J'ai parlé à mes voisins hier. → Je leur ai parlé hier.",
+            "noteEn": "several people → leur",
+            "noteFr": "plusieurs personnes → leur"
+          },
+          {
+            "fr": "J'ai appelé mes voisins hier. → Je les ai appelés hier.",
+            "noteEn": "appeler has no “à” → COD les",
+            "noteFr": "appeler sans « à » → COD les"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-i03",
+      "type": "cloze",
+      "point": "y-en",
+      "difficulty": 1,
+      "isPretest": true,
+      "instructionFr": "Complète avec « y » ou « en ».",
+      "instructionEn": "Fill in the gap with “y” or “en”.",
+      "promptFr": "— Tu prends du sirop le soir ? — Oui, j'___ prends une cuillère avant de dormir.",
+      "answer": "en",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Quantité / partitif « du » → en",
+        "tagEn": "Quantity or partitive “du” → en",
+        "whyEn": "“Du sirop” is a partitive: an unspecified quantity introduced by “de”. Any complement built on “de” is replaced by “en”, and the quantity word (“une cuillère”) stays after the verb. “Y” could not appear here because nothing is introduced by “à” and no place is mentioned.",
+        "whyFr": "« Du sirop » est un partitif : une quantité indéterminée formée avec « de ». Tout complément en « de » est remplacé par « en », et la quantité (« une cuillère ») reste après le verbe. « Y » est impossible : il n'y a ni « à » ni lieu.",
+        "moreExamples": [
+          {
+            "fr": "Tu bois de l'eau ? — Oui, j'en bois deux litres par jour.",
+            "noteEn": "partitive de → en",
+            "noteFr": "partitif de → en"
+          },
+          {
+            "fr": "Tu vas à la pharmacie ? — Oui, j'y vais tout de suite.",
+            "noteEn": "place with à → y",
+            "noteFr": "lieu avec à → y"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-i04",
+      "type": "cloze",
+      "point": "cod-coi",
+      "difficulty": 2,
+      "isPretest": true,
+      "instructionFr": "Complète avec le pronom qui convient.",
+      "instructionEn": "Fill in the gap with the right pronoun.",
+      "promptFr": "Ma sœur est encore fatiguée après sa grippe : je ___ téléphone tous les soirs pour prendre de ses nouvelles.",
+      "answer": "lui",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Téléphoner à quelqu'un → lui, même pour une femme",
+        "tagEn": "Téléphoner à someone → lui, even for a woman",
+        "whyEn": "English “I call her” makes learners reach for “la”, but French says “téléphoner À quelqu'un”: the complement is indirect. Indirect pronouns have one form for both genders, so a sister is “lui”, exactly like a brother. Gender only matters for COD pronouns (le / la).",
+        "whyFr": "En anglais on dit « I call her », et on a envie d'écrire « la ». Mais en français on dit « téléphoner À quelqu'un » : le complément est indirect. Les pronoms COI ne changent pas au féminin : pour une sœur comme pour un frère, on écrit « lui ». Le genre ne compte que pour le COD (le / la).",
+        "moreExamples": [
+          {
+            "fr": "Ma sœur est malade : je lui écris souvent.",
+            "noteEn": "écrire à → lui (no gender change)",
+            "noteFr": "écrire à → lui (pas de féminin)"
+          },
+          {
+            "fr": "Ma sœur est malade : je la vois souvent.",
+            "noteEn": "voir + direct object → la (feminine)",
+            "noteFr": "voir + COD → la (féminin)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-i05",
+      "type": "cloze",
+      "point": "cod-coi",
+      "difficulty": 1,
+      "instructionFr": "Complète avec le pronom COD qui convient.",
+      "instructionEn": "Fill in the gap with the right direct object pronoun.",
+      "promptFr": "— Tu connais le docteur Mercier ? — Oui, je ___ connais bien : c'est mon médecin depuis dix ans.",
+      "answer": "le",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Connaître quelqu'un : COD masculin → le",
+        "tagEn": "Connaître someone: masculine direct object → le",
+        "whyEn": "“Connaître” takes a direct object: “connaître quelqu'un”, with no preposition. The person is masculine singular, so the pronoun is “le”. “Lui” would require a verb built with “à”, which is not the case here.",
+        "whyFr": "« Connaître » se construit sans préposition : « connaître quelqu'un ». La personne est masculine et au singulier, donc « le ». « Lui » demanderait un verbe suivi de « à », ce qui n'est pas le cas ici.",
+        "moreExamples": [
+          {
+            "fr": "Cette pharmacienne ? Je la connais depuis longtemps.",
+            "noteEn": "feminine direct object → la",
+            "noteFr": "COD féminin → la"
+          },
+          {
+            "fr": "Cette pharmacienne ? Je lui fais confiance.",
+            "noteEn": "faire confiance à → COI lui",
+            "noteFr": "faire confiance à → COI lui"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-i06",
+      "type": "cloze",
+      "point": "cod-coi",
+      "difficulty": 2,
+      "instructionFr": "Complète avec le pronom qui convient.",
+      "instructionEn": "Fill in the gap with the right pronoun.",
+      "promptFr": "Mes grands-parents habitent loin de l'hôpital, alors je ___ envoie un message chaque dimanche pour savoir comment ils vont.",
+      "answer": "leur",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Envoyer quelque chose à quelqu'un → COI leur",
+        "tagEn": "Envoyer something to someone → indirect leur",
+        "whyEn": "“Envoyer” has two complements: the thing sent (direct: “un message”) and the person who receives it (indirect: “à mes grands-parents”). The direct slot is already filled by “un message”, so the pronoun replaces the people, and for several people the indirect pronoun is “leur”. Note that “leur” here is a pronoun and never takes an -s.",
+        "whyFr": "« Envoyer » a deux compléments : la chose envoyée (COD : « un message ») et la personne qui reçoit (COI : « à mes grands-parents »). Le COD est déjà exprimé, le pronom remplace donc les personnes : « leur » pour plusieurs. Attention : ce « leur » est un pronom, il ne prend jamais de « s ».",
+        "moreExamples": [
+          {
+            "fr": "J'envoie mes résultats au médecin. → Je les lui envoie.",
+            "noteEn": "thing = les, person = lui",
+            "noteFr": "chose = les, personne = lui"
+          },
+          {
+            "fr": "J'attends mes grands-parents à la gare. → Je les attends.",
+            "noteEn": "attendre + direct object → les",
+            "noteFr": "attendre + COD → les"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-i07",
+      "type": "transform",
+      "point": "cod-coi",
+      "difficulty": 2,
+      "instructionFr": "Réécris la phrase en remplaçant les mots entre parenthèses par un pronom COD. Attention à l'accord du participe passé.",
+      "instructionEn": "Rewrite the sentence, replacing the words in brackets with a direct object pronoun. Watch the past participle agreement.",
+      "promptFr": "Réécris : « J'ai appelé (ma sœur) ce matin. »",
+      "keyword": "l'ai",
+      "answer": "Je l'ai appelée ce matin.",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "agreement",
+        "tagFr": "COD féminin avant « avoir » → participe accordé",
+        "tagEn": "Feminine direct object before “avoir” → participle agrees",
+        "whyEn": "“Appeler” takes a direct object, so “ma sœur” becomes “la”, elided to “l'” before the vowel of “ai”. Because that direct object now sits BEFORE the auxiliary “avoir”, the past participle agrees with it: feminine singular “appelée”. With “lui” or “leur” there would be no agreement at all.",
+        "whyFr": "« Appeler » se construit sans préposition : « ma sœur » devient « la », élidé en « l' » devant « ai ». Comme ce COD est maintenant placé AVANT l'auxiliaire « avoir », le participe s'accorde : féminin singulier « appelée ». Avec « lui » ou « leur », il n'y aurait aucun accord.",
+        "moreExamples": [
+          {
+            "fr": "J'ai prévenu mes cousines. → Je les ai prévenues.",
+            "noteEn": "feminine plural direct object → -ues",
+            "noteFr": "COD féminin pluriel → -ues"
+          },
+          {
+            "fr": "J'ai téléphoné à mes cousines. → Je leur ai téléphoné.",
+            "noteEn": "indirect pronoun → no agreement",
+            "noteFr": "pronom COI → pas d'accord"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-i08",
+      "type": "cloze",
+      "point": "cod-coi",
+      "difficulty": 2,
+      "instructionFr": "Complète avec le pronom COD qui convient (pense à l'élision).",
+      "instructionEn": "Fill in the gap with the right direct object pronoun (mind the elision).",
+      "promptFr": "Le médecin m'a donné une ordonnance ce matin ; je ___ ai montrée au pharmacien tout de suite.",
+      "answer": "l'",
+      "accepted": [
+        "l"
+      ],
+      "feedback": {
+        "errorClass": "agreement",
+        "tagFr": "« la » s'élide en « l' » devant une voyelle",
+        "tagEn": "“la” elides to “l'” before a vowel",
+        "whyEn": "“Montrer quelque chose” takes a direct object, so “une ordonnance” becomes “la”, which elides to “l'” before the auxiliary “ai”. The participle written “montrée” confirms the choice: it agrees in the feminine because a feminine direct object precedes “avoir”. An indirect pronoun would leave the participle unchanged.",
+        "whyFr": "« Montrer quelque chose » demande un COD : « une ordonnance » devient « la », qui s'élide en « l' » devant « ai ». Le participe « montrée » confirme le choix : il s'accorde au féminin parce qu'un COD féminin est placé avant « avoir ». Un pronom COI ne provoquerait aucun accord.",
+        "moreExamples": [
+          {
+            "fr": "Cette radio ? Le docteur l'a déjà regardée.",
+            "noteEn": "elision + feminine agreement",
+            "noteFr": "élision + accord au féminin"
+          },
+          {
+            "fr": "Ce dossier ? Le docteur l'a déjà regardé.",
+            "noteEn": "masculine direct object → no -e",
+            "noteFr": "COD masculin → pas de -e"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-i09",
+      "type": "errorCorrect",
+      "point": "cod-coi",
+      "difficulty": 2,
+      "instructionFr": "Trouve le passage fautif et corrige-le.",
+      "instructionEn": "Find the faulty stretch and correct it.",
+      "promptFr": "Trouve l'erreur et corrige-la : « Ma voisine est tombée dans l'escalier ; j'ai lui téléphoné tout de suite. »",
+      "errorSpan": "j'ai lui téléphoné",
+      "fix": "je lui ai téléphoné",
+      "fixAccepted": [],
+      "feedback": {
+        "errorClass": "word-order",
+        "tagFr": "Au passé composé, le pronom passe devant l'auxiliaire",
+        "tagEn": "In the passé composé the pronoun goes before the auxiliary",
+        "whyEn": "The object pronoun attaches to the conjugated verb, and in the passé composé the conjugated verb is the auxiliary. So “lui” must stand in front of “ai”, never between the auxiliary and the participle. Once it moves there, “je” is no longer followed by a vowel, so the elision disappears: “je lui ai téléphoné”, not “j'lui”. The choice of “lui” itself is correct: “téléphoner à quelqu'un” is indirect.",
+        "whyFr": "Le pronom se place devant le verbe conjugué ; au passé composé, le verbe conjugué est l'auxiliaire. « Lui » doit donc venir avant « ai », jamais entre l'auxiliaire et le participe. Une fois « lui » à sa place, « je » n'est plus suivi d'une voyelle : l'élision disparaît et on écrit « je lui ai téléphoné ». Le pronom lui-même est bon : « téléphoner à quelqu'un » est un COI.",
+        "moreExamples": [
+          {
+            "fr": "Je leur ai répondu hier soir.",
+            "noteEn": "pronoun before the auxiliary",
+            "noteFr": "pronom devant l'auxiliaire"
+          },
+          {
+            "fr": "Je ne leur ai pas répondu hier soir.",
+            "noteEn": "negation wraps auxiliary + pronoun",
+            "noteFr": "la négation entoure pronom + auxiliaire"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-i10",
+      "type": "cloze",
+      "point": "cod-coi",
+      "difficulty": 2,
+      "instructionFr": "Complète avec le pronom COD qui convient.",
+      "instructionEn": "Fill in the gap with the right direct object pronoun.",
+      "promptFr": "Ces cachets sont beaucoup trop forts pour moi : je ne ___ prends plus depuis une semaine.",
+      "answer": "les",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "word-order",
+        "tagFr": "Négation : le pronom reste entre « ne » et « plus »",
+        "tagEn": "Negation: the pronoun stays between “ne” and “plus”",
+        "whyEn": "“Prendre” takes a direct object, and “ces cachets” is masculine plural, so the pronoun is “les”. In a negative sentence the pronoun does not move: it stays glued to the verb, inside the “ne … plus” frame. “Je ne prends plus les” would be impossible in French.",
+        "whyFr": "« Prendre » se construit sans préposition et « ces cachets » est masculin pluriel : on emploie « les ». À la forme négative, le pronom ne bouge pas : il reste collé au verbe, à l'intérieur de « ne … plus ». On ne dit jamais « je ne prends plus les ».",
+        "moreExamples": [
+          {
+            "fr": "Ce sirop, je ne le supporte pas.",
+            "noteEn": "pronoun inside ne … pas",
+            "noteFr": "pronom à l'intérieur de ne … pas"
+          },
+          {
+            "fr": "Ce sirop, je ne l'ai jamais supporté.",
+            "noteEn": "passé composé: pronoun before the auxiliary",
+            "noteFr": "passé composé : pronom devant l'auxiliaire"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-i11",
+      "type": "translate",
+      "point": "cod-coi",
+      "difficulty": 3,
+      "instructionFr": "Traduis la phrase en français.",
+      "instructionEn": "Translate the sentence into French.",
+      "promptFr": "Traduis : “I phoned her yesterday because she wasn't feeling well.”",
+      "answer": "Je lui ai téléphoné hier parce qu'elle ne se sentait pas bien.",
+      "accepted": [
+        "Je lui ai téléphoné hier car elle ne se sentait pas bien.",
+        "Je lui ai téléphoné hier parce qu'elle n'allait pas bien.",
+        "Je lui ai téléphoné hier car elle n'allait pas bien.",
+        "Je l'ai appelée hier parce qu'elle ne se sentait pas bien.",
+        "Je l'ai appelée hier car elle ne se sentait pas bien.",
+        "Je l'ai appelée hier parce qu'elle n'allait pas bien.",
+        "Je l'ai appelée hier car elle n'allait pas bien.",
+        "Je lui ai téléphoné hier parce qu'elle n'était pas bien.",
+        "Je lui ai téléphoné hier car elle n'était pas bien.",
+        "Je l'ai appelée hier parce qu'elle n'était pas bien.",
+        "Je l'ai appelée hier car elle n'était pas bien."
+      ],
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Téléphoner à quelqu'un → lui ; état passé → imparfait",
+        "tagEn": "Téléphoner à someone → lui; past state → imparfait",
+        "whyEn": "English “phoned her” hides an indirect construction in French: “téléphoner À quelqu'un”, so the pronoun is “lui”, not “la”. The other natural verb, “appeler”, works the other way round — it takes a direct object — so “Je l'ai appelée hier” is equally correct, this time with agreement on the participle. The second clause describes how she felt, a state with no boundaries, which is exactly what the imparfait expresses; the phone call itself is a single completed event, hence the passé composé.",
+        "whyFr": "« Phoned her » cache une construction indirecte en français : « téléphoner À quelqu'un », donc « lui » et non « la ». L'autre verbe possible, « appeler », se construit à l'inverse, sans préposition : « Je l'ai appelée hier » est aussi correct, avec cette fois l'accord du participe. La deuxième partie décrit un état, sans début ni fin précis : c'est le rôle de l'imparfait. Le coup de téléphone, lui, est un fait unique et terminé : passé composé.",
+        "moreExamples": [
+          {
+            "fr": "Je l'ai attendue une heure parce qu'elle était en retard.",
+            "noteEn": "attendre = direct → l' ; state → imparfait",
+            "noteFr": "attendre = COD → l' ; état → imparfait"
+          },
+          {
+            "fr": "Je lui ai répondu tout de suite parce qu'elle avait peur.",
+            "noteEn": "répondre à = indirect → lui",
+            "noteFr": "répondre à = COI → lui"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-i12",
+      "type": "reorder",
+      "point": "cod-coi",
+      "difficulty": 2,
+      "instructionFr": "Remets les mots dans l'ordre pour former une phrase correcte.",
+      "instructionEn": "Put the words back in the right order to make a correct sentence.",
+      "promptFr": "Remets dans l'ordre : peut / nous / Le médecin / recevoir / ne / aujourd'hui / pas",
+      "tokens": [
+        "peut",
+        "nous",
+        "Le médecin",
+        "recevoir",
+        "ne",
+        "aujourd'hui",
+        "pas"
+      ],
+      "order": [
+        "Le médecin",
+        "ne",
+        "peut",
+        "pas",
+        "nous",
+        "recevoir",
+        "aujourd'hui"
+      ],
+      "feedback": {
+        "errorClass": "word-order",
+        "tagFr": "Deux verbes : le pronom se met devant l'infinitif",
+        "tagEn": "Two verbs: the pronoun goes before the infinitive",
+        "whyEn": "“Nous” is the direct object of “recevoir”, not of “peut”, so it stands immediately before the infinitive. The negation belongs to the conjugated verb and closes around it alone: “ne peut pas”. That gives “ne peut pas nous recevoir”, with the pronoun after “pas”.",
+        "whyFr": "« Nous » est le complément de « recevoir », pas de « peut » : il se place donc juste devant l'infinitif. La négation, elle, entoure seulement le verbe conjugué : « ne peut pas ». On obtient « ne peut pas nous recevoir », avec le pronom après « pas ».",
+        "moreExamples": [
+          {
+            "fr": "Je ne vais pas lui téléphoner ce soir.",
+            "noteEn": "pronoun before the infinitive",
+            "noteFr": "pronom devant l'infinitif"
+          },
+          {
+            "fr": "Je ne lui téléphone pas ce soir.",
+            "noteEn": "one verb only: pronoun inside ne … pas",
+            "noteFr": "un seul verbe : pronom dans ne … pas"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-i13",
+      "type": "cloze",
+      "point": "y-en",
+      "difficulty": 1,
+      "instructionFr": "Complète avec « y » ou « en ».",
+      "instructionEn": "Fill in the gap with “y” or “en”.",
+      "promptFr": "— Tu as besoin de tes médicaments en voyage ? — Oui, j'___ ai besoin tous les jours.",
+      "answer": "en",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Avoir besoin DE quelque chose → en",
+        "tagEn": "Avoir besoin DE something → en",
+        "whyEn": "The expression is fixed: “avoir besoin DE quelque chose”. Every complement introduced by “de” is replaced by “en”, so “de tes médicaments” becomes “en”. “Y” would only be possible with a verb built on “à”, such as “penser à”.",
+        "whyFr": "L'expression est fixe : « avoir besoin DE quelque chose ». Tout complément introduit par « de » se remplace par « en » : « de tes médicaments » devient « en ». « Y » ne serait possible qu'avec un verbe construit avec « à », comme « penser à ».",
+        "moreExamples": [
+          {
+            "fr": "Tu as envie de dormir ? — Oui, j'en ai vraiment envie.",
+            "noteEn": "avoir envie de → en",
+            "noteFr": "avoir envie de → en"
+          },
+          {
+            "fr": "Tu tiens à ce traitement ? — Oui, j'y tiens beaucoup.",
+            "noteEn": "tenir à → y",
+            "noteFr": "tenir à → y"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-i14",
+      "type": "cloze",
+      "point": "y-en",
+      "difficulty": 2,
+      "instructionFr": "Complète avec « y » ou « en ».",
+      "instructionEn": "Fill in the gap with “y” or “en”.",
+      "promptFr": "— Tu penses à ton rendez-vous chez le kiné ? — Oui, j'___ pense : c'est noté dans mon agenda.",
+      "answer": "y",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Penser À une chose → y",
+        "tagEn": "Penser À a thing → y",
+        "whyEn": "“Penser” builds its complement with “à”, and here the complement is a thing (an appointment), so it is replaced by “y”. Careful: when the complement of “penser à” is a person, French uses a stressed pronoun instead — “je pense à lui”, not “j'y pense”.",
+        "whyFr": "« Penser » se construit avec « à », et le complément est ici une chose (un rendez-vous) : on emploie « y ». Attention : quand le complément de « penser à » est une personne, on utilise un pronom tonique — « je pense à lui », pas « j'y pense ».",
+        "moreExamples": [
+          {
+            "fr": "Ce traitement ? Je m'y habitue peu à peu.",
+            "noteEn": "s'habituer à + thing → y",
+            "noteFr": "s'habituer à + chose → y"
+          },
+          {
+            "fr": "Ce traitement ? Je n'en parle jamais au travail.",
+            "noteEn": "parler de → en",
+            "noteFr": "parler de → en"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-i15",
+      "type": "cloze",
+      "point": "y-en",
+      "difficulty": 2,
+      "instructionFr": "Complète avec « y » ou « en ».",
+      "instructionEn": "Fill in the gap with “y” or “en”.",
+      "promptFr": "— Combien de comprimés est-ce que tu prends par jour ? — J'___ prends deux, matin et soir.",
+      "answer": "en",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Quantité chiffrée → en + le nombre à la fin",
+        "tagEn": "Counted quantity → en, with the number at the end",
+        "whyEn": "When a noun is counted, French repeats the number but replaces the noun with “en”: “J'en prends deux.” The pronoun comes before the verb and the number stays after it. Saying “je prends deux” alone would be ungrammatical, and “les” cannot be used with a bare number.",
+        "whyFr": "Quand un nom est compté, le français garde le nombre et remplace le nom par « en » : « J'en prends deux. » Le pronom se met devant le verbe et le nombre reste après. « Je prends deux » tout seul est impossible, et « les » ne s'emploie jamais avec un simple nombre.",
+        "moreExamples": [
+          {
+            "fr": "Des masques ? Il m'en reste trois.",
+            "noteEn": "en + number",
+            "noteFr": "en + nombre"
+          },
+          {
+            "fr": "Les masques du tiroir ? Je les ai tous pris.",
+            "noteEn": "definite noun → les",
+            "noteFr": "nom défini → les"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-i16",
+      "type": "transform",
+      "point": "y-en",
+      "difficulty": 2,
+      "instructionFr": "Réécris la phrase en remplaçant les mots entre parenthèses par « y » ou « en ».",
+      "instructionEn": "Rewrite the sentence, replacing the words in brackets with “y” or “en”.",
+      "promptFr": "Réécris : « Je vais (à la pharmacie) après le travail. »",
+      "keyword": "y",
+      "answer": "J'y vais après le travail.",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Lieu introduit par « à » → y",
+        "tagEn": "Place introduced by “à” → y",
+        "whyEn": "“Y” replaces a place complement: “à la pharmacie” becomes “y”, placed immediately before the verb. “Je” then elides to “j'” in front of the vowel: “J'y vais.” “En” would express the opposite idea, coming FROM the place: “J'en reviens.”",
+        "whyFr": "« Y » remplace un complément de lieu : « à la pharmacie » devient « y », juste devant le verbe. « Je » s'élide alors en « j' » devant la voyelle : « J'y vais. » « En » exprimerait l'idée contraire, la provenance : « J'en reviens. »",
+        "moreExamples": [
+          {
+            "fr": "Je vais aux urgences. → J'y vais.",
+            "noteEn": "destination → y",
+            "noteFr": "destination → y"
+          },
+          {
+            "fr": "Je reviens des urgences. → J'en reviens.",
+            "noteEn": "origin with de → en",
+            "noteFr": "provenance avec de → en"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-i17",
+      "type": "cloze",
+      "point": "y-en",
+      "difficulty": 2,
+      "instructionFr": "Complète avec « y » ou « en ».",
+      "instructionEn": "Fill in the gap with “y” or “en”.",
+      "promptFr": "— Tu es allé aux urgences samedi soir ? — Oui, j'___ suis allé vers minuit et je suis rentré à trois heures.",
+      "answer": "y",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Aller AUX urgences → y, placé devant l'auxiliaire",
+        "tagEn": "Aller AUX urgences → y, placed before the auxiliary",
+        "whyEn": "“Aux urgences” is a place complement built on “à”, so it becomes “y”. In the passé composé the pronoun goes before the auxiliary, which gives “j'y suis allé”. Note that “y” never triggers a participle agreement — the -é here comes from “être”, agreeing with the masculine subject.",
+        "whyFr": "« Aux urgences » est un complément de lieu formé avec « à » : il devient « y ». Au passé composé, le pronom se place devant l'auxiliaire : « j'y suis allé ». Attention : « y » ne provoque jamais d'accord du participe ; ici l'accord vient de « être » et du sujet masculin.",
+        "moreExamples": [
+          {
+            "fr": "Au laboratoire ? J'y suis passé ce matin.",
+            "noteEn": "place → y before the auxiliary",
+            "noteFr": "lieu → y devant l'auxiliaire"
+          },
+          {
+            "fr": "Du laboratoire ? J'en viens à l'instant.",
+            "noteEn": "coming from → en",
+            "noteFr": "provenance → en"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-i18",
+      "type": "errorCorrect",
+      "point": "y-en",
+      "difficulty": 2,
+      "instructionFr": "Trouve le mot fautif et corrige-le.",
+      "instructionEn": "Find the faulty word and correct it.",
+      "promptFr": "Trouve l'erreur et corrige-la : « — Tu as encore de la fièvre ? — Non, je n'y ai plus depuis hier. »",
+      "errorSpan": "y",
+      "fix": "en",
+      "fixAccepted": [],
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Partitif « de la » → en, jamais y",
+        "tagEn": "Partitive “de la” → en, never y",
+        "whyEn": "“De la fièvre” is a partitive built on “de”, and every “de” complement is replaced by “en”. “Y” only replaces something introduced by “à” or a place. The negative form keeps the pronoun glued to the verb: “je n'en ai plus”.",
+        "whyFr": "« De la fièvre » est un partitif formé avec « de » : tout complément en « de » se remplace par « en ». « Y » ne remplace que « à + chose » ou un lieu. À la forme négative, le pronom reste collé au verbe : « je n'en ai plus ».",
+        "moreExamples": [
+          {
+            "fr": "Tu as de la chance ? — Non, je n'en ai pas beaucoup.",
+            "noteEn": "partitive de → en",
+            "noteFr": "partitif de → en"
+          },
+          {
+            "fr": "Tu tiens à ce médecin ? — Oui, j'y tiens.",
+            "noteEn": "tenir à → y",
+            "noteFr": "tenir à → y"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-i19",
+      "type": "translate",
+      "point": "y-en",
+      "difficulty": 3,
+      "instructionFr": "Traduis la phrase en français (il s'agit de l'opération).",
+      "instructionEn": "Translate the sentence into French (it refers to the operation).",
+      "promptFr": "Traduis : “I have been thinking about it since yesterday.”",
+      "answer": "J'y pense depuis hier.",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Penser à + chose → y ; « depuis » + présent",
+        "tagEn": "Penser à + thing → y; “depuis” + present tense",
+        "whyEn": "“Think about” is “penser à”, so a thing complement becomes “y”, placed before the verb. French keeps the PRESENT tense with “depuis” when the action is still going on, where English uses a perfect: “J'y pense depuis hier”, not “j'y ai pensé depuis hier”.",
+        "whyFr": "« Think about » se dit « penser à » : le complément, une chose, devient « y », placé devant le verbe. Avec « depuis », le français garde le PRÉSENT quand l'action continue, alors que l'anglais emploie un temps composé : « J'y pense depuis hier ».",
+        "moreExamples": [
+          {
+            "fr": "Je m'y prépare depuis trois semaines.",
+            "noteEn": "se préparer à + thing → y, present with depuis",
+            "noteFr": "se préparer à + chose → y, présent avec depuis"
+          },
+          {
+            "fr": "J'en parle à mon médecin depuis un mois.",
+            "noteEn": "parler de → en",
+            "noteFr": "parler de → en"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-i20",
+      "type": "dictation",
+      "point": "y-en",
+      "difficulty": 2,
+      "instructionFr": "Écoute et écris la phrase que tu entends.",
+      "instructionEn": "Listen and write down the sentence you hear.",
+      "promptFr": "Écoute la phrase, puis écris-la exactement.",
+      "answer": "Le médecin m'a prescrit un sirop et j'en prends deux cuillères le soir.",
+      "accepted": [],
+      "audio": "audio/b11-m06/b11-m06-i20.mp3",
+      "audioSlow": "audio/b11-m06/b11-m06-i20-slow.mp3",
+      "tts": {
+        "text": "Le médecin m'a prescrit un sirop et j'en prends deux cuillères le soir.",
+        "voice": "denise",
+        "slow": true
+      },
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "« en » + quantité : le nombre reste après le verbe",
+        "tagEn": "“en” + quantity: the number stays after the verb",
+        "whyEn": "The sentence contains “j'en prends deux cuillères”: “en” replaces “de sirop” and the quantity stays behind the verb. Listen for the liaison in “j'en”, which is easy to miss and to write as “je prends”. The word order — pronoun before the verb, quantity after — is what the dictation is testing.",
+        "whyFr": "La phrase contient « j'en prends deux cuillères » : « en » remplace « du sirop » et la quantité reste après le verbe. Écoute bien « j'en », qu'on oublie facilement à l'écrit. C'est l'ordre des mots — pronom devant le verbe, quantité après — qui est testé ici.",
+        "moreExamples": [
+          {
+            "fr": "J'en bois un verre le matin.",
+            "noteEn": "en + quantity after the verb",
+            "noteFr": "en + quantité après le verbe"
+          },
+          {
+            "fr": "J'y pense chaque matin.",
+            "noteEn": "y for à + thing, no quantity",
+            "noteFr": "y pour à + chose, sans quantité"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-i21",
+      "type": "transform",
+      "point": "cod-coi",
+      "difficulty": 3,
+      "instructionFr": "Réécris la phrase en remplaçant les deux compléments par des pronoms.",
+      "instructionEn": "Rewrite the sentence, replacing both complements with pronouns.",
+      "promptFr": "Réécris : « L'infirmière donne les résultats à mes parents. »",
+      "keyword": "les leur",
+      "answer": "L'infirmière les leur donne.",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "word-order",
+        "tagFr": "Ordre : le/la/les avant lui/leur",
+        "tagEn": "Order: le/la/les before lui/leur",
+        "whyEn": "There are two complements: the thing given (direct: “les résultats” → les) and the people who receive it (indirect: “à mes parents” → leur). When a third-person direct pronoun meets a third-person indirect one, the direct pronoun comes FIRST: “les leur”. Both stay in front of the verb.",
+        "whyFr": "Il y a deux compléments : la chose donnée (COD : « les résultats » → les) et les personnes qui reçoivent (COI : « à mes parents » → leur). Quand un COD de la 3e personne rencontre un COI de la 3e personne, le COD passe D'ABORD : « les leur ». Les deux restent devant le verbe.",
+        "moreExamples": [
+          {
+            "fr": "Je donne l'ordonnance au pharmacien. → Je la lui donne.",
+            "noteEn": "la before lui",
+            "noteFr": "la avant lui"
+          },
+          {
+            "fr": "Le pharmacien me donne l'ordonnance. → Il me la donne.",
+            "noteEn": "me before la (1st/2nd person first)",
+            "noteFr": "me avant la (1re/2e personne d'abord)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-i22",
+      "type": "cloze",
+      "point": "cod-coi",
+      "difficulty": 3,
+      "instructionFr": "Complète avec le pronom qui convient.",
+      "instructionEn": "Fill in the gap with the right pronoun.",
+      "promptFr": "Si tu as des questions, n'hésite pas : le docteur peut ___ donner tous les détails du traitement.",
+      "answer": "te",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "word-order",
+        "tagFr": "Deux verbes : le pronom se place devant l'infinitif",
+        "tagEn": "Two verbs: the pronoun goes before the infinitive",
+        "whyEn": "“Donner quelque chose À quelqu'un” is an indirect construction: the direct object is already there (“tous les détails”), so the pronoun stands for the person who receives them. That person is “tu” (see “n'hésite pas”), which gives “te”. The pronoun belongs to “donner”, not to “peut”, so it stands right before the infinitive.",
+        "whyFr": "« Donner quelque chose À quelqu'un » est une construction indirecte : le COD est déjà exprimé (« tous les détails »), donc le pronom remplace la personne qui les reçoit. Cette personne est « tu » (voir « n'hésite pas ») : on écrit « te ». Le pronom dépend de « donner », pas de « peut » : il se place juste devant l'infinitif.",
+        "moreExamples": [
+          {
+            "fr": "Le kiné va te montrer les exercices.",
+            "noteEn": "pronoun before the infinitive",
+            "noteFr": "pronom devant l'infinitif"
+          },
+          {
+            "fr": "Le kiné te montre les exercices chaque semaine.",
+            "noteEn": "single verb: pronoun before it",
+            "noteFr": "un seul verbe : pronom devant"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-i23",
+      "type": "errorCorrect",
+      "point": "cod-coi",
+      "difficulty": 3,
+      "instructionFr": "Trouve le passage fautif et corrige-le.",
+      "instructionEn": "Find the faulty stretch and correct it.",
+      "promptFr": "Trouve l'erreur et corrige-la : « Ne prends-les pas avant le repas, c'est écrit sur la boîte ! »",
+      "errorSpan": "prends-les",
+      "fix": "les prends",
+      "fixAccepted": [],
+      "feedback": {
+        "errorClass": "word-order",
+        "tagFr": "Impératif négatif : le pronom repasse devant le verbe",
+        "tagEn": "Negative imperative: the pronoun goes back in front of the verb",
+        "whyEn": "Only the AFFIRMATIVE imperative puts the pronoun after the verb with a hyphen: “Prends-les !” As soon as the imperative is negative, the pronoun returns to its normal place, in front of the verb and inside the negation: “Ne les prends pas.”",
+        "whyFr": "Seul l'impératif AFFIRMATIF place le pronom après le verbe avec un trait d'union : « Prends-les ! » Dès que l'impératif est négatif, le pronom retrouve sa place normale, devant le verbe et à l'intérieur de la négation : « Ne les prends pas. »",
+        "moreExamples": [
+          {
+            "fr": "Donne-lui ce sirop ce soir.",
+            "noteEn": "affirmative imperative → pronoun after",
+            "noteFr": "impératif affirmatif → pronom après"
+          },
+          {
+            "fr": "Ne lui donne pas ce sirop ce soir.",
+            "noteEn": "negative imperative → pronoun before",
+            "noteFr": "impératif négatif → pronom avant"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-i24",
+      "type": "transform",
+      "point": "cod-coi",
+      "difficulty": 3,
+      "instructionFr": "Réécris la phrase au passé composé en gardant le pronom. Attention à l'accord.",
+      "instructionEn": "Rewrite the sentence in the passé composé, keeping the pronoun. Watch the agreement.",
+      "promptFr": "Réécris au passé composé : « Le médecin les examine. » (il s'agit de mes radios)",
+      "keyword": "les a",
+      "answer": "Le médecin les a examinées.",
+      "accepted": [],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "agreement",
+        "tagFr": "COD placé avant « avoir » → accord du participe",
+        "tagEn": "Direct object before “avoir” → the participle agrees",
+        "whyEn": "The pronoun stays in front of the auxiliary: “les a examinées”. Because “les” is a direct object placed before “avoir”, the participle agrees with it, and “radios” is feminine plural, hence “-ées”. Had the complement been indirect (“leur a expliqué”), there would be no agreement at all.",
+        "whyFr": "Le pronom reste devant l'auxiliaire : « les a examinées ». Comme « les » est un COD placé avant « avoir », le participe s'accorde ; « radios » est féminin pluriel, d'où « -ées ». Avec un COI (« leur a expliqué »), il n'y aurait aucun accord.",
+        "moreExamples": [
+          {
+            "fr": "Ces ordonnances ? Le médecin les a signées ce matin.",
+            "noteEn": "feminine plural direct object → -ées",
+            "noteFr": "COD féminin pluriel → -ées"
+          },
+          {
+            "fr": "À ces patients ? Le médecin leur a parlé ce matin.",
+            "noteEn": "indirect object → no agreement",
+            "noteFr": "COI → pas d'accord"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-i25",
+      "type": "cloze",
+      "point": "cod-coi",
+      "difficulty": 3,
+      "instructionFr": "Complète avec le pronom COD qui convient.",
+      "instructionEn": "Fill in the gap with the right direct object pronoun.",
+      "promptFr": "Quand j'étais enfant, ma grand-mère me préparait une tisane dès que je toussais ; elle ___ faisait bouillir dix minutes.",
+      "answer": "la",
+      "accepted": [],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "agreement",
+        "tagFr": "COD féminin singulier → la (avec l'accent, « là » = lieu)",
+        "tagEn": "Feminine singular direct object → la (with an accent, “là” means “there”)",
+        "whyEn": "“Faire bouillir quelque chose” takes a direct object, and the thing boiled is “une tisane”, feminine singular, so the pronoun is “la”. Do not write “là”: with a grave accent the word means “there” and is an adverb of place, never a pronoun. The whole passage is in the imparfait because it describes a repeated childhood habit.",
+        "whyFr": "« Faire bouillir quelque chose » demande un COD, et la chose est « une tisane », féminin singulier : on écrit « la ». N'écris pas « là » : avec l'accent grave, c'est un adverbe de lieu, jamais un pronom. Tout le passage est à l'imparfait, car il décrit une habitude d'enfance qui se répétait.",
+        "moreExamples": [
+          {
+            "fr": "Cette pommade, elle la mettait tous les soirs.",
+            "noteEn": "habit in the past → imparfait, la = pronoun",
+            "noteFr": "habitude passée → imparfait, la = pronom"
+          },
+          {
+            "fr": "La pharmacie ? Elle est juste là, au coin.",
+            "noteEn": "là with an accent = place adverb",
+            "noteFr": "là avec accent = adverbe de lieu"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-i26",
+      "type": "match",
+      "point": "cod-coi",
+      "difficulty": 2,
+      "instructionFr": "Associe chaque construction verbale au pronom qui convient.",
+      "instructionEn": "Match each verb construction with the pronoun it requires.",
+      "promptFr": "Associe chaque verbe au bon pronom.",
+      "pairs": {
+        "téléphoner à ma sœur": "lui",
+        "attendre ma sœur": "la",
+        "répondre à mes parents": "leur",
+        "aider mes parents": "les"
+      },
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "La préposition « à » décide : à → lui/leur, sans à → le/la/les",
+        "tagEn": "The preposition decides: with “à” → lui/leur, without → le/la/les",
+        "whyEn": "Two of these verbs govern their complement with “à” (téléphoner à, répondre à) and therefore take the indirect pronouns lui and leur. The other two take a bare complement (attendre quelqu'un, aider quelqu'un) and therefore take the direct pronouns la and les. The meaning is no help here — only the construction is.",
+        "whyFr": "Deux de ces verbes se construisent avec « à » (téléphoner à, répondre à) : ils demandent les pronoms COI « lui » et « leur ». Les deux autres se construisent sans préposition (attendre quelqu'un, aider quelqu'un) : ils demandent les pronoms COD « la » et « les ». Le sens ne sert à rien ici, seule la construction compte.",
+        "moreExamples": [
+          {
+            "fr": "J'écoute le médecin. → Je l'écoute.",
+            "noteEn": "no preposition → direct pronoun",
+            "noteFr": "sans préposition → pronom COD"
+          },
+          {
+            "fr": "J'obéis au médecin. → Je lui obéis.",
+            "noteEn": "obéir à → indirect pronoun",
+            "noteFr": "obéir à → pronom COI"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-i27",
+      "type": "cloze",
+      "point": "cod-coi",
+      "difficulty": 2,
+      "instructionFr": "Écoute le dialogue, puis complète la réplique de la cliente.",
+      "instructionEn": "Listen to the dialogue, then complete the customer's line.",
+      "promptFr": "Complète : « Mon médecin m'a donné une ordonnance ce matin, je vous ___ montre. »",
+      "answer": "la",
+      "accepted": [],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "comprehension",
+        "tagFr": "Ordre : vous (COI) avant la (COD)",
+        "tagEn": "Order: vous (indirect) before la (direct)",
+        "whyEn": "The thing shown is “une ordonnance”, feminine singular, so the direct pronoun is “la”. It follows “vous” because first- and second-person pronouns always come before le/la/les. Write the accent-free “la”: “là” with a grave accent would be an adverb of place.",
+        "whyFr": "La chose montrée est « une ordonnance », féminin singulier : le pronom COD est « la ». Il suit « vous », car les pronoms de 1re et 2e personne passent toujours avant le/la/les. Écris « la » sans accent : « là » serait un adverbe de lieu.",
+        "moreExamples": [
+          {
+            "fr": "Ce papier ? Je vous le donne tout de suite.",
+            "noteEn": "vous before le",
+            "noteFr": "vous avant le"
+          },
+          {
+            "fr": "Ces papiers ? Je vous les donne tout de suite.",
+            "noteEn": "plural direct object → les",
+            "noteFr": "COD pluriel → les"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-i28",
+      "type": "cloze",
+      "point": "y-en",
+      "difficulty": 2,
+      "instructionFr": "Écoute le dialogue, puis complète le conseil du pharmacien.",
+      "instructionEn": "Listen to the dialogue, then complete the pharmacist's advice.",
+      "promptFr": "Complète : « Les comprimés, vous ___ prenez un seulement si la fièvre monte. »",
+      "answer": "en",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "comprehension",
+        "tagFr": "Quantité (« un ») → en, le nombre reste après le verbe",
+        "tagEn": "Quantity (“un”) → en, with the number after the verb",
+        "whyEn": "The pharmacist is talking about a quantity taken out of a set: one tablet out of the box. French marks this with “en” before the verb and keeps the number after it: “vous en prenez un”. “Les” would be wrong because the sentence does not refer to all the tablets.",
+        "whyFr": "Le pharmacien parle d'une quantité prise dans un ensemble : un comprimé sur la boîte. Le français marque cela avec « en » devant le verbe et garde le nombre après : « vous en prenez un ». « Les » serait faux, car la phrase ne désigne pas tous les comprimés.",
+        "moreExamples": [
+          {
+            "fr": "Ces gouttes ? Mets-en trois dans un verre d'eau.",
+            "noteEn": "en + number, affirmative imperative",
+            "noteFr": "en + nombre, impératif affirmatif"
+          },
+          {
+            "fr": "Ces gouttes ? Prends-les le matin.",
+            "noteEn": "all of them → les",
+            "noteFr": "toutes → les"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-i29",
+      "type": "errorCorrect",
+      "point": "y-en",
+      "difficulty": 3,
+      "instructionFr": "Écoute le dialogue, puis trouve le mot fautif dans la transcription et corrige-le.",
+      "instructionEn": "Listen to the dialogue, then find the faulty word in the transcription and correct it.",
+      "promptFr": "Trouve l'erreur et corrige-la : « Non, ce sirop est trop fort pour un enfant. Parlez-y à votre médecin avant. »",
+      "errorSpan": "y",
+      "fix": "en",
+      "fixAccepted": [],
+      "feedback": {
+        "errorClass": "comprehension",
+        "tagFr": "Parler DE quelque chose → en, même à l'impératif",
+        "tagEn": "Parler DE something → en, imperative included",
+        "whyEn": "The pharmacist means “parlez DE ce sirop à votre médecin”, and a “de” complement is replaced by “en”, giving “Parlez-en”. “Y” would suppose “parler À quelque chose”, which does not exist. Note that the person, “votre médecin”, stays introduced by “à” in the sentence.",
+        "whyFr": "Le pharmacien veut dire « parlez DE ce sirop à votre médecin » : un complément en « de » se remplace par « en », d'où « Parlez-en ». « Y » supposerait « parler À quelque chose », ce qui n'existe pas. La personne, « votre médecin », reste introduite par « à ».",
+        "moreExamples": [
+          {
+            "fr": "Ce problème ? Parlez-en à votre kiné.",
+            "noteEn": "parler de → en",
+            "noteFr": "parler de → en"
+          },
+          {
+            "fr": "Ce rendez-vous ? Pensez-y avant lundi.",
+            "noteEn": "penser à → y",
+            "noteFr": "penser à → y"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-i30",
+      "type": "cloze",
+      "point": "cod-coi",
+      "difficulty": 2,
+      "instructionFr": "Écoute le dialogue, puis complète la dernière réplique.",
+      "instructionEn": "Listen to the dialogue, then complete the last line.",
+      "promptFr": "Complète : « Très bien, je vais ___ appeler cet après-midi. » (le médecin)",
+      "answer": "l'",
+      "accepted": [
+        "l"
+      ],
+      "feedback": {
+        "errorClass": "comprehension",
+        "tagFr": "Appeler quelqu'un → COD, placé devant l'infinitif",
+        "tagEn": "Appeler someone → direct object, placed before the infinitive",
+        "whyEn": "“Appeler” takes a direct object, so the doctor is “le”, elided to “l'” before the vowel of “appeler”. With “aller + infinitive”, the pronoun belongs to the infinitive and stands right in front of it: “je vais l'appeler”, never “je le vais appeler”.",
+        "whyFr": "« Appeler » se construit sans préposition : le médecin est donc « le », élidé en « l' » devant la voyelle de « appeler ». Avec « aller + infinitif », le pronom dépend de l'infinitif et se place juste devant lui : « je vais l'appeler », jamais « je le vais appeler ».",
+        "moreExamples": [
+          {
+            "fr": "Je vais lui téléphoner ce soir.",
+            "noteEn": "téléphoner à → lui, before the infinitive",
+            "noteFr": "téléphoner à → lui, devant l'infinitif"
+          },
+          {
+            "fr": "Je vais l'attendre devant le cabinet.",
+            "noteEn": "attendre + direct object → l'",
+            "noteFr": "attendre + COD → l'"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-i31",
+      "type": "cloze",
+      "point": "cod-coi",
+      "difficulty": 3,
+      "instructionFr": "Écoute le dialogue, puis complète la question de la cliente.",
+      "instructionEn": "Listen to the dialogue, then complete the customer's question.",
+      "promptFr": "Complète : « Et mon fils tousse aussi. Je peux ___ donner le même sirop ? »",
+      "answer": "lui",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "comprehension",
+        "tagFr": "Donner quelque chose à quelqu'un → COI lui",
+        "tagEn": "Donner something to someone → indirect lui",
+        "whyEn": "“Donner” has two complements: the thing given (“le même sirop”, already expressed) and the person who receives it, introduced by “à”. The son is therefore an indirect object: “lui”. English “give him” hides that “à”, which is exactly why this pattern is worth memorising.",
+        "whyFr": "« Donner » a deux compléments : la chose donnée (« le même sirop », déjà exprimée) et la personne qui reçoit, introduite par « à ». Le fils est donc un COI : « lui ». L'anglais « give him » cache ce « à », d'où l'erreur fréquente.",
+        "moreExamples": [
+          {
+            "fr": "Ce sirop ? Je le donne à mon fils. → Je le lui donne.",
+            "noteEn": "thing = le, person = lui",
+            "noteFr": "chose = le, personne = lui"
+          },
+          {
+            "fr": "Mon fils ? Je le couche à vingt heures.",
+            "noteEn": "coucher + direct object → le",
+            "noteFr": "coucher + COD → le"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-i32",
+      "type": "cloze",
+      "point": "cod-coi",
+      "difficulty": 2,
+      "instructionFr": "Écoute le message, puis complète la phrase.",
+      "instructionEn": "Listen to the message, then complete the sentence.",
+      "promptFr": "Complète : « Le docteur ne pourra pas ___ recevoir à quatorze heures. »",
+      "answer": "vous",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "comprehension",
+        "tagFr": "Recevoir quelqu'un → COD, devant l'infinitif",
+        "tagEn": "Recevoir someone → direct object, before the infinitive",
+        "whyEn": "“Recevoir quelqu'un” takes a direct object, and the message is addressed to the patient, so the pronoun is “vous”. It depends on the infinitive “recevoir”, so it comes after “pas” and immediately before that infinitive: “ne pourra pas vous recevoir”.",
+        "whyFr": "« Recevoir quelqu'un » se construit sans préposition, et le message s'adresse au patient : le pronom est « vous ». Il dépend de l'infinitif « recevoir », il se place donc après « pas », juste devant cet infinitif : « ne pourra pas vous recevoir ».",
+        "moreExamples": [
+          {
+            "fr": "Le docteur ne peut pas nous recevoir aujourd'hui.",
+            "noteEn": "pronoun before the infinitive",
+            "noteFr": "pronom devant l'infinitif"
+          },
+          {
+            "fr": "Le docteur ne nous reçoit pas aujourd'hui.",
+            "noteEn": "single verb: pronoun inside ne … pas",
+            "noteFr": "un seul verbe : pronom dans ne … pas"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-i33",
+      "type": "cloze",
+      "point": "y-en",
+      "difficulty": 3,
+      "instructionFr": "Écoute le message, puis complète la phrase.",
+      "instructionEn": "Listen to the message, then complete the sentence.",
+      "promptFr": "Complète : « Pensez aussi à apporter vos dernières analyses : le docteur ___ aura besoin. »",
+      "answer": "en",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "comprehension",
+        "tagFr": "Avoir besoin DE quelque chose → en, même au futur",
+        "tagEn": "Avoir besoin DE something → en, future tense included",
+        "whyEn": "The fixed expression is “avoir besoin DE quelque chose”, so the complement “de vos analyses” becomes “en”. The tense does not change the rule: in “le docteur en aura besoin”, the pronoun sits in front of the conjugated future “aura”. “Y” would need a verb built on “à”.",
+        "whyFr": "L'expression fixe est « avoir besoin DE quelque chose » : le complément « de vos analyses » devient « en ». Le temps ne change rien : dans « le docteur en aura besoin », le pronom se place devant le futur « aura ». « Y » demanderait un verbe construit avec « à ».",
+        "moreExamples": [
+          {
+            "fr": "Ce document ? J'en aurai besoin demain.",
+            "noteEn": "avoir besoin de → en",
+            "noteFr": "avoir besoin de → en"
+          },
+          {
+            "fr": "Ce rendez-vous ? Je m'y prépare déjà.",
+            "noteEn": "se préparer à → y",
+            "noteFr": "se préparer à → y"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-i34",
+      "type": "translate",
+      "point": "cod-coi",
+      "difficulty": 3,
+      "instructionFr": "Écoute le message, puis traduis cette consigne en français.",
+      "instructionEn": "Listen to the message, then translate this instruction into French.",
+      "promptFr": "Traduis : “Call us back before Tuesday noon.” (vouvoiement)",
+      "answer": "Rappelez-nous avant mardi midi.",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "word-order",
+        "tagFr": "Impératif affirmatif : pronom après le verbe, avec un trait d'union",
+        "tagEn": "Affirmative imperative: pronoun after the verb, with a hyphen",
+        "whyEn": "“Rappeler quelqu'un” takes a direct object, so “us” is “nous”. In an affirmative imperative the pronoun moves BEHIND the verb and is joined to it by a hyphen: “Rappelez-nous.” As soon as the sentence turns negative, the pronoun goes back in front: “Ne nous rappelez pas”.",
+        "whyFr": "« Rappeler quelqu'un » se construit sans préposition : « us » devient « nous ». À l'impératif affirmatif, le pronom passe DERRIÈRE le verbe et se relie par un trait d'union : « Rappelez-nous. » Dès que la phrase devient négative, le pronom repasse devant : « Ne nous rappelez pas ».",
+        "moreExamples": [
+          {
+            "fr": "Appelez-le avant dix-huit heures.",
+            "noteEn": "affirmative imperative → pronoun after",
+            "noteFr": "impératif affirmatif → pronom après"
+          },
+          {
+            "fr": "Ne l'appelez pas après vingt heures.",
+            "noteEn": "negative imperative → pronoun before",
+            "noteFr": "impératif négatif → pronom avant"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-x01",
+      "type": "mcq",
+      "point": "cod-coi",
+      "difficulty": 2,
+      "instructionFr": "Choisis le pronom qui convient.",
+      "instructionEn": "Choose the right pronoun.",
+      "promptFr": "Ma tante est à l'hôpital : je ___ rends visite tous les samedis.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "la"
+        },
+        {
+          "id": "b",
+          "textFr": "lui"
+        },
+        {
+          "id": "c",
+          "textFr": "elle"
+        }
+      ],
+      "correctOption": "b",
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Rendre visite À quelqu'un → lui",
+        "tagEn": "Rendre visite À someone → lui",
+        "whyEn": "The expression is “rendre visite À quelqu'un”, so the person is an indirect object and becomes “lui”, whatever the gender. English “visit her” gives no clue at all, which is why this verb is a classic trap.",
+        "whyFr": "L'expression est « rendre visite À quelqu'un » : la personne est un COI et devient « lui », quel que soit le genre. L'anglais « visit her » ne donne aucun indice, d'où l'erreur fréquente.",
+        "optionWhy": {
+          "a": {
+            "en": "“La” is a direct pronoun, but “rendre visite” builds its complement with “à”, so it needs an indirect pronoun.",
+            "fr": "« La » est un pronom COD, mais « rendre visite » se construit avec « à » : il faut un pronom COI."
+          },
+          "c": {
+            "en": "“Elle” is a stressed pronoun, used after a preposition (“chez elle”), never directly in front of the verb.",
+            "fr": "« Elle » est un pronom tonique : il s'emploie après une préposition (« chez elle »), jamais directement devant le verbe."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Je rends visite à mes cousins. → Je leur rends visite.",
+            "noteEn": "several people → leur",
+            "noteFr": "plusieurs personnes → leur"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-x02",
+      "type": "mcq",
+      "point": "cod-coi",
+      "difficulty": 2,
+      "instructionFr": "Choisis le pronom qui convient.",
+      "instructionEn": "Choose the right pronoun.",
+      "promptFr": "Mes voisins ont la grippe ; je ___ apporte de la soupe ce soir.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "les"
+        },
+        {
+          "id": "b",
+          "textFr": "eux"
+        },
+        {
+          "id": "c",
+          "textFr": "leur"
+        }
+      ],
+      "correctOption": "c",
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Apporter quelque chose À quelqu'un → leur",
+        "tagEn": "Apporter something TO someone → leur",
+        "whyEn": "“Apporter” has two complements: the thing brought, already expressed by “de la soupe”, and the people receiving it, introduced by “à”. The neighbours are therefore indirect, and for several people the pronoun is “leur”, with no -s.",
+        "whyFr": "« Apporter » a deux compléments : la chose apportée, déjà exprimée (« de la soupe »), et les personnes qui reçoivent, introduites par « à ». Les voisins sont donc COI, et pour plusieurs personnes on écrit « leur », sans « s ».",
+        "optionWhy": {
+          "a": {
+            "en": "“Les” replaces a direct object, but here the soup is the direct object and the neighbours only receive it.",
+            "fr": "« Les » remplace un COD, mais ici le COD est la soupe : les voisins ne font que la recevoir."
+          },
+          "b": {
+            "en": "“Eux” is a stressed pronoun, used after a preposition (“chez eux”), not in front of a conjugated verb.",
+            "fr": "« Eux » est un pronom tonique : on l'emploie après une préposition (« chez eux »), pas devant le verbe conjugué."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "J'apporte les résultats au médecin. → Je les lui apporte.",
+            "noteEn": "thing = les, person = lui",
+            "noteFr": "chose = les, personne = lui"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-x03",
+      "type": "mcq",
+      "point": "cod-coi",
+      "difficulty": 2,
+      "instructionFr": "Choisis le pronom qui convient.",
+      "instructionEn": "Choose the right pronoun.",
+      "promptFr": "Le kiné est très demandé : il faut ___ appeler plusieurs semaines à l'avance.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "l'"
+        },
+        {
+          "id": "b",
+          "textFr": "lui"
+        },
+        {
+          "id": "c",
+          "textFr": "le lui"
+        }
+      ],
+      "correctOption": "a",
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Appeler quelqu'un → COD, élidé devant une voyelle",
+        "tagEn": "Appeler someone → direct object, elided before a vowel",
+        "whyEn": "“Appeler” is built without a preposition: “appeler quelqu'un”. The pronoun is therefore the direct “le”, elided to “l'” in front of the vowel of “appeler”, and it stands immediately before that infinitive.",
+        "whyFr": "« Appeler » se construit sans préposition : « appeler quelqu'un ». Le pronom est donc le COD « le », élidé en « l' » devant la voyelle de « appeler », et il se place juste devant cet infinitif.",
+        "optionWhy": {
+          "b": {
+            "en": "“Lui” is an indirect pronoun; “appeler” never takes “à” before the person it calls.",
+            "fr": "« Lui » est un pronom COI ; « appeler » ne prend jamais « à » devant la personne appelée."
+          },
+          "c": {
+            "en": "“Le lui” assumes two complements, but the sentence has only one: the person being called.",
+            "fr": "« Le lui » suppose deux compléments ; la phrase n'en a qu'un, la personne qu'on appelle."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Le kiné ? Il faut lui écrire un mail.",
+            "noteEn": "écrire à → lui",
+            "noteFr": "écrire à → lui"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-x04",
+      "type": "mcq",
+      "point": "cod-coi",
+      "difficulty": 3,
+      "instructionFr": "Choisis la forme du participe qui convient.",
+      "instructionEn": "Choose the right participle form.",
+      "promptFr": "Ces analyses ? Le laboratoire me les a ___ mardi dernier.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "envoyé"
+        },
+        {
+          "id": "b",
+          "textFr": "envoyées"
+        },
+        {
+          "id": "c",
+          "textFr": "envoyés"
+        }
+      ],
+      "correctOption": "b",
+      "feedback": {
+        "errorClass": "agreement",
+        "tagFr": "COD « les » avant « avoir » → accord féminin pluriel",
+        "tagEn": "Direct “les” before “avoir” → feminine plural agreement",
+        "whyEn": "“Les” replaces “ces analyses”, a feminine plural direct object, and it is placed before the auxiliary “avoir”. That is exactly the situation in which the past participle agrees, so it takes “-ées”. The other pronoun, “me”, is indirect here and plays no part in the agreement.",
+        "whyFr": "« Les » remplace « ces analyses », un COD féminin pluriel, placé avant l'auxiliaire « avoir ». C'est précisément le cas où le participe s'accorde : on écrit « -ées ». L'autre pronom, « me », est ici un COI et ne joue aucun rôle dans l'accord.",
+        "optionWhy": {
+          "a": {
+            "en": "Without any ending the participle ignores the preceding direct object, which the rule requires it to agree with.",
+            "fr": "Sans terminaison, le participe ignore le COD placé avant, alors que la règle impose l'accord."
+          },
+          "c": {
+            "en": "“Analyses” is feminine, so the masculine plural ending “-és” is the wrong gender.",
+            "fr": "« Analyses » est féminin : la terminaison masculine « -és » n'est pas le bon genre."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Ces radios ? Le docteur me les a rendues hier.",
+            "noteEn": "feminine plural agreement",
+            "noteFr": "accord au féminin pluriel"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-x05",
+      "type": "mcq",
+      "point": "y-en",
+      "difficulty": 2,
+      "instructionFr": "Choisis le pronom qui convient.",
+      "instructionEn": "Choose the right pronoun.",
+      "promptFr": "— Tu as pensé à ton vaccin ? — Oui, j'___ ai pensé et j'ai déjà pris rendez-vous.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "en"
+        },
+        {
+          "id": "b",
+          "textFr": "le"
+        },
+        {
+          "id": "c",
+          "textFr": "y"
+        }
+      ],
+      "correctOption": "c",
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Penser À une chose → y",
+        "tagEn": "Penser À a thing → y",
+        "whyEn": "The question gives the construction away: “penser À ton vaccin”. A complement introduced by “à” that names a thing is replaced by “y”, placed before the auxiliary in the passé composé.",
+        "whyFr": "La question donne la construction : « penser À ton vaccin ». Un complément introduit par « à » qui désigne une chose se remplace par « y », placé devant l'auxiliaire au passé composé.",
+        "optionWhy": {
+          "a": {
+            "en": "“En” replaces a complement built with “de”, but the verb here is “penser à”.",
+            "fr": "« En » remplace un complément construit avec « de », alors que le verbe est ici « penser à »."
+          },
+          "b": {
+            "en": "“Le” replaces a direct object with no preposition, which “penser” cannot have.",
+            "fr": "« Le » remplace un COD sans préposition, ce que « penser » ne peut pas avoir."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Ce traitement ? Je m'y habitue.",
+            "noteEn": "s'habituer à → y",
+            "noteFr": "s'habituer à → y"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-x06",
+      "type": "mcq",
+      "point": "y-en",
+      "difficulty": 2,
+      "instructionFr": "Choisis le pronom qui convient.",
+      "instructionEn": "Choose the right pronoun.",
+      "promptFr": "— Il reste des masques à la maison ? — Oui, il ___ reste trois dans le tiroir.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "en"
+        },
+        {
+          "id": "b",
+          "textFr": "y"
+        },
+        {
+          "id": "c",
+          "textFr": "les"
+        }
+      ],
+      "correctOption": "a",
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Quantité chiffrée → en, le nombre reste après le verbe",
+        "tagEn": "Counted quantity → en, with the number after the verb",
+        "whyEn": "“Des masques” is an indefinite quantity built on “de”, and the answer counts them. French marks this with “en” before the verb, keeping the number after it: “il en reste trois”.",
+        "whyFr": "« Des masques » est une quantité indéterminée formée avec « de », et la réponse les compte. Le français marque cela avec « en » devant le verbe et garde le nombre après : « il en reste trois ».",
+        "optionWhy": {
+          "b": {
+            "en": "“Y” replaces “à + thing” or a place; here the sentence is about a quantity.",
+            "fr": "« Y » remplace « à + chose » ou un lieu ; ici la phrase porte sur une quantité."
+          },
+          "c": {
+            "en": "“Les” cannot be used with a bare number: “il les reste trois” is impossible.",
+            "fr": "« Les » ne s'emploie pas avec un simple nombre : « il les reste trois » est impossible."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Des comprimés ? Il m'en reste deux.",
+            "noteEn": "en + number",
+            "noteFr": "en + nombre"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-x07",
+      "type": "vfn",
+      "point": "cod-coi",
+      "difficulty": 2,
+      "instructionFr": "Dis si la phrase est correcte.",
+      "instructionEn": "Say whether the sentence is correct.",
+      "promptFr": "« Hier, j'ai téléphoné ma dentiste pour annuler le rendez-vous. » Cette phrase est-elle correcte ?",
+      "options": [
+        {
+          "id": "v",
+          "textFr": "Vrai"
+        },
+        {
+          "id": "f",
+          "textFr": "Faux"
+        }
+      ],
+      "correctOption": "f",
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "On téléphone À quelqu'un",
+        "tagEn": "You phone À someone in French",
+        "whyEn": "The sentence is wrong: “téléphoner” never takes a direct complement for the person called. It must be “j'ai téléphoné À ma dentiste”, and the pronoun version is “je lui ai téléphoné”.",
+        "whyFr": "La phrase est fausse : « téléphoner » n'admet jamais de complément direct pour la personne appelée. Il faut « j'ai téléphoné À ma dentiste », et avec un pronom : « je lui ai téléphoné ».",
+        "optionWhy": {
+          "v": {
+            "en": "The sentence cannot be correct: the person called must be introduced by “à” after “téléphoner”.",
+            "fr": "La phrase ne peut pas être correcte : après « téléphoner », la personne appelée doit être introduite par « à »."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "J'ai appelé ma dentiste hier.",
+            "noteEn": "appeler takes a direct object",
+            "noteFr": "appeler se construit sans préposition"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-x08",
+      "type": "vfn",
+      "point": "y-en",
+      "difficulty": 2,
+      "instructionFr": "Dis si la phrase est correcte.",
+      "instructionEn": "Say whether the sentence is correct.",
+      "promptFr": "« — Tu as besoin d'un certificat médical ? — Oui, j'en ai besoin avant lundi. » Cette phrase est-elle correcte ?",
+      "options": [
+        {
+          "id": "v",
+          "textFr": "Vrai"
+        },
+        {
+          "id": "f",
+          "textFr": "Faux"
+        }
+      ],
+      "correctOption": "v",
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Avoir besoin DE quelque chose → en",
+        "tagEn": "Avoir besoin DE something → en",
+        "whyEn": "The sentence is correct. “Avoir besoin” always takes “de”, so the complement is replaced by “en”, placed before the verb: “j'en ai besoin”. The expression “besoin” itself stays after the verb.",
+        "whyFr": "La phrase est correcte. « Avoir besoin » se construit toujours avec « de » : le complément est remplacé par « en », placé devant le verbe : « j'en ai besoin ». Le mot « besoin » reste après le verbe.",
+        "optionWhy": {
+          "f": {
+            "en": "Nothing is wrong here: a “de” complement is exactly what “en” replaces.",
+            "fr": "Rien n'est fautif : « en » remplace précisément un complément introduit par « de »."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Tu as besoin de repos ? — Oui, j'en ai vraiment besoin.",
+            "noteEn": "avoir besoin de → en",
+            "noteFr": "avoir besoin de → en"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-x09",
+      "type": "cloze",
+      "point": "cod-coi",
+      "difficulty": 2,
+      "instructionFr": "Complète avec le pronom qui convient.",
+      "instructionEn": "Fill in the gap with the right pronoun.",
+      "promptFr": "Mon frère déteste les piqûres, mais l'infirmière ___ rassure toujours avant de commencer.",
+      "answer": "le",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Rassurer quelqu'un → COD masculin le",
+        "tagEn": "Rassurer someone → masculine direct object le",
+        "whyEn": "“Rassurer” takes a direct object with no preposition, and the person reassured is “mon frère”, masculine singular, so the pronoun is “le”. An indirect pronoun would require a verb built on “à”, which is not the case here.",
+        "whyFr": "« Rassurer » se construit sans préposition, et la personne rassurée est « mon frère », masculin singulier : le pronom est « le ». Un pronom COI supposerait un verbe construit avec « à », ce qui n'est pas le cas.",
+        "moreExamples": [
+          {
+            "fr": "Ma sœur a peur : l'infirmière la rassure.",
+            "noteEn": "feminine direct object → la",
+            "noteFr": "COD féminin → la"
+          },
+          {
+            "fr": "Ma sœur a peur : l'infirmière lui parle doucement.",
+            "noteEn": "parler à → lui",
+            "noteFr": "parler à → lui"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-x10",
+      "type": "cloze",
+      "point": "cod-coi",
+      "difficulty": 3,
+      "instructionFr": "Complète avec le pronom qui convient.",
+      "instructionEn": "Fill in the gap with the right pronoun.",
+      "promptFr": "Quand nous étions petits, notre mère ___ emmenait chez le pédiatre dès que nous avions de la fièvre.",
+      "answer": "nous",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Emmener quelqu'un → COD ; habitude passée → imparfait",
+        "tagEn": "Emmener someone → direct object; past habit → imparfait",
+        "whyEn": "“Emmener quelqu'un” takes a direct object, and the people taken along are the speakers, so the pronoun is “nous”. The whole sentence is in the imparfait because it describes a repeated childhood routine, not one finished event.",
+        "whyFr": "« Emmener quelqu'un » se construit sans préposition, et les personnes emmenées sont les locuteurs : le pronom est « nous ». Toute la phrase est à l'imparfait, car elle décrit une habitude d'enfance qui se répétait, pas un fait unique et terminé.",
+        "moreExamples": [
+          {
+            "fr": "Chaque hiver, elle nous préparait une tisane au miel.",
+            "noteEn": "repeated past habit → imparfait",
+            "noteFr": "habitude répétée → imparfait"
+          },
+          {
+            "fr": "Ce matin-là, elle nous a emmenés aux urgences.",
+            "noteEn": "one finished event → passé composé, with agreement",
+            "noteFr": "fait unique terminé → passé composé, avec accord"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-x11",
+      "type": "cloze",
+      "point": "y-en",
+      "difficulty": 3,
+      "listeningSetId": "b11-m06-l2",
+      "instructionFr": "Écoute le message du cabinet médical, puis complète la phrase.",
+      "instructionEn": "Listen to the message from the doctor's office, then complete the sentence.",
+      "promptFr": "Complète : « Si vous avez des questions sur votre traitement, n'hésitez pas à nous ___ parler. »",
+      "answer": "en",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "comprehension",
+        "tagFr": "Parler DE quelque chose → en, après « nous »",
+        "tagEn": "Parler DE something → en, after “nous”",
+        "whyEn": "The full idea is “parler DE ces questions À nous”: the thing talked about is a “de” complement, so it becomes “en”. Two pronouns meet before the infinitive, and “en” always comes last in the sequence: “nous en parler”.",
+        "whyFr": "L'idée complète est « parler DE ces questions À nous » : la chose dont on parle est un complément en « de », donc « en ». Deux pronoms se rencontrent devant l'infinitif, et « en » se place toujours en dernier : « nous en parler ».",
+        "moreExamples": [
+          {
+            "fr": "Ce doute ? Vous pouvez m'en parler quand vous voulez.",
+            "noteEn": "me + en, en last",
+            "noteFr": "me + en, en en dernier"
+          },
+          {
+            "fr": "Ce rendez-vous ? Vous pouvez m'y accompagner.",
+            "noteEn": "y for à + thing/place",
+            "noteFr": "y pour à + chose ou lieu"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-x12",
+      "type": "cloze",
+      "point": "y-en",
+      "difficulty": 3,
+      "instructionFr": "Complète avec « y » ou « en ».",
+      "instructionEn": "Fill in the gap with “y” or “en”.",
+      "promptFr": "Le médecin m'a prescrit des gouttes pour les yeux, mais je n'___ ai pas encore acheté.",
+      "answer": "en",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "« des gouttes » → en, même dans une phrase négative",
+        "tagEn": "“des gouttes” → en, negative sentences included",
+        "whyEn": "“Des gouttes” is an indefinite quantity built on “de”, so the pronoun is “en”. In the passé composé it goes before the auxiliary and stays inside the negation: “je n'en ai pas encore acheté”. Note that “en” never triggers a participle agreement.",
+        "whyFr": "« Des gouttes » est une quantité indéterminée formée avec « de » : le pronom est « en ». Au passé composé, il se place devant l'auxiliaire et reste à l'intérieur de la négation : « je n'en ai pas encore acheté ». « En » ne provoque jamais d'accord du participe.",
+        "moreExamples": [
+          {
+            "fr": "Des vitamines ? Je n'en ai jamais pris.",
+            "noteEn": "en with negation, no agreement",
+            "noteFr": "en avec négation, pas d'accord"
+          },
+          {
+            "fr": "Les gouttes du docteur ? Je ne les ai pas encore achetées.",
+            "noteEn": "definite noun → les, with agreement",
+            "noteFr": "nom défini → les, avec accord"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-x13",
+      "type": "transform",
+      "point": "cod-coi",
+      "difficulty": 2,
+      "instructionFr": "Réécris la phrase en remplaçant les mots entre parenthèses par un pronom.",
+      "instructionEn": "Rewrite the sentence, replacing the words in brackets with a pronoun.",
+      "promptFr": "Réécris : « J'explique mon problème (au pharmacien). »",
+      "keyword": "lui",
+      "answer": "Je lui explique mon problème.",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Expliquer quelque chose À quelqu'un → lui",
+        "tagEn": "Expliquer something TO someone → lui",
+        "whyEn": "The direct object is already there (“mon problème”); the pharmacist is introduced by “à”, so he is indirect and becomes “lui”. The pronoun goes before the conjugated verb while the direct object stays after it.",
+        "whyFr": "Le COD est déjà exprimé (« mon problème ») ; le pharmacien est introduit par « à », donc COI, et devient « lui ». Le pronom se place devant le verbe conjugué, le COD reste après.",
+        "moreExamples": [
+          {
+            "fr": "J'explique mon problème aux infirmières. → Je leur explique mon problème.",
+            "noteEn": "several people → leur",
+            "noteFr": "plusieurs personnes → leur"
+          },
+          {
+            "fr": "J'écoute le pharmacien. → Je l'écoute.",
+            "noteEn": "écouter takes a direct object",
+            "noteFr": "écouter se construit sans préposition"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-x14",
+      "type": "transform",
+      "point": "cod-coi",
+      "difficulty": 3,
+      "instructionFr": "Réécris la phrase au passé composé en remplaçant les mots entre parenthèses par un pronom. Attention à l'accord.",
+      "instructionEn": "Rewrite the sentence in the passé composé, replacing the words in brackets with a pronoun. Watch the agreement.",
+      "promptFr": "Réécris au passé composé : « Le médecin signe (ces ordonnances). »",
+      "keyword": "les a",
+      "answer": "Le médecin les a signées.",
+      "accepted": [],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "agreement",
+        "tagFr": "COD féminin pluriel avant « avoir » → -ées",
+        "tagEn": "Feminine plural direct object before “avoir” → -ées",
+        "whyEn": "“Signer” takes a direct object, so “ces ordonnances” becomes “les”, placed before the auxiliary. A direct object standing before “avoir” forces the participle to agree, and “ordonnances” is feminine plural, hence “signées”.",
+        "whyFr": "« Signer » se construit sans préposition : « ces ordonnances » devient « les », placé devant l'auxiliaire. Un COD placé avant « avoir » impose l'accord du participe, et « ordonnances » est féminin pluriel : « signées ».",
+        "moreExamples": [
+          {
+            "fr": "Ces radios ? Le médecin les a comparées.",
+            "noteEn": "feminine plural agreement",
+            "noteFr": "accord féminin pluriel"
+          },
+          {
+            "fr": "À ces patients ? Le médecin leur a écrit.",
+            "noteEn": "indirect object → no agreement",
+            "noteFr": "COI → pas d'accord"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-x15",
+      "type": "transform",
+      "point": "y-en",
+      "difficulty": 2,
+      "instructionFr": "Réécris la phrase en remplaçant les mots entre parenthèses par « y » ou « en ».",
+      "instructionEn": "Rewrite the sentence, replacing the words in brackets with “y” or “en”.",
+      "promptFr": "Réécris : « Je reviens (de la pharmacie). »",
+      "keyword": "en",
+      "answer": "J'en reviens.",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Provenance avec « de » → en",
+        "tagEn": "Origin with “de” → en",
+        "whyEn": "“Revenir DE quelque part” expresses origin, and every complement built on “de” is replaced by “en”. The pronoun goes in front of the verb and “je” elides to “j'”: “J'en reviens.” “Y” would express the destination instead.",
+        "whyFr": "« Revenir DE quelque part » exprime la provenance, et tout complément formé avec « de » se remplace par « en ». Le pronom se place devant le verbe et « je » s'élide en « j' » : « J'en reviens. » « Y » exprimerait au contraire la destination.",
+        "moreExamples": [
+          {
+            "fr": "Je reviens du laboratoire. → J'en reviens.",
+            "noteEn": "origin → en",
+            "noteFr": "provenance → en"
+          },
+          {
+            "fr": "Je vais au laboratoire. → J'y vais.",
+            "noteEn": "destination → y",
+            "noteFr": "destination → y"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-x16",
+      "type": "errorCorrect",
+      "point": "cod-coi",
+      "difficulty": 3,
+      "instructionFr": "Trouve le passage fautif et corrige-le.",
+      "instructionEn": "Find the faulty stretch and correct it.",
+      "promptFr": "Trouve l'erreur et corrige-la : « Mes résultats sont prêts, mais le docteur ne m'a pas encore les expliqués. »",
+      "errorSpan": "ne m'a pas encore les expliqués",
+      "fix": "ne me les a pas encore expliqués",
+      "fixAccepted": [],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "word-order",
+        "tagFr": "Les deux pronoms passent devant l'auxiliaire, dans l'ordre me + les",
+        "tagEn": "Both pronouns go before the auxiliary, in the order me + les",
+        "whyEn": "In the passé composé every object pronoun stands before the auxiliary, never between the auxiliary and the participle. When two of them meet, a first- or second-person pronoun comes before le/la/les, which gives “me les a expliqués”. The negation then closes around that whole block.",
+        "whyFr": "Au passé composé, tous les pronoms se placent devant l'auxiliaire, jamais entre l'auxiliaire et le participe. Quand deux pronoms se rencontrent, celui de la 1re ou 2e personne passe avant le/la/les : « me les a expliqués ». La négation entoure ensuite tout ce bloc.",
+        "moreExamples": [
+          {
+            "fr": "Le docteur ne me les a pas montrés.",
+            "noteEn": "me before les, both before the auxiliary",
+            "noteFr": "me avant les, les deux devant l'auxiliaire"
+          },
+          {
+            "fr": "Le docteur ne va pas me les montrer.",
+            "noteEn": "with an infinitive: both pronouns before it",
+            "noteFr": "avec un infinitif : les deux pronoms devant lui"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-x17",
+      "type": "errorCorrect",
+      "point": "y-en",
+      "difficulty": 3,
+      "instructionFr": "Trouve le mot fautif et corrige-le.",
+      "instructionEn": "Find the faulty word and correct it.",
+      "promptFr": "Trouve l'erreur et corrige-la : « — Tu vas au laboratoire demain matin ? — Oui, j'en vais à huit heures. »",
+      "errorSpan": "en",
+      "fix": "y",
+      "fixAccepted": [],
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Aller AU laboratoire → y, pas en",
+        "tagEn": "Aller AU laboratoire → y, not en",
+        "whyEn": "“Aller” points to a destination introduced by “à” (“au laboratoire”), and such a complement is replaced by “y”. “En” would express the opposite movement, coming back FROM the place: “j'en reviens”.",
+        "whyFr": "« Aller » indique une destination introduite par « à » (« au laboratoire ») : ce complément se remplace par « y ». « En » exprimerait le mouvement inverse, la provenance : « j'en reviens ».",
+        "moreExamples": [
+          {
+            "fr": "Tu vas aux urgences ? — Oui, j'y vais maintenant.",
+            "noteEn": "destination → y",
+            "noteFr": "destination → y"
+          },
+          {
+            "fr": "Tu reviens des urgences ? — Oui, j'en reviens.",
+            "noteEn": "origin → en",
+            "noteFr": "provenance → en"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-x18",
+      "type": "translate",
+      "point": "cod-coi",
+      "difficulty": 3,
+      "instructionFr": "Traduis la phrase en français.",
+      "instructionEn": "Translate the sentence into French.",
+      "promptFr": "Traduis : “The doctor examined her and prescribed some antibiotics for her.”",
+      "answer": "Le médecin l'a examinée et lui a prescrit des antibiotiques.",
+      "accepted": [
+        "Le docteur l'a examinée et lui a prescrit des antibiotiques."
+      ],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Examiner quelqu'un → COD ; prescrire à quelqu'un → COI",
+        "tagEn": "Examiner someone → direct; prescrire à someone → indirect",
+        "whyEn": "The same English “her” hides two different French constructions. “Examiner quelqu'un” has no preposition, so it takes “l'”, and because that direct object precedes “avoir” the participle agrees: “examinée”. “Prescrire quelque chose À quelqu'un” is indirect, so it takes “lui”, with no agreement.",
+        "whyFr": "Le même « her » anglais cache deux constructions françaises. « Examiner quelqu'un » n'a pas de préposition : on écrit « l' », et comme ce COD précède « avoir », le participe s'accorde : « examinée ». « Prescrire quelque chose À quelqu'un » est indirect : on écrit « lui », sans accord.",
+        "moreExamples": [
+          {
+            "fr": "Le médecin l'a écoutée puis lui a donné une ordonnance.",
+            "noteEn": "direct then indirect, agreement only on the first",
+            "noteFr": "COD puis COI, accord seulement sur le premier"
+          },
+          {
+            "fr": "Le médecin les a reçus et leur a expliqué le traitement.",
+            "noteEn": "plural version of the same contrast",
+            "noteFr": "même contraste au pluriel"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-x19",
+      "type": "dictation",
+      "point": "cod-coi",
+      "difficulty": 2,
+      "instructionFr": "Écoute et écris la phrase que tu entends.",
+      "instructionEn": "Listen and write down the sentence you hear.",
+      "promptFr": "Écoute la phrase, puis écris-la exactement.",
+      "answer": "Je lui ai parlé de mes douleurs et il m'a rassuré tout de suite.",
+      "accepted": [],
+      "homophoneStrict": true,
+      "audio": "audio/b11-m06/b11-m06-x19.mp3",
+      "audioSlow": "audio/b11-m06/b11-m06-x19-slow.mp3",
+      "tts": {
+        "text": "Je lui ai parlé de mes douleurs et il m'a rassuré tout de suite.",
+        "voice": "henri",
+        "slow": true
+      },
+      "feedback": {
+        "errorClass": "conjugation",
+        "tagFr": "« lui ai parlé » : pas d'accord après un COI",
+        "tagEn": "“lui ai parlé”: no agreement after an indirect object",
+        "whyEn": "Two traps hide in this sentence. First, “parler à quelqu'un” is indirect, so “lui” is right and the participle stays “parlé”, with no added -e or -s. Second, “parlé”, “parler” and “parlez” sound identical: only the passé composé form with the auxiliary “ai” is possible here.",
+        "whyFr": "Deux pièges dans cette phrase. D'abord, « parler à quelqu'un » est indirect : « lui » est correct et le participe reste « parlé », sans « e » ni « s ». Ensuite, « parlé », « parler » et « parlez » se prononcent pareil : seul le participe du passé composé, après « ai », est possible ici.",
+        "moreExamples": [
+          {
+            "fr": "Je leur ai parlé de mon traitement.",
+            "noteEn": "indirect object → invariable participle",
+            "noteFr": "COI → participe invariable"
+          },
+          {
+            "fr": "Je les ai prévenus de mon retard.",
+            "noteEn": "direct object before avoir → agreement",
+            "noteFr": "COD avant avoir → accord"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-x20",
+      "type": "cloze",
+      "point": "cod-coi",
+      "difficulty": 2,
+      "listeningSetId": "b11-m06-l1",
+      "instructionFr": "Écoute le dialogue à la pharmacie, puis complète la question de la cliente.",
+      "instructionEn": "Listen to the dialogue at the pharmacy, then complete the customer's question.",
+      "promptFr": "Complète : « Parfait. Je ___ prends à partir de quand ? »",
+      "answer": "les",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "comprehension",
+        "tagFr": "Prendre les médicaments → COD pluriel les",
+        "tagEn": "Prendre the medicines → plural direct object les",
+        "whyEn": "The customer is asking about the medicines the pharmacist has just named, a plural direct object, so the pronoun is “les”. “Prendre” has no preposition, which rules out “leur”, and the pronoun stays in front of the conjugated verb.",
+        "whyFr": "La cliente parle des médicaments que le pharmacien vient de nommer : un COD pluriel, donc « les ». « Prendre » n'a pas de préposition, ce qui exclut « leur », et le pronom reste devant le verbe conjugué.",
+        "moreExamples": [
+          {
+            "fr": "Ce sirop ? Je le prends après les repas.",
+            "noteEn": "masculine singular → le",
+            "noteFr": "masculin singulier → le"
+          },
+          {
+            "fr": "Du sirop ? J'en prends une cuillère.",
+            "noteEn": "partitive quantity → en",
+            "noteFr": "quantité partitive → en"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-x21",
+      "type": "mcq",
+      "point": "cod-coi",
+      "difficulty": 2,
+      "instructionFr": "Choisis le pronom qui convient.",
+      "instructionEn": "Choose the right pronoun.",
+      "promptFr": "Mon grand-père ne sort plus depuis son opération : je ___ écris une carte chaque mois.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "le"
+        },
+        {
+          "id": "b",
+          "textFr": "il"
+        },
+        {
+          "id": "c",
+          "textFr": "lui"
+        }
+      ],
+      "correctOption": "c",
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Écrire quelque chose À quelqu'un → lui",
+        "tagEn": "Écrire something TO someone → lui",
+        "whyEn": "“Écrire” has two complements: the thing written (“une carte”, already expressed) and the person it goes to, introduced by “à”. The grandfather is therefore indirect, which gives “lui” for one person.",
+        "whyFr": "« Écrire » a deux compléments : la chose écrite (« une carte », déjà exprimée) et la personne à qui on écrit, introduite par « à ». Le grand-père est donc COI : on emploie « lui » pour une personne.",
+        "optionWhy": {
+          "a": {
+            "en": "“Le” is a direct pronoun, but the direct object here is the card, not the grandfather.",
+            "fr": "« Le » est un pronom COD, mais le COD est ici la carte, pas le grand-père."
+          },
+          "b": {
+            "en": "“Il” is a subject pronoun and can never stand for a complement.",
+            "fr": "« Il » est un pronom sujet : il ne peut jamais remplacer un complément."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "J'écris à mes grands-parents. → Je leur écris.",
+            "noteEn": "several people → leur",
+            "noteFr": "plusieurs personnes → leur"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-x22",
+      "type": "mcq",
+      "point": "cod-coi",
+      "difficulty": 2,
+      "instructionFr": "Choisis le pronom qui convient.",
+      "instructionEn": "Choose the right pronoun.",
+      "promptFr": "Mes collègues ont attrapé la grippe : je ne ___ ai pas vus depuis mardi.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "les"
+        },
+        {
+          "id": "b",
+          "textFr": "leur"
+        },
+        {
+          "id": "c",
+          "textFr": "en"
+        }
+      ],
+      "correctOption": "a",
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Voir quelqu'un → COD pluriel les",
+        "tagEn": "Voir someone → plural direct object les",
+        "whyEn": "“Voir quelqu'un” has no preposition, so the colleagues are a direct object and become “les”. The participle written “vus” confirms it: it agrees in the masculine plural with a direct object placed before “avoir”.",
+        "whyFr": "« Voir quelqu'un » se construit sans préposition : les collègues sont un COD et deviennent « les ». Le participe « vus » le confirme : il s'accorde au masculin pluriel avec un COD placé avant « avoir ».",
+        "optionWhy": {
+          "b": {
+            "en": "“Leur” is an indirect pronoun, and it would also leave the participle invariable, contradicting the written “vus”.",
+            "fr": "« Leur » est un pronom COI ; il laisserait d'ailleurs le participe invariable, ce que contredit « vus »."
+          },
+          "c": {
+            "en": "“En” replaces a complement built with “de”, but “voir quelqu'un” takes no preposition.",
+            "fr": "« En » remplace un complément avec « de », alors que « voir quelqu'un » n'a pas de préposition."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Mes collègues ? Je leur ai téléphoné hier.",
+            "noteEn": "téléphoner à → leur, no agreement",
+            "noteFr": "téléphoner à → leur, pas d'accord"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-x23",
+      "type": "mcq",
+      "point": "cod-coi",
+      "difficulty": 2,
+      "instructionFr": "Choisis le pronom qui convient.",
+      "instructionEn": "Choose the right pronoun.",
+      "promptFr": "La secrétaire est très occupée : n'oublie pas de ___ demander une attestation.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "la"
+        },
+        {
+          "id": "b",
+          "textFr": "lui"
+        },
+        {
+          "id": "c",
+          "textFr": "elle"
+        }
+      ],
+      "correctOption": "b",
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Demander quelque chose À quelqu'un → lui",
+        "tagEn": "Demander something FROM someone → lui",
+        "whyEn": "French says “demander quelque chose À quelqu'un”, so the person asked is indirect and becomes “lui”, whatever the gender. The direct object slot is already taken by “une attestation”.",
+        "whyFr": "En français on dit « demander quelque chose À quelqu'un » : la personne à qui on demande est un COI et devient « lui », quel que soit le genre. La place du COD est déjà prise par « une attestation ».",
+        "optionWhy": {
+          "a": {
+            "en": "“La” is a direct pronoun, but “demander” puts the person in the indirect slot, after “à”.",
+            "fr": "« La » est un pronom COD, alors que « demander » place la personne après « à », en position de COI."
+          },
+          "c": {
+            "en": "“Elle” is a stressed pronoun: it follows a preposition, it does not stand before an infinitive.",
+            "fr": "« Elle » est un pronom tonique : il suit une préposition et ne se place pas devant un infinitif."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "N'oublie pas de la remercier.",
+            "noteEn": "remercier takes a direct object → la",
+            "noteFr": "remercier + COD → la"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-x24",
+      "type": "mcq",
+      "point": "cod-coi",
+      "difficulty": 3,
+      "instructionFr": "Choisis la forme du participe qui convient.",
+      "instructionEn": "Choose the right participle form.",
+      "promptFr": "Ma sœur avait très mal au dos, alors je l'ai ___ chez l'ostéopathe.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "accompagné"
+        },
+        {
+          "id": "b",
+          "textFr": "accompagnées"
+        },
+        {
+          "id": "c",
+          "textFr": "accompagnée"
+        }
+      ],
+      "correctOption": "c",
+      "feedback": {
+        "errorClass": "agreement",
+        "tagFr": "« l' » = ma sœur, COD avant « avoir » → féminin singulier",
+        "tagEn": "“l'” = my sister, direct object before “avoir” → feminine singular",
+        "whyEn": "“Accompagner quelqu'un” takes a direct object, and here “l'” stands for “ma sœur”, placed before the auxiliary “avoir”. The participle therefore agrees in the feminine singular: “accompagnée”. The imparfait in the first clause simply describes the state she was in.",
+        "whyFr": "« Accompagner quelqu'un » se construit sans préposition, et « l' » remplace ici « ma sœur », placé avant l'auxiliaire « avoir ». Le participe s'accorde donc au féminin singulier : « accompagnée ». L'imparfait du début décrit simplement son état.",
+        "optionWhy": {
+          "a": {
+            "en": "Without an -e the participle ignores the feminine direct object standing in front of the auxiliary.",
+            "fr": "Sans « e », le participe ignore le COD féminin placé devant l'auxiliaire."
+          },
+          "b": {
+            "en": "“Ma sœur” is singular, so the plural ending “-ées” does not match.",
+            "fr": "« Ma sœur » est au singulier : la terminaison plurielle « -ées » ne convient pas."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Mes sœurs avaient peur, alors je les ai accompagnées.",
+            "noteEn": "feminine plural → -ées",
+            "noteFr": "féminin pluriel → -ées"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-x25",
+      "type": "mcq",
+      "point": "y-en",
+      "difficulty": 2,
+      "instructionFr": "Choisis le pronom qui convient.",
+      "instructionEn": "Choose the right pronoun.",
+      "promptFr": "— Tu as encore des vertiges quand tu te lèves ? — Non, je n'___ ai plus depuis le nouveau traitement.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "en"
+        },
+        {
+          "id": "b",
+          "textFr": "y"
+        },
+        {
+          "id": "c",
+          "textFr": "les"
+        }
+      ],
+      "correctOption": "a",
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Quantité indéterminée « des vertiges » → en",
+        "tagEn": "Indefinite quantity “des vertiges” → en",
+        "whyEn": "“Des vertiges” is an indefinite quantity built on “de”, and every complement formed with “de” is replaced by “en”. The pronoun stays in front of the verb, inside the negation: “je n'en ai plus”. Neither the negation nor the tense changes that rule.",
+        "whyFr": "« Des vertiges » est une quantité indéterminée formée avec « de » : tout complément en « de » se remplace par « en ». Le pronom reste devant le verbe, à l'intérieur de la négation : « je n'en ai plus ». Ni la négation ni le temps ne changent la règle.",
+        "optionWhy": {
+          "b": {
+            "en": "“Y” replaces “à + thing” or a place; “des vertiges” is a quantity, not a destination.",
+            "fr": "« Y » remplace « à + chose » ou un lieu ; « des vertiges » est une quantité, pas une destination."
+          },
+          "c": {
+            "en": "“Les” would replace a definite noun (“les vertiges de mardi”); with an indefinite quantity French uses “en”.",
+            "fr": "« Les » remplacerait un nom défini (« les vertiges de mardi ») ; avec une quantité indéterminée, on emploie « en »."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Tu as des nausées ? — Oui, j'en ai depuis ce matin.",
+            "noteEn": "indefinite quantity with de → en",
+            "noteFr": "quantité indéterminée avec de → en"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-x26",
+      "type": "mcq",
+      "point": "y-en",
+      "difficulty": 2,
+      "instructionFr": "Choisis le pronom qui convient.",
+      "instructionEn": "Choose the right pronoun.",
+      "promptFr": "— Tu es déjà allé aux urgences de cet hôpital ? — Oui, j'___ suis allé l'an dernier.",
+      "options": [
+        {
+          "id": "a",
+          "textFr": "en"
+        },
+        {
+          "id": "b",
+          "textFr": "y"
+        },
+        {
+          "id": "c",
+          "textFr": "les"
+        }
+      ],
+      "correctOption": "b",
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Aller AUX urgences → y, devant l'auxiliaire",
+        "tagEn": "Aller AUX urgences → y, before the auxiliary",
+        "whyEn": "“Aux urgences” is a place complement built on “à”, and such a complement becomes “y”. In the passé composé the pronoun goes before the auxiliary: “j'y suis allé”.",
+        "whyFr": "« Aux urgences » est un complément de lieu formé avec « à » : il devient « y ». Au passé composé, le pronom se place devant l'auxiliaire : « j'y suis allé ».",
+        "optionWhy": {
+          "a": {
+            "en": "“En” expresses origin (“j'en reviens”), the opposite of the destination the sentence describes.",
+            "fr": "« En » exprime la provenance (« j'en reviens »), le contraire de la destination décrite ici."
+          },
+          "c": {
+            "en": "“Les” is a direct pronoun, and “aller” never takes a direct object.",
+            "fr": "« Les » est un pronom COD, et « aller » n'a jamais de COD."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Au cabinet ? J'y suis passé ce matin.",
+            "noteEn": "place → y",
+            "noteFr": "lieu → y"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-x27",
+      "type": "vfn",
+      "point": "cod-coi",
+      "difficulty": 2,
+      "instructionFr": "Dis si la phrase est correcte.",
+      "instructionEn": "Say whether the sentence is correct.",
+      "promptFr": "« Le médecin a demandé le patient de revenir dans un mois. » Cette phrase est-elle correcte ?",
+      "options": [
+        {
+          "id": "v",
+          "textFr": "Vrai"
+        },
+        {
+          "id": "f",
+          "textFr": "Faux"
+        }
+      ],
+      "correctOption": "f",
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Demander À quelqu'un DE faire quelque chose",
+        "tagEn": "Demander À someone DE do something",
+        "whyEn": "The sentence is wrong: the person asked must follow “à”. French says “demander À quelqu'un DE faire quelque chose”, so it should be “a demandé AU patient de revenir”, and with a pronoun “lui a demandé de revenir”.",
+        "whyFr": "La phrase est fausse : la personne à qui on demande doit suivre « à ». On dit « demander À quelqu'un DE faire quelque chose », donc « a demandé AU patient de revenir », et avec un pronom : « lui a demandé de revenir ».",
+        "optionWhy": {
+          "v": {
+            "en": "It cannot be correct: “demander” never puts the person in the direct slot.",
+            "fr": "Elle ne peut pas être correcte : « demander » ne place jamais la personne en position de COD."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Le médecin lui a demandé de revenir dans un mois.",
+            "noteEn": "correct version with a pronoun",
+            "noteFr": "version correcte avec un pronom"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-x28",
+      "type": "vfn",
+      "point": "y-en",
+      "difficulty": 2,
+      "instructionFr": "Dis si la phrase est correcte.",
+      "instructionEn": "Say whether the sentence is correct.",
+      "promptFr": "« — Tu penses à ton régime sans sel ? — Oui, j'y pense à chaque repas. » Cette phrase est-elle correcte ?",
+      "options": [
+        {
+          "id": "v",
+          "textFr": "Vrai"
+        },
+        {
+          "id": "f",
+          "textFr": "Faux"
+        }
+      ],
+      "correctOption": "v",
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Penser À une chose → y",
+        "tagEn": "Penser À a thing → y",
+        "whyEn": "The sentence is correct. The question itself gives the construction “penser À ton régime”, and a complement introduced by “à” that names a thing is replaced by “y”, placed before the verb: “j'y pense”. The trap would be “j'en pense”, which is impossible here, because “en” only replaces a complement built on “de”.",
+        "whyFr": "La phrase est correcte. La question donne la construction « penser À ton régime » : un complément introduit par « à » qui désigne une chose se remplace par « y », placé devant le verbe : « j'y pense ». Le piège serait « j'en pense », impossible ici, car « en » ne remplace qu'un complément formé avec « de ».",
+        "optionWhy": {
+          "f": {
+            "en": "Nothing is wrong: “y” is exactly the pronoun that replaces “à + thing”. “En” would need a “de” complement, as in “parler de”.",
+            "fr": "Rien n'est fautif : « y » est bien le pronom qui remplace « à + chose ». « En » exigerait un complément en « de », comme avec « parler de »."
+          }
+        },
+        "moreExamples": [
+          {
+            "fr": "Tu es content de ce nouveau régime ? — Oui, j'en suis très content.",
+            "noteEn": "être content de → en",
+            "noteFr": "être content de → en"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-x29",
+      "type": "cloze",
+      "point": "cod-coi",
+      "difficulty": 2,
+      "instructionFr": "Complète avec le pronom qui convient (pense à l'élision).",
+      "instructionEn": "Fill in the gap with the right pronoun (mind the elision).",
+      "promptFr": "Mon fils a très peur du dentiste, alors je ___ accompagne à chaque rendez-vous.",
+      "answer": "l'",
+      "accepted": [
+        "l"
+      ],
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Accompagner quelqu'un → COD, élidé devant une voyelle",
+        "tagEn": "Accompagner someone → direct object, elided before a vowel",
+        "whyEn": "“Accompagner” takes a direct object with no preposition, so “mon fils” becomes “le”, which elides to “l'” before the vowel of “accompagne”. “Lui” would require a verb built on “à”, which is not the case here.",
+        "whyFr": "« Accompagner » se construit sans préposition : « mon fils » devient « le », élidé en « l' » devant la voyelle de « accompagne ». « Lui » supposerait un verbe construit avec « à », ce qui n'est pas le cas.",
+        "moreExamples": [
+          {
+            "fr": "Ma fille a peur : je l'accompagne aussi.",
+            "noteEn": "elision hides the gender",
+            "noteFr": "l'élision cache le genre"
+          },
+          {
+            "fr": "Ma fille a peur : je lui explique tout avant.",
+            "noteEn": "expliquer à → lui",
+            "noteFr": "expliquer à → lui"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-x30",
+      "type": "cloze",
+      "point": "cod-coi",
+      "difficulty": 3,
+      "instructionFr": "Complète avec le pronom qui convient.",
+      "instructionEn": "Fill in the gap with the right pronoun.",
+      "promptFr": "Quand j'étais à l'hôpital, l'infirmière passait chaque matin et ___ posait toujours les mêmes questions.",
+      "answer": "me",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Poser une question À quelqu'un → COI me ; routine passée → imparfait",
+        "tagEn": "Poser une question TO someone → indirect me; past routine → imparfait",
+        "whyEn": "“Poser une question À quelqu'un” is indirect, and the person addressed is the speaker (“j'étais”), so the pronoun is “me”. Both verbs are in the imparfait because the sentence describes a routine that repeated every morning, not one finished event.",
+        "whyFr": "« Poser une question À quelqu'un » est une construction indirecte, et la personne concernée est le locuteur (« j'étais ») : le pronom est « me ». Les deux verbes sont à l'imparfait, car la phrase décrit une routine répétée chaque matin, pas un fait unique.",
+        "moreExamples": [
+          {
+            "fr": "L'infirmière me prenait la tension tous les matins.",
+            "noteEn": "repeated routine → imparfait",
+            "noteFr": "routine répétée → imparfait"
+          },
+          {
+            "fr": "Ce matin-là, elle m'a posé une seule question.",
+            "noteEn": "one finished event → passé composé",
+            "noteFr": "fait unique terminé → passé composé"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-x31",
+      "type": "cloze",
+      "point": "y-en",
+      "difficulty": 3,
+      "listeningSetId": "b11-m06-l2",
+      "instructionFr": "Écoute le message du cabinet médical, puis complète la phrase.",
+      "instructionEn": "Listen to the message from the doctor's office, then complete the sentence.",
+      "promptFr": "Complète : « Le cabinet a déménagé au douze, rue des Lilas ; vous ___ trouverez un parking gratuit. »",
+      "answer": "y",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "comprehension",
+        "tagFr": "Lieu déjà nommé → y, devant le futur",
+        "tagEn": "Place already named → y, before the future tense",
+        "whyEn": "“Y” takes up the place just mentioned, the new address, and saves repeating “rue des Lilas”. The pronoun goes before the conjugated verb, here the future “trouverez”. “En” would mean coming FROM that address.",
+        "whyFr": "« Y » reprend le lieu qui vient d'être nommé, la nouvelle adresse, et évite de répéter « rue des Lilas ». Le pronom se place devant le verbe conjugué, ici le futur « trouverez ». « En » signifierait qu'on vient DE cette adresse.",
+        "moreExamples": [
+          {
+            "fr": "Le nouveau cabinet ? Nous y serons dès lundi.",
+            "noteEn": "place → y",
+            "noteFr": "lieu → y"
+          },
+          {
+            "fr": "Des places de parking ? Il y en aura vingt.",
+            "noteEn": "quantity → en",
+            "noteFr": "quantité → en"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-x32",
+      "type": "cloze",
+      "point": "y-en",
+      "difficulty": 3,
+      "instructionFr": "Complète avec « y » ou « en ».",
+      "instructionEn": "Fill in the gap with “y” or “en”.",
+      "promptFr": "Le kiné m'a montré des exercices pour le dos, mais je n'___ ai fait aucun cette semaine.",
+      "answer": "en",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "« des exercices » + quantité nulle → en",
+        "tagEn": "“des exercices” + zero quantity → en",
+        "whyEn": "“Des exercices” is an indefinite quantity built on “de”, so the pronoun is “en”, and the quantity word “aucun” stays after the participle. The pronoun goes before the auxiliary and inside the negation: “je n'en ai fait aucun”.",
+        "whyFr": "« Des exercices » est une quantité indéterminée formée avec « de » : le pronom est « en », et le mot de quantité « aucun » reste après le participe. Le pronom se place devant l'auxiliaire, à l'intérieur de la négation : « je n'en ai fait aucun ».",
+        "moreExamples": [
+          {
+            "fr": "Des étirements ? Je n'en ai fait qu'un.",
+            "noteEn": "en + quantity word after",
+            "noteFr": "en + mot de quantité après"
+          },
+          {
+            "fr": "Ces exercices précis ? Je ne les ai pas faits.",
+            "noteEn": "definite noun → les",
+            "noteFr": "nom défini → les"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-x33",
+      "type": "transform",
+      "point": "cod-coi",
+      "difficulty": 2,
+      "instructionFr": "Réécris la phrase en remplaçant les mots entre parenthèses par un pronom.",
+      "instructionEn": "Rewrite the sentence, replacing the words in brackets with a pronoun.",
+      "promptFr": "Réécris : « Je conseille ce sirop (à mes patients). »",
+      "keyword": "leur",
+      "answer": "Je leur conseille ce sirop.",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Conseiller quelque chose À quelqu'un → leur",
+        "tagEn": "Conseiller something TO someone → leur",
+        "whyEn": "The direct object is already there (“ce sirop”); the patients are introduced by “à”, so they are indirect and become “leur” in the plural. The pronoun goes before the conjugated verb, the direct object stays after it.",
+        "whyFr": "Le COD est déjà exprimé (« ce sirop ») ; les patients sont introduits par « à », donc COI, et deviennent « leur » au pluriel. Le pronom se place devant le verbe conjugué, le COD reste après.",
+        "moreExamples": [
+          {
+            "fr": "Je conseille ce sirop à ma voisine. → Je lui conseille ce sirop.",
+            "noteEn": "one person → lui",
+            "noteFr": "une personne → lui"
+          },
+          {
+            "fr": "Je rassure mes patients. → Je les rassure.",
+            "noteEn": "rassurer takes a direct object",
+            "noteFr": "rassurer se construit sans préposition"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-x34",
+      "type": "transform",
+      "point": "cod-coi",
+      "difficulty": 3,
+      "instructionFr": "Réécris la phrase au passé composé en remplaçant les mots entre parenthèses par un pronom. Attention à l'accord.",
+      "instructionEn": "Rewrite the sentence in the passé composé, replacing the words in brackets with a pronoun. Watch the agreement.",
+      "promptFr": "Réécris au passé composé : « Le spécialiste analyse (les radios). »",
+      "keyword": "les a",
+      "answer": "Le spécialiste les a analysées.",
+      "accepted": [],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "agreement",
+        "tagFr": "COD féminin pluriel avant « avoir » → -ées",
+        "tagEn": "Feminine plural direct object before “avoir” → -ées",
+        "whyEn": "“Analyser” takes a direct object, so “les radios” becomes “les”, placed before the auxiliary. A direct object standing before “avoir” forces agreement, and “radios” is feminine plural, hence “analysées”.",
+        "whyFr": "« Analyser » se construit sans préposition : « les radios » devient « les », placé devant l'auxiliaire. Un COD placé avant « avoir » impose l'accord, et « radios » est féminin pluriel : « analysées ».",
+        "moreExamples": [
+          {
+            "fr": "Ces analyses ? Le laboratoire les a terminées.",
+            "noteEn": "feminine plural agreement",
+            "noteFr": "accord féminin pluriel"
+          },
+          {
+            "fr": "Au spécialiste ? Je lui ai envoyé les radios.",
+            "noteEn": "indirect object → no agreement",
+            "noteFr": "COI → pas d'accord"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-x35",
+      "type": "transform",
+      "point": "y-en",
+      "difficulty": 2,
+      "instructionFr": "Réécris la phrase en remplaçant les mots entre parenthèses par « y » ou « en ».",
+      "instructionEn": "Rewrite the sentence, replacing the words in brackets with “y” or “en”.",
+      "promptFr": "Réécris : « Nous parlons (de ton traitement). »",
+      "keyword": "en",
+      "answer": "Nous en parlons.",
+      "accepted": [],
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Parler DE quelque chose → en",
+        "tagEn": "Parler DE something → en",
+        "whyEn": "“Parler” builds this complement with “de”, so “de ton traitement” is replaced by “en”, placed before the conjugated verb. “Y” would suppose “parler à quelque chose”, which does not exist; “parler à” only introduces the listener.",
+        "whyFr": "« Parler » construit ce complément avec « de » : « de ton traitement » se remplace par « en », placé devant le verbe conjugué. « Y » supposerait « parler à quelque chose », qui n'existe pas ; « parler à » n'introduit que la personne à qui l'on parle.",
+        "moreExamples": [
+          {
+            "fr": "Nous parlons de tes résultats. → Nous en parlons.",
+            "noteEn": "thing with de → en",
+            "noteFr": "chose avec de → en"
+          },
+          {
+            "fr": "Nous parlons à ton médecin. → Nous lui parlons.",
+            "noteEn": "person with à → lui",
+            "noteFr": "personne avec à → lui"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-x36",
+      "type": "errorCorrect",
+      "point": "cod-coi",
+      "difficulty": 3,
+      "instructionFr": "Trouve le passage fautif et corrige-le.",
+      "instructionEn": "Find the faulty stretch and correct it.",
+      "promptFr": "Trouve l'erreur et corrige-la : « Cette ordonnance ? Le pharmacien a me la rendue tout de suite. »",
+      "errorSpan": "a me la rendue",
+      "fix": "me l'a rendue",
+      "fixAccepted": [],
+      "feedback": {
+        "errorClass": "word-order",
+        "tagFr": "Les pronoms passent devant l'auxiliaire : me + la, avec élision",
+        "tagEn": "Pronouns go before the auxiliary: me + la, with elision",
+        "whyEn": "Object pronouns never sit between the auxiliary and the participle. Both must move in front of “a”, with the first-person pronoun before le/la/les: “me la a” then elides into “me l'a”. The participle keeps its feminine agreement with the preceding direct object: “rendue”.",
+        "whyFr": "Les pronoms ne se placent jamais entre l'auxiliaire et le participe. Ils passent tous les deux devant « a », le pronom de 1re personne avant le/la/les : « me la a » s'élide en « me l'a ». Le participe garde son accord au féminin avec le COD placé avant : « rendue ».",
+        "moreExamples": [
+          {
+            "fr": "Ce document ? Il me l'a envoyé hier.",
+            "noteEn": "me + l' before the auxiliary",
+            "noteFr": "me + l' devant l'auxiliaire"
+          },
+          {
+            "fr": "Ce document ? Il va me l'envoyer demain.",
+            "noteEn": "with an infinitive: both pronouns before it",
+            "noteFr": "avec un infinitif : les deux pronoms devant lui"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-x37",
+      "type": "errorCorrect",
+      "point": "y-en",
+      "difficulty": 3,
+      "instructionFr": "Trouve le mot fautif et corrige-le.",
+      "instructionEn": "Find the faulty word and correct it.",
+      "promptFr": "Trouve l'erreur et corrige-la : « — Tu as pris tes gouttes ce matin ? — Oui, j'y ai pris trois. »",
+      "errorSpan": "y",
+      "fix": "en",
+      "fixAccepted": [],
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Quantité chiffrée → en, jamais y",
+        "tagEn": "Counted quantity → en, never y",
+        "whyEn": "The reply counts drops taken out of a set, and a counted quantity is always expressed with “en” plus the number: “j'en ai pris trois”. “Y” replaces “à + thing” or a place and has nothing to do with quantity.",
+        "whyFr": "La réponse compte des gouttes prises dans un ensemble, et une quantité chiffrée s'exprime toujours avec « en » suivi du nombre : « j'en ai pris trois ». « Y » remplace « à + chose » ou un lieu et n'a aucun rapport avec la quantité.",
+        "moreExamples": [
+          {
+            "fr": "Des comprimés ? J'en ai pris deux.",
+            "noteEn": "en + number",
+            "noteFr": "en + nombre"
+          },
+          {
+            "fr": "À la pharmacie ? J'y suis passé ce matin.",
+            "noteEn": "place → y",
+            "noteFr": "lieu → y"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-x38",
+      "type": "translate",
+      "point": "cod-coi",
+      "difficulty": 3,
+      "instructionFr": "Traduis la phrase en français.",
+      "instructionEn": "Translate the sentence into French.",
+      "promptFr": "Traduis : “I called him yesterday, but he didn't answer me.”",
+      "answer": "Je l'ai appelé hier, mais il ne m'a pas répondu.",
+      "accepted": [
+        "Je lui ai téléphoné hier, mais il ne m'a pas répondu."
+      ],
+      "feedback": {
+        "errorClass": "preposition",
+        "tagFr": "Appeler quelqu'un → COD ; répondre À quelqu'un → COI",
+        "tagEn": "Appeler someone → direct; répondre À someone → indirect",
+        "whyEn": "The two verbs behave differently. “Appeler quelqu'un” has no preposition, so “him” is “l'”, and since the direct object precedes “avoir” the masculine participle stays “appelé”. “Répondre À quelqu'un” is indirect, so “me” here is a COI and the participle never agrees: “répondu”.",
+        "whyFr": "Les deux verbes ne se construisent pas pareil. « Appeler quelqu'un » n'a pas de préposition : « him » devient « l' », et comme le COD précède « avoir », le participe masculin reste « appelé ». « Répondre À quelqu'un » est indirect : « me » est ici un COI et le participe ne s'accorde jamais : « répondu ».",
+        "moreExamples": [
+          {
+            "fr": "Je l'ai attendu, mais il ne m'a pas prévenu.",
+            "noteEn": "attendre direct, prévenir direct",
+            "noteFr": "attendre COD, prévenir COD"
+          },
+          {
+            "fr": "Je lui ai écrit, mais il ne m'a pas répondu.",
+            "noteEn": "écrire à and répondre à are both indirect",
+            "noteFr": "écrire à et répondre à sont tous deux COI"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-x39",
+      "type": "dictation",
+      "point": "cod-coi",
+      "difficulty": 2,
+      "instructionFr": "Écoute et écris la phrase que tu entends.",
+      "instructionEn": "Listen and write down the sentence you hear.",
+      "promptFr": "Écoute la phrase, puis écris-la exactement.",
+      "answer": "Le pharmacien me les a expliqués deux fois, mais je ne comprends toujours pas.",
+      "accepted": [],
+      "homophoneStrict": true,
+      "strictAccents": true,
+      "audio": "audio/b11-m06/b11-m06-x39.mp3",
+      "audioSlow": "audio/b11-m06/b11-m06-x39-slow.mp3",
+      "tts": {
+        "text": "Le pharmacien me les a expliqués deux fois, mais je ne comprends toujours pas.",
+        "voice": "denise",
+        "slow": true
+      },
+      "feedback": {
+        "errorClass": "agreement",
+        "tagFr": "« me les a expliqués » : ordre des pronoms + accord",
+        "tagEn": "“me les a expliqués”: pronoun order and agreement",
+        "whyEn": "Two pronouns come before the auxiliary, in the order me then les. The silent “-s” of “expliqués” is the trap: the direct object “les” stands before “avoir”, so the participle agrees in the masculine plural even though nothing is heard. “Expliqué”, “expliquer” and “expliquez” all sound the same, but only the participle fits after “a”.",
+        "whyFr": "Deux pronoms se placent devant l'auxiliaire, dans l'ordre « me » puis « les ». Le piège est le « s » muet de « expliqués » : le COD « les » précède « avoir », donc le participe s'accorde au masculin pluriel, même si on n'entend rien. « Expliqué », « expliquer » et « expliquez » se prononcent pareil, mais seul le participe convient après « a ».",
+        "moreExamples": [
+          {
+            "fr": "Il me les a montrés hier.",
+            "noteEn": "same order, same silent agreement",
+            "noteFr": "même ordre, même accord muet"
+          },
+          {
+            "fr": "Il m'en a montré deux hier.",
+            "noteEn": "with en: no agreement at all",
+            "noteFr": "avec en : aucun accord"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-x40",
+      "type": "cloze",
+      "point": "cod-coi",
+      "difficulty": 2,
+      "listeningSetId": "b11-m06-l1",
+      "instructionFr": "Écoute le dialogue à la pharmacie, puis complète la réponse du pharmacien.",
+      "instructionEn": "Listen to the dialogue at the pharmacy, then complete the pharmacist's reply.",
+      "promptFr": "Complète : « Merci, je ___ lis tout de suite. » (l'ordonnance)",
+      "answer": "la",
+      "accepted": [],
+      "strictAccents": true,
+      "feedback": {
+        "errorClass": "comprehension",
+        "tagFr": "COD féminin singulier → la, sans accent",
+        "tagEn": "Feminine singular direct object → la, no accent",
+        "whyEn": "“Lire quelque chose” takes a direct object, and the thing read is “l'ordonnance”, feminine singular, so the pronoun is “la”. Do not add a grave accent: “là” is an adverb of place and can never replace a noun.",
+        "whyFr": "« Lire quelque chose » demande un COD, et la chose lue est « l'ordonnance », féminin singulier : le pronom est « la ». N'ajoute pas d'accent grave : « là » est un adverbe de lieu et ne remplace jamais un nom.",
+        "moreExamples": [
+          {
+            "fr": "Ce document ? Je le lis tout de suite.",
+            "noteEn": "masculine singular → le",
+            "noteFr": "masculin singulier → le"
+          },
+          {
+            "fr": "L'ordonnance ? Elle est là, sur le comptoir.",
+            "noteEn": "là with an accent = place adverb",
+            "noteFr": "là avec accent = adverbe de lieu"
+          }
+        ]
+      }
+    }
+  ],
+  "production": {
+    "promptFr": "Ton ami Malik s'est fait opérer du genou la semaine dernière. Écris-lui un message (au moins 80 mots) pour prendre de ses nouvelles, lui raconter ce que tu as fait pour l'aider (ce que tu lui as apporté, qui tu as prévenu) et lui proposer de passer chez lui ce week-end. Utilise des pronoms compléments (le, la, les, lui, leur, y, en) pour ne pas répéter les mêmes mots.",
+    "promptEn": "Your friend Malik had knee surgery last week. Write him a message (at least 80 words) asking how he is, telling him what you did to help (what you brought him, who you told) and offering to come over this weekend. Use object pronouns (le, la, les, lui, leur, y, en) so you don't repeat the same words.",
+    "minWords": 80,
+    "format": "message",
+    "rubric": [
+      {
+        "criterionFr": "Réalisation de la tâche (les trois points sont traités)",
+        "criterionEn": "Task completion (all three points covered)",
+        "points": 5
+      },
+      {
+        "criterionFr": "Cohérence et cohésion",
+        "criterionEn": "Coherence and cohesion",
+        "points": 4
+      },
+      {
+        "criterionFr": "Lexique de la santé",
+        "criterionEn": "Health vocabulary",
+        "points": 4
+      },
+      {
+        "criterionFr": "Morphosyntaxe générale",
+        "criterionEn": "General grammatical accuracy",
+        "points": 4
+      },
+      {
+        "criterionFr": "Pronoms compléments (COD/COI, y, en)",
+        "criterionEn": "Object pronouns (COD/COI, y, en)",
+        "points": 3
+      }
+    ],
+    "modelAnswerFr": "Salut Malik ! Comment vas-tu depuis l'opération ? J'ai téléphoné à ta mère mardi : je lui ai demandé de tes nouvelles et elle m'a rassurée, tu marchais déjà un peu. Je suis passée à la pharmacie et j'ai pris tes médicaments ; je te les apporterai dimanche. J'ai aussi prévenu Léa et Karim : je leur ai tout expliqué et ils t'écriront ce week-end. Et ton kiné, tu l'as vu ? Si tu as besoin de courses, dis-le-moi, j'en ferai en venant. Surtout, repose-toi et n'y pense plus : tout ira bien. Je passe dimanche vers quinze heures, ça te va ? Je t'embrasse, Nora",
+    "modelNotes": "Hits all three required points in a natural informal register (tutoiement, short sentences, closing formula). Object pronouns do real work rather than being paraded: lui and leur for the à-verbs (je lui ai demandé de tes nouvelles, je leur ai tout expliqué), le/la/les for the direct-object verbs (tu l'as vu, je te les apporterai), plus en for a quantity (j'en ferai) and y for penser à (n'y pense plus). It also shows the placement rules the module teaches: two pronouns in front of a future verb (te les apporterai), a pronoun after an affirmative imperative with me → moi (dis-le-moi), and one inside a negation (n'y pense plus). Spiralled tenses appear naturally: passé composé for the completed actions, imparfait in reported background (tu marchais déjà), futur simple for the plans."
+  },
+  "listening": [
+    {
+      "id": "b11-m06-l1",
+      "kind": "dialogue",
+      "titleFr": "À la pharmacie",
+      "titleEn": "At the pharmacy",
+      "maxReplays": 3,
+      "audio": "audio/b11-m06/b11-m06-l1.mp3",
+      "audioSlow": "audio/b11-m06/b11-m06-l1-slow.mp3",
+      "transcript": "— Bonjour madame, qu'est-ce que je peux faire pour vous ?\n— Bonjour. Mon médecin m'a donné une ordonnance ce matin, je vous la montre.\n— Merci, je la lis tout de suite. Alors, un sirop pour la toux et des comprimés contre la fièvre.\n— Parfait. Je les prends à partir de quand ?\n— Le sirop, trois fois par jour après les repas. Les comprimés, vous en prenez un seulement si la fièvre monte.\n— D'accord. Et mon fils tousse aussi. Je peux lui donner le même sirop ?\n— Non, ce sirop est trop fort pour un enfant. Parlez-en à votre médecin avant.\n— Très bien, je vais l'appeler cet après-midi. Merci beaucoup !",
+      "itemIds": [
+        "b11-m06-i27",
+        "b11-m06-i28",
+        "b11-m06-i29",
+        "b11-m06-i30",
+        "b11-m06-i31"
+      ],
+      "tts": {
+        "slow": true,
+        "lines": [
+          {
+            "voice": "henri",
+            "text": "Bonjour madame, qu'est-ce que je peux faire pour vous ?"
+          },
+          {
+            "voice": "denise",
+            "text": "Bonjour. Mon médecin m'a donné une ordonnance ce matin, je vous la montre."
+          },
+          {
+            "voice": "henri",
+            "text": "Merci, je la lis tout de suite. Alors, un sirop pour la toux et des comprimés contre la fièvre."
+          },
+          {
+            "voice": "denise",
+            "text": "Parfait. Je les prends à partir de quand ?"
+          },
+          {
+            "voice": "henri",
+            "text": "Le sirop, trois fois par jour après les repas. Les comprimés, vous en prenez un seulement si la fièvre monte."
+          },
+          {
+            "voice": "denise",
+            "text": "D'accord. Et mon fils tousse aussi. Je peux lui donner le même sirop ?"
+          },
+          {
+            "voice": "henri",
+            "text": "Non, ce sirop est trop fort pour un enfant. Parlez-en à votre médecin avant."
+          },
+          {
+            "voice": "denise",
+            "text": "Très bien, je vais l'appeler cet après-midi. Merci beaucoup !"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b11-m06-l2",
+      "kind": "monologue",
+      "titleFr": "Message du cabinet médical",
+      "titleEn": "Message from the doctor's office",
+      "maxReplays": 3,
+      "audio": "audio/b11-m06/b11-m06-l2.mp3",
+      "audioSlow": "audio/b11-m06/b11-m06-l2-slow.mp3",
+      "transcript": "Bonjour, ici le cabinet du docteur Lemoine. Nous vous appelons au sujet de votre rendez-vous de mercredi. Le docteur ne pourra pas vous recevoir à quatorze heures : il vous propose seize heures trente. Si cet horaire ne vous convient pas, rappelez-nous avant mardi midi. Pensez aussi à apporter vos dernières analyses : le docteur en aura besoin. Le cabinet a déménagé au douze, rue des Lilas ; vous y trouverez un parking gratuit. Si vous avez des questions sur votre traitement, n'hésitez pas à nous en parler. Bonne journée.",
+      "itemIds": [
+        "b11-m06-i32",
+        "b11-m06-i33",
+        "b11-m06-i34"
+      ],
+      "tts": {
+        "slow": true,
+        "lines": [
+          {
+            "voice": "denise",
+            "text": "Bonjour, ici le cabinet du docteur Lemoine. Nous vous appelons au sujet de votre rendez-vous de mercredi."
+          },
+          {
+            "voice": "denise",
+            "text": "Le docteur ne pourra pas vous recevoir à quatorze heures : il vous propose seize heures trente. Si cet horaire ne vous convient pas, rappelez-nous avant mardi midi."
+          },
+          {
+            "voice": "denise",
+            "text": "Pensez aussi à apporter vos dernières analyses : le docteur en aura besoin. Le cabinet a déménagé au douze, rue des Lilas ; vous y trouverez un parking gratuit."
+          },
+          {
+            "voice": "denise",
+            "text": "Si vous avez des questions sur votre traitement, n'hésitez pas à nous en parler. Bonne journée."
+          }
+        ]
+      }
+    }
+  ],
+  "vocab": [
+    {
+      "fr": "ordonnance",
+      "en": "prescription",
+      "gender": "f",
+      "pos": "noun",
+      "exampleFr": "Le médecin m'a fait une ordonnance et je l'ai apportée à la pharmacie.",
+      "domain": "sante"
+    },
+    {
+      "fr": "médicament",
+      "en": "medicine, drug",
+      "gender": "m",
+      "pos": "noun",
+      "exampleFr": "Ces médicaments sont efficaces, mais je ne les prends que trois jours.",
+      "domain": "sante"
+    },
+    {
+      "fr": "comprimé",
+      "en": "tablet",
+      "gender": "m",
+      "pos": "noun",
+      "exampleFr": "Le pharmacien m'a conseillé ces comprimés : j'en prends un le matin.",
+      "domain": "sante"
+    },
+    {
+      "fr": "sirop",
+      "en": "syrup, cough medicine",
+      "gender": "m",
+      "pos": "noun",
+      "exampleFr": "Ce sirop calme la toux ; le médecin me l'a prescrit hier.",
+      "domain": "sante"
+    },
+    {
+      "fr": "piqûre",
+      "en": "injection, shot",
+      "gender": "f",
+      "pos": "noun",
+      "exampleFr": "L'infirmière lui a fait une piqûre juste avant l'opération.",
+      "domain": "sante"
+    },
+    {
+      "fr": "rendez-vous",
+      "en": "appointment",
+      "gender": "m",
+      "pos": "noun",
+      "exampleFr": "J'ai pris rendez-vous chez le dentiste et j'y vais jeudi matin.",
+      "domain": "sante"
+    },
+    {
+      "fr": "fièvre",
+      "en": "fever",
+      "gender": "f",
+      "pos": "noun",
+      "exampleFr": "Elle a de la fièvre depuis deux jours : le médecin lui a prescrit des antibiotiques.",
+      "domain": "sante"
+    },
+    {
+      "fr": "toux",
+      "en": "cough",
+      "gender": "f",
+      "pos": "noun",
+      "exampleFr": "Ma toux me réveille la nuit, alors je vais en parler au médecin.",
+      "domain": "sante"
+    },
+    {
+      "fr": "rhume",
+      "en": "cold",
+      "gender": "m",
+      "pos": "noun",
+      "exampleFr": "J'ai attrapé un rhume au bureau et je n'arrive pas à m'en débarrasser.",
+      "domain": "sante"
+    },
+    {
+      "fr": "douleur",
+      "en": "pain",
+      "gender": "f",
+      "pos": "noun",
+      "exampleFr": "Décris bien ta douleur au médecin : il te posera des questions précises.",
+      "domain": "sante"
+    },
+    {
+      "fr": "urgences",
+      "en": "emergency room",
+      "gender": "f",
+      "pos": "noun",
+      "exampleFr": "Les urgences sont ouvertes toute la nuit, mais on y attend souvent longtemps.",
+      "domain": "sante"
+    },
+    {
+      "fr": "infirmière",
+      "en": "nurse (female)",
+      "gender": "f",
+      "pos": "noun",
+      "exampleFr": "L'infirmière est passée à huit heures : elle m'a pris la tension.",
+      "domain": "sante"
+    },
+    {
+      "fr": "traitement",
+      "en": "treatment",
+      "gender": "m",
+      "pos": "noun",
+      "exampleFr": "Le spécialiste a changé mon traitement, mais il ne me l'a pas encore expliqué.",
+      "domain": "sante"
+    },
+    {
+      "fr": "cabinet",
+      "en": "doctor's office, practice",
+      "gender": "m",
+      "pos": "noun",
+      "exampleFr": "Le cabinet du docteur Lemoine a déménagé : nous y sommes allés hier.",
+      "domain": "sante"
+    },
+    {
+      "fr": "analyse",
+      "en": "medical test",
+      "gender": "f",
+      "pos": "noun",
+      "exampleFr": "Mes analyses sont prêtes : je les apporterai au médecin jeudi matin.",
+      "domain": "sante"
+    },
+    {
+      "fr": "vaccin",
+      "en": "vaccine",
+      "gender": "m",
+      "pos": "noun",
+      "exampleFr": "Le vaccin contre la grippe ? Je l'ai fait en octobre.",
+      "domain": "sante"
+    },
+    {
+      "fr": "carte Vitale",
+      "en": "French health insurance card",
+      "gender": "f",
+      "pos": "noun",
+      "exampleFr": "N'oublie pas ta carte Vitale : le pharmacien te la demandera.",
+      "domain": "sante"
+    },
+    {
+      "fr": "salle d'attente",
+      "en": "waiting room",
+      "gender": "f",
+      "pos": "noun",
+      "exampleFr": "La salle d'attente était pleine et nous y sommes restés quarante minutes.",
+      "domain": "sante"
+    },
+    {
+      "fr": "tousser",
+      "en": "to cough",
+      "gender": null,
+      "pos": "verb",
+      "exampleFr": "Mon fils tousse la nuit ; je lui donne du sirop avant de le coucher.",
+      "domain": "sante"
+    },
+    {
+      "fr": "se soigner",
+      "en": "to take care of oneself, to get treatment",
+      "gender": null,
+      "pos": "verb",
+      "exampleFr": "Il ne se soigne pas assez : je le lui répète chaque semaine.",
+      "domain": "sante"
+    }
+  ],
+  "exam": {
+    "variants": [
+      {
+        "id": "b11-m06-ex-a",
+        "itemIds": [
+          "b11-m06-x01",
+          "b11-m06-x02",
+          "b11-m06-x03",
+          "b11-m06-x04",
+          "b11-m06-x05",
+          "b11-m06-x06",
+          "b11-m06-x07",
+          "b11-m06-x08",
+          "b11-m06-x09",
+          "b11-m06-x10",
+          "b11-m06-x11",
+          "b11-m06-x12",
+          "b11-m06-x13",
+          "b11-m06-x14",
+          "b11-m06-x15",
+          "b11-m06-x16",
+          "b11-m06-x17",
+          "b11-m06-x18",
+          "b11-m06-x19",
+          "b11-m06-x20"
+        ]
+      },
+      {
+        "id": "b11-m06-ex-b",
+        "itemIds": [
+          "b11-m06-x21",
+          "b11-m06-x22",
+          "b11-m06-x23",
+          "b11-m06-x24",
+          "b11-m06-x25",
+          "b11-m06-x26",
+          "b11-m06-x27",
+          "b11-m06-x28",
+          "b11-m06-x29",
+          "b11-m06-x30",
+          "b11-m06-x31",
+          "b11-m06-x32",
+          "b11-m06-x33",
+          "b11-m06-x34",
+          "b11-m06-x35",
+          "b11-m06-x36",
+          "b11-m06-x37",
+          "b11-m06-x38",
+          "b11-m06-x39",
+          "b11-m06-x40"
+        ]
+      }
+    ]
+  }
+}
