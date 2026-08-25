@@ -65,6 +65,11 @@
     settings: 'settings', module: 'home', exam: 'home', rem: 'home',
   };
   function applyNav() {
+    // An in-page anchor (the "#app" skip link) is not a route: leave the
+    // highlight on whatever section the learner is actually in. engine.js's
+    // router ignores these fragments for the same reason.
+    const raw = String(location.hash || '').replace(/^#/, '');
+    if (raw !== '' && !raw.startsWith('/')) return;
     const seg = (location.hash || '#/home').replace(/^#\/?/, '').split(/[/?]/)[0] || 'home';
     const active = NAV_OF[seg] || 'home';
     document.querySelectorAll('#site-nav .nav-link').forEach((a) => {

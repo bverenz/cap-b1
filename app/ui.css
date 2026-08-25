@@ -1844,6 +1844,62 @@ a { color: var(--ink); }
   color: var(--text-2);
 }
 
+/* ——— journal: the full explanation, opened on demand ———
+   Mirrors .fb-details/.fb-summary from the in-exercise feedback so a rule read
+   in the journal looks like the same rule read during a lesson. */
+.journal-why {
+  margin-top: 8px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface);
+  padding: 2px 12px;
+}
+.journal-why-summary {
+  cursor: pointer;
+  font: 600 14px "Source Sans 3", sans-serif;
+  color: var(--ink);
+  padding: 7px 0;
+}
+.journal-why-summary:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.journal-why-body { padding: 2px 0 10px; font-size: 15px; color: var(--text); }
+.journal-why-instr { margin: 0 0 6px; font-size: 13px; font-style: italic; color: var(--text-2); }
+
+.journal-sentence {
+  margin: 0 0 10px;
+  font-family: Spectral, Georgia, serif;
+  font-size: 17px;
+  line-height: 1.75;
+  padding: 8px 10px;
+  background: var(--demo-bg);
+  border-left: 3px solid var(--seyes-strong);
+  border-radius: 0 6px 6px 0;
+}
+.journal-was { color: var(--rouge); text-decoration: line-through; }
+.journal-now { color: var(--vert); font-weight: 700; margin-left: 6px; }
+
+.journal-why-tag {
+  margin: 0 0 2px;
+  font-family: Spectral, Georgia, serif;
+  font-weight: 600;
+  color: var(--ink);
+}
+.journal-why-tag-en { margin: 0 0 8px; font-size: 13.5px; color: var(--ink-soft); }
+.journal-why-text { margin: 0 0 8px; max-width: 62ch; }
+.journal-why-lang {
+  font: 700 11.5px "Spline Sans Mono", monospace;
+  color: var(--ink-soft);
+  letter-spacing: .06em;
+}
+.journal-why-yours-label {
+  margin: 10px 0 4px;
+  font: 700 12px "Source Sans 3", sans-serif;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--rouge);
+}
+.journal-why-yours { margin: 0 0 8px; max-width: 62ch; }
+.journal-why-none { margin: 0; color: var(--text-2); font-style: italic; }
+
 /* ——— settings ——— */
 .settings-title { margin-bottom: 8px; }
 .set-panel { max-width: 640px; }

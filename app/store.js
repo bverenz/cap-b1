@@ -502,7 +502,15 @@ export const store = {
   },
 
   /** File object -> replaces db after JSON.parse + version validation. */
-  async importJson(file) {
+  /**
+   * @param {File} file
+   * @param {(db:object)=>?string} [validate] optional deep-shape check, run
+   *   BEFORE the parsed file replaces anything. Return a problem string to
+   *   reject the import. isValidState() only checks `version === 1`, so without
+   *   this a file like {"version":1} was accepted, persisted over the learner's
+   *   real progress, and only then exploded in the first view that read it.
+   */
+  async importJson(file, validate) {
     const text = await file.text();
     let parsed;
     try {
@@ -512,6 +520,10 @@ export const store = {
     }
     if (!isValidState(parsed)) {
       throw new Error('store.importJson: unsupported or missing version (expected version 1)');
+    }
+    if (typeof validate === 'function') {
+      const problem = validate(parsed);
+      if (problem) throw new Error(`store.importJson: ${problem}`);
     }
     this._db = parsed;
     this._db.updated = new Date().toISOString();

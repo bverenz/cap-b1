@@ -37,6 +37,7 @@ import { showFeedback, toast } from './feedback.js';
 import { audioPlayer } from './audio.js';
 import { isDue } from './fsrs.js';
 import { grade } from './grader.js';
+import { bootGate, isAnchorFragment, GATE_FATAL } from './bootgate.js';
 
 // ----------------------------------------------------------------------
 // Constants
@@ -218,6 +219,10 @@ const mount = document.getElementById('app');
 
 const state = {
   db: null,
+  // Set when boot() gives up: {type:'content', file} | {type:'recovery', detail}.
+  // Read by bootGate() so a nav click after a failed boot re-shows the error
+  // card instead of routing into a view whose data never arrived.
+  fatal: null,
   content: null, // {curriculum, modulesById, missing:[{id,url}], dev:bool}
   index: null, // {byId:Map, moduleOf:Map}
   gates: {},
@@ -902,7 +907,13 @@ function parseHash() {
   } catch (err) {
     query = new URLSearchParams('');
   }
-  return { name: segs[0] || 'home', segs, query };
+  // A fragment that does not begin with '/' is an in-page ANCHOR, not a route:
+  // index.html ships `<a class="skip-link" href="#app">`, the first focusable
+  // element on every page. Treating it as an unknown route made render() bounce
+  // to #/home, and the second render that bounce triggered ran teardown() —
+  // which aborts a running session and calls store.endSession(). A skip link
+  // whose whole job is "move focus into the content" must not end the lesson.
+  return { name: segs[0] || 'home', segs, query, anchor: isAnchorFragment(raw) };
 }
 
 function navigate(hash) {
@@ -952,7 +963,20 @@ function teardown() {
 }
 
 function render() {
+  // The hashchange listener is wired at the TOP of boot() (see the comment
+  // there), so render() can be reached before the data is in — or after boot
+  // has given up. Gate first, and note this runs BEFORE clear(mount): bailing
+  // out later would already have wiped the error card off the screen.
+  const gate = bootGate(state);
+  if (!gate.allow) {
+    if (gate.show === GATE_FATAL) renderFatal(gate.fatal);
+    // GATE_LOADING: boot is still running and owns the screen. Leave the
+    // "Chargement…" placeholder alone; boot's own render() call will follow.
+    return;
+  }
+
   const route = parseHash();
+  if (route.anchor) return; // "#app" skip link and friends: focus moves, route does not
   if (!ROUTES.includes(route.name)) {
     location.hash = '#/home';
     return;
@@ -1087,10 +1111,50 @@ function recoveryCard(detail) {
 }
 
 /** Render the recovery card and keep it translating with the EN toggle. */
-function renderRecovery(detail) {
+/**
+ * Draw whichever card boot() gave up with. Idempotent: a nav click re-runs it,
+ * so it must not accumulate listeners. (Its predecessor, renderRecovery(),
+ * registered a fresh anonymous onChange subscriber on every call — harmless
+ * when it could only ever run once, a leak now that a tab click can re-enter
+ * it. i18n's Set dedupes by reference, so anonymous arrows never collapse.)
+ * Language changes reach it via onLangChange -> render() instead.
+ */
+function renderFatal(fatal) {
+  teardown(); // also clears state.view, so onLangChange routes back through render()
   clear(mount);
-  mount.appendChild(recoveryCard(detail));
-  onChange(() => applyLiveI18n(mount));
+  mount.appendChild(fatal && fatal.type === 'content'
+    ? errorCard(fatal.file, true)
+    : recoveryCard(fatal ? fatal.detail : ''));
+  applyLiveI18n(mount);
+}
+
+/** Give up on boot, remember why, and put the reason on screen. */
+function fail(fatal) {
+  state.fatal = fatal;
+  render();
+}
+
+/**
+ * render() behind a net. boot().catch() cannot cover renders that arrive from
+ * the hashchange listener — those run as their own task, after boot()'s promise
+ * has already settled — so an unhandled throw there would leave a half-cleared
+ * mount and no explanation. Every entry point that is not boot()'s own final
+ * call goes through here.
+ */
+function safeRender() {
+  try {
+    render();
+  } catch (err) {
+    // eslint-disable-next-line no-console
+    console.error('Cap B1: render failed', err);
+    state.fatal = { type: 'recovery', detail: err && err.message ? err.message : String(err) };
+    try {
+      renderFatal(state.fatal);
+    } catch (err2) {
+      // eslint-disable-next-line no-console
+      console.error('Cap B1: recovery card failed too', err2);
+    }
+  }
 }
 
 function devBanner() {
@@ -2641,6 +2705,13 @@ function runExam(wrap, ctx, items, view) {
   function disposeLive() {
     if (livePending && typeof livePending.dispose === 'function') livePending.dispose();
     livePending = null;
+    // The relabel subscriber closes over the current card's button, so it has
+    // to go whenever that render does — otherwise navigating away leaves it in
+    // i18n's listener Set holding a detached node for the rest of the session.
+    if (stopRelabel) {
+      stopRelabel();
+      stopRelabel = null;
+    }
   }
 
   const head = el('div', 'exam-head');
@@ -2986,6 +3057,12 @@ function viewExam(id, variantParam) {
     passMark: state.gates.moduleExamPass || 0.8,
     durationMin: null, // module exams are untimed
   };
+  // Same teardown hook the checkpoint path installs at runCheckpoint(). Without
+  // it, leaving a module exam mid-way disposed nothing at all.
+  state.abort = () => {
+    if (ctx.stopTimer) ctx.stopTimer();
+    if (ctx.disposeLive) ctx.disposeLive();
+  };
   runExam(wrap, ctx, items, view);
 }
 
@@ -3097,6 +3174,91 @@ function chipRow(labelKey, values, current, onPick, labelOf) {
   return row;
 }
 
+/**
+ * The option-specific "why your answer is wrong" note, if the content authored
+ * one for the option the learner actually picked. mistakes[] stores the option
+ * TEXT (what was on screen), while feedback.optionWhy is keyed by option id, so
+ * map back through the item's own option list.
+ */
+function optionWhyFor(item, given) {
+  const fb = (item && item.feedback) || {};
+  if (!fb.optionWhy || !given) return null;
+  const hit = (item.options || []).find((o) => o.textFr === given || o.id === given);
+  return (hit && fb.optionWhy[hit.id]) || null;
+}
+
+/** The exercise sentence with its blank filled in: struck-out answer, then the correct one. */
+function correctedSentence(prompt, given, expected) {
+  const p = el('p', 'journal-sentence');
+  const parts = String(prompt).split('___');
+  p.appendChild(document.createTextNode(parts[0] || ''));
+  p.appendChild(el('span', 'journal-was', given || t('feedback.noAnswer')));
+  p.appendChild(el('span', 'journal-now', expected || ''));
+  p.appendChild(document.createTextNode(parts.slice(1).join('___') || ''));
+  return p;
+}
+
+/**
+ * The full explanation for one logged mistake, as a collapsed <details>.
+ *
+ * Until 2026-08-25 the journal showed a mistake only as "given -> expected"
+ * with an error-class chip. Every item already carried an authored
+ * feedback.whyFr/whyEn (and often an optionWhy for the exact wrong answer), but
+ * nothing in the app ever replayed it: the placement diagnostic deliberately
+ * withholds feedback while it measures, so for a mistake made THERE the
+ * explanation had no route to the learner at all. This is that route.
+ *
+ * Both languages are shown once opened, matching feedback.js layer3 — this is
+ * opt-in detail, not chrome, so it does not follow the EN toggle.
+ */
+function journalWhy(m) {
+  const item = itemById(m.itemId);
+  const fb = (item && item.feedback) || {};
+  const optionWhy = optionWhyFor(item, m.given);
+
+  const box = el('details', 'journal-why');
+  box.appendChild(el('summary', 'journal-why-summary', t('journal.why')));
+  const body = el('div', 'journal-why-body');
+  box.appendChild(body);
+
+  if (item && item.promptFr) {
+    if (item.instructionFr) body.appendChild(el('p', 'journal-why-instr', item.instructionFr));
+    body.appendChild(correctedSentence(item.promptFr, m.given, m.expected));
+  }
+  if (fb.tagFr) body.appendChild(el('p', 'journal-why-tag', fb.tagFr));
+  if (fb.tagEn) body.appendChild(el('p', 'journal-why-tag-en', fb.tagEn));
+
+  if (fb.whyFr) {
+    const p = el('p', 'journal-why-text');
+    p.append(el('b', 'journal-why-lang', 'FR'), ` — ${fb.whyFr}`);
+    body.appendChild(p);
+  }
+  if (fb.whyEn) {
+    const p = el('p', 'journal-why-text');
+    p.append(el('b', 'journal-why-lang', 'EN'), ` — ${fb.whyEn}`);
+    body.appendChild(p);
+  }
+
+  if (optionWhy && (optionWhy.fr || optionWhy.en)) {
+    body.appendChild(el('p', 'journal-why-yours-label', t('journal.whyYours')));
+    if (optionWhy.fr) {
+      const p = el('p', 'journal-why-yours');
+      p.append(el('b', 'journal-why-lang', 'FR'), ` — ${optionWhy.fr}`);
+      body.appendChild(p);
+    }
+    if (optionWhy.en) {
+      const p = el('p', 'journal-why-yours');
+      p.append(el('b', 'journal-why-lang', 'EN'), ` — ${optionWhy.en}`);
+      body.appendChild(p);
+    }
+  }
+
+  if (!body.children.length) {
+    body.appendChild(el('p', 'journal-why-none', t('journal.noExplanation')));
+  }
+  return box;
+}
+
 function viewJournal() {
   setView({ live: false });
   const wrap = el('div', 'view view-journal');
@@ -3172,6 +3334,7 @@ function viewJournal() {
       ? tf('journal.reworked', { n: m.resolvedCount })
       : t('journal.notReworked')));
     li.appendChild(meta);
+    li.appendChild(journalWhy(m));
     list.appendChild(li);
   });
   wrap.appendChild(list);
@@ -3299,12 +3462,17 @@ function viewSettings() {
     const file = importInput.files && importInput.files[0];
     if (!file) return;
     try {
-      await store.importJson(file);
+      // progressShapeProblem is the same C-1 gate boot() applies. Without it an
+      // import of `{"version":1}` passed store's version-only check, OVERWROTE
+      // the learner's saved progress, and then blew up in the first view that
+      // read db.modules. Validating here means a bad file is refused before it
+      // is persisted, so the existing save survives.
+      await store.importJson(file, progressShapeProblem);
       state.db = store.db;
       toast(t('settings.importDone'), null, 'success');
       render();
     } catch (err) {
-      toast(t('settings.importFailed'), null, 'error');
+      toast(t('settings.importFailed'), err && err.message ? err.message : null, 'error');
     }
   });
   if (link) fileRow.appendChild(link);
@@ -3344,6 +3512,16 @@ function ensureModuleStates() {
 
 async function boot() {
   if (!mount) return;
+
+  // Wire the nav BEFORE anything that can fail. These two lines used to sit at
+  // the very bottom of boot(), behind every early return below — so a boot that
+  // gave up (content 403, unparseable save) left the header tabs attached to
+  // nothing at all. Clicking one changed the URL and produced no reaction, so
+  // a plain data error read as "the whole app is frozen". bootGate() inside
+  // render() is what makes it safe to be reachable this early.
+  window.addEventListener('hashchange', safeRender);
+  onChange(onLangChange);
+
   mount.appendChild(el('p', 'boot-loading', t('common.loading')));
 
   let seed = null;
@@ -3359,7 +3537,7 @@ async function boot() {
     await store.init(seed);
   } catch (err) {
     // A stored blob that is not even parseable JSON, or an I/O failure.
-    renderRecovery(err && err.message ? err.message : String(err));
+    fail({ type: 'recovery', detail: err && err.message ? err.message : String(err) });
     return;
   }
   state.db = store.db;
@@ -3367,15 +3545,14 @@ async function boot() {
   // C-1: never let a bad save through to code that assumes its shape.
   const shapeProblem = progressShapeProblem(state.db);
   if (shapeProblem) {
-    renderRecovery(shapeProblem);
+    fail({ type: 'recovery', detail: shapeProblem });
     return;
   }
 
   try {
     state.content = await buildContent();
   } catch (err) {
-    clear(mount);
-    mount.appendChild(errorCard('content/curriculum.json', true));
+    fail({ type: 'content', file: 'content/curriculum.json' });
     return;
   }
 
@@ -3388,13 +3565,13 @@ async function boot() {
     closeStaleSession();
     ensureModuleStates();
   } catch (err) {
-    renderRecovery(err && err.message ? err.message : String(err));
+    fail({ type: 'recovery', detail: err && err.message ? err.message : String(err) });
     return;
   }
 
-  window.addEventListener('hashchange', render);
-  onChange(onLangChange);
-
+  // Setting the fragment queues hashchange as a separate task, so that render
+  // arrives via safeRender(); the else-branch is the only render boot() itself
+  // still owns, and boot().catch() covers it.
   if (!location.hash) location.hash = '#/home';
   else render();
 }
@@ -3404,5 +3581,5 @@ async function boot() {
 boot().catch((err) => {
   // eslint-disable-next-line no-console
   console.error('Cap B1: boot failed', err);
-  if (mount) renderRecovery(err && err.message ? err.message : String(err));
+  if (mount) fail({ type: 'recovery', detail: err && err.message ? err.message : String(err) });
 });

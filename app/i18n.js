@@ -424,6 +424,19 @@ export const STRINGS = {
   'journal.notReworked': { fr: 'pas encore reprise', en: 'not reworked yet' },
   'journal.countLabel': { fr: '{n} erreur(s)', en: '{n} mistake(s)' },
   'journal.unknownModule': { fr: 'module inconnu', en: 'unknown module' },
+  // The mistake log used to show only "what you wrote -> what was expected".
+  // The authored explanation for every item was sitting unused in the content
+  // files; these label the block that finally surfaces it (2026-08-25).
+  'journal.why': { fr: 'Pourquoi cette réponse', en: 'Why this answer' },
+  'journal.yourAnswer': { fr: 'Ta réponse', en: 'Your answer' },
+  'journal.whyYours': {
+    fr: 'Pourquoi ta réponse ne marche pas ici',
+    en: 'Why your answer does not work here',
+  },
+  'journal.noExplanation': {
+    fr: 'Pas d’explication enregistrée pour cet exercice.',
+    en: 'No explanation stored for this exercise.',
+  },
 
   'settings.title': { fr: 'Réglages', en: 'Settings' },
   'settings.frOnlyHelp': {
