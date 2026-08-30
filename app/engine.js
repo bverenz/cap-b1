@@ -2125,6 +2125,7 @@ async function runPlacement(wrap, moduleId, mod, view, ctl) {
   wrap.appendChild(stage);
 
   const results = [];
+  const answered = [];
   let stopped = false;
 
   for (let s = 0; s < sections.length; s += 1) {
@@ -2170,6 +2171,14 @@ async function runPlacement(wrap, moduleId, mod, view, ctl) {
       const result = grade(items[i], answer.response);
       // mode 'exam': a diagnostic measures, it must not schedule reviews.
       recordGraded(items[i], answer.response, result, answer.elapsedMs, 'exam');
+      // Kept for the end-of-test correction. Nothing is shown until the whole
+      // run is over — an explanation mid-test would coach the next answer.
+      answered.push({
+        item: items[i],
+        response: answer.response,
+        correct: result.verdict !== 'incorrect',
+        sectionId: sec.id,
+      });
       if (items[i].type === 'ctest' && result.perGap) {
         const gapIds = Object.keys(result.perGap);
         total += gapIds.length;
@@ -2192,6 +2201,106 @@ async function runPlacement(wrap, moduleId, mod, view, ctl) {
   state.abort = null;
   clear(stage);
   stage.appendChild(placementResults(def, results, view));
+  if (answered.length) stage.appendChild(placementReview(answered));
+}
+
+/**
+ * The end-of-test correction: every question, what he chose, and why that is
+ * right or wrong.
+ *
+ * Asked for directly by the remote learner (2026-08-30). The diagnostic is
+ * deliberately silent WHILE it runs — placement.note is explicit that it
+ * measures rather than teaches, and an explanation shown between questions
+ * would coach the very next answer — but once the run is over there is nothing
+ * left to contaminate, and a test that never explains itself teaches nothing at
+ * all. Wrong answers open by default; correct ones stay collapsed so the list
+ * is skimmable on a phone.
+ */
+function placementReview(answered) {
+  const wrap = el('section', 'card placement-review');
+  wrap.appendChild(elk('h2', 'recap-title', 'placement.reviewTitle'));
+  wrap.appendChild(elk('p', 'placement-lead', 'placement.reviewIntro'));
+
+  const okCount = answered.filter((a) => a.correct).length;
+  wrap.appendChild(el('p', 'pr-score mono', tf('placement.reviewScore', {
+    ok: okCount,
+    total: answered.length,
+    pct: pctText(answered.length ? okCount / answered.length : 0),
+  })));
+
+  const list = el('ol', 'pr-list');
+  answered.forEach((a, i) => {
+    const { item } = a;
+    const fb = item.feedback || {};
+    const li = el('li', `pr-row ${a.correct ? 'pr-right' : 'pr-wrong'}`);
+
+    const head = el('div', 'pr-head');
+    head.appendChild(el('span', 'pr-num mono', String(i + 1).padStart(2, '0')));
+    head.appendChild(el('span', `chip pr-verdict ${a.correct ? 'pr-chip-ok' : 'pr-chip-no'}`,
+      t(a.correct ? 'placement.reviewRight' : 'placement.reviewWrong')));
+    if (item.point) head.appendChild(el('span', 'pr-point', pointLabel(item.point)));
+    li.appendChild(head);
+
+    if (item.promptFr) li.appendChild(el('p', 'pr-prompt', item.promptFr));
+
+    const given = describeAnswer(item, a.response);
+    const expected = item.correctOption
+      ? optionText(item, item.correctOption)
+      : describeAnswer(item, item.answer);
+
+    const ans = el('p', 'pr-answers');
+    ans.appendChild(el('span', 'pr-label', t('placement.reviewYour')));
+    ans.appendChild(el('span', `pr-given ${a.correct ? 'pr-ok' : 'pr-no'}`,
+      given || t('feedback.noAnswer')));
+    if (!a.correct && expected) {
+      ans.appendChild(el('span', 'pr-label', t('placement.reviewCorrect')));
+      ans.appendChild(el('span', 'pr-expected', expected));
+    }
+    li.appendChild(ans);
+
+    const box = el('details', 'pr-why');
+    if (!a.correct) box.open = true; // the ones he missed are the ones to read
+    box.appendChild(el('summary', 'pr-why-summary', t('placement.reviewWhy')));
+    const body = el('div', 'pr-why-body');
+    box.appendChild(body);
+
+    if (fb.tagFr) body.appendChild(el('p', 'pr-tag', fb.tagFr));
+    if (fb.tagEn) body.appendChild(el('p', 'pr-tag-en', fb.tagEn));
+    if (fb.whyFr) {
+      const q = el('p', 'pr-text');
+      q.append(el('b', 'pr-lang', 'FR'), ` — ${fb.whyFr}`);
+      body.appendChild(q);
+    }
+    if (fb.whyEn) {
+      const q = el('p', 'pr-text');
+      q.append(el('b', 'pr-lang', 'EN'), ` — ${fb.whyEn}`);
+      body.appendChild(q);
+    }
+
+    // Why HIS option specifically fails — the most useful line on the page,
+    // and the reason every distractor is required to carry an optionWhy.
+    const chosen = a.response && typeof a.response === 'object' ? a.response.optionId : null;
+    const why = !a.correct && chosen && fb.optionWhy ? fb.optionWhy[chosen] : null;
+    if (why && (why.fr || why.en)) {
+      body.appendChild(el('p', 'pr-yours-label', t('placement.reviewWhyYours')));
+      if (why.fr) {
+        const q = el('p', 'pr-yours');
+        q.append(el('b', 'pr-lang', 'FR'), ` — ${why.fr}`);
+        body.appendChild(q);
+      }
+      if (why.en) {
+        const q = el('p', 'pr-yours');
+        q.append(el('b', 'pr-lang', 'EN'), ` — ${why.en}`);
+        body.appendChild(q);
+      }
+    }
+    if (!body.children.length) body.appendChild(elk('p', 'pr-none', 'journal.noExplanation'));
+
+    li.appendChild(box);
+    list.appendChild(li);
+  });
+  wrap.appendChild(list);
+  return wrap;
 }
 
 function placementResults(def, results, view) {

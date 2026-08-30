@@ -1844,6 +1844,66 @@ a { color: var(--ink); }
   color: var(--text-2);
 }
 
+/* ——— placement: the end-of-test correction ———
+   Shown only after the whole diagnostic is over. Wrong answers lead with a red
+   rail so the list scans on a phone; correct ones stay quiet and collapsed. */
+.placement-review { margin-top: 18px; }
+.pr-score { margin: 0 0 14px; font-size: 13px; color: var(--text-2); }
+.pr-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; }
+.pr-row {
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--vert);
+  border-radius: 8px;
+  background: var(--surface);
+  padding: 10px 12px;
+}
+.pr-row.pr-wrong { border-left-color: var(--rouge); }
+.pr-head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 6px; }
+.pr-num { font-size: 12px; color: var(--seyes-strong); }
+.pr-verdict { font-size: 11.5px; font-weight: 700; letter-spacing: .04em; }
+.pr-chip-ok { background: var(--chip-bg); color: var(--vert); }
+.pr-chip-no { background: var(--chip-bg); color: var(--rouge); }
+.pr-point { font-size: 12.5px; color: var(--text-2); }
+.pr-prompt {
+  margin: 0 0 8px;
+  font-family: Spectral, Georgia, serif;
+  font-size: 16.5px;
+  line-height: 1.6;
+}
+.pr-answers { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; margin: 0 0 8px; }
+.pr-label {
+  font: 700 10.5px "Source Sans 3", sans-serif;
+  letter-spacing: .07em;
+  text-transform: uppercase;
+  color: var(--text-2);
+}
+.pr-given { font-family: Spectral, Georgia, serif; font-weight: 600; }
+.pr-given.pr-ok { color: var(--vert); }
+.pr-given.pr-no { color: var(--rouge); text-decoration: line-through; }
+.pr-expected { font-family: Spectral, Georgia, serif; font-weight: 700; color: var(--vert); }
+.pr-why { border-top: 1px dashed var(--line); padding-top: 4px; }
+.pr-why-summary {
+  cursor: pointer;
+  font: 600 13px "Source Sans 3", sans-serif;
+  color: var(--ink);
+  padding: 5px 0;
+}
+.pr-why-summary:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.pr-why-body { padding: 2px 0 6px; font-size: 14.5px; }
+.pr-tag { margin: 0 0 2px; font-family: Spectral, Georgia, serif; font-weight: 600; color: var(--ink); }
+.pr-tag-en { margin: 0 0 8px; font-size: 13px; color: var(--ink-soft); }
+.pr-text { margin: 0 0 8px; max-width: 62ch; }
+.pr-lang { font: 700 11px "Spline Sans Mono", monospace; color: var(--ink-soft); letter-spacing: .06em; }
+.pr-yours-label {
+  margin: 10px 0 4px;
+  font: 700 11.5px "Source Sans 3", sans-serif;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--rouge);
+}
+.pr-yours { margin: 0 0 8px; max-width: 62ch; }
+.pr-none { margin: 0; color: var(--text-2); font-style: italic; }
+
 /* ——— journal: the full explanation, opened on demand ———
    Mirrors .fb-details/.fb-summary from the in-exercise feedback so a rule read
    in the journal looks like the same rule read during a lesson. */

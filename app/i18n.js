@@ -232,8 +232,8 @@ export const STRINGS = {
     en: 'Before starting, we measure where you are. This test teaches nothing: it tunes the course to your real level.',
   },
   'placement.noFeedback': {
-    fr: 'Pas de correction pendant le test. Si une partie est trop difficile, le test s’arrête là — c’est prévu, et ce n’est pas un échec.',
-    en: 'No feedback during the test. If a section is too hard the test stops there — that is by design, and it is not a failure.',
+    fr: 'Pas de correction pendant le test — tu auras l’explication de chaque question à la fin. Si une partie est trop difficile, le test s’arrête là : c’est prévu, et ce n’est pas un échec.',
+    en: 'No feedback during the test — you get the explanation for every question at the end. If a section is too hard the test stops there: that is by design, and it is not a failure.',
   },
   'placement.start': { fr: 'Commencer le diagnostic', en: 'Start the diagnostic' },
   'placement.doneTitle': { fr: 'Diagnostic terminé', en: 'Diagnostic finished' },
@@ -244,6 +244,26 @@ export const STRINGS = {
   'placement.notReached': { fr: 'non atteinte', en: 'not reached' },
   'placement.seeded': { fr: 'Niveau de départ par point', en: 'Starting level per point' },
   'placement.startLearning': { fr: 'Commencer à apprendre', en: 'Start learning' },
+
+  // End-of-test correction (2026-08-30). The diagnostic still teaches nothing
+  // WHILE it measures — showing the rule mid-test would contaminate the very
+  // next answer — but every question is explained once the run is over.
+  'placement.reviewTitle': { fr: 'Correction détaillée', en: 'Detailed review' },
+  'placement.reviewIntro': {
+    fr: 'Chaque question, ta réponse, et pourquoi elle est juste ou fausse. Les questions ratées sont ouvertes ; clique sur une question juste pour voir l’explication.',
+    en: 'Every question, your answer, and why it is right or wrong. The ones you missed are open; tap a correct one to see its explanation.',
+  },
+  'placement.reviewRight': { fr: 'Juste', en: 'Right' },
+  'placement.reviewWrong': { fr: 'Faux', en: 'Wrong' },
+  'placement.reviewYour': { fr: 'Ta réponse', en: 'Your answer' },
+  'placement.reviewCorrect': { fr: 'Bonne réponse', en: 'Correct answer' },
+  'placement.reviewWhy': { fr: 'Pourquoi', en: 'Why' },
+  'placement.reviewWhyYours': {
+    fr: 'Pourquoi ta réponse ne marche pas ici',
+    en: 'Why your answer does not work here',
+  },
+  'placement.reviewSkipped': { fr: 'Section non atteinte', en: 'Section not reached' },
+  'placement.reviewScore': { fr: '{ok} sur {total} — {pct}', en: '{ok} of {total} — {pct}' },
 
   'module.statusLocked': { fr: 'verrouillé', en: 'locked' },
   'module.statusActive': { fr: 'actif', en: 'active' },
