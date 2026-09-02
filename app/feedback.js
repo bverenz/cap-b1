@@ -400,7 +400,16 @@ function layer2(item, appliers, unlock) {
 
     box.append(prompt, list, verdict);
     appliers.push(() => {
-      prompt.textContent = bilingual('feedback.microCheck');
+      // A microCheck may carry its own question. The generic label asks
+      // "Quelle règle s'applique ?", which only fits a rule-shaped check; the
+      // form-shaped ones generated for the all-QCM modules ask which form was
+      // correct instead, and would read as a non-sequitur under that label.
+      const own = micro.questionFr
+        ? (getLang() === 'en' && micro.questionEn && micro.questionEn !== micro.questionFr
+          ? `${micro.questionFr} · ${micro.questionEn}`
+          : micro.questionFr)
+        : null;
+      prompt.textContent = own || bilingual('feedback.microCheck');
       enBits.forEach((fn) => fn());
     });
     return { node: box, focus: () => { const first = list.querySelector('button'); if (first) first.focus(); } };

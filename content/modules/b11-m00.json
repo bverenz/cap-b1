@@ -194,22 +194,22 @@
       "options": [
         {
           "id": "a",
-          "textFr": "a fait"
-        },
-        {
-          "id": "b",
           "textFr": "faisait"
         },
         {
-          "id": "c",
+          "id": "b",
           "textFr": "fait"
         },
         {
-          "id": "d",
+          "id": "c",
           "textFr": "faisant"
+        },
+        {
+          "id": "d",
+          "textFr": "a fait"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "a",
       "feedback": {
         "errorClass": "aspect",
         "tagFr": "Récit au passé : actions terminées + décor à l'imparfait",
@@ -217,18 +217,41 @@
         "whyFr": "« Il faisait froid » décrit le temps qu'il faisait ce matin-là : c'est le décor du récit, donc l'imparfait. Ce texte est un petit récit de niveau A2 : les actions qui font avancer la journée (je suis allée, nous avons acheté, nous sommes rentrées, j'ai préparé) sont au passé composé, alors que le temps qu'il fait, le ciel et le monde au marché forment le décor et restent à l'imparfait. La suite de la phrase le confirme : « le ciel était tout bleu » est aussi à l'imparfait. Quand tu décris une situation, sans dire qu'elle commence ou qu'elle finit, choisis l'imparfait.",
         "whyEn": "'Il faisait froid' describes what the weather was like that morning: that is the background of the story, so it takes the imparfait. This passage is a simple A2 story: the events that move the day forward (je suis allée, nous avons acheté, nous sommes rentrées, j'ai préparé) are in the passé composé, while the weather, the sky and the crowd are the background and stay in the imparfait. The rest of the sentence confirms it: 'le ciel était tout bleu' is in the imparfait too. When you describe a situation, without saying that it starts or ends, choose the imparfait.",
         "optionWhy": {
-          "a": {
-            "fr": "« Il a fait froid » présente le froid comme un événement terminé, avec un début et une fin. Ici, le froid est le décor de la matinée, en parallèle avec « le ciel était tout bleu » : il faut donc l'imparfait.",
-            "en": "'Il a fait froid' presents the cold as a finished event, with a beginning and an end. Here the cold is the background of the morning, running in parallel with 'le ciel était tout bleu', so the imparfait is what you need."
-          },
-          "c": {
+          "b": {
             "fr": "« fait » est le présent : cela voudrait dire qu'il fait froid maintenant. Or tout le récit se passe samedi dernier, donc au passé.",
             "en": "'fait' is the present tense: it would mean it is cold right now. But the whole story takes place last Saturday, in the past."
           },
-          "d": {
+          "c": {
             "fr": "« faisant » est le participe présent : ce n'est pas un verbe conjugué. On ne dit jamais « il faisant froid ».",
             "en": "'faisant' is the present participle: it is not a conjugated verb. You never say 'il faisant froid'."
+          },
+          "d": {
+            "fr": "« Il a fait froid » présente le froid comme un événement terminé, avec un début et une fin. Ici, le froid est le décor de la matinée, en parallèle avec « le ciel était tout bleu » : il faut donc l'imparfait.",
+            "en": "'Il a fait froid' presents the cold as a finished event, with a beginning and an end. Here the cold is the background of the morning, running in parallel with 'le ciel était tout bleu', so the imparfait is what you need."
           }
+        },
+        "microCheck": {
+          "questionFr": "Quelle forme était correcte ?",
+          "questionEn": "Which form was correct?",
+          "options": [
+            {
+              "id": "d",
+              "textFr": "a fait"
+            },
+            {
+              "id": "b",
+              "textFr": "fait"
+            },
+            {
+              "id": "a",
+              "textFr": "faisait"
+            },
+            {
+              "id": "c",
+              "textFr": "faisant"
+            }
+          ],
+          "correct": "a"
         }
       }
     },
@@ -244,22 +267,22 @@
       "options": [
         {
           "id": "a",
-          "textFr": "a été"
+          "textFr": "était"
         },
         {
           "id": "b",
-          "textFr": "est"
-        },
-        {
-          "id": "c",
           "textFr": "étant"
         },
         {
+          "id": "c",
+          "textFr": "est"
+        },
+        {
           "id": "d",
-          "textFr": "était"
+          "textFr": "a été"
         }
       ],
-      "correctOption": "d",
+      "correctOption": "a",
       "feedback": {
         "errorClass": "aspect",
         "tagFr": "Récit au passé : actions terminées + décor à l'imparfait",
@@ -267,18 +290,41 @@
         "whyFr": "« Le ciel était tout bleu » dit à quoi ressemblait le ciel : c'est une description, donc l'imparfait. Dans ce petit récit, les actions qui font avancer la journée (je suis allée, nous avons acheté, nous sommes rentrées, j'ai préparé) sont au passé composé, mais le temps qu'il fait, le ciel et le monde au marché forment le décor et restent à l'imparfait. Le verbe juste avant, « faisait », est déjà à l'imparfait : les deux moitiés de la phrase peignent la même scène. Une description au passé se met presque toujours à l'imparfait.",
         "whyEn": "'Le ciel était tout bleu' says what the sky looked like: it is a description, so it takes the imparfait. In this short story, the events that move the day forward (je suis allée, nous avons acheté, nous sommes rentrées, j'ai préparé) are in the passé composé, but the weather, the sky and the crowd are the background and stay in the imparfait. The verb just before, 'faisait', is already in the imparfait: both halves of the sentence paint the same scene. A description in the past is almost always in the imparfait.",
         "optionWhy": {
-          "a": {
-            "fr": "« a été » raconte un fait terminé, comme si le ciel avait été bleu un court moment puis avait changé. Ici, on décrit simplement la scène, en parallèle avec « il faisait froid ».",
-            "en": "'a été' reports a finished fact, as if the sky had been blue for a short moment and then changed. Here you are simply describing the scene, in parallel with 'il faisait froid'."
-          },
           "b": {
+            "fr": "« étant » est le participe présent et ne peut pas être le verbe principal après « le ciel ». « Le ciel étant tout bleu » n'est pas une phrase complète.",
+            "en": "'étant' is the present participle and cannot be the main verb after 'le ciel'. 'Le ciel étant tout bleu' is not a complete sentence."
+          },
+          "c": {
             "fr": "« est » est le présent : cela parlerait du ciel d'aujourd'hui. Le récit raconte samedi dernier, donc tout est au passé.",
             "en": "'est' is the present tense: it would be talking about today's sky. The story is about last Saturday, so everything is in the past."
           },
-          "c": {
-            "fr": "« étant » est le participe présent et ne peut pas être le verbe principal après « le ciel ». « Le ciel étant tout bleu » n'est pas une phrase complète.",
-            "en": "'étant' is the present participle and cannot be the main verb after 'le ciel'. 'Le ciel étant tout bleu' is not a complete sentence."
+          "d": {
+            "fr": "« a été » raconte un fait terminé, comme si le ciel avait été bleu un court moment puis avait changé. Ici, on décrit simplement la scène, en parallèle avec « il faisait froid ».",
+            "en": "'a été' reports a finished fact, as if the sky had been blue for a short moment and then changed. Here you are simply describing the scene, in parallel with 'il faisait froid'."
           }
+        },
+        "microCheck": {
+          "questionFr": "Quelle forme était correcte ?",
+          "questionEn": "Which form was correct?",
+          "options": [
+            {
+              "id": "b",
+              "textFr": "étant"
+            },
+            {
+              "id": "c",
+              "textFr": "est"
+            },
+            {
+              "id": "a",
+              "textFr": "était"
+            },
+            {
+              "id": "d",
+              "textFr": "a été"
+            }
+          ],
+          "correct": "a"
         }
       }
     },
@@ -294,11 +340,11 @@
       "options": [
         {
           "id": "a",
-          "textFr": "suis"
+          "textFr": "ai"
         },
         {
           "id": "b",
-          "textFr": "ai"
+          "textFr": "suis"
         },
         {
           "id": "c",
@@ -309,7 +355,7 @@
           "textFr": "sommes"
         }
       ],
-      "correctOption": "a",
+      "correctOption": "b",
       "feedback": {
         "errorClass": "aspect",
         "tagFr": "Récit au passé : actions terminées + décor à l'imparfait",
@@ -317,7 +363,7 @@
         "whyFr": "« Se lever » est un verbe pronominal, et au passé composé tous les verbes pronominaux prennent l'auxiliaire être : « je me suis levée ». Se lever très tôt est une action précise qui lance la journée, donc le passé composé, comme « je suis allée », « nous avons acheté » et « nous sommes rentrées ». Le -e final de « levée » vient de l'accord avec le sujet : c'est une femme qui raconte. Repère utile : dès que tu vois « je me », « tu te » ou « nous nous » devant le verbe, l'auxiliaire sera être.",
         "whyEn": "'Se lever' is a reflexive verb, and in the passé composé every reflexive verb takes the auxiliary être: 'je me suis levée'. Getting up very early is a precise event that starts the day off, so it takes the passé composé, like 'je suis allée', 'nous avons acheté' and 'nous sommes rentrées'. The final -e on 'levée' comes from agreement with the subject: a woman is telling the story. Handy signal: as soon as you see 'je me', 'tu te' or 'nous nous' in front of the verb, the auxiliary will be être.",
         "optionWhy": {
-          "b": {
+          "a": {
             "fr": "Avec un verbe pronominal comme « se lever », l'auxiliaire est toujours être, jamais avoir. « Je me ai levée » n'existe pas : on dit « je me suis levée ».",
             "en": "With a reflexive verb like 'se lever', the auxiliary is always être, never avoir. 'Je me ai levée' does not exist: you say 'je me suis levée'."
           },
@@ -329,6 +375,29 @@
             "fr": "« sommes » va avec « nous ». Ici le sujet est « je », et le participe « levée » au singulier le confirme.",
             "en": "'sommes' goes with 'nous'. Here the subject is 'je', and the singular participle 'levée' confirms it."
           }
+        },
+        "microCheck": {
+          "questionFr": "Quelle forme était correcte ?",
+          "questionEn": "Which form was correct?",
+          "options": [
+            {
+              "id": "c",
+              "textFr": "es"
+            },
+            {
+              "id": "d",
+              "textFr": "sommes"
+            },
+            {
+              "id": "b",
+              "textFr": "suis"
+            },
+            {
+              "id": "a",
+              "textFr": "ai"
+            }
+          ],
+          "correct": "b"
         }
       }
     },
@@ -344,11 +413,11 @@
       "options": [
         {
           "id": "a",
-          "textFr": "sommes"
+          "textFr": "ont"
         },
         {
           "id": "b",
-          "textFr": "ont"
+          "textFr": "sommes"
         },
         {
           "id": "c",
@@ -368,17 +437,40 @@
         "whyEn": "'Acheter' forms its passé composé with the auxiliary avoir, and the subject is 'nous', so you say 'nous avons acheté'. Buying vegetables is one of the events that move the morning forward, like 'je suis allée' and 'nous sommes rentrées'; those completed actions go in the passé composé, while the background (it was cold, the sky was blue) stays in the imparfait. Be careful not to mix the auxiliaries: motion verbs like aller and rentrer take être, but acheter stays with avoir. And the auxiliary always agrees with the subject: nous → avons.",
         "optionWhy": {
           "a": {
-            "fr": "« Nous sommes acheté » mélange les deux auxiliaires. Acheter n'est pas un verbe de déplacement : il se conjugue avec avoir. C'est « nous sommes rentrées », plus loin dans le texte, qui prend être.",
-            "en": "'Nous sommes acheté' mixes the two auxiliaries. Acheter is not a motion verb: it goes with avoir. It is 'nous sommes rentrées', later in the text, that takes être."
-          },
-          "b": {
             "fr": "« ont » va avec « ils » ou « elles ». Le sujet de la phrase est « nous », qui demande « avons ».",
             "en": "'ont' goes with 'ils' or 'elles'. The subject of the sentence is 'nous', which calls for 'avons'."
+          },
+          "b": {
+            "fr": "« Nous sommes acheté » mélange les deux auxiliaires. Acheter n'est pas un verbe de déplacement : il se conjugue avec avoir. C'est « nous sommes rentrées », plus loin dans le texte, qui prend être.",
+            "en": "'Nous sommes acheté' mixes the two auxiliaries. Acheter is not a motion verb: it goes with avoir. It is 'nous sommes rentrées', later in the text, that takes être."
           },
           "d": {
             "fr": "« avez » va avec « vous ». Ici, la narratrice parle d'elle et de sa sœur : c'est « nous avons ».",
             "en": "'avez' goes with 'vous'. Here the narrator is talking about herself and her sister: it is 'nous avons'."
           }
+        },
+        "microCheck": {
+          "questionFr": "Quelle forme était correcte ?",
+          "questionEn": "Which form was correct?",
+          "options": [
+            {
+              "id": "d",
+              "textFr": "avez"
+            },
+            {
+              "id": "c",
+              "textFr": "avons"
+            },
+            {
+              "id": "a",
+              "textFr": "ont"
+            },
+            {
+              "id": "b",
+              "textFr": "sommes"
+            }
+          ],
+          "correct": "c"
         }
       }
     },
@@ -394,7 +486,7 @@
       "options": [
         {
           "id": "a",
-          "textFr": "Pendant"
+          "textFr": "Pour"
         },
         {
           "id": "b",
@@ -406,10 +498,10 @@
         },
         {
           "id": "d",
-          "textFr": "Pour"
+          "textFr": "Pendant"
         }
       ],
-      "correctOption": "a",
+      "correctOption": "d",
       "feedback": {
         "errorClass": "aspect",
         "tagFr": "Mots de temps : pendant que = en même temps",
@@ -417,6 +509,10 @@
         "whyFr": "« Pendant que » relie deux actions qui se passent en même temps : je choisis les fruits et, au même moment, ma sœur parle avec la vendeuse. Les deux verbes sont à l'imparfait, ce qui montre bien deux actions en cours en parallèle. C'est l'autre cible de ce texte : pendant relie deux actions simultanées, alors que depuis marque le début d'une habitude qui dure encore. Retiens la paire : pendant que = en même temps, depuis = à partir de ce moment-là.",
         "whyEn": "'Pendant que' links two things happening at the same time: I am choosing the fruit and, at that very moment, my sister is talking to the stallholder. Both verbs are in the imparfait, which shows two actions running in parallel. This is the other target of the passage: pendant links two things happening at once, while depuis marks the starting point of something that is still true today. Remember the pair: pendant que = at the same time, depuis = starting from that moment.",
         "optionWhy": {
+          "a": {
+            "fr": "« Pour que » exprime un but et demande le subjonctif : « pour que je choisisse ». Il n'indique jamais deux actions simultanées.",
+            "en": "'Pour que' expresses a purpose and requires the subjunctive: 'pour que je choisisse'. It never signals two simultaneous actions."
+          },
           "b": {
             "fr": "« Depuis » marque le point de départ de quelque chose qui continue, pas deux actions parallèles. Tu le retrouves à la fin du texte : « Depuis ce jour, nous allons au marché tous les samedis ».",
             "en": "'Depuis' marks the starting point of something that carries on, not two parallel actions. You see it at the end of the text: 'Depuis ce jour, nous allons au marché tous les samedis'."
@@ -424,11 +520,30 @@
           "c": {
             "fr": "« Après que » place une action à la suite de l'autre. Ici, les deux actions se déroulent en même temps, et les deux imparfaits le montrent.",
             "en": "'Après que' puts one action after the other. Here the two actions unfold at the same time, and the two imparfait verbs show it."
-          },
-          "d": {
-            "fr": "« Pour que » exprime un but et demande le subjonctif : « pour que je choisisse ». Il n'indique jamais deux actions simultanées.",
-            "en": "'Pour que' expresses a purpose and requires the subjunctive: 'pour que je choisisse'. It never signals two simultaneous actions."
           }
+        },
+        "microCheck": {
+          "questionFr": "Quelle forme était correcte ?",
+          "questionEn": "Which form was correct?",
+          "options": [
+            {
+              "id": "b",
+              "textFr": "Depuis"
+            },
+            {
+              "id": "d",
+              "textFr": "Pendant"
+            },
+            {
+              "id": "c",
+              "textFr": "Après"
+            },
+            {
+              "id": "a",
+              "textFr": "Pour"
+            }
+          ],
+          "correct": "d"
         }
       }
     },
@@ -444,7 +559,7 @@
       "options": [
         {
           "id": "a",
-          "textFr": "parle"
+          "textFr": "parlant"
         },
         {
           "id": "b",
@@ -452,14 +567,14 @@
         },
         {
           "id": "c",
-          "textFr": "parlant"
+          "textFr": "parlait"
         },
         {
           "id": "d",
-          "textFr": "parlait"
+          "textFr": "parle"
         }
       ],
-      "correctOption": "d",
+      "correctOption": "c",
       "feedback": {
         "errorClass": "aspect",
         "tagFr": "Récit au passé : actions terminées + décor à l'imparfait",
@@ -468,17 +583,40 @@
         "whyEn": "The two actions unfold at the same time: while I was choosing the fruit, my sister was talking. When two actions are in progress together in the past, both verbs go into the imparfait; 'choisissais' is already in the imparfait and 'parlait' answers it. You are not saying when the conversation started or ended: you are showing it in progress. In this story, only the events that move the day forward (nous avons acheté, nous sommes rentrées) switch to the passé composé.",
         "optionWhy": {
           "a": {
-            "fr": "« parle » est le présent : cela voudrait dire que ta sœur parle maintenant. Toute la scène se passe samedi dernier.",
-            "en": "'parle' is the present tense: it would mean your sister is talking right now. The whole scene takes place last Saturday."
+            "fr": "« parlant » est le participe présent, pas un verbe conjugué. « Ma sœur parlant avec la vendeuse » n'est pas une phrase complète.",
+            "en": "'parlant' is the present participle, not a conjugated verb. 'Ma sœur parlant avec la vendeuse' is not a complete sentence."
           },
           "b": {
             "fr": "« parlaient » se prononce exactement comme « parlait », mais c'est la forme du pluriel, pour « elles » ou « mes sœurs ». Le sujet ici est « ma sœur », une seule personne.",
             "en": "'parlaient' is pronounced exactly like 'parlait', but it is the plural form, for 'elles' or 'mes sœurs'. The subject here is 'ma sœur', just one person."
           },
-          "c": {
-            "fr": "« parlant » est le participe présent, pas un verbe conjugué. « Ma sœur parlant avec la vendeuse » n'est pas une phrase complète.",
-            "en": "'parlant' is the present participle, not a conjugated verb. 'Ma sœur parlant avec la vendeuse' is not a complete sentence."
+          "d": {
+            "fr": "« parle » est le présent : cela voudrait dire que ta sœur parle maintenant. Toute la scène se passe samedi dernier.",
+            "en": "'parle' is the present tense: it would mean your sister is talking right now. The whole scene takes place last Saturday."
           }
+        },
+        "microCheck": {
+          "questionFr": "Quelle forme était correcte ?",
+          "questionEn": "Which form was correct?",
+          "options": [
+            {
+              "id": "d",
+              "textFr": "parle"
+            },
+            {
+              "id": "a",
+              "textFr": "parlant"
+            },
+            {
+              "id": "c",
+              "textFr": "parlait"
+            },
+            {
+              "id": "b",
+              "textFr": "parlaient"
+            }
+          ],
+          "correct": "c"
         }
       }
     },
@@ -494,11 +632,11 @@
       "options": [
         {
           "id": "a",
-          "textFr": "a"
+          "textFr": "avait"
         },
         {
           "id": "b",
-          "textFr": "avait"
+          "textFr": "aurait"
         },
         {
           "id": "c",
@@ -506,10 +644,10 @@
         },
         {
           "id": "d",
-          "textFr": "aurait"
+          "textFr": "a"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "a",
       "feedback": {
         "errorClass": "aspect",
         "tagFr": "Récit au passé : actions terminées + décor à l'imparfait",
@@ -517,18 +655,41 @@
         "whyFr": "« Il y avait » sert à planter le décor : on décrit ce qu'on voyait au marché ce matin-là. C'est le même imparfait que « il faisait froid » et « le ciel était tout bleu » au début du texte. Les actions qui font avancer la journée, elles, restent au passé composé : nous avons acheté, nous sommes rentrées, j'ai préparé. « Il y avait » est tout simplement la forme passée de « il y a », et elle revient sans arrêt dans les récits.",
         "whyEn": "'Il y avait' is there to set the scene: it describes what you could see at the market that morning. It is the same imparfait as 'il faisait froid' and 'le ciel était tout bleu' at the start of the text. The events that move the day forward, by contrast, stay in the passé composé: nous avons acheté, nous sommes rentrées, j'ai préparé. 'Il y avait' is simply the past form of 'il y a', and it turns up constantly in stories.",
         "optionWhy": {
-          "a": {
-            "fr": "« Il y a » est le présent : cela décrirait le marché aujourd'hui. Or « ce matin-là » renvoie à un matin passé, donc il faut « il y avait ».",
-            "en": "'Il y a' is the present tense: it would describe the market today. But 'ce matin-là' points back to a morning in the past, so you need 'il y avait'."
+          "b": {
+            "fr": "« Il y aurait » est le conditionnel : il sert à imaginer une situation ou à rapporter une information non vérifiée. Ici, la narratrice raconte simplement ce qu'elle a vu.",
+            "en": "'Il y aurait' is the conditional: it is used to imagine a situation or to report unverified information. Here the narrator is simply telling you what she saw."
           },
           "c": {
             "fr": "« Il y aura » est le futur : cela annoncerait du monde pour plus tard. Le récit est entièrement au passé, samedi dernier.",
             "en": "'Il y aura' is the future: it would announce a crowd for later. The story is entirely in the past, last Saturday."
           },
           "d": {
-            "fr": "« Il y aurait » est le conditionnel : il sert à imaginer une situation ou à rapporter une information non vérifiée. Ici, la narratrice raconte simplement ce qu'elle a vu.",
-            "en": "'Il y aurait' is the conditional: it is used to imagine a situation or to report unverified information. Here the narrator is simply telling you what she saw."
+            "fr": "« Il y a » est le présent : cela décrirait le marché aujourd'hui. Or « ce matin-là » renvoie à un matin passé, donc il faut « il y avait ».",
+            "en": "'Il y a' is the present tense: it would describe the market today. But 'ce matin-là' points back to a morning in the past, so you need 'il y avait'."
           }
+        },
+        "microCheck": {
+          "questionFr": "Quelle forme était correcte ?",
+          "questionEn": "Which form was correct?",
+          "options": [
+            {
+              "id": "a",
+              "textFr": "avait"
+            },
+            {
+              "id": "d",
+              "textFr": "a"
+            },
+            {
+              "id": "c",
+              "textFr": "aura"
+            },
+            {
+              "id": "b",
+              "textFr": "aurait"
+            }
+          ],
+          "correct": "a"
         }
       }
     },
@@ -544,11 +705,11 @@
       "options": [
         {
           "id": "a",
-          "textFr": "avons"
+          "textFr": "ont"
         },
         {
           "id": "b",
-          "textFr": "ont"
+          "textFr": "sommes"
         },
         {
           "id": "c",
@@ -556,10 +717,10 @@
         },
         {
           "id": "d",
-          "textFr": "sommes"
+          "textFr": "avons"
         }
       ],
-      "correctOption": "d",
+      "correctOption": "b",
       "feedback": {
         "errorClass": "aspect",
         "tagFr": "Récit au passé : actions terminées + décor à l'imparfait",
@@ -568,17 +729,40 @@
         "whyEn": "'Rentrer' is one of the motion verbs that form their passé composé with être: you say 'nous sommes rentrées'. The participle 'rentrées' carries an -e and an -s because with être it agrees with the subject, here the narrator and her sister. Getting home at noon is a precise event that moves the day forward, so it takes the passé composé, like 'je suis allée' and 'nous avons acheté'. In the same sentence, 'j'ai préparé' keeps avoir: each verb picks its own auxiliary.",
         "optionWhy": {
           "a": {
-            "fr": "Rentrer se conjugue avec être, pas avec avoir. Le participe accordé « rentrées » le confirme : avec avoir, il n'y aurait ni -e ni -s.",
-            "en": "Rentrer goes with être, not with avoir. The agreed participle 'rentrées' confirms it: with avoir there would be no -e and no -s."
-          },
-          "b": {
             "fr": "« ont » va avec « ils » ou « elles », et c'est en plus le mauvais auxiliaire. Avec le sujet « nous » et le verbe rentrer, on dit « nous sommes ».",
             "en": "'ont' goes with 'ils' or 'elles', and on top of that it is the wrong auxiliary. With the subject 'nous' and the verb rentrer, you say 'nous sommes'."
           },
           "c": {
             "fr": "L'auxiliaire être est le bon choix, mais « êtes » va avec « vous ». Avec « nous », la forme est « sommes ».",
             "en": "Être is the right auxiliary, but 'êtes' goes with 'vous'. With 'nous', the form is 'sommes'."
+          },
+          "d": {
+            "fr": "Rentrer se conjugue avec être, pas avec avoir. Le participe accordé « rentrées » le confirme : avec avoir, il n'y aurait ni -e ni -s.",
+            "en": "Rentrer goes with être, not with avoir. The agreed participle 'rentrées' confirms it: with avoir there would be no -e and no -s."
           }
+        },
+        "microCheck": {
+          "questionFr": "Quelle forme était correcte ?",
+          "questionEn": "Which form was correct?",
+          "options": [
+            {
+              "id": "c",
+              "textFr": "êtes"
+            },
+            {
+              "id": "b",
+              "textFr": "sommes"
+            },
+            {
+              "id": "d",
+              "textFr": "avons"
+            },
+            {
+              "id": "a",
+              "textFr": "ont"
+            }
+          ],
+          "correct": "b"
         }
       }
     },
@@ -594,7 +778,7 @@
       "options": [
         {
           "id": "a",
-          "textFr": "préparer"
+          "textFr": "préparant"
         },
         {
           "id": "b",
@@ -606,7 +790,7 @@
         },
         {
           "id": "d",
-          "textFr": "préparant"
+          "textFr": "préparer"
         }
       ],
       "correctOption": "c",
@@ -618,17 +802,40 @@
         "whyEn": "After the auxiliary 'ai' you need the past participle: 'j'ai préparé'. For -er verbs the past participle ends in -é and the infinitive ends in -er; the two sound identical, but only -é can follow 'ai'. Making lunch is a completed event that moves the day forward, so it takes the passé composé, like 'nous sommes rentrées' just before. Foolproof trick: swap in 'faire' — you say 'j'ai fait', never 'j'ai faire'.",
         "optionWhy": {
           "a": {
-            "fr": "« préparer » est l'infinitif. Il se prononce comme « préparé », mais après l'auxiliaire « ai » on met toujours le participe passé. Fais le test : « j'ai fait », jamais « j'ai faire ».",
-            "en": "'préparer' is the infinitive. It sounds like 'préparé', but after the auxiliary 'ai' you always put the past participle. Run the test: 'j'ai fait', never 'j'ai faire'."
+            "fr": "« préparant » est le participe présent. Il ne se combine pas avec « ai » pour former un passé composé.",
+            "en": "'préparant' is the present participle. It does not combine with 'ai' to form a passé composé."
           },
           "b": {
             "fr": "« préparais » est déjà un verbe conjugué, à l'imparfait. On ne met jamais deux verbes conjugués à la suite : c'est soit « je préparais », soit « j'ai préparé ».",
             "en": "'préparais' is already a conjugated verb, in the imparfait. You never put two conjugated verbs one after the other: it is either 'je préparais' or 'j'ai préparé'."
           },
           "d": {
-            "fr": "« préparant » est le participe présent. Il ne se combine pas avec « ai » pour former un passé composé.",
-            "en": "'préparant' is the present participle. It does not combine with 'ai' to form a passé composé."
+            "fr": "« préparer » est l'infinitif. Il se prononce comme « préparé », mais après l'auxiliaire « ai » on met toujours le participe passé. Fais le test : « j'ai fait », jamais « j'ai faire ».",
+            "en": "'préparer' is the infinitive. It sounds like 'préparé', but after the auxiliary 'ai' you always put the past participle. Run the test: 'j'ai fait', never 'j'ai faire'."
           }
+        },
+        "microCheck": {
+          "questionFr": "Quelle forme était correcte ?",
+          "questionEn": "Which form was correct?",
+          "options": [
+            {
+              "id": "d",
+              "textFr": "préparer"
+            },
+            {
+              "id": "b",
+              "textFr": "préparais"
+            },
+            {
+              "id": "c",
+              "textFr": "préparé"
+            },
+            {
+              "id": "a",
+              "textFr": "préparant"
+            }
+          ],
+          "correct": "c"
         }
       }
     },
@@ -644,22 +851,22 @@
       "options": [
         {
           "id": "a",
-          "textFr": "Depuis"
+          "textFr": "Il y a"
         },
         {
           "id": "b",
-          "textFr": "Pendant"
-        },
-        {
-          "id": "c",
           "textFr": "Dans"
         },
         {
+          "id": "c",
+          "textFr": "Depuis"
+        },
+        {
           "id": "d",
-          "textFr": "Il y a"
+          "textFr": "Pendant"
         }
       ],
-      "correctOption": "a",
+      "correctOption": "c",
       "feedback": {
         "errorClass": "aspect",
         "tagFr": "Mots de temps : depuis = point de départ qui dure encore",
@@ -667,18 +874,41 @@
         "whyFr": "« Depuis » marque le point de départ d'une situation qui dure encore aujourd'hui : à partir de ce samedi-là, l'habitude d'aller au marché continue. C'est pour cela que le verbe reste au présent, « nous allons », et ne passe pas au passé. C'est l'autre cible de ce texte : pendant relie deux actions simultanées, depuis marque le début d'une habitude qui dure encore. Compare : « Depuis septembre, je prends le bus tous les matins » — j'ai commencé en septembre et je le fais toujours.",
         "whyEn": "'Depuis' marks the starting point of a situation that is still going on today: from that Saturday onwards, the market habit continues. That is why the verb stays in the present, 'nous allons', instead of moving into the past. This is the other target of the passage: pendant links two things happening at once, depuis marks the starting point of something that is still true today. Compare: 'Depuis septembre, je prends le bus tous les matins' — I started in September and I still do it.",
         "optionWhy": {
-          "b": {
-            "fr": "« Pendant » indique la durée d'un moment où quelque chose se passe : « pendant les vacances », « pendant que je choisissais les fruits ». Il ne marque pas le début d'une habitude qui continue aujourd'hui.",
-            "en": "'Pendant' indicates the length of a moment during which something happens: 'pendant les vacances', 'pendant que je choisissais les fruits'. It does not mark the start of a habit that carries on today."
+          "a": {
+            "fr": "« Il y a » + une durée veut dire « avant maintenant » : « il y a trois jours ». Il se place devant une durée, pas devant « ce jour », et il ne dit pas que la chose continue.",
+            "en": "'Il y a' + a length of time means 'ago': 'il y a trois jours'. It goes in front of a duration, not in front of 'ce jour', and it does not say that the thing is still going on."
           },
-          "c": {
+          "b": {
             "fr": "« Dans » + un temps regarde vers l'avenir : « dans trois jours », « dans une semaine ». On ne peut pas dire « dans ce jour ».",
             "en": "'Dans' + a time expression looks forward: 'dans trois jours', 'dans une semaine'. You cannot say 'dans ce jour'."
           },
           "d": {
-            "fr": "« Il y a » + une durée veut dire « avant maintenant » : « il y a trois jours ». Il se place devant une durée, pas devant « ce jour », et il ne dit pas que la chose continue.",
-            "en": "'Il y a' + a length of time means 'ago': 'il y a trois jours'. It goes in front of a duration, not in front of 'ce jour', and it does not say that the thing is still going on."
+            "fr": "« Pendant » indique la durée d'un moment où quelque chose se passe : « pendant les vacances », « pendant que je choisissais les fruits ». Il ne marque pas le début d'une habitude qui continue aujourd'hui.",
+            "en": "'Pendant' indicates the length of a moment during which something happens: 'pendant les vacances', 'pendant que je choisissais les fruits'. It does not mark the start of a habit that carries on today."
           }
+        },
+        "microCheck": {
+          "questionFr": "Quelle forme était correcte ?",
+          "questionEn": "Which form was correct?",
+          "options": [
+            {
+              "id": "c",
+              "textFr": "Depuis"
+            },
+            {
+              "id": "d",
+              "textFr": "Pendant"
+            },
+            {
+              "id": "b",
+              "textFr": "Dans"
+            },
+            {
+              "id": "a",
+              "textFr": "Il y a"
+            }
+          ],
+          "correct": "c"
         }
       }
     },
@@ -693,7 +923,7 @@
       "options": [
         {
           "id": "a",
-          "textFr": "je regardais"
+          "textFr": "je regarde"
         },
         {
           "id": "b",
@@ -701,7 +931,7 @@
         },
         {
           "id": "c",
-          "textFr": "je regarde"
+          "textFr": "je regardais"
         },
         {
           "id": "d",
@@ -717,17 +947,40 @@
         "whyEn": "The sentence lists two things that happened one after the other during one specific evening: watching a film, then going to bed. Actions that are finished and that push the story forward take the passé composé. An imparfait would turn the film into a background or a habit, which contradicts both 'hier soir' and the second completed action.",
         "optionWhy": {
           "a": {
-            "fr": "« Je regardais » est un imparfait : il ferait du film un décor ou une habitude du soir. Or « hier soir » désigne une soirée précise, et l'action est bien terminée.",
-            "en": "'Je regardais' is an imparfait: it would turn the film into a background scene or an evening habit. But 'hier soir' points to one specific evening, and the action is finished."
-          },
-          "c": {
             "fr": "« Je regarde » est un présent : impossible avec « hier soir », qui situe clairement la scène dans le passé.",
             "en": "'Je regarde' is a present tense: impossible with 'hier soir', which clearly places the scene in the past."
+          },
+          "c": {
+            "fr": "« Je regardais » est un imparfait : il ferait du film un décor ou une habitude du soir. Or « hier soir » désigne une soirée précise, et l'action est bien terminée.",
+            "en": "'Je regardais' is an imparfait: it would turn the film into a background scene or an evening habit. But 'hier soir' points to one specific evening, and the action is finished."
           },
           "d": {
             "fr": "« J'avais regardé » est un plus-que-parfait : il sert à raconter une action antérieure à une autre action passée. Ici, les deux actions se suivent simplement, dans l'ordre.",
             "en": "'J'avais regardé' is a pluperfect: it is used for an action that happened before another past action. Here the two actions simply follow one another, in order."
           }
+        },
+        "microCheck": {
+          "questionFr": "Quelle forme était correcte ?",
+          "questionEn": "Which form was correct?",
+          "options": [
+            {
+              "id": "c",
+              "textFr": "je regardais"
+            },
+            {
+              "id": "b",
+              "textFr": "j'ai regardé"
+            },
+            {
+              "id": "d",
+              "textFr": "j'avais regardé"
+            },
+            {
+              "id": "a",
+              "textFr": "je regarde"
+            }
+          ],
+          "correct": "b"
         }
       }
     },
@@ -742,22 +995,22 @@
       "options": [
         {
           "id": "a",
-          "textFr": "suis allé"
-        },
-        {
-          "id": "b",
-          "textFr": "vais"
-        },
-        {
-          "id": "c",
           "textFr": "allais"
         },
         {
-          "id": "d",
+          "id": "b",
           "textFr": "irai"
+        },
+        {
+          "id": "c",
+          "textFr": "suis allé"
+        },
+        {
+          "id": "d",
+          "textFr": "vais"
         }
       ],
-      "correctOption": "c",
+      "correctOption": "a",
       "feedback": {
         "errorClass": "aspect",
         "tagFr": "Habitude dans le passé → imparfait",
@@ -765,18 +1018,41 @@
         "whyFr": "« Quand j'étais petit », avec « souvent » et « le mercredi », décrit quelque chose de répété sur une longue période, pas un événement daté. Les actions habituelles du passé se mettent à l'imparfait. Le passé composé présenterait ces visites comme un seul fait terminé, et un futur est impossible dans une phrase située dans l'enfance.",
         "whyEn": "'Quand j'étais petit' plus 'souvent' and 'le mercredi' describe something repeated over a long period, not one dated event. Repeated or habitual actions in the past take the imparfait. The passé composé would present the visits as one finished event, and a future form cannot appear in a sentence anchored in childhood.",
         "optionWhy": {
-          "a": {
+          "b": {
+            "fr": "« Irai » est un futur simple ; la phrase est située dans l'enfance de la personne, un futur est donc impossible ici.",
+            "en": "'Irai' is a simple future; the sentence is anchored in the speaker's childhood, so a future tense is impossible here."
+          },
+          "c": {
             "fr": "« Suis allé » présente les visites comme un seul fait terminé, alors que « souvent » et « le mercredi » décrivent une habitude répétée : c'est l'erreur classique du passé composé à la place de l'imparfait.",
             "en": "'Suis allé' presents the visits as one completed event, but 'souvent' and 'le mercredi' describe a repeated habit — this is the classic passé-composé-for-imparfait slip."
           },
-          "b": {
+          "d": {
             "fr": "« Vais » est un présent : il décrirait une habitude d'aujourd'hui, alors que « quand j'étais petit » place toute la phrase dans le passé.",
             "en": "'Vais' is a present tense: it would describe a habit today, whereas 'quand j'étais petit' places the whole sentence in the past."
-          },
-          "d": {
-            "fr": "« Irai » est un futur simple ; la phrase est située dans l'enfance de la personne, un futur est donc impossible ici.",
-            "en": "'Irai' is a simple future; the sentence is anchored in the speaker's childhood, so a future tense is impossible here."
           }
+        },
+        "microCheck": {
+          "questionFr": "Quelle forme était correcte ?",
+          "questionEn": "Which form was correct?",
+          "options": [
+            {
+              "id": "b",
+              "textFr": "irai"
+            },
+            {
+              "id": "d",
+              "textFr": "vais"
+            },
+            {
+              "id": "c",
+              "textFr": "suis allé"
+            },
+            {
+              "id": "a",
+              "textFr": "allais"
+            }
+          ],
+          "correct": "a"
         }
       }
     },
@@ -826,6 +1102,29 @@
             "fr": "« Dans deux ans » regarde vers l'avenir : cela voudrait dire qu'on n'habite pas encore à Lyon, ce qui contredit la suite de la phrase.",
             "en": "'Dans deux ans' looks to the future: it would mean you don't live in Lyon yet, which contradicts the rest of the sentence."
           }
+        },
+        "microCheck": {
+          "questionFr": "Quelle forme était correcte ?",
+          "questionEn": "Which form was correct?",
+          "options": [
+            {
+              "id": "d",
+              "textFr": "depuis"
+            },
+            {
+              "id": "a",
+              "textFr": "il y a"
+            },
+            {
+              "id": "c",
+              "textFr": "dans"
+            },
+            {
+              "id": "b",
+              "textFr": "pendant"
+            }
+          ],
+          "correct": "d"
         }
       }
     },
@@ -840,22 +1139,22 @@
       "options": [
         {
           "id": "a",
-          "textFr": "Les"
-        },
-        {
-          "id": "b",
           "textFr": "Le"
         },
         {
+          "id": "b",
+          "textFr": "Les"
+        },
+        {
           "id": "c",
-          "textFr": "Une"
+          "textFr": "La"
         },
         {
           "id": "d",
-          "textFr": "La"
+          "textFr": "Une"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "a",
       "feedback": {
         "errorClass": "gender",
         "tagFr": "« Voyage » est masculin : le voyage",
@@ -863,18 +1162,41 @@
         "whyFr": "« Voyage » est un nom masculin, comme presque tous les noms en -age (le fromage, le message, le paysage) : il prend donc « le ». Le verbe au singulier « a duré » montre en plus qu'il s'agit d'un seul voyage. Le genre appartient au mot lui-même, pas à la chose : il faut donc l'apprendre avec son article.",
         "whyEn": "Voyage is a masculine noun, like most nouns ending in -age (le fromage, le message, le paysage), so it takes le. The singular verb 'a duré' also shows that only one journey is meant. Gender is a property of the noun itself, not of the thing it names, so it has to be learned with the article.",
         "optionWhy": {
-          "a": {
+          "b": {
             "fr": "« Les » est un pluriel, alors que le verbe « a duré » est au singulier : il s'agit d'un seul voyage, il faut donc un article singulier.",
             "en": "'Les' is plural, but the verb 'a duré' is singular — one journey, so a singular article is needed."
           },
           "c": {
-            "fr": "« Une » est féminin et indéfini : « voyage » est masculin, et la phrase parle d'un voyage précis, déjà connu, qui demande un article défini.",
-            "en": "'Une' is feminine and indefinite: voyage is masculine, and the sentence talks about one particular journey already known, which calls for a definite article."
-          },
-          "d": {
             "fr": "« La » est l'article féminin, or « voyage » est masculin ; la terminaison -age indique presque toujours un nom masculin.",
             "en": "'La' is the feminine article, but voyage is masculine; the -age ending is a reliable clue that the noun is masculine."
+          },
+          "d": {
+            "fr": "« Une » est féminin et indéfini : « voyage » est masculin, et la phrase parle d'un voyage précis, déjà connu, qui demande un article défini.",
+            "en": "'Une' is feminine and indefinite: voyage is masculine, and the sentence talks about one particular journey already known, which calls for a definite article."
           }
+        },
+        "microCheck": {
+          "questionFr": "Quelle forme était correcte ?",
+          "questionEn": "Which form was correct?",
+          "options": [
+            {
+              "id": "d",
+              "textFr": "Une"
+            },
+            {
+              "id": "c",
+              "textFr": "La"
+            },
+            {
+              "id": "b",
+              "textFr": "Les"
+            },
+            {
+              "id": "a",
+              "textFr": "Le"
+            }
+          ],
+          "correct": "a"
         }
       }
     },
@@ -893,18 +1215,18 @@
         },
         {
           "id": "b",
-          "textFr": "le"
-        },
-        {
-          "id": "c",
           "textFr": "la"
         },
         {
-          "id": "d",
+          "id": "c",
           "textFr": "là"
+        },
+        {
+          "id": "d",
+          "textFr": "le"
         }
       ],
-      "correctOption": "c",
+      "correctOption": "b",
       "feedback": {
         "errorClass": "lexical",
         "tagFr": "Connaître quelqu'un → COD : la",
@@ -916,14 +1238,37 @@
             "fr": "« Lui » est un COI : on l'emploie après les verbes construits avec à (parler à, téléphoner à, écrire à). « Connaître » n'a pas de préposition, il lui faut un COD.",
             "en": "'Lui' is an indirect-object pronoun, used after verbs built with à (parler à, téléphoner à, écrire à). Connaître has no preposition, so it needs a direct-object pronoun."
           },
-          "b": {
-            "fr": "« Le » est le COD masculin. Le nom remplacé est « Julie », un prénom féminin : le pronom doit donc être « la ».",
-            "en": "'Le' is the masculine direct-object pronoun. The noun being replaced is Julie, a feminine first name, so the pronoun has to be la."
-          },
-          "d": {
+          "c": {
             "fr": "« Là », avec un accent, est un adverbe de lieu (« elle est là »). Le pronom complément s'écrit « la », sans accent.",
             "en": "'Là', with an accent, is an adverb of place ('elle est là'). The object pronoun is written la, with no accent."
+          },
+          "d": {
+            "fr": "« Le » est le COD masculin. Le nom remplacé est « Julie », un prénom féminin : le pronom doit donc être « la ».",
+            "en": "'Le' is the masculine direct-object pronoun. The noun being replaced is Julie, a feminine first name, so the pronoun has to be la."
           }
+        },
+        "microCheck": {
+          "questionFr": "Quelle forme était correcte ?",
+          "questionEn": "Which form was correct?",
+          "options": [
+            {
+              "id": "d",
+              "textFr": "le"
+            },
+            {
+              "id": "a",
+              "textFr": "lui"
+            },
+            {
+              "id": "c",
+              "textFr": "là"
+            },
+            {
+              "id": "b",
+              "textFr": "la"
+            }
+          ],
+          "correct": "b"
         }
       }
     },
@@ -938,22 +1283,22 @@
       "options": [
         {
           "id": "a",
-          "textFr": "irions"
-        },
-        {
-          "id": "b",
           "textFr": "sommes allés"
         },
         {
+          "id": "b",
+          "textFr": "irions"
+        },
+        {
           "id": "c",
-          "textFr": "allions"
+          "textFr": "irons"
         },
         {
           "id": "d",
-          "textFr": "irons"
+          "textFr": "allions"
         }
       ],
-      "correctOption": "d",
+      "correctOption": "c",
       "feedback": {
         "errorClass": "conjugation",
         "tagFr": "« Demain » + projet réel → futur simple",
@@ -962,17 +1307,40 @@
         "whyEn": "'Demain matin' places the trip in the future and presents it as a real plan, so the simple future irons is the right form. The conditional irions would signal a hypothesis ('we would go, if…'), and the imparfait allions describes a past habit. Aller is irregular in the future: its stem is ir-.",
         "optionWhy": {
           "a": {
-            "fr": "« Irions » est un conditionnel présent : il demande une condition (« si nous avions le temps »), alors que la phrase annonce un projet certain pour demain.",
-            "en": "'Irions' is the present conditional: it needs a condition ('si nous avions le temps'), but the sentence states a firm plan for tomorrow."
-          },
-          "b": {
             "fr": "« Sommes allés » est un passé composé : il raconte une sortie déjà faite et terminée, ce qui est impossible avec « demain matin ».",
             "en": "'Sommes allés' is a passé composé: it reports a trip already made and finished, which is impossible with 'demain matin'."
           },
-          "c": {
+          "b": {
+            "fr": "« Irions » est un conditionnel présent : il demande une condition (« si nous avions le temps »), alors que la phrase annonce un projet certain pour demain.",
+            "en": "'Irions' is the present conditional: it needs a condition ('si nous avions le temps'), but the sentence states a firm plan for tomorrow."
+          },
+          "d": {
             "fr": "« Allions » est un imparfait, un temps du passé qui décrit une habitude : cela contredit « demain matin ».",
             "en": "'Allions' is the imparfait, a past tense describing a habit — it clashes with 'demain matin'."
           }
+        },
+        "microCheck": {
+          "questionFr": "Quelle forme était correcte ?",
+          "questionEn": "Which form was correct?",
+          "options": [
+            {
+              "id": "c",
+              "textFr": "irons"
+            },
+            {
+              "id": "b",
+              "textFr": "irions"
+            },
+            {
+              "id": "d",
+              "textFr": "allions"
+            },
+            {
+              "id": "a",
+              "textFr": "sommes allés"
+            }
+          ],
+          "correct": "c"
         }
       }
     },
@@ -987,11 +1355,11 @@
       "options": [
         {
           "id": "a",
-          "textFr": "sommes arrivés"
+          "textFr": "arriverons"
         },
         {
           "id": "b",
-          "textFr": "arrivions"
+          "textFr": "sommes arrivés"
         },
         {
           "id": "c",
@@ -999,10 +1367,10 @@
         },
         {
           "id": "d",
-          "textFr": "arriverons"
+          "textFr": "arrivions"
         }
       ],
-      "correctOption": "a",
+      "correctOption": "b",
       "feedback": {
         "errorClass": "aspect",
         "tagFr": "Point précis dans un décor → passé composé",
@@ -1010,18 +1378,41 @@
         "whyFr": "La pluie est déjà là : elle forme le décor, d'où l'imparfait « pleuvait ». L'arrivée, elle, est un point précis sur cette ligne : elle se met donc au passé composé. « Arriver » se conjugue avec l'auxiliaire être, et le participe s'accorde avec le sujet : arrivés, ou arrivées si le groupe est entièrement féminin.",
         "whyEn": "The rain is already going on and forms the background, which is why 'pleuvait' is in the imparfait. The arrival is a single point on that line, so it takes the passé composé. Arriver builds its passé composé with être, and the participle therefore agrees with the subject: arrivés (or arrivées if the group is all female).",
         "optionWhy": {
-          "b": {
-            "fr": "« Arrivions » est un imparfait : il ferait de l'arrivée un décor ou une habitude. Or c'est un moment précis qui vient couper la pluie déjà en cours.",
-            "en": "'Arrivions' is an imparfait: it would turn the arrival into a background or a habit. But it is one precise moment cutting into the rain that is already falling."
+          "a": {
+            "fr": "« Arriverons » est un futur simple, alors que la phrase raconte une scène passée : « pleuvait » est à l'imparfait.",
+            "en": "'Arriverons' is a simple future, but the sentence tells a past scene: 'pleuvait' is in the imparfait."
           },
           "c": {
             "fr": "L'auxiliaire est faux : « arriver » se conjugue avec être, jamais avec avoir. On dit « nous sommes arrivés », comme « je suis parti », « elle est venue ».",
             "en": "The auxiliary is wrong: arriver is conjugated with être, never with avoir. You say 'nous sommes arrivés', like 'je suis parti', 'elle est venue'."
           },
           "d": {
-            "fr": "« Arriverons » est un futur simple, alors que la phrase raconte une scène passée : « pleuvait » est à l'imparfait.",
-            "en": "'Arriverons' is a simple future, but the sentence tells a past scene: 'pleuvait' is in the imparfait."
+            "fr": "« Arrivions » est un imparfait : il ferait de l'arrivée un décor ou une habitude. Or c'est un moment précis qui vient couper la pluie déjà en cours.",
+            "en": "'Arrivions' is an imparfait: it would turn the arrival into a background or a habit. But it is one precise moment cutting into the rain that is already falling."
           }
+        },
+        "microCheck": {
+          "questionFr": "Quelle forme était correcte ?",
+          "questionEn": "Which form was correct?",
+          "options": [
+            {
+              "id": "a",
+              "textFr": "arriverons"
+            },
+            {
+              "id": "d",
+              "textFr": "arrivions"
+            },
+            {
+              "id": "b",
+              "textFr": "sommes arrivés"
+            },
+            {
+              "id": "c",
+              "textFr": "avons arrivé"
+            }
+          ],
+          "correct": "b"
         }
       }
     },
@@ -1036,22 +1427,22 @@
       "options": [
         {
           "id": "a",
-          "textFr": "pendant"
-        },
-        {
-          "id": "b",
           "textFr": "depuis"
         },
         {
+          "id": "b",
+          "textFr": "pendant"
+        },
+        {
           "id": "c",
-          "textFr": "il y a"
+          "textFr": "dans"
         },
         {
           "id": "d",
-          "textFr": "dans"
+          "textFr": "il y a"
         }
       ],
-      "correctOption": "a",
+      "correctOption": "b",
       "feedback": {
         "errorClass": "preposition",
         "tagFr": "Durée d'une action terminée → pendant",
@@ -1059,18 +1450,41 @@
         "whyFr": "L'attente est finie et on mesure toute sa durée : on emploie donc « pendant » (« durant » en est un synonyme un peu plus formel). « Depuis » est impossible car rien ne continue jusqu'à maintenant, et « il y a » indiquerait quand la scène s'est passée, pas combien de temps elle a duré. À l'oral, « pendant » est souvent omis, mais le garder n'est jamais une faute.",
         "whyEn": "The waiting is over and its whole length is measured, so French uses pendant (durant is a slightly more formal synonym). Depuis is impossible because nothing continues into the present, and il y a would say when the event happened rather than how long it lasted. Note that pendant is often left out in speech, but it is never wrong to keep it.",
         "optionWhy": {
-          "b": {
+          "a": {
             "fr": "« Depuis » suppose que la situation continue encore aujourd'hui. Ici l'attente est terminée : le verbe est au passé composé et le train est arrivé.",
             "en": "'Depuis' implies the situation is still going on today. Here the wait is over: the verb is in the passé composé and the train has come."
           },
           "c": {
-            "fr": "« Il y a » dit quand la scène s'est passée (« il y a vingt minutes » = à ce moment-là), et non combien de temps elle a duré.",
-            "en": "'Il y a' says when the scene happened ('il y a vingt minutes' = twenty minutes ago), not how long it lasted."
-          },
-          "d": {
             "fr": "« Dans vingt minutes » annonce un moment à venir : c'est incompatible avec « nous avons attendu », une action déjà terminée.",
             "en": "'Dans vingt minutes' announces a moment still to come, which clashes with 'nous avons attendu', an action that is already over."
+          },
+          "d": {
+            "fr": "« Il y a » dit quand la scène s'est passée (« il y a vingt minutes » = à ce moment-là), et non combien de temps elle a duré.",
+            "en": "'Il y a' says when the scene happened ('il y a vingt minutes' = twenty minutes ago), not how long it lasted."
           }
+        },
+        "microCheck": {
+          "questionFr": "Quelle forme était correcte ?",
+          "questionEn": "Which form was correct?",
+          "options": [
+            {
+              "id": "b",
+              "textFr": "pendant"
+            },
+            {
+              "id": "c",
+              "textFr": "dans"
+            },
+            {
+              "id": "d",
+              "textFr": "il y a"
+            },
+            {
+              "id": "a",
+              "textFr": "depuis"
+            }
+          ],
+          "correct": "b"
         }
       }
     },
@@ -1085,11 +1499,11 @@
       "options": [
         {
           "id": "a",
-          "textFr": "les"
+          "textFr": "leur"
         },
         {
           "id": "b",
-          "textFr": "eux"
+          "textFr": "les"
         },
         {
           "id": "c",
@@ -1097,10 +1511,10 @@
         },
         {
           "id": "d",
-          "textFr": "leur"
+          "textFr": "eux"
         }
       ],
-      "correctOption": "d",
+      "correctOption": "a",
       "feedback": {
         "errorClass": "preposition",
         "tagFr": "Raconter quelque chose à quelqu'un → COI : leur",
@@ -1108,18 +1522,41 @@
         "whyFr": "« Raconter » a deux compléments : la chose racontée est un COD (mon voyage) et la personne est introduite par à, donc elle devient le COI « leur ». « Les » remplacerait un COD, et « eux » est un pronom tonique, qui n'apparaît qu'après une préposition ou tout seul. Le pronom « leur » ne prend jamais de -s.",
         "whyEn": "Raconter has two complements: the thing told is direct (mon voyage) and the person is introduced by à, so the person becomes the indirect pronoun leur. Les would replace a direct object, and eux is a stressed pronoun that only appears after a preposition or on its own. Leur as a pronoun never takes an -s.",
         "optionWhy": {
-          "a": {
+          "b": {
             "fr": "« Les » est le COD pluriel, or le COD est déjà « mon voyage » ; les parents sont introduits par à et demandent « leur ».",
             "en": "'Les' is the plural direct-object pronoun, but here the direct object is already 'mon voyage'; the parents are introduced by à and need leur."
-          },
-          "b": {
-            "fr": "« Eux » est un pronom tonique : il fonctionne après une préposition (« avec eux ») mais ne peut pas se placer devant le verbe comme pronom complément.",
-            "en": "'Eux' is a stressed pronoun: it works after a preposition ('avec eux') but cannot stand in front of the verb as an object pronoun."
           },
           "c": {
             "fr": "« Lui » est bien un COI, mais il est singulier. Ici il y a deux personnes, « mes parents » : le pronom pluriel est « leur ».",
             "en": "'Lui' is indeed an indirect-object pronoun, but it is singular. Here there are two people, 'mes parents', so the plural pronoun leur is needed."
+          },
+          "d": {
+            "fr": "« Eux » est un pronom tonique : il fonctionne après une préposition (« avec eux ») mais ne peut pas se placer devant le verbe comme pronom complément.",
+            "en": "'Eux' is a stressed pronoun: it works after a preposition ('avec eux') but cannot stand in front of the verb as an object pronoun."
           }
+        },
+        "microCheck": {
+          "questionFr": "Quelle forme était correcte ?",
+          "questionEn": "Which form was correct?",
+          "options": [
+            {
+              "id": "b",
+              "textFr": "les"
+            },
+            {
+              "id": "a",
+              "textFr": "leur"
+            },
+            {
+              "id": "d",
+              "textFr": "eux"
+            },
+            {
+              "id": "c",
+              "textFr": "lui"
+            }
+          ],
+          "correct": "a"
         }
       }
     },
@@ -1134,22 +1571,22 @@
       "options": [
         {
           "id": "a",
-          "textFr": "veux"
+          "textFr": "voudrait"
         },
         {
           "id": "b",
-          "textFr": "voudrai"
+          "textFr": "veux"
         },
         {
           "id": "c",
-          "textFr": "voudrais"
+          "textFr": "voudrai"
         },
         {
           "id": "d",
-          "textFr": "voudrait"
+          "textFr": "voudrais"
         }
       ],
-      "correctOption": "c",
+      "correctOption": "d",
       "feedback": {
         "errorClass": "conjugation",
         "tagFr": "Demande polie → conditionnel de politesse",
@@ -1158,17 +1595,40 @@
         "whyEn": "In a shop, a restaurant or an office, French replaces 'je veux' with 'je voudrais': the conditional softens the request and makes it acceptable. The form is built on the future stem voudr- plus the imparfait endings, so je voudrais, tu voudrais, nous voudrions. Saying 'je veux' here would sound blunt, almost rude.",
         "optionWhy": {
           "a": {
+            "fr": "« Voudrait » est la forme de il / elle. Avec « je », la terminaison du conditionnel est -ais : « je voudrais ».",
+            "en": "'Voudrait' is the il/elle form. With je, the conditional ending is -ais: 'je voudrais'."
+          },
+          "b": {
             "fr": "« Je veux » est un présent : la forme existe, mais elle sonne très sèche au restaurant, et la consigne demande justement le conditionnel de politesse.",
             "en": "'Je veux' is a present tense: the form exists, but it sounds very blunt in a restaurant, and the task asks precisely for the conditional of politeness."
           },
-          "b": {
+          "c": {
             "fr": "« Je voudrai » est un futur simple : il annonce une envie pour plus tard, pas une demande faite maintenant. Il manque le -s final du conditionnel.",
             "en": "'Je voudrai' is a simple future: it announces a wish for later, not a request made right now. The conditional's final -s is missing."
-          },
-          "d": {
-            "fr": "« Voudrait » est la forme de il / elle. Avec « je », la terminaison du conditionnel est -ais : « je voudrais ».",
-            "en": "'Voudrait' is the il/elle form. With je, the conditional ending is -ais: 'je voudrais'."
           }
+        },
+        "microCheck": {
+          "questionFr": "Quelle forme était correcte ?",
+          "questionEn": "Which form was correct?",
+          "options": [
+            {
+              "id": "d",
+              "textFr": "voudrais"
+            },
+            {
+              "id": "a",
+              "textFr": "voudrait"
+            },
+            {
+              "id": "b",
+              "textFr": "veux"
+            },
+            {
+              "id": "c",
+              "textFr": "voudrai"
+            }
+          ],
+          "correct": "d"
         }
       }
     },
@@ -1184,22 +1644,22 @@
       "options": [
         {
           "id": "a",
-          "textFr": "déménagerai"
+          "textFr": "déménageras"
         },
         {
           "id": "b",
-          "textFr": "déménageront"
+          "textFr": "déménagerai"
         },
         {
           "id": "c",
-          "textFr": "déménagera"
+          "textFr": "déménageront"
         },
         {
           "id": "d",
-          "textFr": "déménageras"
+          "textFr": "déménagera"
         }
       ],
-      "correctOption": "c",
+      "correctOption": "d",
       "feedback": {
         "errorClass": "conjugation",
         "tagFr": "Projets : futur simple, accord au féminin, prépositions de temps",
@@ -1208,17 +1668,40 @@
         "whyEn": "The whole passage looks forward: Léa has just found a flat and is telling us what will happen. So the verb goes into the simple future, which is built on the infinitive: déménager + -a. The subject 'elle' is third person singular, hence the -a ending: déménagera. The future endings (-ai, -as, -a, -ons, -ez, -ont) are the same for every verb; you simply stick them onto the infinitive.",
         "optionWhy": {
           "a": {
+            "fr": "« Déménageras » est la forme de « tu » : le -s final marque la deuxième personne. Avec « elle », il n'y a pas de -s.",
+            "en": "'Déménageras' is the 'tu' form: the final -s marks the second person. With 'elle' there is no -s."
+          },
+          "b": {
             "fr": "« Déménagerai » est la forme de « je ». Avec le sujet « elle », la terminaison ne peut pas être -ai.",
             "en": "'Déménagerai' is the 'je' form. With the subject 'elle', the ending cannot be -ai."
           },
-          "b": {
+          "c": {
             "fr": "« Déménageront » est un pluriel : c'est la forme de « ils / elles ». Le sujet « elle » désigne une seule personne, la terminaison -ont est donc impossible.",
             "en": "'Déménageront' is plural: it is the 'ils/elles' form. The subject 'elle' is one person, so the -ont ending is impossible."
-          },
-          "d": {
-            "fr": "« Déménageras » est la forme de « tu » : le -s final marque la deuxième personne. Avec « elle », il n'y a pas de -s.",
-            "en": "'Déménageras' is the 'tu' form: the final -s marks the second person. With 'elle' there is no -s."
           }
+        },
+        "microCheck": {
+          "questionFr": "Quelle forme était correcte ?",
+          "questionEn": "Which form was correct?",
+          "options": [
+            {
+              "id": "a",
+              "textFr": "déménageras"
+            },
+            {
+              "id": "c",
+              "textFr": "déménageront"
+            },
+            {
+              "id": "b",
+              "textFr": "déménagerai"
+            },
+            {
+              "id": "d",
+              "textFr": "déménagera"
+            }
+          ],
+          "correct": "d"
         }
       }
     },
@@ -1234,11 +1717,11 @@
       "options": [
         {
           "id": "a",
-          "textFr": "devra"
+          "textFr": "devront"
         },
         {
           "id": "b",
-          "textFr": "devront"
+          "textFr": "devaient"
         },
         {
           "id": "c",
@@ -1246,10 +1729,10 @@
         },
         {
           "id": "d",
-          "textFr": "devaient"
+          "textFr": "devra"
         }
       ],
-      "correctOption": "a",
+      "correctOption": "d",
       "feedback": {
         "errorClass": "conjugation",
         "tagFr": "Projets : futur simple, accord au féminin, prépositions de temps",
@@ -1257,18 +1740,41 @@
         "whyFr": "La phrase annonce ce qui attend Léa dans son nouvel appartement : c'est un futur simple. « Devoir » a un radical irrégulier au futur, devr-, auquel on ajoute les terminaisons habituelles : je devrai, tu devras, elle devra. Le sujet « elle » est singulier, d'où devra. On ne dit jamais « elle devrera » : le radical irrégulier remplace complètement l'infinitif.",
         "whyEn": "The sentence announces what is waiting for Léa in her new flat: this is a simple future. 'Devoir' has an irregular future stem, devr-, to which you add the usual endings: je devrai, tu devras, elle devra. The subject 'elle' is singular, hence devra. You never say 'elle devrera': the irregular stem completely replaces the infinitive.",
         "optionWhy": {
-          "b": {
+          "a": {
             "fr": "« Devront » est le futur de « ils / elles ». Ici le sujet est « elle », une seule personne : la terminaison -ont ne convient pas.",
             "en": "'Devront' is the future of 'ils/elles'. Here the subject is 'elle', one person, so the -ont ending does not fit."
+          },
+          "b": {
+            "fr": "« Devaient » cumule deux erreurs : c'est un imparfait, donc un temps du passé, et c'est une forme du pluriel.",
+            "en": "'Devaient' gets two things wrong at once: it is an imparfait, so a past tense, and it is a plural form."
           },
           "c": {
             "fr": "« Devrai » est le futur de « je ». Le radical devr- est bon, mais la terminaison -ai appartient à la première personne.",
             "en": "'Devrai' is the future of 'je'. The stem devr- is right, but the -ai ending belongs to the first person."
-          },
-          "d": {
-            "fr": "« Devaient » cumule deux erreurs : c'est un imparfait, donc un temps du passé, et c'est une forme du pluriel.",
-            "en": "'Devaient' gets two things wrong at once: it is an imparfait, so a past tense, and it is a plural form."
           }
+        },
+        "microCheck": {
+          "questionFr": "Quelle forme était correcte ?",
+          "questionEn": "Which form was correct?",
+          "options": [
+            {
+              "id": "c",
+              "textFr": "devrai"
+            },
+            {
+              "id": "a",
+              "textFr": "devront"
+            },
+            {
+              "id": "b",
+              "textFr": "devaient"
+            },
+            {
+              "id": "d",
+              "textFr": "devra"
+            }
+          ],
+          "correct": "d"
         }
       }
     },
@@ -1284,22 +1790,22 @@
       "options": [
         {
           "id": "a",
-          "textFr": "petit"
+          "textFr": "petite"
         },
         {
           "id": "b",
-          "textFr": "petites"
-        },
-        {
-          "id": "c",
           "textFr": "petits"
         },
         {
+          "id": "c",
+          "textFr": "petites"
+        },
+        {
           "id": "d",
-          "textFr": "petite"
+          "textFr": "petit"
         }
       ],
-      "correctOption": "d",
+      "correctOption": "a",
       "feedback": {
         "errorClass": "conjugation",
         "tagFr": "Projets : futur simple, accord au féminin, prépositions de temps",
@@ -1307,18 +1813,41 @@
         "whyFr": "L'adjectif s'accorde toujours avec le nom qu'il décrit. Ici le nom est « la cuisine », féminin singulier, comme le montre l'article « la ». « Petit » prend donc un -e final au féminin : petite. Le genre appartient au mot lui-même, pas à la chose : il faut l'apprendre avec son article.",
         "whyEn": "An adjective always agrees with the noun it describes. Here the noun is 'la cuisine', feminine singular, as the article 'la' shows. So 'petit' takes a final -e in the feminine: petite. Gender belongs to the word itself, not to the thing it names, so learn it together with its article.",
         "optionWhy": {
-          "a": {
-            "fr": "« Petit » est la forme du masculin. « Cuisine » est féminin (la cuisine) : l'adjectif doit donc porter le -e du féminin.",
-            "en": "'Petit' is the masculine form. 'Cuisine' is feminine (la cuisine), so the adjective has to carry the feminine -e."
-          },
           "b": {
+            "fr": "« Petits » est masculin pluriel : l'accord est faux deux fois, en genre et en nombre.",
+            "en": "'Petits' is masculine plural: the agreement is wrong twice over, in gender and in number."
+          },
+          "c": {
             "fr": "« Petites » est bien féminin, mais au pluriel. Il n'y a qu'une cuisine, et le verbe « est » est au singulier.",
             "en": "'Petites' is indeed feminine, but plural. There is only one kitchen, and the verb 'est' is singular."
           },
-          "c": {
-            "fr": "« Petits » est masculin pluriel : l'accord est faux deux fois, en genre et en nombre.",
-            "en": "'Petits' is masculine plural: the agreement is wrong twice over, in gender and in number."
+          "d": {
+            "fr": "« Petit » est la forme du masculin. « Cuisine » est féminin (la cuisine) : l'adjectif doit donc porter le -e du féminin.",
+            "en": "'Petit' is the masculine form. 'Cuisine' is feminine (la cuisine), so the adjective has to carry the feminine -e."
           }
+        },
+        "microCheck": {
+          "questionFr": "Quelle forme était correcte ?",
+          "questionEn": "Which form was correct?",
+          "options": [
+            {
+              "id": "c",
+              "textFr": "petites"
+            },
+            {
+              "id": "b",
+              "textFr": "petits"
+            },
+            {
+              "id": "d",
+              "textFr": "petit"
+            },
+            {
+              "id": "a",
+              "textFr": "petite"
+            }
+          ],
+          "correct": "a"
         }
       }
     },
@@ -1334,22 +1863,22 @@
       "options": [
         {
           "id": "a",
-          "textFr": "lumineux"
-        },
-        {
-          "id": "b",
           "textFr": "lumineuse"
         },
         {
+          "id": "b",
+          "textFr": "lumineux"
+        },
+        {
           "id": "c",
-          "textFr": "lumineuses"
+          "textFr": "lumière"
         },
         {
           "id": "d",
-          "textFr": "lumière"
+          "textFr": "lumineuses"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "a",
       "feedback": {
         "errorClass": "conjugation",
         "tagFr": "Projets : futur simple, accord au féminin, prépositions de temps",
@@ -1357,18 +1886,41 @@
         "whyFr": "« La chambre » est un nom féminin singulier, et les deux adjectifs qui suivent s'accordent avec lui : claire et lumineuse. Au masculin, l'adjectif se termine en -eux ; au féminin, -eux devient -euse (heureux → heureuse, sérieux → sérieuse). L'adjectif « claire », juste avant, donne le modèle : il porte lui aussi la marque du féminin.",
         "whyEn": "'La chambre' is a feminine singular noun, and the two adjectives that follow agree with it: claire and lumineuse. In the masculine the adjective ends in -eux; in the feminine, -eux becomes -euse (heureux → heureuse, sérieux → sérieuse). The adjective 'claire' just before it shows the pattern: it too carries the feminine marking.",
         "optionWhy": {
-          "a": {
+          "b": {
             "fr": "« Lumineux » est la forme du masculin. Le nom « chambre » est féminin, et -eux doit alors devenir -euse.",
             "en": "'Lumineux' is the masculine form. The noun 'chambre' is feminine, so -eux has to become -euse."
           },
           "c": {
-            "fr": "« Lumineuses » est un féminin pluriel. Il n'y a qu'une chambre : le verbe « est » est au singulier, l'adjectif aussi.",
-            "en": "'Lumineuses' is a feminine plural. There is only one bedroom: the verb 'est' is singular, and so is the adjective."
-          },
-          "d": {
             "fr": "« Lumière » est un nom, pas un adjectif. Après « claire et », il faut un deuxième adjectif qui décrit la chambre.",
             "en": "'Lumière' is a noun, not an adjective. After 'claire et' you need a second adjective describing the bedroom."
+          },
+          "d": {
+            "fr": "« Lumineuses » est un féminin pluriel. Il n'y a qu'une chambre : le verbe « est » est au singulier, l'adjectif aussi.",
+            "en": "'Lumineuses' is a feminine plural. There is only one bedroom: the verb 'est' is singular, and so is the adjective."
           }
+        },
+        "microCheck": {
+          "questionFr": "Quelle forme était correcte ?",
+          "questionEn": "Which form was correct?",
+          "options": [
+            {
+              "id": "c",
+              "textFr": "lumière"
+            },
+            {
+              "id": "b",
+              "textFr": "lumineux"
+            },
+            {
+              "id": "a",
+              "textFr": "lumineuse"
+            },
+            {
+              "id": "d",
+              "textFr": "lumineuses"
+            }
+          ],
+          "correct": "a"
         }
       }
     },
@@ -1384,22 +1936,22 @@
       "options": [
         {
           "id": "a",
-          "textFr": "offrira"
-        },
-        {
-          "id": "b",
           "textFr": "offrirai"
         },
         {
+          "id": "b",
+          "textFr": "offrirons"
+        },
+        {
           "id": "c",
-          "textFr": "offriront"
+          "textFr": "offrira"
         },
         {
           "id": "d",
-          "textFr": "offrirons"
+          "textFr": "offriront"
         }
       ],
-      "correctOption": "c",
+      "correctOption": "d",
       "feedback": {
         "errorClass": "conjugation",
         "tagFr": "Projets : futur simple, accord au féminin, prépositions de temps",
@@ -1408,17 +1960,40 @@
         "whyEn": "The subject is 'ses parents', third person plural, and the sentence announces a gift still to come: this is a simple future. You keep the whole infinitive and add the ending: offrir + -ont → offriront. The -ont is the 'ils/elles' marker in this tense. The pronoun 'lui' changes nothing: only the subject decides the ending.",
         "optionWhy": {
           "a": {
-            "fr": "« Offrira » est un singulier (il / elle). Le sujet « ses parents » désigne deux personnes : il faut un pluriel.",
-            "en": "'Offrira' is singular (il/elle). The subject 'ses parents' means two people, so a plural is needed."
-          },
-          "b": {
             "fr": "« Offrirai » est la forme de « je ». Le pronom « lui » attire l'œil, mais le sujet du verbe reste « ses parents ».",
             "en": "'Offrirai' is the 'je' form. The pronoun 'lui' catches the eye, but the subject of the verb is still 'ses parents'."
           },
-          "d": {
+          "b": {
             "fr": "« Offrirons » est la forme de « nous ». Ici, ce sont les parents qui offrent, pas un groupe qui inclut celui qui parle.",
             "en": "'Offrirons' is the 'nous' form. Here it is the parents who are giving, not a group including the speaker."
+          },
+          "c": {
+            "fr": "« Offrira » est un singulier (il / elle). Le sujet « ses parents » désigne deux personnes : il faut un pluriel.",
+            "en": "'Offrira' is singular (il/elle). The subject 'ses parents' means two people, so a plural is needed."
           }
+        },
+        "microCheck": {
+          "questionFr": "Quelle forme était correcte ?",
+          "questionEn": "Which form was correct?",
+          "options": [
+            {
+              "id": "a",
+              "textFr": "offrirai"
+            },
+            {
+              "id": "b",
+              "textFr": "offrirons"
+            },
+            {
+              "id": "c",
+              "textFr": "offrira"
+            },
+            {
+              "id": "d",
+              "textFr": "offriront"
+            }
+          ],
+          "correct": "d"
         }
       }
     },
@@ -1434,22 +2009,22 @@
       "options": [
         {
           "id": "a",
-          "textFr": "prendra"
+          "textFr": "prendre"
         },
         {
           "id": "b",
-          "textFr": "prendront"
-        },
-        {
-          "id": "c",
           "textFr": "prendrai"
         },
         {
+          "id": "c",
+          "textFr": "prendra"
+        },
+        {
           "id": "d",
-          "textFr": "prendre"
+          "textFr": "prendront"
         }
       ],
-      "correctOption": "a",
+      "correctOption": "c",
       "feedback": {
         "errorClass": "conjugation",
         "tagFr": "Projets : futur simple, accord au féminin, prépositions de temps",
@@ -1457,18 +2032,41 @@
         "whyFr": "La phrase annonce comment Léa se déplacera depuis son nouvel appartement : le verbe est au futur simple. « Prendre » perd simplement le -e final de l'infinitif : prendr- + -a → prendra. Le sujet « elle » est une troisième personne du singulier, d'où la terminaison -a. C'est le même schéma que pour boire, écrire ou mettre : on enlève le -e, puis on ajoute la terminaison.",
         "whyEn": "The sentence tells us how Léa will get around from her new flat: the verb is in the simple future. 'Prendre' simply drops the final -e of the infinitive: prendr- + -a → prendra. The subject 'elle' is third person singular, hence the -a ending. It is the same pattern as boire, écrire or mettre: drop the -e, then add the ending.",
         "optionWhy": {
-          "b": {
-            "fr": "« Prendront » est le futur de « ils / elles ». Le sujet est « elle », une seule personne : la terminaison doit être -a.",
-            "en": "'Prendront' is the future of 'ils/elles'. The subject is 'elle', one person, so the ending has to be -a."
+          "a": {
+            "fr": "« Prendre » est l'infinitif : ce n'est pas une forme conjuguée. Après un sujet comme « elle », le verbe doit porter une terminaison.",
+            "en": "'Prendre' is the infinitive: it is not a conjugated form. After a subject like 'elle', the verb must carry an ending."
           },
-          "c": {
+          "b": {
             "fr": "« Prendrai » est le futur de « je ». Le radical prendr- est correct, mais la terminaison désigne la personne qui parle.",
             "en": "'Prendrai' is the future of 'je'. The stem prendr- is correct, but the ending points to the speaker."
           },
           "d": {
-            "fr": "« Prendre » est l'infinitif : ce n'est pas une forme conjuguée. Après un sujet comme « elle », le verbe doit porter une terminaison.",
-            "en": "'Prendre' is the infinitive: it is not a conjugated form. After a subject like 'elle', the verb must carry an ending."
+            "fr": "« Prendront » est le futur de « ils / elles ». Le sujet est « elle », une seule personne : la terminaison doit être -a.",
+            "en": "'Prendront' is the future of 'ils/elles'. The subject is 'elle', one person, so the ending has to be -a."
           }
+        },
+        "microCheck": {
+          "questionFr": "Quelle forme était correcte ?",
+          "questionEn": "Which form was correct?",
+          "options": [
+            {
+              "id": "c",
+              "textFr": "prendra"
+            },
+            {
+              "id": "b",
+              "textFr": "prendrai"
+            },
+            {
+              "id": "a",
+              "textFr": "prendre"
+            },
+            {
+              "id": "d",
+              "textFr": "prendront"
+            }
+          ],
+          "correct": "c"
         }
       }
     },
@@ -1484,22 +2082,22 @@
       "options": [
         {
           "id": "a",
-          "textFr": "Depuis"
-        },
-        {
-          "id": "b",
-          "textFr": "Il y a"
-        },
-        {
-          "id": "c",
           "textFr": "En"
         },
         {
-          "id": "d",
+          "id": "b",
           "textFr": "Pendant"
+        },
+        {
+          "id": "c",
+          "textFr": "Depuis"
+        },
+        {
+          "id": "d",
+          "textFr": "Il y a"
         }
       ],
-      "correctOption": "d",
+      "correctOption": "b",
       "feedback": {
         "errorClass": "conjugation",
         "tagFr": "Projets : futur simple, accord au féminin, prépositions de temps",
@@ -1508,17 +2106,40 @@
         "whyEn": "'Pendant' covers the whole length of a period: pendant les premières semaines means from the beginning to the end of those weeks. That is exactly the meaning here: Léa will sleep at a friend's place for that entire time. You use it with a duration (pendant deux heures, pendant l'été), and it works in the past just as well as in the future.",
         "optionWhy": {
           "a": {
+            "fr": "« En » ne se combine pas avec « les » de cette façon. Et « en » + durée indique le temps nécessaire pour finir quelque chose (en deux heures), pas la période que l'on traverse.",
+            "en": "'En' does not combine with 'les' like this. And 'en' + a duration says how long something takes to complete (en deux heures), not the stretch of time you live through."
+          },
+          "c": {
             "fr": "« Depuis » part d'un point du passé et va jusqu'à maintenant. Il ne peut donc pas accompagner « dormira », qui est un futur.",
             "en": "'Depuis' starts at a point in the past and runs up to now, so it cannot go with 'dormira', which is a future."
           },
-          "b": {
+          "d": {
             "fr": "« Il y a » + durée veut dire « il y a deux ans », « il y a un mois » : cela regarde en arrière. En plus, « il y a les premières semaines » ne se dit pas.",
             "en": "'Il y a' + a duration means 'two years ago', 'a month ago': it looks backwards. On top of that, 'il y a les premières semaines' is not something you can say."
-          },
-          "c": {
-            "fr": "« En » ne se combine pas avec « les » de cette façon. Et « en » + durée indique le temps nécessaire pour finir quelque chose (en deux heures), pas la période que l'on traverse.",
-            "en": "'En' does not combine with 'les' like this. And 'en' + a duration says how long something takes to complete (en deux heures), not the stretch of time you live through."
           }
+        },
+        "microCheck": {
+          "questionFr": "Quelle forme était correcte ?",
+          "questionEn": "Which form was correct?",
+          "options": [
+            {
+              "id": "b",
+              "textFr": "Pendant"
+            },
+            {
+              "id": "c",
+              "textFr": "Depuis"
+            },
+            {
+              "id": "a",
+              "textFr": "En"
+            },
+            {
+              "id": "d",
+              "textFr": "Il y a"
+            }
+          ],
+          "correct": "b"
         }
       }
     },
@@ -1538,7 +2159,7 @@
         },
         {
           "id": "b",
-          "textFr": "Dans"
+          "textFr": "Pour"
         },
         {
           "id": "c",
@@ -1546,10 +2167,10 @@
         },
         {
           "id": "d",
-          "textFr": "Pour"
+          "textFr": "Dans"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "d",
       "feedback": {
         "errorClass": "conjugation",
         "tagFr": "Projets : futur simple, accord au féminin, prépositions de temps",
@@ -1561,14 +2182,37 @@
             "fr": "« Depuis » mesure un temps qui commence dans le passé et continue jusqu'à maintenant : il est incompatible avec le futur « aura ».",
             "en": "'Depuis' measures a time that starts in the past and continues up to now: it is incompatible with the future 'aura'."
           },
+          "b": {
+            "fr": "« Pour » + durée annonce une durée prévue (il part pour deux ans). Il ne peut pas situer un moment futur en tête de phrase.",
+            "en": "'Pour' + a duration announces a planned length of time (il part pour deux ans). It cannot place a future moment at the start of the sentence."
+          },
           "c": {
             "fr": "« Il y a deux ans » veut dire « deux ans plus tôt » : c'est la direction opposée à celle du futur « aura ».",
             "en": "'Il y a deux ans' means 'two years earlier': that is the opposite direction from the future 'aura'."
-          },
-          "d": {
-            "fr": "« Pour » + durée annonce une durée prévue (il part pour deux ans). Il ne peut pas situer un moment futur en tête de phrase.",
-            "en": "'Pour' + a duration announces a planned length of time (il part pour deux ans). It cannot place a future moment at the start of the sentence."
           }
+        },
+        "microCheck": {
+          "questionFr": "Quelle forme était correcte ?",
+          "questionEn": "Which form was correct?",
+          "options": [
+            {
+              "id": "d",
+              "textFr": "Dans"
+            },
+            {
+              "id": "c",
+              "textFr": "Il y a"
+            },
+            {
+              "id": "a",
+              "textFr": "Depuis"
+            },
+            {
+              "id": "b",
+              "textFr": "Pour"
+            }
+          ],
+          "correct": "d"
         }
       }
     },
@@ -1584,7 +2228,7 @@
       "options": [
         {
           "id": "a",
-          "textFr": "a eu"
+          "textFr": "aura"
         },
         {
           "id": "b",
@@ -1592,14 +2236,14 @@
         },
         {
           "id": "c",
-          "textFr": "aura"
+          "textFr": "a eu"
         },
         {
           "id": "d",
           "textFr": "a"
         }
       ],
-      "correctOption": "c",
+      "correctOption": "a",
       "feedback": {
         "errorClass": "conjugation",
         "tagFr": "Projets : futur simple, accord au féminin, prépositions de temps",
@@ -1607,18 +2251,41 @@
         "whyFr": "« Dans deux ans » situe la phrase dans l'avenir : le verbe doit donc être au futur simple. « Avoir » a un radical irrégulier, aur-, et prend les terminaisons habituelles : j'aurai, tu auras, elle aura. Avec le sujet « elle », c'est aura. « Peut-être » ne change rien à la conjugaison : il ajoute seulement une nuance d'incertitude.",
         "whyEn": "'Dans deux ans' places the sentence in the future, so the verb has to be in the simple future. 'Avoir' has an irregular stem, aur-, and takes the usual endings: j'aurai, tu auras, elle aura. With the subject 'elle', it is aura. 'Peut-être' changes nothing in the conjugation: it only adds a shade of uncertainty.",
         "optionWhy": {
-          "a": {
-            "fr": "« A eu » est un passé composé : il présente un fait déjà terminé, ce qui est impossible après « dans deux ans ».",
-            "en": "'A eu' is a passé composé: it presents an already finished fact, which is impossible after 'dans deux ans'."
-          },
           "b": {
             "fr": "« Avait » est un imparfait, un temps du passé qui décrit une situation ancienne. Il entre en conflit avec le repère futur « dans deux ans ».",
             "en": "'Avait' is an imparfait, a past tense describing an earlier situation. It clashes with the future marker 'dans deux ans'."
+          },
+          "c": {
+            "fr": "« A eu » est un passé composé : il présente un fait déjà terminé, ce qui est impossible après « dans deux ans ».",
+            "en": "'A eu' is a passé composé: it presents an already finished fact, which is impossible after 'dans deux ans'."
           },
           "d": {
             "fr": "« A » est le présent : cela voudrait dire qu'elle possède une voiture maintenant, alors que la phrase parle d'un moment à venir.",
             "en": "'A' is the present: it would mean she owns a car right now, whereas the sentence is about a moment still to come."
           }
+        },
+        "microCheck": {
+          "questionFr": "Quelle forme était correcte ?",
+          "questionEn": "Which form was correct?",
+          "options": [
+            {
+              "id": "b",
+              "textFr": "avait"
+            },
+            {
+              "id": "c",
+              "textFr": "a eu"
+            },
+            {
+              "id": "d",
+              "textFr": "a"
+            },
+            {
+              "id": "a",
+              "textFr": "aura"
+            }
+          ],
+          "correct": "a"
         }
       }
     },
@@ -1634,22 +2301,22 @@
       "options": [
         {
           "id": "a",
-          "textFr": "sera"
-        },
-        {
-          "id": "b",
           "textFr": "est"
         },
         {
-          "id": "c",
+          "id": "b",
           "textFr": "était"
+        },
+        {
+          "id": "c",
+          "textFr": "sera"
         },
         {
           "id": "d",
           "textFr": "a été"
         }
       ],
-      "correctOption": "a",
+      "correctOption": "c",
       "feedback": {
         "errorClass": "conjugation",
         "tagFr": "Projets : futur simple, accord au féminin, prépositions de temps",
@@ -1657,11 +2324,11 @@
         "whyFr": "Le verbe principal « fera » est au futur : la fête n'a pas encore eu lieu. Après « quand », lorsque les deux actions sont à venir, le français garde le futur, alors que l'anglais met un présent (when everything is ready). « Être » a le radical irrégulier ser- : je serai, tu seras, tout sera. On dit donc : elle fera une petite fête quand tout sera prêt.",
         "whyEn": "The main verb 'fera' is in the future: the party has not happened yet. After 'quand', when both actions are still to come, French keeps the future, whereas English uses a present (when everything is ready). 'Être' has the irregular stem ser-: je serai, tu seras, tout sera. So we say: elle fera une petite fête quand tout sera prêt.",
         "optionWhy": {
-          "b": {
+          "a": {
             "fr": "« Est » est un présent : c'est la traduction directe de l'anglais « when everything is ready ». En français, après « quand », il faut le futur si la phrase principale est au futur.",
             "en": "'Est' is a present: it is the direct translation of English 'when everything is ready'. In French, after 'quand', you need the future when the main clause is in the future."
           },
-          "c": {
+          "b": {
             "fr": "« Était » est un imparfait, donc un temps du passé. Il est impossible à côté de « fera », qui annonce un événement à venir.",
             "en": "'Était' is an imparfait, so a past tense. It is impossible next to 'fera', which announces a future event."
           },
@@ -1669,6 +2336,29 @@
             "fr": "« A été » présente un fait passé et terminé. Or les préparatifs, comme la fête, sont encore devant Léa.",
             "en": "'A été' presents a finished past fact. But the preparations, like the party, are still ahead of Léa."
           }
+        },
+        "microCheck": {
+          "questionFr": "Quelle forme était correcte ?",
+          "questionEn": "Which form was correct?",
+          "options": [
+            {
+              "id": "c",
+              "textFr": "sera"
+            },
+            {
+              "id": "b",
+              "textFr": "était"
+            },
+            {
+              "id": "d",
+              "textFr": "a été"
+            },
+            {
+              "id": "a",
+              "textFr": "est"
+            }
+          ],
+          "correct": "c"
         }
       }
     },
@@ -1691,14 +2381,14 @@
         },
         {
           "id": "c",
-          "textFr": "a sonné"
+          "textFr": "sonnerait"
         },
         {
           "id": "d",
-          "textFr": "sonnerait"
+          "textFr": "a sonné"
         }
       ],
-      "correctOption": "c",
+      "correctOption": "d",
       "feedback": {
         "errorClass": "aspect",
         "tagFr": "Interruption soudaine → passé composé",
@@ -1714,10 +2404,33 @@
             "fr": "« Avait sonné » est un plus-que-parfait : il placerait la sonnerie avant la lecture. Ici, le téléphone sonne pendant que je lis, et l'ordre des faits serait inversé.",
             "en": "'Avait sonné' is a pluperfect: it would place the ringing before the reading. Here the phone rings while I am reading, so the order of events would be reversed."
           },
-          "d": {
+          "c": {
             "fr": "« Sonnerait » est un conditionnel : il faudrait une hypothèse ou une condition pour l'employer. La phrase raconte un souvenir réel, pas une situation imaginée.",
             "en": "'Sonnerait' is a conditional: it would need a hypothesis or a condition. This sentence tells a real memory, not an imagined situation."
           }
+        },
+        "microCheck": {
+          "questionFr": "Quelle forme était correcte ?",
+          "questionEn": "Which form was correct?",
+          "options": [
+            {
+              "id": "c",
+              "textFr": "sonnerait"
+            },
+            {
+              "id": "b",
+              "textFr": "avait sonné"
+            },
+            {
+              "id": "d",
+              "textFr": "a sonné"
+            },
+            {
+              "id": "a",
+              "textFr": "sonnait"
+            }
+          ],
+          "correct": "d"
         }
       }
     },
@@ -1732,22 +2445,22 @@
       "options": [
         {
           "id": "a",
-          "textFr": "lisait"
-        },
-        {
-          "id": "b",
-          "textFr": "a lu"
-        },
-        {
-          "id": "c",
           "textFr": "avait lu"
         },
         {
-          "id": "d",
+          "id": "b",
           "textFr": "aurait lu"
+        },
+        {
+          "id": "c",
+          "textFr": "a lu"
+        },
+        {
+          "id": "d",
+          "textFr": "lisait"
         }
       ],
-      "correctOption": "a",
+      "correctOption": "d",
       "feedback": {
         "errorClass": "aspect",
         "tagFr": "« Chaque dimanche » → habitude → imparfait",
@@ -1755,18 +2468,41 @@
         "whyFr": "« Chaque dimanche matin » transforme cette lecture en habitude, répétée semaine après semaine, sans début ni fin précis. C'est précisément le rôle de l'imparfait. Un passé composé compterait ces lectures comme des faits séparés et terminés, ce qui contredit « chaque ».",
         "whyEn": "'Chaque dimanche matin' turns the reading into a loop that repeated week after week, with no beginning or end in view. Habits in the past are exactly what the imparfait is for. A passé composé would count the readings as separate finished events, which contradicts 'chaque'.",
         "optionWhy": {
-          "b": {
-            "fr": "« A lu » présente une lecture unique et terminée, qu'on pourrait dater. Avec « chaque dimanche matin », il s'agit au contraire d'une scène qui revenait toutes les semaines.",
-            "en": "'A lu' presents one single finished reading that you could put a date on. With 'chaque dimanche matin', the scene is one that came back every week."
-          },
-          "c": {
+          "a": {
             "fr": "« Avait lu » est un plus-que-parfait : il situerait la lecture avant un autre moment du passé. La phrase ne donne aucun repère de ce type.",
             "en": "'Avait lu' is a pluperfect: it would place the reading before some other past moment. The sentence gives no such reference point."
           },
-          "d": {
+          "b": {
             "fr": "« Aurait lu » est un conditionnel passé, employé pour un fait imaginé ou non vérifié (« il aurait lu le journal, paraît-il »). Ici, le souvenir est bien réel.",
             "en": "'Aurait lu' is a past conditional, used for something imagined or unverified ('apparently he read the paper'). Here the memory is a real one."
+          },
+          "c": {
+            "fr": "« A lu » présente une lecture unique et terminée, qu'on pourrait dater. Avec « chaque dimanche matin », il s'agit au contraire d'une scène qui revenait toutes les semaines.",
+            "en": "'A lu' presents one single finished reading that you could put a date on. With 'chaque dimanche matin', the scene is one that came back every week."
           }
+        },
+        "microCheck": {
+          "questionFr": "Quelle forme était correcte ?",
+          "questionEn": "Which form was correct?",
+          "options": [
+            {
+              "id": "b",
+              "textFr": "aurait lu"
+            },
+            {
+              "id": "a",
+              "textFr": "avait lu"
+            },
+            {
+              "id": "d",
+              "textFr": "lisait"
+            },
+            {
+              "id": "c",
+              "textFr": "a lu"
+            }
+          ],
+          "correct": "d"
         }
       }
     },
@@ -1785,18 +2521,18 @@
         },
         {
           "id": "b",
-          "textFr": "étions allés"
-        },
-        {
-          "id": "c",
           "textFr": "irions"
         },
         {
-          "id": "d",
+          "id": "c",
           "textFr": "sommes allés"
+        },
+        {
+          "id": "d",
+          "textFr": "étions allés"
         }
       ],
-      "correctOption": "d",
+      "correctOption": "c",
       "feedback": {
         "errorClass": "aspect",
         "tagFr": "Répétition comptée dans une période fermée → passé composé",
@@ -1809,13 +2545,36 @@
             "en": "'Allions' is an imparfait: it fits an open-ended habit, but 'trois fois' counts the trips and closes them off."
           },
           "b": {
-            "fr": "« Étions allés » est un plus-que-parfait, qui place une action avant un autre moment du passé ; or la phrase ne donne aucun repère de ce type.",
-            "en": "'Étions allés' is a pluperfect, which situates an action before another past moment; the sentence gives no such later reference point."
-          },
-          "c": {
             "fr": "« Irions » est un conditionnel : il présenterait ces voyages comme imaginaires ou soumis à une condition. Or ils ont vraiment eu lieu, et « l'année dernière » l'indique clairement.",
             "en": "'Irions' is a conditional: it would present the trips as imaginary or dependent on a condition. But they really happened, and 'l'année dernière' says so plainly."
+          },
+          "d": {
+            "fr": "« Étions allés » est un plus-que-parfait, qui place une action avant un autre moment du passé ; or la phrase ne donne aucun repère de ce type.",
+            "en": "'Étions allés' is a pluperfect, which situates an action before another past moment; the sentence gives no such later reference point."
           }
+        },
+        "microCheck": {
+          "questionFr": "Quelle forme était correcte ?",
+          "questionEn": "Which form was correct?",
+          "options": [
+            {
+              "id": "b",
+              "textFr": "irions"
+            },
+            {
+              "id": "a",
+              "textFr": "allions"
+            },
+            {
+              "id": "d",
+              "textFr": "étions allés"
+            },
+            {
+              "id": "c",
+              "textFr": "sommes allés"
+            }
+          ],
+          "correct": "c"
         }
       }
     },
@@ -1830,22 +2589,22 @@
       "options": [
         {
           "id": "a",
-          "textFr": "arrives"
+          "textFr": "arrivais"
         },
         {
           "id": "b",
-          "textFr": "arriveras"
-        },
-        {
-          "id": "c",
           "textFr": "arriverais"
         },
         {
+          "id": "c",
+          "textFr": "arriveras"
+        },
+        {
           "id": "d",
-          "textFr": "arrivais"
+          "textFr": "arrives"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "c",
       "feedback": {
         "errorClass": "conjugation",
         "tagFr": "Après « quand », le futur reste au futur",
@@ -1854,17 +2613,40 @@
         "whyEn": "The arrival has not happened yet, so French puts the verb after quand in the simple future — unlike English, which says 'when you arrive'. The stem is the full infinitive arriver plus the ending -as: arriveras. The imperative 'appelle-moi' in the main clause is normal alongside this future.",
         "optionWhy": {
           "a": {
-            "fr": "« Arrives » est un présent, calqué sur l'anglais « when you arrive ». C'est l'erreur la plus fréquente : en français, après « quand », un fait à venir se met au futur.",
-            "en": "'Arrives' is a present tense, copied straight from English 'when you arrive'. It is the commonest slip: in French, an event still to come takes the future after 'quand'."
+            "fr": "« Arrivais » est un imparfait, donc un temps du passé. Or rien n'est encore arrivé : le train n'est même pas en gare.",
+            "en": "'Arrivais' is an imparfait, a past tense. But nothing has happened yet: the train has not even reached the station."
           },
-          "c": {
+          "b": {
             "fr": "« Arriverais » est un conditionnel : il supposerait une hypothèse du type « si tu arrivais en retard… ». Ici, on donne une consigne pour un voyage bien prévu.",
             "en": "'Arriverais' is a conditional: it would imply a hypothesis such as 'if you were to arrive late…'. Here the sentence gives an instruction for a trip that is already planned."
           },
           "d": {
-            "fr": "« Arrivais » est un imparfait, donc un temps du passé. Or rien n'est encore arrivé : le train n'est même pas en gare.",
-            "en": "'Arrivais' is an imparfait, a past tense. But nothing has happened yet: the train has not even reached the station."
+            "fr": "« Arrives » est un présent, calqué sur l'anglais « when you arrive ». C'est l'erreur la plus fréquente : en français, après « quand », un fait à venir se met au futur.",
+            "en": "'Arrives' is a present tense, copied straight from English 'when you arrive'. It is the commonest slip: in French, an event still to come takes the future after 'quand'."
           }
+        },
+        "microCheck": {
+          "questionFr": "Quelle forme était correcte ?",
+          "questionEn": "Which form was correct?",
+          "options": [
+            {
+              "id": "a",
+              "textFr": "arrivais"
+            },
+            {
+              "id": "d",
+              "textFr": "arrives"
+            },
+            {
+              "id": "b",
+              "textFr": "arriverais"
+            },
+            {
+              "id": "c",
+              "textFr": "arriveras"
+            }
+          ],
+          "correct": "c"
         }
       }
     },
@@ -1879,22 +2661,22 @@
       "options": [
         {
           "id": "a",
-          "textFr": "finit"
+          "textFr": "finira"
         },
         {
           "id": "b",
-          "textFr": "finissait"
+          "textFr": "finit"
         },
         {
           "id": "c",
-          "textFr": "finira"
+          "textFr": "finissait"
         },
         {
           "id": "d",
           "textFr": "finirait"
         }
       ],
-      "correctOption": "c",
+      "correctOption": "a",
       "feedback": {
         "errorClass": "conjugation",
         "tagFr": "« Dès que » + futur simple",
@@ -1902,11 +2684,11 @@
         "whyFr": "La principale « cherchera » est au futur, et après « dès que » le français demande également le futur, puisque les deux faits restent à venir. L'anglais met un présent à cet endroit : c'est justement ce qui pousse à écrire « dès qu'il finit ». Le conditionnel introduirait une hypothèse que rien dans la phrase ne justifie.",
         "whyEn": "The main clause 'cherchera' is in the future, and after dès que French requires the future as well, because both events are still to come. English uses a present in that slot, which is exactly why learners write 'dès qu'il finit'. The conditional would introduce a hypothesis that nothing in the sentence supports.",
         "optionWhy": {
-          "a": {
+          "b": {
             "fr": "« Finit » est un présent, calqué sur l'anglais « as soon as he finishes ». En français, il faut le futur, car les examens sont encore à venir.",
             "en": "'Finit' is a present tense — the English pattern 'as soon as he finishes'. French needs the future here because the exams are still ahead."
           },
-          "b": {
+          "c": {
             "fr": "« Finissait » est un imparfait : il raconterait une habitude ou une scène du passé. Or « cherchera » place toute la phrase dans l'avenir.",
             "en": "'Finissait' is an imparfait: it would tell a past habit or a past scene. But 'cherchera' puts the whole sentence in the future."
           },
@@ -1914,6 +2696,29 @@
             "fr": "« Finirait » est un conditionnel présent : il faudrait une condition du type « si… », or la phrase annonce un projet, pas une hypothèse.",
             "en": "'Finirait' is a present conditional: it would require a condition such as 'si…', and the sentence states a plan, not a hypothesis."
           }
+        },
+        "microCheck": {
+          "questionFr": "Quelle forme était correcte ?",
+          "questionEn": "Which form was correct?",
+          "options": [
+            {
+              "id": "a",
+              "textFr": "finira"
+            },
+            {
+              "id": "d",
+              "textFr": "finirait"
+            },
+            {
+              "id": "c",
+              "textFr": "finissait"
+            },
+            {
+              "id": "b",
+              "textFr": "finit"
+            }
+          ],
+          "correct": "a"
         }
       }
     },
@@ -1928,11 +2733,11 @@
       "options": [
         {
           "id": "a",
-          "textFr": "apprends"
+          "textFr": "apprendrais"
         },
         {
           "id": "b",
-          "textFr": "apprendrai"
+          "textFr": "apprends"
         },
         {
           "id": "c",
@@ -1940,10 +2745,10 @@
         },
         {
           "id": "d",
-          "textFr": "apprendrais"
+          "textFr": "apprendrai"
         }
       ],
-      "correctOption": "d",
+      "correctOption": "a",
       "feedback": {
         "errorClass": "conjugation",
         "tagFr": "Si + imparfait → conditionnel présent",
@@ -1951,18 +2756,41 @@
         "whyFr": "La condition est irréelle (« si j'avais », imparfait) : le résultat se met donc au conditionnel présent, « apprendrais ». Le couple est fixe — si + imparfait d'un côté, conditionnel de l'autre — et on ne met jamais de futur juste après « si ». Le radical est celui du futur, apprendr-, avec la terminaison d'imparfait -ais.",
         "whyEn": "The condition is unreal ('si j'avais', imparfait), so the result must go in the present conditional: apprendrais. The pairing is fixed — si + imparfait in one clause, conditional in the other — and a future is never possible directly after si. The stem is the future stem apprendr-, with the imparfait ending -ais.",
         "optionWhy": {
-          "a": {
+          "b": {
             "fr": "« Apprends » est un présent. Après « si + imparfait », le résultat ne reste jamais au présent : il passe obligatoirement au conditionnel.",
             "en": "'Apprends' is a present tense. After 'si + imparfait', the result never stays in the present: it must move to the conditional."
-          },
-          "b": {
-            "fr": "« Apprendrai » est un futur simple, à une lettre du conditionnel. Mais le futur annonce un fait certain, alors qu'ici tout dépend d'un temps libre qu'on n'a pas.",
-            "en": "'Apprendrai' is a simple future, just one letter away from the conditional. But the future announces something certain, whereas here everything depends on free time I do not have."
           },
           "c": {
             "fr": "« Ai appris » est un passé composé : il raconte un fait réel et déjà terminé, alors que « si j'avais » ouvre une situation imaginaire. Après « si + imparfait », le résultat ne peut jamais se mettre au passé composé.",
             "en": "'Ai appris' is a passé composé: it reports a real, already-finished fact, whereas 'si j'avais' opens an imagined situation. After 'si + imparfait', the result can never go into the passé composé."
+          },
+          "d": {
+            "fr": "« Apprendrai » est un futur simple, à une lettre du conditionnel. Mais le futur annonce un fait certain, alors qu'ici tout dépend d'un temps libre qu'on n'a pas.",
+            "en": "'Apprendrai' is a simple future, just one letter away from the conditional. But the future announces something certain, whereas here everything depends on free time I do not have."
           }
+        },
+        "microCheck": {
+          "questionFr": "Quelle forme était correcte ?",
+          "questionEn": "Which form was correct?",
+          "options": [
+            {
+              "id": "d",
+              "textFr": "apprendrai"
+            },
+            {
+              "id": "c",
+              "textFr": "ai appris"
+            },
+            {
+              "id": "b",
+              "textFr": "apprends"
+            },
+            {
+              "id": "a",
+              "textFr": "apprendrais"
+            }
+          ],
+          "correct": "a"
         }
       }
     },
@@ -1977,22 +2805,22 @@
       "options": [
         {
           "id": "a",
-          "textFr": "réserverais"
-        },
-        {
-          "id": "b",
           "textFr": "réserverai"
         },
         {
+          "id": "b",
+          "textFr": "réserverait"
+        },
+        {
           "id": "c",
-          "textFr": "réservais"
+          "textFr": "réserverais"
         },
         {
           "id": "d",
-          "textFr": "réserverait"
+          "textFr": "réservais"
         }
       ],
-      "correctOption": "a",
+      "correctOption": "c",
       "feedback": {
         "errorClass": "conjugation",
         "tagFr": "Conseil imaginaire (« à ta place ») → conditionnel",
@@ -2000,18 +2828,41 @@
         "whyFr": "« À ta place » signifie « si j'étais toi » : la personne s'imagine à la place de l'autre, donc le verbe se met au conditionnel présent. À l'écrit, une seule lettre sépare le futur du conditionnel, réserverai / réserverais, mais le sens est opposé : le futur annonce un projet réel, le conditionnel donne un conseil. L'imparfait, lui, décrirait une habitude passée.",
         "whyEn": "'À ta place' means 'if I were you': the speaker imagines being someone else, so the verb takes the present conditional. The written difference with the future is only one letter, réserverai vs réserverais, but the meanings are opposite: the future announces a real plan of my own, the conditional gives you advice. The imparfait would describe a past habit.",
         "optionWhy": {
-          "b": {
+          "a": {
             "fr": "« Réserverai » est un futur simple : il annonce ce que je vais vraiment faire, alors que « à ta place » demande un conseil dans une situation imaginée.",
             "en": "'Réserverai' is the simple future: it announces what I myself will really do, whereas 'à ta place' asks for advice inside an imagined situation."
           },
-          "c": {
-            "fr": "« Réservais » est un imparfait qui décrit une habitude passée ; or la phrase parle de ce qu'il faut faire maintenant.",
-            "en": "'Réservais' is an imparfait describing a past habit; the sentence is about what to do now, not about what used to happen."
-          },
-          "d": {
+          "b": {
             "fr": "« Réserverait » est la forme de il ou elle. Avec « je », la terminaison du conditionnel est -ais, jamais -ait : c'est l'oreille qui trompe, car les deux se prononcent presque pareil.",
             "en": "'Réserverait' is the il/elle form. With 'je', the conditional ending is -ais, never -ait: the ear misleads you here, because the two sound almost identical."
+          },
+          "d": {
+            "fr": "« Réservais » est un imparfait qui décrit une habitude passée ; or la phrase parle de ce qu'il faut faire maintenant.",
+            "en": "'Réservais' is an imparfait describing a past habit; the sentence is about what to do now, not about what used to happen."
           }
+        },
+        "microCheck": {
+          "questionFr": "Quelle forme était correcte ?",
+          "questionEn": "Which form was correct?",
+          "options": [
+            {
+              "id": "d",
+              "textFr": "réservais"
+            },
+            {
+              "id": "c",
+              "textFr": "réserverais"
+            },
+            {
+              "id": "a",
+              "textFr": "réserverai"
+            },
+            {
+              "id": "b",
+              "textFr": "réserverait"
+            }
+          ],
+          "correct": "c"
         }
       }
     },
@@ -2026,22 +2877,22 @@
       "options": [
         {
           "id": "a",
-          "textFr": "leur"
+          "textFr": "en"
         },
         {
           "id": "b",
-          "textFr": "les"
+          "textFr": "leur"
         },
         {
           "id": "c",
-          "textFr": "lui"
+          "textFr": "les"
         },
         {
           "id": "d",
-          "textFr": "en"
+          "textFr": "lui"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "c",
       "feedback": {
         "errorClass": "lexical",
         "tagFr": "Prendre quelque chose → COD pluriel : les",
@@ -2050,17 +2901,40 @@
         "whyEn": "Prendre takes a direct object with no preposition, so the pronoun replacing 'ces photos' is les. The written participle confirms it: 'prises' carries a feminine plural ending because a direct-object pronoun placed before avoir makes the participle agree with it. With leur, no agreement would be possible and the -es would be a mistake.",
         "optionWhy": {
           "a": {
+            "fr": "« En » remplace une quantité ou « de + quelque chose » : « j'en ai pris trois ». Avec « en », le participe reste « pris », sans -es, ce qui ne colle pas avec la phrase écrite.",
+            "en": "'En' replaces a quantity or 'de + something': 'j'en ai pris trois'. With 'en' the participle stays 'pris', with no -es, which does not match the sentence as written."
+          },
+          "b": {
             "fr": "« Leur » est un COI pluriel, réservé aux verbes construits avec à (parler à, écrire à, téléphoner à). « Prendre » n'a pas de préposition, et « leur » n'entraîne jamais d'accord du participe.",
             "en": "'Leur' is a plural indirect object, kept for verbs built with à (parler à, écrire à, téléphoner à). Prendre has no preposition, and 'leur' never triggers agreement on the participle."
           },
-          "c": {
+          "d": {
             "fr": "« Lui » est aussi un COI, et il ne désigne qu'une seule personne. Ce qu'on remplace ici, ce sont des photos : des choses, complément direct de « prendre ».",
             "en": "'Lui' is also an indirect object, and it stands for one single person. What is being replaced here is photos: things, and the direct object of prendre."
-          },
-          "d": {
-            "fr": "« En » remplace une quantité ou « de + quelque chose » : « j'en ai pris trois ». Avec « en », le participe reste « pris », sans -es, ce qui ne colle pas avec la phrase écrite.",
-            "en": "'En' replaces a quantity or 'de + something': 'j'en ai pris trois'. With 'en' the participle stays 'pris', with no -es, which does not match the sentence as written."
           }
+        },
+        "microCheck": {
+          "questionFr": "Quelle forme était correcte ?",
+          "questionEn": "Which form was correct?",
+          "options": [
+            {
+              "id": "d",
+              "textFr": "lui"
+            },
+            {
+              "id": "a",
+              "textFr": "en"
+            },
+            {
+              "id": "c",
+              "textFr": "les"
+            },
+            {
+              "id": "b",
+              "textFr": "leur"
+            }
+          ],
+          "correct": "c"
         }
       }
     },
@@ -2075,11 +2949,11 @@
       "options": [
         {
           "id": "a",
-          "textFr": "me"
+          "textFr": "moi"
         },
         {
           "id": "b",
-          "textFr": "moi"
+          "textFr": "me"
         },
         {
           "id": "c",
@@ -2099,17 +2973,40 @@
         "whyEn": "Répondre is built with à, so the person answered is an indirect object: me for the first person. Because the next word 'a' starts with a vowel, me must be elided to m'. Elision is compulsory in French, not a stylistic choice, and it applies to me, te, le, la, ne and se.",
         "optionWhy": {
           "a": {
-            "fr": "« Me » est le bon pronom mais pas la bonne forme : devant la voyelle de « a », le français impose l'élision « m' ».",
-            "en": "'Me' is the right pronoun but the wrong form here: before the vowel of 'a', French requires the elided m'."
-          },
-          "b": {
             "fr": "« Moi » est un pronom tonique, employé après une préposition ou seul (« réponds-moi ») ; il ne peut pas se placer devant l'auxiliaire dans une phrase négative.",
             "en": "'Moi' is a stressed pronoun used after a preposition or alone ('réponds-moi'); it cannot sit before the auxiliary in a negative sentence."
+          },
+          "b": {
+            "fr": "« Me » est le bon pronom mais pas la bonne forme : devant la voyelle de « a », le français impose l'élision « m' ».",
+            "en": "'Me' is the right pronoun but the wrong form here: before the vowel of 'a', French requires the elided m'."
           },
           "c": {
             "fr": "« À moi » garde la préposition, alors que le pronom COI sert précisément à la remplacer et se place devant le verbe. On dit « elle ne m'a pas répondu », jamais « elle ne à moi a pas répondu ».",
             "en": "'À moi' keeps the preposition, whereas the indirect-object pronoun is exactly what replaces it, and it goes in front of the verb. You say 'elle ne m'a pas répondu', never 'elle ne à moi a pas répondu'."
           }
+        },
+        "microCheck": {
+          "questionFr": "Quelle forme était correcte ?",
+          "questionEn": "Which form was correct?",
+          "options": [
+            {
+              "id": "c",
+              "textFr": "à moi"
+            },
+            {
+              "id": "a",
+              "textFr": "moi"
+            },
+            {
+              "id": "b",
+              "textFr": "me"
+            },
+            {
+              "id": "d",
+              "textFr": "m'"
+            }
+          ],
+          "correct": "d"
         }
       }
     },
@@ -2128,18 +3025,18 @@
         },
         {
           "id": "b",
-          "textFr": "froids"
+          "textFr": "froides"
         },
         {
           "id": "c",
-          "textFr": "froide"
+          "textFr": "froids"
         },
         {
           "id": "d",
-          "textFr": "froides"
+          "textFr": "froide"
         }
       ],
-      "correctOption": "c",
+      "correctOption": "d",
       "feedback": {
         "errorClass": "gender",
         "tagFr": "« Eau » est féminin : une eau froide",
@@ -2152,13 +3049,36 @@
             "en": "'Froid' is the masculine singular form. Yet 'cette' already announces a feminine noun: the -e is missing, and out loud the -d would not be heard."
           },
           "b": {
-            "fr": "« Froids » cumule deux erreurs : le masculin et le pluriel. Il n'y a ici qu'un seul nom, « eau », et il est féminin singulier.",
-            "en": "'Froids' makes two mistakes at once: masculine and plural. There is only one noun here, 'eau', and it is feminine singular."
-          },
-          "d": {
             "fr": "« Froides » est bien au féminin, mais au pluriel. « Cette eau » est singulier : un seul -e suffit, sans -s.",
             "en": "'Froides' is indeed feminine, but plural. 'Cette eau' is singular: one -e is enough, with no -s."
+          },
+          "c": {
+            "fr": "« Froids » cumule deux erreurs : le masculin et le pluriel. Il n'y a ici qu'un seul nom, « eau », et il est féminin singulier.",
+            "en": "'Froids' makes two mistakes at once: masculine and plural. There is only one noun here, 'eau', and it is feminine singular."
           }
+        },
+        "microCheck": {
+          "questionFr": "Quelle forme était correcte ?",
+          "questionEn": "Which form was correct?",
+          "options": [
+            {
+              "id": "c",
+              "textFr": "froids"
+            },
+            {
+              "id": "b",
+              "textFr": "froides"
+            },
+            {
+              "id": "d",
+              "textFr": "froide"
+            },
+            {
+              "id": "a",
+              "textFr": "froid"
+            }
+          ],
+          "correct": "d"
         }
       }
     },
@@ -2177,15 +3097,15 @@
         },
         {
           "id": "b",
-          "textFr": "depuis"
-        },
-        {
-          "id": "c",
           "textFr": "pendant"
         },
         {
-          "id": "d",
+          "id": "c",
           "textFr": "dans"
+        },
+        {
+          "id": "d",
+          "textFr": "depuis"
         }
       ],
       "correctOption": "a",
@@ -2197,17 +3117,40 @@
         "whyEn": "The driving test is one finished event, and the sentence says how far back it happened: that is exactly what 'il y a' expresses, always with a past tense. Depuis would measure a duration still running, and pendant would measure how long the test itself lasted, which makes no sense here. Watch the spelling: 'il y a' has no accent on the a.",
         "optionWhy": {
           "b": {
-            "fr": "« Depuis » mesure une durée qui continue et s'emploie avec le présent : « je conduis depuis trois ans ». Or le permis, lui, est un fait terminé.",
-            "en": "'Depuis' measures a duration that is still running, and goes with a present tense: 'je conduis depuis trois ans'. The driving test, though, is a finished event."
-          },
-          "c": {
             "fr": "« Pendant » dit combien de temps une action a duré : « j'ai révisé pendant trois ans ». Ici, on ne parle pas de la durée de l'examen mais du moment où il a eu lieu.",
             "en": "'Pendant' says how long an action lasted: 'j'ai révisé pendant trois ans'. Here we are not talking about how long the test took, but about when it happened."
           },
-          "d": {
+          "c": {
             "fr": "« Dans » regarde vers l'avenir : « je passerai mon permis dans trois ans ». La phrase est au passé composé, donc le permis est déjà obtenu.",
             "en": "'Dans' looks forward: 'je passerai mon permis dans trois ans'. This sentence is in the passé composé, so the licence has already been obtained."
+          },
+          "d": {
+            "fr": "« Depuis » mesure une durée qui continue et s'emploie avec le présent : « je conduis depuis trois ans ». Or le permis, lui, est un fait terminé.",
+            "en": "'Depuis' measures a duration that is still running, and goes with a present tense: 'je conduis depuis trois ans'. The driving test, though, is a finished event."
           }
+        },
+        "microCheck": {
+          "questionFr": "Quelle forme était correcte ?",
+          "questionEn": "Which form was correct?",
+          "options": [
+            {
+              "id": "b",
+              "textFr": "pendant"
+            },
+            {
+              "id": "d",
+              "textFr": "depuis"
+            },
+            {
+              "id": "c",
+              "textFr": "dans"
+            },
+            {
+              "id": "a",
+              "textFr": "il y a"
+            }
+          ],
+          "correct": "a"
         }
       }
     },
@@ -2222,7 +3165,7 @@
       "options": [
         {
           "id": "a",
-          "textFr": "Pendant"
+          "textFr": "Il y a"
         },
         {
           "id": "b",
@@ -2230,11 +3173,11 @@
         },
         {
           "id": "c",
-          "textFr": "Il y a"
+          "textFr": "Dans"
         },
         {
           "id": "d",
-          "textFr": "Dans"
+          "textFr": "Pendant"
         }
       ],
       "correctOption": "b",
@@ -2246,17 +3189,40 @@
         "whyEn": "The verb 'apprends' is in the present, so the learning is still going on, and the question asks how long it has been running: French uses 'depuis combien de temps'. 'Pendant combien de temps' asks about a closed period and goes with a past or a future. 'Il y a combien de temps' asks how long ago something happened, which needs a past tense.",
         "optionWhy": {
           "a": {
-            "fr": "« Pendant combien de temps » interroge sur une période terminée (« pendant combien de temps as-tu appris ? »), ce qui ne va pas avec le présent employé ici.",
-            "en": "'Pendant combien de temps' asks about a finished stretch of time ('pendant combien de temps as-tu appris ?'), which clashes with the present tense here."
-          },
-          "c": {
             "fr": "« Il y a combien de temps » signifie « à quelle distance dans le passé » et demande un temps du passé : « il y a combien de temps que tu as commencé ? »",
             "en": "'Il y a combien de temps' means 'how long ago' and requires a past tense: 'il y a combien de temps que tu as commencé ?'"
           },
-          "d": {
+          "c": {
             "fr": "« Dans combien de temps » demande à quel moment futur quelque chose arrivera : « dans combien de temps est-ce que tu pars ? ». Cela ne va pas avec « tu apprends », qui décrit une situation actuelle.",
             "en": "'Dans combien de temps' asks how soon something will happen: 'dans combien de temps est-ce que tu pars ?'. That does not fit 'tu apprends', which describes a situation going on right now."
+          },
+          "d": {
+            "fr": "« Pendant combien de temps » interroge sur une période terminée (« pendant combien de temps as-tu appris ? »), ce qui ne va pas avec le présent employé ici.",
+            "en": "'Pendant combien de temps' asks about a finished stretch of time ('pendant combien de temps as-tu appris ?'), which clashes with the present tense here."
           }
+        },
+        "microCheck": {
+          "questionFr": "Quelle forme était correcte ?",
+          "questionEn": "Which form was correct?",
+          "options": [
+            {
+              "id": "c",
+              "textFr": "Dans"
+            },
+            {
+              "id": "a",
+              "textFr": "Il y a"
+            },
+            {
+              "id": "b",
+              "textFr": "Depuis"
+            },
+            {
+              "id": "d",
+              "textFr": "Pendant"
+            }
+          ],
+          "correct": "b"
         }
       }
     },
@@ -2272,7 +3238,7 @@
       "options": [
         {
           "id": "a",
-          "textFr": "répond"
+          "textFr": "répondre"
         },
         {
           "id": "b",
@@ -2280,7 +3246,7 @@
         },
         {
           "id": "c",
-          "textFr": "répondre"
+          "textFr": "répond"
         },
         {
           "id": "d",
@@ -2296,17 +3262,40 @@
         "whyEn": "\"Il ne m'a pas…\" already contains the auxiliary avoir, so the form that follows can only be a past participle. Répondre is an -re verb and its past participle is répondu. With avoir there is no agreement here, so the form stays répondu whatever the subject is. The passé composé shows a finished exchange: two letters sent, no answer so far.",
         "optionWhy": {
           "a": {
-            "fr": "« Répond » est le présent : « il répond tout de suite ». Après l'auxiliaire a, on ne met jamais un présent, seulement un participe passé.",
-            "en": "\"Répond\" is the present tense: \"il répond tout de suite\". After the auxiliary a you never put a present-tense form, only a past participle."
-          },
-          "c": {
             "fr": "L'infinitif ne peut pas suivre l'auxiliaire avoir. On dit « il veut répondre », mais « il a répondu ».",
             "en": "The infinitive cannot follow the auxiliary avoir. You say \"il veut répondre\", but \"il a répondu\"."
+          },
+          "c": {
+            "fr": "« Répond » est le présent : « il répond tout de suite ». Après l'auxiliaire a, on ne met jamais un présent, seulement un participe passé.",
+            "en": "\"Répond\" is the present tense: \"il répond tout de suite\". After the auxiliary a you never put a present-tense form, only a past participle."
           },
           "d": {
             "fr": "« Répondait » est un imparfait, donc un verbe déjà conjugué : il ne peut pas se combiner avec « a ». C'est soit « il ne me répondait pas », soit « il ne m'a pas répondu ».",
             "en": "\"Répondait\" is an imparfait, so a verb that is already conjugated: it cannot combine with \"a\". It is either \"il ne me répondait pas\" or \"il ne m'a pas répondu\"."
           }
+        },
+        "microCheck": {
+          "questionFr": "Quelle forme était correcte ?",
+          "questionEn": "Which form was correct?",
+          "options": [
+            {
+              "id": "b",
+              "textFr": "répondu"
+            },
+            {
+              "id": "d",
+              "textFr": "répondait"
+            },
+            {
+              "id": "c",
+              "textFr": "répond"
+            },
+            {
+              "id": "a",
+              "textFr": "répondre"
+            }
+          ],
+          "correct": "b"
         }
       }
     },
@@ -2322,22 +3311,22 @@
       "options": [
         {
           "id": "a",
-          "textFr": "fait"
-        },
-        {
-          "id": "b",
-          "textFr": "fera"
-        },
-        {
-          "id": "c",
           "textFr": "faisait"
         },
         {
-          "id": "d",
+          "id": "b",
           "textFr": "ferait"
+        },
+        {
+          "id": "c",
+          "textFr": "fera"
+        },
+        {
+          "id": "d",
+          "textFr": "fait"
         }
       ],
-      "correctOption": "c",
+      "correctOption": "a",
       "feedback": {
         "errorClass": "aspect",
         "tagFr": "Température qui durait → imparfait",
@@ -2345,18 +3334,41 @@
         "whyFr": "On décrit ici la température qu'il y avait dans la pièce : c'est un état, pas un événement. Les états et les décors du passé se mettent à l'imparfait, d'où « il faisait quinze degrés ». « Hier soir » situe clairement la phrase dans le passé, donc un présent ou un futur sont impossibles. C'est le même imparfait que dans « il faisait froid » ou « il pleuvait » : le temps qu'il faisait, pas ce qui est arrivé.",
         "whyEn": "Here we describe the temperature there was in the room: that is a state, not an event. Past states and background descriptions take the imparfait, hence \"il faisait quinze degrés\". \"Hier soir\" clearly places the sentence in the past, so a present or a future is impossible. It is the same imparfait as in \"il faisait froid\" or \"il pleuvait\": the weather that was going on, not something that happened.",
         "optionWhy": {
-          "a": {
-            "fr": "« Il fait quinze degrés » est un présent : cela décrirait la température de maintenant, alors que la phrase commence par « Hier soir ».",
-            "en": "\"Il fait quinze degrés\" is a present tense: it would describe the temperature right now, while the sentence starts with \"Hier soir\"."
-          },
           "b": {
+            "fr": "« Ferait » est un conditionnel : il servirait à imaginer une situation (« il ferait plus chaud avec le chauffage »), pas à raconter la température réelle d'hier soir.",
+            "en": "\"Ferait\" is a conditional: it would be used to imagine a situation (\"il ferait plus chaud avec le chauffage\"), not to report the real temperature last night."
+          },
+          "c": {
             "fr": "« Fera » est un futur simple. On ne peut pas annoncer l'avenir dans une phrase qui commence par « Hier soir ».",
             "en": "\"Fera\" is a simple future. You cannot announce the future in a sentence that begins with \"Hier soir\"."
           },
           "d": {
-            "fr": "« Ferait » est un conditionnel : il servirait à imaginer une situation (« il ferait plus chaud avec le chauffage »), pas à raconter la température réelle d'hier soir.",
-            "en": "\"Ferait\" is a conditional: it would be used to imagine a situation (\"il ferait plus chaud avec le chauffage\"), not to report the real temperature last night."
+            "fr": "« Il fait quinze degrés » est un présent : cela décrirait la température de maintenant, alors que la phrase commence par « Hier soir ».",
+            "en": "\"Il fait quinze degrés\" is a present tense: it would describe the temperature right now, while the sentence starts with \"Hier soir\"."
           }
+        },
+        "microCheck": {
+          "questionFr": "Quelle forme était correcte ?",
+          "questionEn": "Which form was correct?",
+          "options": [
+            {
+              "id": "b",
+              "textFr": "ferait"
+            },
+            {
+              "id": "d",
+              "textFr": "fait"
+            },
+            {
+              "id": "c",
+              "textFr": "fera"
+            },
+            {
+              "id": "a",
+              "textFr": "faisait"
+            }
+          ],
+          "correct": "a"
         }
       }
     },
@@ -2372,7 +3384,7 @@
       "options": [
         {
           "id": "a",
-          "textFr": "voudrai"
+          "textFr": "voudriez"
         },
         {
           "id": "b",
@@ -2384,7 +3396,7 @@
         },
         {
           "id": "d",
-          "textFr": "voudriez"
+          "textFr": "voudrai"
         }
       ],
       "correctOption": "c",
@@ -2396,17 +3408,40 @@
         "whyEn": "To express a wish without sounding demanding, French uses the polite conditional: je voudrais. In the conditional you keep the future stem (voudr-) and add the imparfait endings: -ais, -ais, -ait, -ions, -iez, -aient. With je, the form therefore ends in -ais: voudrais. That is the right tone for a complaint: firm about the facts, polite in the wording.",
         "optionWhy": {
           "a": {
-            "fr": "« Voudrai » est le futur simple. Sans le -s final, ce n'est plus un conditionnel, et le futur ne donne pas ce ton poli.",
-            "en": "\"Voudrai\" is the simple future. Without the final -s it is no longer a conditional, and the future does not give that polite tone."
+            "fr": "« Voudriez » est la forme de vous : « vous voudriez ». Le sujet de la phrase est je, donc la terminaison ne peut pas être -iez.",
+            "en": "\"Voudriez\" is the vous form: \"vous voudriez\". The subject of the sentence is je, so the ending cannot be -iez."
           },
           "b": {
             "fr": "« Voudrait » va avec il, elle ou on. Avec je, la terminaison du conditionnel est -ais, jamais -ait.",
             "en": "\"Voudrait\" goes with il, elle or on. With je, the conditional ending is -ais, never -ait."
           },
           "d": {
-            "fr": "« Voudriez » est la forme de vous : « vous voudriez ». Le sujet de la phrase est je, donc la terminaison ne peut pas être -iez.",
-            "en": "\"Voudriez\" is the vous form: \"vous voudriez\". The subject of the sentence is je, so the ending cannot be -iez."
+            "fr": "« Voudrai » est le futur simple. Sans le -s final, ce n'est plus un conditionnel, et le futur ne donne pas ce ton poli.",
+            "en": "\"Voudrai\" is the simple future. Without the final -s it is no longer a conditional, and the future does not give that polite tone."
           }
+        },
+        "microCheck": {
+          "questionFr": "Quelle forme était correcte ?",
+          "questionEn": "Which form was correct?",
+          "options": [
+            {
+              "id": "a",
+              "textFr": "voudriez"
+            },
+            {
+              "id": "c",
+              "textFr": "voudrais"
+            },
+            {
+              "id": "b",
+              "textFr": "voudrait"
+            },
+            {
+              "id": "d",
+              "textFr": "voudrai"
+            }
+          ],
+          "correct": "c"
         }
       }
     },
@@ -2422,11 +3457,11 @@
       "options": [
         {
           "id": "a",
-          "textFr": "fonctionne"
+          "textFr": "fonctionnera"
         },
         {
           "id": "b",
-          "textFr": "fonctionnera"
+          "textFr": "fonctionne"
         },
         {
           "id": "c",
@@ -2446,17 +3481,40 @@
         "whyEn": "\"L'année dernière\" opens a past period, and the verb describes how the heating worked throughout that time. A situation that lasted, with no precise start or end, takes the imparfait: fonctionnait. The word \"encore\" reinforces that idea of a state that went on and is now over. That is the key contrast in this text: what lasted goes in the imparfait, what happened once goes in the passé composé.",
         "optionWhy": {
           "a": {
-            "fr": "Le présent dirait que le chauffage marche maintenant, alors que tout le texte explique le contraire : il ne marche plus.",
-            "en": "The present would say the heating works now, while the whole text explains the opposite: it no longer works."
-          },
-          "b": {
             "fr": "« Fonctionnera » annonce l'avenir. C'est impossible avec « l'année dernière », qui renvoie clairement au passé.",
             "en": "\"Fonctionnera\" announces the future. That is impossible with \"l'année dernière\", which clearly points to the past."
+          },
+          "b": {
+            "fr": "Le présent dirait que le chauffage marche maintenant, alors que tout le texte explique le contraire : il ne marche plus.",
+            "en": "The present would say the heating works now, while the whole text explains the opposite: it no longer works."
           },
           "c": {
             "fr": "Le conditionnel servirait à imaginer (« il fonctionnerait mieux avec une nouvelle chaudière »), pas à raconter un fait réel du passé.",
             "en": "The conditional would be for imagining (\"il fonctionnerait mieux avec une nouvelle chaudière\"), not for reporting a real past fact."
           }
+        },
+        "microCheck": {
+          "questionFr": "Quelle forme était correcte ?",
+          "questionEn": "Which form was correct?",
+          "options": [
+            {
+              "id": "d",
+              "textFr": "fonctionnait"
+            },
+            {
+              "id": "c",
+              "textFr": "fonctionnerait"
+            },
+            {
+              "id": "b",
+              "textFr": "fonctionne"
+            },
+            {
+              "id": "a",
+              "textFr": "fonctionnera"
+            }
+          ],
+          "correct": "d"
         }
       }
     },
@@ -2476,7 +3534,7 @@
         },
         {
           "id": "b",
-          "textFr": "l'"
+          "textFr": "lui"
         },
         {
           "id": "c",
@@ -2484,10 +3542,10 @@
         },
         {
           "id": "d",
-          "textFr": "lui"
+          "textFr": "l'"
         }
       ],
-      "correctOption": "d",
+      "correctOption": "b",
       "feedback": {
         "errorClass": "preposition",
         "tagFr": "Téléphoner à quelqu'un → COI : lui",
@@ -2499,14 +3557,37 @@
             "fr": "« Le » est un pronom direct, employé avec des verbes sans préposition (je le vois). Et devant « ai », il faudrait de toute façon élider : « le ai » n'existe pas.",
             "en": "\"Le\" is a direct-object pronoun, used with verbs that take no preposition (je le vois). And before \"ai\" it would have to elide anyway: \"le ai\" does not exist."
           },
-          "b": {
-            "fr": "« L' » est le pronom direct élidé. Comme téléphoner demande la préposition à, un pronom direct est impossible : on ne dit pas « je l'ai téléphoné ».",
-            "en": "\"L'\" is the elided direct-object pronoun. Since téléphoner requires the preposition à, a direct pronoun is impossible: you cannot say \"je l'ai téléphoné\"."
-          },
           "c": {
             "fr": "« Les » est un pronom direct au pluriel. Il n'y a ici qu'une seule personne, le plombier, et le verbe n'appelle pas un COD. Le pluriel indirect serait leur.",
             "en": "\"Les\" is a plural direct-object pronoun. There is only one person here, the plumber, and the verb does not take a direct object. The plural indirect form would be leur."
+          },
+          "d": {
+            "fr": "« L' » est le pronom direct élidé. Comme téléphoner demande la préposition à, un pronom direct est impossible : on ne dit pas « je l'ai téléphoné ».",
+            "en": "\"L'\" is the elided direct-object pronoun. Since téléphoner requires the preposition à, a direct pronoun is impossible: you cannot say \"je l'ai téléphoné\"."
           }
+        },
+        "microCheck": {
+          "questionFr": "Quelle forme était correcte ?",
+          "questionEn": "Which form was correct?",
+          "options": [
+            {
+              "id": "b",
+              "textFr": "lui"
+            },
+            {
+              "id": "a",
+              "textFr": "le"
+            },
+            {
+              "id": "d",
+              "textFr": "l'"
+            },
+            {
+              "id": "c",
+              "textFr": "les"
+            }
+          ],
+          "correct": "b"
         }
       }
     },
@@ -2526,15 +3607,15 @@
         },
         {
           "id": "b",
-          "textFr": "passait"
-        },
-        {
-          "id": "c",
           "textFr": "est passé"
         },
         {
-          "id": "d",
+          "id": "c",
           "textFr": "passerait"
+        },
+        {
+          "id": "d",
+          "textFr": "passait"
         }
       ],
       "correctOption": "a",
@@ -2546,17 +3627,40 @@
         "whyEn": "The phone call happened this morning, but the plumber's visit has not happened yet: Thursday is still ahead. For an appointment fixed in the future you use the simple future: il passera. This future is built on the infinitive passer plus the ending -a for il. So the sentence mixes two perfectly normal tenses: the passé composé for the call, the simple future for the visit.",
         "optionWhy": {
           "b": {
-            "fr": "L'imparfait décrirait une habitude passée (« il passait tous les jeudis »), alors qu'il s'agit ici d'un seul rendez-vous encore à venir.",
-            "en": "The imparfait would describe a past habit (\"il passait tous les jeudis\"), whereas this is a single appointment still to come."
-          },
-          "c": {
             "fr": "Le passé composé placerait la visite avant l'appel téléphonique, ce qui est impossible : le rendez-vous vient d'être pris ce matin.",
             "en": "The passé composé would place the visit before the phone call, which is impossible: the appointment was only made this morning."
           },
-          "d": {
+          "c": {
             "fr": "Le conditionnel demande une condition ou une hypothèse (« il passerait s'il était libre »). Ici le rendez-vous est déjà fixé, donc on l'annonce simplement au futur.",
             "en": "The conditional needs a condition or a hypothesis (\"il passerait s'il était libre\"). Here the appointment is already fixed, so you simply announce it in the future."
+          },
+          "d": {
+            "fr": "L'imparfait décrirait une habitude passée (« il passait tous les jeudis »), alors qu'il s'agit ici d'un seul rendez-vous encore à venir.",
+            "en": "The imparfait would describe a past habit (\"il passait tous les jeudis\"), whereas this is a single appointment still to come."
           }
+        },
+        "microCheck": {
+          "questionFr": "Quelle forme était correcte ?",
+          "questionEn": "Which form was correct?",
+          "options": [
+            {
+              "id": "c",
+              "textFr": "passerait"
+            },
+            {
+              "id": "a",
+              "textFr": "passera"
+            },
+            {
+              "id": "d",
+              "textFr": "passait"
+            },
+            {
+              "id": "b",
+              "textFr": "est passé"
+            }
+          ],
+          "correct": "a"
         }
       }
     },
@@ -2572,7 +3676,7 @@
       "options": [
         {
           "id": "a",
-          "textFr": "lui"
+          "textFr": "les"
         },
         {
           "id": "b",
@@ -2580,11 +3684,11 @@
         },
         {
           "id": "c",
-          "textFr": "la"
+          "textFr": "lui"
         },
         {
           "id": "d",
-          "textFr": "les"
+          "textFr": "la"
         }
       ],
       "correctOption": "b",
@@ -2596,17 +3700,40 @@
         "whyEn": "You see someone — voir quelqu'un, with no preposition — so the person is a direct object. The masculine singular direct pronoun is le, and it goes right before the verb: \"je ne le vois presque jamais\". \"Le propriétaire\" is masculine singular, hence le. Compare with the plumber sentence: téléphoner à quelqu'un takes lui, voir quelqu'un takes le.",
         "optionWhy": {
           "a": {
+            "fr": "« Les » renvoie à plusieurs personnes. Le texte ne parle que d'un seul propriétaire, donc un pronom pluriel n'a rien à remplacer.",
+            "en": "\"Les\" refers to several people. The text mentions only one landlord, so a plural pronoun has nothing to stand for."
+          },
+          "c": {
             "fr": "« Lui » remplace « à quelqu'un ». Le verbe voir se construit sans préposition, donc « je ne lui vois jamais » est impossible.",
             "en": "\"Lui\" replaces \"à quelqu'un\". The verb voir is built without a preposition, so \"je ne lui vois jamais\" is impossible."
           },
-          "c": {
+          "d": {
             "fr": "« La » est le pronom direct féminin. La personne dont on parle est « le propriétaire », un masculin : le pronom doit donc être le.",
             "en": "\"La\" is the feminine direct pronoun. The person referred to is \"le propriétaire\", a masculine noun, so the pronoun has to be le."
-          },
-          "d": {
-            "fr": "« Les » renvoie à plusieurs personnes. Le texte ne parle que d'un seul propriétaire, donc un pronom pluriel n'a rien à remplacer.",
-            "en": "\"Les\" refers to several people. The text mentions only one landlord, so a plural pronoun has nothing to stand for."
           }
+        },
+        "microCheck": {
+          "questionFr": "Quelle forme était correcte ?",
+          "questionEn": "Which form was correct?",
+          "options": [
+            {
+              "id": "d",
+              "textFr": "la"
+            },
+            {
+              "id": "b",
+              "textFr": "le"
+            },
+            {
+              "id": "a",
+              "textFr": "les"
+            },
+            {
+              "id": "c",
+              "textFr": "lui"
+            }
+          ],
+          "correct": "b"
         }
       }
     },
@@ -2622,22 +3749,22 @@
       "options": [
         {
           "id": "a",
-          "textFr": "serais"
-        },
-        {
-          "id": "b",
           "textFr": "soit"
         },
         {
+          "id": "b",
+          "textFr": "serait"
+        },
+        {
           "id": "c",
-          "textFr": "seraient"
+          "textFr": "serais"
         },
         {
           "id": "d",
-          "textFr": "serait"
+          "textFr": "seraient"
         }
       ],
-      "correctOption": "d",
+      "correctOption": "b",
       "feedback": {
         "errorClass": "conjugation",
         "tagFr": "Opinion atténuée → il serait",
@@ -2646,17 +3773,40 @@
         "whyEn": "Here you are giving a careful opinion: you are not claiming it is simpler, you are saying it would be. That is exactly what the conditional does — it softens a statement — and \"sans doute\" points the same way. The subject is the impersonal il of \"il est plus simple de…\", so the form is serait, with the ending -ait. Remember the pair: \"il est\" for a fact, \"il serait\" for an opinion you put forward gently.",
         "optionWhy": {
           "a": {
-            "fr": "« Serais » va avec je ou tu. Le sujet est ici le il impersonnel, qui demande la terminaison -ait.",
-            "en": "\"Serais\" goes with je or tu. The subject here is the impersonal il, which requires the -ait ending."
-          },
-          "b": {
             "fr": "« Soit » est un subjonctif : il ne peut pas être le verbe principal d'une phrase indépendante. On l'emploie après une expression comme « il faut que… ».",
             "en": "\"Soit\" is a subjunctive: it cannot be the main verb of an independent sentence. You use it after an expression like \"il faut que…\"."
           },
           "c": {
+            "fr": "« Serais » va avec je ou tu. Le sujet est ici le il impersonnel, qui demande la terminaison -ait.",
+            "en": "\"Serais\" goes with je or tu. The subject here is the impersonal il, which requires the -ait ending."
+          },
+          "d": {
             "fr": "« Seraient » est un pluriel et exigerait un sujet pluriel. Le il de « il serait plus simple de… » est impersonnel, donc toujours singulier.",
             "en": "\"Seraient\" is plural and would need a plural subject. The il of \"il serait plus simple de…\" is impersonal, so always singular."
           }
+        },
+        "microCheck": {
+          "questionFr": "Quelle forme était correcte ?",
+          "questionEn": "Which form was correct?",
+          "options": [
+            {
+              "id": "c",
+              "textFr": "serais"
+            },
+            {
+              "id": "a",
+              "textFr": "soit"
+            },
+            {
+              "id": "b",
+              "textFr": "serait"
+            },
+            {
+              "id": "d",
+              "textFr": "seraient"
+            }
+          ],
+          "correct": "b"
         }
       }
     },
@@ -2672,7 +3822,7 @@
       "options": [
         {
           "id": "a",
-          "textFr": "demanderais"
+          "textFr": "demanderait"
         },
         {
           "id": "b",
@@ -2680,14 +3830,14 @@
         },
         {
           "id": "c",
-          "textFr": "demandais"
+          "textFr": "demanderais"
         },
         {
           "id": "d",
-          "textFr": "demanderait"
+          "textFr": "demandais"
         }
       ],
-      "correctOption": "a",
+      "correctOption": "c",
       "feedback": {
         "errorClass": "conjugation",
         "tagFr": "Si + imparfait → conditionnel présent",
@@ -2695,18 +3845,41 @@
         "whyFr": "Après « si » + imparfait, la deuxième partie de la phrase se met toujours au conditionnel présent. On imagine une situation qui n'est pas encore vraie, puis sa conséquence : « Si rien ne changeait…, je demanderais… ». Le conditionnel se forme sur l'infinitif demander avec les terminaisons de l'imparfait, donc avec je : demanderais. Retiens le schéma en entier : si + imparfait dans une moitié, conditionnel dans l'autre.",
         "whyEn": "After \"si\" + imparfait, the second half of the sentence always goes into the present conditional. You imagine a situation that is not true yet, then its consequence: \"Si rien ne changeait…, je demanderais…\". The conditional is built on the infinitive demander with the imparfait endings, so with je it is demanderais. Learn the pattern as a whole: si + imparfait in one half, conditional in the other.",
         "optionWhy": {
+          "a": {
+            "fr": "La forme est bien un conditionnel, mais elle va avec il ou elle. Avec je, la terminaison est -ais : demanderais.",
+            "en": "The form really is a conditional, but it goes with il or elle. With je, the ending is -ais: demanderais."
+          },
           "b": {
             "fr": "« Demanderai » est le futur simple. Le futur s'emploie après « si + présent » (« si rien ne change, je demanderai »), jamais après « si + imparfait ».",
             "en": "\"Demanderai\" is the simple future. The future is used after \"si + présent\" (\"si rien ne change, je demanderai\"), never after \"si + imparfait\"."
           },
-          "c": {
+          "d": {
             "fr": "Répéter l'imparfait dans les deux moitiés de la phrase casse la structure : après « si + imparfait », la principale demande le conditionnel.",
             "en": "Repeating the imparfait in both halves breaks the pattern: after \"si + imparfait\", the main clause needs the conditional."
-          },
-          "d": {
-            "fr": "La forme est bien un conditionnel, mais elle va avec il ou elle. Avec je, la terminaison est -ais : demanderais.",
-            "en": "The form really is a conditional, but it goes with il or elle. With je, the ending is -ais: demanderais."
           }
+        },
+        "microCheck": {
+          "questionFr": "Quelle forme était correcte ?",
+          "questionEn": "Which form was correct?",
+          "options": [
+            {
+              "id": "b",
+              "textFr": "demanderai"
+            },
+            {
+              "id": "a",
+              "textFr": "demanderait"
+            },
+            {
+              "id": "c",
+              "textFr": "demanderais"
+            },
+            {
+              "id": "d",
+              "textFr": "demandais"
+            }
+          ],
+          "correct": "c"
         }
       }
     },
@@ -2722,22 +3895,22 @@
       "options": [
         {
           "id": "a",
-          "textFr": "pourrais"
+          "textFr": "pourrait"
         },
         {
           "id": "b",
-          "textFr": "pourriez"
+          "textFr": "pourrais"
         },
         {
           "id": "c",
-          "textFr": "pourrait"
+          "textFr": "pourriez"
         },
         {
           "id": "d",
           "textFr": "puissiez"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "c",
       "feedback": {
         "errorClass": "conjugation",
         "tagFr": "Demande polie avec vous → pourriez",
@@ -2746,17 +3919,40 @@
         "whyEn": "To ask a favour of someone you address as vous, put pouvoir in the conditional: \"Est-ce que vous pourriez… ?\". The conditional turns a direct request into a polite one, exactly like \"je voudrais\" instead of \"je veux\". The future stem of pouvoir is pourr-, and the vous ending in the conditional is -iez: pourriez. Keep this formula for any slightly formal request, spoken or written.",
         "optionWhy": {
           "a": {
-            "fr": "« Pourrais » est la forme de je ou de tu. Le sujet de la question est vous, donc la terminaison doit être -iez.",
-            "en": "\"Pourrais\" is the je or tu form. The subject of the question is vous, so the ending has to be -iez."
-          },
-          "c": {
             "fr": "« Pourrait » va avec il, elle ou on : « est-ce qu'il pourrait m'aider ? ». Avec vous, c'est pourriez.",
             "en": "\"Pourrait\" goes with il, elle or on: \"est-ce qu'il pourrait m'aider ?\". With vous it is pourriez."
+          },
+          "b": {
+            "fr": "« Pourrais » est la forme de je ou de tu. Le sujet de la question est vous, donc la terminaison doit être -iez.",
+            "en": "\"Pourrais\" is the je or tu form. The subject of the question is vous, so the ending has to be -iez."
           },
           "d": {
             "fr": "« Puissiez » est un subjonctif : on ne le trouve qu'après certaines expressions (« pour que vous puissiez… »), jamais seul dans une question.",
             "en": "\"Puissiez\" is a subjunctive: it only appears after certain expressions (\"pour que vous puissiez…\"), never on its own in a question."
           }
+        },
+        "microCheck": {
+          "questionFr": "Quelle forme était correcte ?",
+          "questionEn": "Which form was correct?",
+          "options": [
+            {
+              "id": "b",
+              "textFr": "pourrais"
+            },
+            {
+              "id": "d",
+              "textFr": "puissiez"
+            },
+            {
+              "id": "c",
+              "textFr": "pourriez"
+            },
+            {
+              "id": "a",
+              "textFr": "pourrait"
+            }
+          ],
+          "correct": "c"
         }
       }
     },
@@ -2771,22 +3967,22 @@
       "options": [
         {
           "id": "a",
-          "textFr": "a neigé"
-        },
-        {
-          "id": "b",
-          "textFr": "neigeait"
-        },
-        {
-          "id": "c",
           "textFr": "avait neigé"
         },
         {
-          "id": "d",
+          "id": "b",
+          "textFr": "a neigé"
+        },
+        {
+          "id": "c",
           "textFr": "neige"
+        },
+        {
+          "id": "d",
+          "textFr": "neigeait"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "d",
       "feedback": {
         "errorClass": "aspect",
         "tagFr": "Depuis + passé → imparfait pour la situation en cours",
@@ -2795,17 +3991,40 @@
         "whyEn": "Two things combine here. First, the snow forms the background against which the punctual exit ('je suis sorti') takes place. Second, 'depuis une heure' measures a duration that was still running at that moment, and French marks that with the imparfait, just as it uses the present with depuis when the situation is still running now. A passé composé would end the snowfall before the speaker came out.",
         "optionWhy": {
           "a": {
+            "fr": "Le plus-que-parfait raconte un fait antérieur et achevé. Avec « depuis », le français garde la situation en cours et demande l'imparfait, même là où l'anglais dit « it had been snowing ».",
+            "en": "The plus-que-parfait tells of an earlier, finished event. With 'depuis', French keeps the situation running and needs the imparfait, even where English says 'it had been snowing'."
+          },
+          "b": {
             "fr": "« A neigé » est un passé composé : il présenterait la neige comme un épisode fermé, terminé avant ta sortie. Or « depuis une heure déjà » dit qu'elle tombait encore au moment où tu es sorti.",
             "en": "'A neigé' is a passé composé: it would present the snow as a closed episode, finished before you came out. But 'depuis une heure déjà' says it was still falling at the moment you left."
           },
           "c": {
-            "fr": "Le plus-que-parfait raconte un fait antérieur et achevé. Avec « depuis », le français garde la situation en cours et demande l'imparfait, même là où l'anglais dit « it had been snowing ».",
-            "en": "The plus-que-parfait tells of an earlier, finished event. With 'depuis', French keeps the situation running and needs the imparfait, even where English says 'it had been snowing'."
-          },
-          "d": {
             "fr": "« Depuis » + présent existe bien, mais seulement quand la situation dure encore aujourd'hui. Ici tout le récit est au passé (« je suis sorti »), donc le présent devient l'imparfait.",
             "en": "'Depuis' + present does exist, but only when the situation is still going on today. Here the whole story is in the past ('je suis sorti'), so the present shifts to the imparfait."
           }
+        },
+        "microCheck": {
+          "questionFr": "Quelle forme était correcte ?",
+          "questionEn": "Which form was correct?",
+          "options": [
+            {
+              "id": "c",
+              "textFr": "neige"
+            },
+            {
+              "id": "a",
+              "textFr": "avait neigé"
+            },
+            {
+              "id": "d",
+              "textFr": "neigeait"
+            },
+            {
+              "id": "b",
+              "textFr": "a neigé"
+            }
+          ],
+          "correct": "d"
         }
       }
     },
@@ -2824,18 +4043,18 @@
         },
         {
           "id": "b",
-          "textFr": "Je travaillais dans le jardin quand mon frère arrivait."
-        },
-        {
-          "id": "c",
           "textFr": "Je travaillais dans le jardin quand mon frère est arrivé."
         },
         {
-          "id": "d",
+          "id": "c",
           "textFr": "J'ai travaillé dans le jardin quand mon frère arrivait."
+        },
+        {
+          "id": "d",
+          "textFr": "Je travaillais dans le jardin quand mon frère arrivait."
         }
       ],
-      "correctOption": "c",
+      "correctOption": "b",
       "feedback": {
         "errorClass": "aspect",
         "tagFr": "Action longue → imparfait ; action courte → passé composé",
@@ -2847,14 +4066,37 @@
             "fr": "Les deux passés composés mettent le jardinage et l'arrivée sur le même plan, comme deux faits qui se suivent. On ne voit plus le travail comme le décor déjà en cours que « quand » vient interrompre.",
             "en": "Two passés composés put the gardening and the arrival on the same level, like two facts in a row. The work no longer reads as the already-running background that 'quand' interrupts."
           },
-          "b": {
-            "fr": "« Arrivait » à l'imparfait ferait de l'arrivée du frère une habitude ou un décor. C'est pourtant un fait unique et bref, qui demande le passé composé.",
-            "en": "'Arrivait' in the imparfait would turn the brother's arrival into a habit or a background. It is in fact one short, single event, which calls for the passé composé."
-          },
-          "d": {
+          "c": {
             "fr": "Ici les deux temps sont inversés : l'action longue passe au passé composé et l'action brève à l'imparfait. C'est exactement le contraire de ce que « quand » demande.",
             "en": "Here the two tenses are swapped: the long action goes into the passé composé and the brief one into the imparfait. That is exactly the opposite of what 'quand' requires."
+          },
+          "d": {
+            "fr": "« Arrivait » à l'imparfait ferait de l'arrivée du frère une habitude ou un décor. C'est pourtant un fait unique et bref, qui demande le passé composé.",
+            "en": "'Arrivait' in the imparfait would turn the brother's arrival into a habit or a background. It is in fact one short, single event, which calls for the passé composé."
           }
+        },
+        "microCheck": {
+          "questionFr": "Quelle forme était correcte ?",
+          "questionEn": "Which form was correct?",
+          "options": [
+            {
+              "id": "a",
+              "textFr": "J'ai travaillé dans le jardin quand mon frère est arrivé."
+            },
+            {
+              "id": "c",
+              "textFr": "J'ai travaillé dans le jardin quand mon frère arrivait."
+            },
+            {
+              "id": "d",
+              "textFr": "Je travaillais dans le jardin quand mon frère arrivait."
+            },
+            {
+              "id": "b",
+              "textFr": "Je travaillais dans le jardin quand mon frère est arrivé."
+            }
+          ],
+          "correct": "b"
         }
       }
     },
@@ -2869,22 +4111,22 @@
       "options": [
         {
           "id": "a",
-          "textFr": "habitions"
-        },
-        {
-          "id": "b",
           "textFr": "avions habité"
         },
         {
+          "id": "b",
+          "textFr": "avons habité"
+        },
+        {
           "id": "c",
-          "textFr": "habitons"
+          "textFr": "habitions"
         },
         {
           "id": "d",
-          "textFr": "avons habité"
+          "textFr": "habitons"
         }
       ],
-      "correctOption": "d",
+      "correctOption": "b",
       "feedback": {
         "errorClass": "aspect",
         "tagFr": "Durée fermée par « pendant » → passé composé",
@@ -2893,17 +4135,40 @@
         "whyEn": "Habiter normally looks like a state, which pushes learners towards the imparfait, but 'pendant cinq ans' puts a beginning and an end on it, and 'puis nous avons déménagé' confirms that the period is over. A closed, measured stretch of time is presented as one complete block: passé composé. The imparfait would be right in 'quand nous habitions ce quartier, nous allions au marché à pied'.",
         "optionWhy": {
           "a": {
-            "fr": "« Habitions » est un imparfait : il laisserait la période ouverte, comme un décor, alors que « pendant cinq ans » la ferme et que le déménagement y met fin.",
-            "en": "'Habitions' is the imparfait: it would leave the period open as a background, but 'pendant cinq ans' closes it and the move ends it."
-          },
-          "b": {
             "fr": "« Avions habité » est un plus-que-parfait : il situerait cette période avant un autre fait passé, alors que les deux propositions se suivent simplement.",
             "en": "'Avions habité' is a pluperfect and would place this period before another past event; here the two clauses are simply in sequence."
           },
           "c": {
+            "fr": "« Habitions » est un imparfait : il laisserait la période ouverte, comme un décor, alors que « pendant cinq ans » la ferme et que le déménagement y met fin.",
+            "en": "'Habitions' is the imparfait: it would leave the period open as a background, but 'pendant cinq ans' closes it and the move ends it."
+          },
+          "d": {
             "fr": "« Habitons » est un présent : il dirait que vous vivez encore là aujourd'hui. La suite de la phrase, « puis nous avons déménagé à Rennes », dit exactement le contraire.",
             "en": "'Habitons' is a present: it would say you still live there today. The rest of the sentence, 'puis nous avons déménagé à Rennes', says exactly the opposite."
           }
+        },
+        "microCheck": {
+          "questionFr": "Quelle forme était correcte ?",
+          "questionEn": "Which form was correct?",
+          "options": [
+            {
+              "id": "d",
+              "textFr": "habitons"
+            },
+            {
+              "id": "b",
+              "textFr": "avons habité"
+            },
+            {
+              "id": "c",
+              "textFr": "habitions"
+            },
+            {
+              "id": "a",
+              "textFr": "avions habité"
+            }
+          ],
+          "correct": "b"
         }
       }
     },
@@ -2918,22 +4183,22 @@
       "options": [
         {
           "id": "a",
-          "textFr": "ouvrira"
+          "textFr": "a ouvert"
         },
         {
           "id": "b",
-          "textFr": "ouvrirait"
-        },
-        {
-          "id": "c",
           "textFr": "ouvrirai"
         },
         {
+          "id": "c",
+          "textFr": "ouvrira"
+        },
+        {
           "id": "d",
-          "textFr": "a ouvert"
+          "textFr": "ouvrirait"
         }
       ],
-      "correctOption": "a",
+      "correctOption": "c",
       "feedback": {
         "errorClass": "conjugation",
         "tagFr": "Si + présent → futur simple dans la principale",
@@ -2941,18 +4206,41 @@
         "whyFr": "La condition est réaliste et se trouve au présent (« si tout se passe bien ») : la conséquence se met donc au futur simple. C'est le schéma de la condition réelle, à l'opposé de si + imparfait, qui demande un conditionnel. « Ouvrir » est régulier au futur : l'infinitif complet suivi de -a donne « ouvrira ».",
         "whyEn": "The condition is realistic and stands in the present ('si tout se passe bien'), so the consequence goes in the simple future. This is the real-condition pattern, opposite to si + imparfait, which calls for a conditional. Ouvrir is regular in the future: the whole infinitive plus -a gives ouvrira.",
         "optionWhy": {
-          "b": {
-            "fr": "Le conditionnel « ouvrirait » va avec « si + imparfait » (« si tout se passait bien »). Ici la condition est au présent, donc la principale demande le futur simple.",
-            "en": "The conditional 'ouvrirait' goes with 'si + imparfait' ('si tout se passait bien'). Here the condition is in the present, so the main clause needs the simple future."
+          "a": {
+            "fr": "Le passé composé place l'ouverture dans le passé, ce qui contredit « l'an prochain ». La phrase regarde vers l'avenir, à partir d'une condition encore ouverte.",
+            "en": "The passé composé puts the opening in the past, which contradicts 'l'an prochain'. The sentence looks forward, from a condition that is still open."
           },
-          "c": {
+          "b": {
             "fr": "Le temps est bon, mais pas la personne : « ouvrirai » est la première personne du singulier, « j'ouvrirai ». Le sujet est « l'entreprise », donc il faut la terminaison de la troisième personne, -a.",
             "en": "The tense is right but the person is not: 'ouvrirai' is the first person singular, 'j'ouvrirai'. The subject here is 'l'entreprise', so you need the third-person ending -a."
           },
           "d": {
-            "fr": "Le passé composé place l'ouverture dans le passé, ce qui contredit « l'an prochain ». La phrase regarde vers l'avenir, à partir d'une condition encore ouverte.",
-            "en": "The passé composé puts the opening in the past, which contradicts 'l'an prochain'. The sentence looks forward, from a condition that is still open."
+            "fr": "Le conditionnel « ouvrirait » va avec « si + imparfait » (« si tout se passait bien »). Ici la condition est au présent, donc la principale demande le futur simple.",
+            "en": "The conditional 'ouvrirait' goes with 'si + imparfait' ('si tout se passait bien'). Here the condition is in the present, so the main clause needs the simple future."
           }
+        },
+        "microCheck": {
+          "questionFr": "Quelle forme était correcte ?",
+          "questionEn": "Which form was correct?",
+          "options": [
+            {
+              "id": "d",
+              "textFr": "ouvrirait"
+            },
+            {
+              "id": "b",
+              "textFr": "ouvrirai"
+            },
+            {
+              "id": "c",
+              "textFr": "ouvrira"
+            },
+            {
+              "id": "a",
+              "textFr": "a ouvert"
+            }
+          ],
+          "correct": "c"
         }
       }
     },
@@ -2971,11 +4259,11 @@
         },
         {
           "id": "b",
-          "textFr": "Tu devais te reposer un peu plus."
+          "textFr": "Tu aurais dû te reposer un peu plus."
         },
         {
           "id": "c",
-          "textFr": "Tu aurais dû te reposer un peu plus."
+          "textFr": "Tu devais te reposer un peu plus."
         },
         {
           "id": "d",
@@ -2995,13 +4283,36 @@
             "en": "'Devras' is a future: it announces the obligation for later instead of softening it. Polite advice goes through the conditional, not the future."
           },
           "b": {
-            "fr": "« Devais » est un imparfait : une seule lettre de différence, mais un autre temps, qui raconte une obligation passée. Le conditionnel garde le r du futur : devr- + -ais.",
-            "en": "'Devais' is an imparfait: one letter away, but another tense, telling of a past obligation. The conditional keeps the r of the future stem: devr- + -ais."
-          },
-          "c": {
             "fr": "« Tu aurais dû » est un conditionnel passé : c'est un reproche sur ce qui n'a pas été fait. On demande ici un conseil pour maintenant, donc le conditionnel présent.",
             "en": "'Tu aurais dû' is a past conditional: it is a reproach about what was not done. Here we want advice for now, so the present conditional."
+          },
+          "c": {
+            "fr": "« Devais » est un imparfait : une seule lettre de différence, mais un autre temps, qui raconte une obligation passée. Le conditionnel garde le r du futur : devr- + -ais.",
+            "en": "'Devais' is an imparfait: one letter away, but another tense, telling of a past obligation. The conditional keeps the r of the future stem: devr- + -ais."
           }
+        },
+        "microCheck": {
+          "questionFr": "Quelle forme était correcte ?",
+          "questionEn": "Which form was correct?",
+          "options": [
+            {
+              "id": "a",
+              "textFr": "Tu devras te reposer un peu plus."
+            },
+            {
+              "id": "c",
+              "textFr": "Tu devais te reposer un peu plus."
+            },
+            {
+              "id": "b",
+              "textFr": "Tu aurais dû te reposer un peu plus."
+            },
+            {
+              "id": "d",
+              "textFr": "Tu devrais te reposer un peu plus."
+            }
+          ],
+          "correct": "d"
         }
       }
     },
@@ -3023,7 +4334,7 @@
       "options": [
         {
           "id": "a",
-          "textFr": "Je l'ai envoyé les photos que tu m'avais demandées."
+          "textFr": "Je lui ai envoyées les photos que tu m'avais demandées."
         },
         {
           "id": "b",
@@ -3031,11 +4342,11 @@
         },
         {
           "id": "c",
-          "textFr": "Je lui ai envoyées les photos que tu m'avais demandées."
+          "textFr": "Je lui ai envoyé les photos que tu m'avais demandé."
         },
         {
           "id": "d",
-          "textFr": "Je lui ai envoyé les photos que tu m'avais demandé."
+          "textFr": "Je l'ai envoyé les photos que tu m'avais demandées."
         }
       ],
       "correctOption": "b",
@@ -3047,17 +4358,40 @@
         "whyEn": "Two invisible things have to be heard and then written. 'Lui' is the indirect object of envoyer (envoyer quelque chose à quelqu'un), and it never changes for gender. In the relative clause, 'que' stands for 'les photos' and comes before the auxiliary avoir, so the participle agrees: demandées, with a silent feminine plural ending. The -é of envoyé, by contrast, stays invariable because its direct object follows the verb.",
         "optionWhy": {
           "a": {
-            "fr": "« L' » serait un COD, mais « envoyer » a déjà le sien : « les photos ». La personne à qui on envoie est un COI, et le COI de la troisième personne est « lui ».",
-            "en": "'L'' would be a direct object, but 'envoyer' already has one: 'les photos'. The person you send to is an indirect object, and the third-person indirect pronoun is 'lui'."
-          },
-          "c": {
             "fr": "Le COD « les photos » est placé après le verbe, donc « envoyé » reste invariable. Avec avoir, on n'accorde le participe que si le COD est placé avant l'auxiliaire.",
             "en": "The direct object 'les photos' comes after the verb, so 'envoyé' stays invariable. With avoir, the participle only agrees when the direct object comes before the auxiliary."
           },
-          "d": {
+          "c": {
             "fr": "Dans la relative, « que » reprend « les photos » et se trouve avant l'auxiliaire : le participe doit donc s'accorder au féminin pluriel, « demandées ». La terminaison ne s'entend pas, mais elle s'écrit.",
             "en": "In the relative clause, 'que' stands for 'les photos' and comes before the auxiliary, so the participle must agree in the feminine plural: 'demandées'. You cannot hear the ending, but it has to be written."
+          },
+          "d": {
+            "fr": "« L' » serait un COD, mais « envoyer » a déjà le sien : « les photos ». La personne à qui on envoie est un COI, et le COI de la troisième personne est « lui ».",
+            "en": "'L'' would be a direct object, but 'envoyer' already has one: 'les photos'. The person you send to is an indirect object, and the third-person indirect pronoun is 'lui'."
           }
+        },
+        "microCheck": {
+          "questionFr": "Quelle forme était correcte ?",
+          "questionEn": "Which form was correct?",
+          "options": [
+            {
+              "id": "b",
+              "textFr": "Je lui ai envoyé les photos que tu m'avais demandées."
+            },
+            {
+              "id": "c",
+              "textFr": "Je lui ai envoyé les photos que tu m'avais demandé."
+            },
+            {
+              "id": "d",
+              "textFr": "Je l'ai envoyé les photos que tu m'avais demandées."
+            },
+            {
+              "id": "a",
+              "textFr": "Je lui ai envoyées les photos que tu m'avais demandées."
+            }
+          ],
+          "correct": "b"
         }
       }
     },
@@ -3072,22 +4406,22 @@
       "options": [
         {
           "id": "a",
-          "textFr": "du"
-        },
-        {
-          "id": "b",
-          "textFr": "de l'"
-        },
-        {
-          "id": "c",
           "textFr": "de la"
         },
         {
-          "id": "d",
+          "id": "b",
           "textFr": "de"
+        },
+        {
+          "id": "c",
+          "textFr": "du"
+        },
+        {
+          "id": "d",
+          "textFr": "de l'"
         }
       ],
-      "correctOption": "c",
+      "correctOption": "a",
       "feedback": {
         "errorClass": "gender",
         "tagFr": "« Grève » est féminin : à cause de la grève",
@@ -3095,18 +4429,41 @@
         "whyFr": "L'expression figée « à cause de » est suivie d'un article qui doit s'accorder avec le nom. « Grève » est féminin et commence par une consonne : l'article est donc « la » et l'ensemble reste « de la grève ». La contraction « du » n'existe que pour de + le, donc avec un nom masculin, et « de l' » ne s'emploie que devant une voyelle ou un h muet.",
         "whyEn": "The fixed expression 'à cause de' is followed by an article that must match the noun. Grève is feminine and begins with a consonant, so the article is 'la' and the group stays 'de la grève'. The contraction du exists only for de + le, that is with masculine nouns, and de l' appears only before a vowel or a mute h.",
         "optionWhy": {
-          "a": {
+          "b": {
+            "fr": "« À cause de » demande un article devant le nom : on dit « à cause de la grève », jamais « à cause de grève ». Le « de » tout seul laisse le groupe incomplet.",
+            "en": "'À cause de' needs an article in front of the noun: you say 'à cause de la grève', never 'à cause de grève'. A bare 'de' leaves the phrase unfinished."
+          },
+          "c": {
             "fr": "« Du » est la contraction de de + le : il ne fonctionne qu'avec un nom masculin (« à cause du retard »), or « grève » est féminin.",
             "en": "'Du' is the contraction of de + le, so it only works with a masculine noun ('à cause du retard'); grève is feminine."
           },
-          "b": {
+          "d": {
             "fr": "« De l' » s'emploie devant une voyelle ou un h muet (« à cause de l'orage ») ; « grève » commence par une consonne, aucune élision n'est possible.",
             "en": "'De l'' is used before a vowel or a mute h ('à cause de l'orage'); grève starts with a consonant, so no elision is possible."
-          },
-          "d": {
-            "fr": "« À cause de » demande un article devant le nom : on dit « à cause de la grève », jamais « à cause de grève ». Le « de » tout seul laisse le groupe incomplet.",
-            "en": "'À cause de' needs an article in front of the noun: you say 'à cause de la grève', never 'à cause de grève'. A bare 'de' leaves the phrase unfinished."
           }
+        },
+        "microCheck": {
+          "questionFr": "Quelle forme était correcte ?",
+          "questionEn": "Which form was correct?",
+          "options": [
+            {
+              "id": "c",
+              "textFr": "du"
+            },
+            {
+              "id": "d",
+              "textFr": "de l'"
+            },
+            {
+              "id": "b",
+              "textFr": "de"
+            },
+            {
+              "id": "a",
+              "textFr": "de la"
+            }
+          ],
+          "correct": "a"
         }
       }
     },
@@ -3128,22 +4485,22 @@
       "options": [
         {
           "id": "a",
-          "textFr": "Quand nous sommes arrivés à la gare, le train partait déjà."
+          "textFr": "Quand nous avons arrivés à la gare, le train partait déjà."
         },
         {
           "id": "b",
-          "textFr": "Quand nous sommes arrivé à la gare, le train partait déjà."
-        },
-        {
-          "id": "c",
           "textFr": "Quand nous sommes arrivés à la gare, le train est déjà parti."
         },
         {
+          "id": "c",
+          "textFr": "Quand nous sommes arrivé à la gare, le train partait déjà."
+        },
+        {
           "id": "d",
-          "textFr": "Quand nous avons arrivés à la gare, le train partait déjà."
+          "textFr": "Quand nous sommes arrivés à la gare, le train partait déjà."
         }
       ],
-      "correctOption": "a",
+      "correctOption": "d",
       "feedback": {
         "errorClass": "aspect",
         "tagFr": "Arrivée ponctuelle + départ déjà en cours → passé composé / imparfait",
@@ -3151,18 +4508,41 @@
         "whyFr": "Il faut entendre les deux temps, puis les reconnaître à l'écrit. « Sommes arrivés » est un passé composé avec être : le participe prend le -s du sujet pluriel, même s'il ne s'entend pas. « Partait » est un imparfait, car le train était déjà en train de partir à ce moment-là ; avec « est parti », le départ suivrait l'arrivée, ce qui raconte autre chose.",
         "whyEn": "You have to hear the two tenses, then recognise them in writing. 'Sommes arrivés' is a passé composé with être, so the participle takes the plural -s of the subject, even though it is silent. 'Partait' is an imparfait because the train was already moving when the group got there — with 'est parti' the departure would come after the arrival, a different story.",
         "optionWhy": {
-          "b": {
-            "fr": "Avec l'auxiliaire être, le participe s'accorde avec le sujet. « Nous » est pluriel, donc il faut « arrivés » avec un -s, même si on ne l'entend pas.",
-            "en": "With the auxiliary être, the participle agrees with the subject. 'Nous' is plural, so you need 'arrivés' with an -s, even though you cannot hear it."
+          "a": {
+            "fr": "« Arriver » se conjugue avec être, jamais avec avoir : on dit « nous sommes arrivés ». C'est d'ailleurs bien « sommes » que l'on entend dans l'enregistrement.",
+            "en": "'Arriver' takes être, never avoir: you say 'nous sommes arrivés'. And 'sommes' is indeed what you hear in the recording."
           },
-          "c": {
+          "b": {
             "fr": "« Est déjà parti » ferait partir le train avant votre arrivée, comme un fait achevé. L'enregistrement dit « partait » : le départ était encore en cours quand vous êtes arrivés.",
             "en": "'Est déjà parti' would make the train leave before you arrived, as a finished fact. The recording says 'partait': the departure was still under way when you got there."
           },
-          "d": {
-            "fr": "« Arriver » se conjugue avec être, jamais avec avoir : on dit « nous sommes arrivés ». C'est d'ailleurs bien « sommes » que l'on entend dans l'enregistrement.",
-            "en": "'Arriver' takes être, never avoir: you say 'nous sommes arrivés'. And 'sommes' is indeed what you hear in the recording."
+          "c": {
+            "fr": "Avec l'auxiliaire être, le participe s'accorde avec le sujet. « Nous » est pluriel, donc il faut « arrivés » avec un -s, même si on ne l'entend pas.",
+            "en": "With the auxiliary être, the participle agrees with the subject. 'Nous' is plural, so you need 'arrivés' with an -s, even though you cannot hear it."
           }
+        },
+        "microCheck": {
+          "questionFr": "Quelle forme était correcte ?",
+          "questionEn": "Which form was correct?",
+          "options": [
+            {
+              "id": "c",
+              "textFr": "Quand nous sommes arrivé à la gare, le train partait déjà."
+            },
+            {
+              "id": "d",
+              "textFr": "Quand nous sommes arrivés à la gare, le train partait déjà."
+            },
+            {
+              "id": "b",
+              "textFr": "Quand nous sommes arrivés à la gare, le train est déjà parti."
+            },
+            {
+              "id": "a",
+              "textFr": "Quand nous avons arrivés à la gare, le train partait déjà."
+            }
+          ],
+          "correct": "d"
         }
       }
     }
