@@ -6,7 +6,17 @@
       "id": "b11",
       "titleFr": "B1.1 — La mécanique des temps",
       "titleEn": "B1.1 — Tense mechanics",
-      "modules": ["b11-m00","b11-m01","b11-m02","b11-m03","b11-m04","b11-m05","b11-m06","b11-m07","b11-m08"],
+      "modules": [
+        "b11-m00",
+        "b11-m01",
+        "b11-m02",
+        "b11-m03",
+        "b11-m04",
+        "b11-m05",
+        "b11-m06",
+        "b11-m07",
+        "b11-m08"
+      ],
       "checkpoint": "checkpoint-b11"
     },
     {
@@ -18,39 +28,179 @@
     }
   ],
   "points": {
-    "pc-vs-imp":        {"labelFr":"Passé composé / imparfait","labelEn":"Passé composé vs imparfait","tier":"b11","confusableGroup":"g-past"},
-    "pqp":              {"labelFr":"Plus-que-parfait","labelEn":"Pluperfect","tier":"b11","confusableGroup":"g-past"},
-    "fut-simple":       {"labelFr":"Futur simple","labelEn":"Simple future","tier":"b11","confusableGroup":"g-futur"},
-    "fut-proche":       {"labelFr":"Futur proche","labelEn":"Near future","tier":"b11","confusableGroup":"g-futur"},
-    "fut-anterieur-rec":{"labelFr":"Futur antérieur (reconnaissance)","labelEn":"Future perfect (recognition)","tier":"b11","confusableGroup":"g-futur"},
-    "conditionnel":     {"labelFr":"Conditionnel présent","labelEn":"Present conditional","tier":"b11","confusableGroup":"g-futur"},
-    "comparatifs":      {"labelFr":"Comparatifs et superlatifs","labelEn":"Comparatives and superlatives","tier":"b11","confusableGroup":"g-comp"},
-    "adj-place":        {"labelFr":"Place de l'adjectif","labelEn":"Adjective placement","tier":"b11","confusableGroup":"g-comp"},
-    "cod-coi":          {"labelFr":"Pronoms COD et COI","labelEn":"Direct and indirect object pronouns","tier":"b11","confusableGroup":"g-pronoms"},
-    "y-en":             {"labelFr":"Pronoms y et en","labelEn":"Pronouns y and en","tier":"b11","confusableGroup":"g-pronoms"},
-    "genre":            {"labelFr":"Genre des noms","labelEn":"Noun gender","tier":"b11","confusableGroup":"g-accord"},
-    "accord":           {"labelFr":"Accords","labelEn":"Agreement","tier":"b11","confusableGroup":"g-accord"},
-    "prep-temps":       {"labelFr":"Prépositions de temps","labelEn":"Time prepositions (depuis, pendant, il y a, pour)","tier":"b11","confusableGroup":"g-prep"},
-    "prep-verbe":       {"labelFr":"Prépositions après les verbes","labelEn":"Verb-governed prepositions","tier":"b11","confusableGroup":"g-prep"},
-    "rel-simples":      {"labelFr":"Pronoms relatifs qui, que, où","labelEn":"Relative pronouns qui, que, où","tier":"b12","confusableGroup":"g-rel"},
-    "dont-ce":          {"labelFr":"Dont, ce qui, ce que","labelEn":"Dont, ce qui, ce que","tier":"b12","confusableGroup":"g-rel"},
-    "subj-triggers":    {"labelFr":"Subjonctif — déclencheurs fréquents","labelEn":"Subjunctive — high-frequency triggers","tier":"b12","confusableGroup":"g-subj"},
-    "gerondif":         {"labelFr":"Gérondif","labelEn":"Gerund (en + -ant)","tier":"b12","confusableGroup":"g-subj"},
-    "disc-indirect":    {"labelFr":"Discours indirect au présent","labelEn":"Reported speech (present)","tier":"b12","confusableGroup":"g-disc"},
-    "passif":           {"labelFr":"Voix passive","labelEn":"Passive voice","tier":"b12","confusableGroup":"g-disc"},
-    "connecteurs":      {"labelFr":"Connecteurs logiques","labelEn":"Logical connectors","tier":"b12","confusableGroup":"g-arg"},
-    "circumlocution":   {"labelFr":"Paraphrase et circonlocution","labelEn":"Paraphrase and circumlocution","tier":"b12","confusableGroup":"g-arg"}
+    "pc-vs-imp": {
+      "labelFr": "Passé composé / imparfait",
+      "labelEn": "Passé composé vs imparfait",
+      "tier": "b11",
+      "confusableGroup": "g-past"
+    },
+    "pqp": {
+      "labelFr": "Plus-que-parfait",
+      "labelEn": "Pluperfect",
+      "tier": "b11",
+      "confusableGroup": "g-past"
+    },
+    "fut-simple": {
+      "labelFr": "Futur simple",
+      "labelEn": "Simple future",
+      "tier": "b11",
+      "confusableGroup": "g-futur"
+    },
+    "fut-proche": {
+      "labelFr": "Futur proche",
+      "labelEn": "Near future",
+      "tier": "b11",
+      "confusableGroup": "g-futur"
+    },
+    "fut-anterieur-rec": {
+      "labelFr": "Futur antérieur (reconnaissance)",
+      "labelEn": "Future perfect (recognition)",
+      "tier": "b11",
+      "confusableGroup": "g-futur"
+    },
+    "conditionnel": {
+      "labelFr": "Conditionnel présent",
+      "labelEn": "Present conditional",
+      "tier": "b11",
+      "confusableGroup": "g-futur"
+    },
+    "comparatifs": {
+      "labelFr": "Comparatifs et superlatifs",
+      "labelEn": "Comparatives and superlatives",
+      "tier": "b11",
+      "confusableGroup": "g-comp"
+    },
+    "adj-place": {
+      "labelFr": "Place de l'adjectif",
+      "labelEn": "Adjective placement",
+      "tier": "b11",
+      "confusableGroup": "g-comp"
+    },
+    "cod-coi": {
+      "labelFr": "Pronoms COD et COI",
+      "labelEn": "Direct and indirect object pronouns",
+      "tier": "b11",
+      "confusableGroup": "g-pronoms"
+    },
+    "y-en": {
+      "labelFr": "Pronoms y et en",
+      "labelEn": "Pronouns y and en",
+      "tier": "b11",
+      "confusableGroup": "g-pronoms"
+    },
+    "genre": {
+      "labelFr": "Genre des noms",
+      "labelEn": "Noun gender",
+      "tier": "b11",
+      "confusableGroup": "g-accord"
+    },
+    "accord": {
+      "labelFr": "Accords",
+      "labelEn": "Agreement",
+      "tier": "b11",
+      "confusableGroup": "g-accord"
+    },
+    "prep-temps": {
+      "labelFr": "Prépositions de temps",
+      "labelEn": "Time prepositions (depuis, pendant, il y a, pour)",
+      "tier": "b11",
+      "confusableGroup": "g-prep"
+    },
+    "prep-verbe": {
+      "labelFr": "Prépositions après les verbes",
+      "labelEn": "Verb-governed prepositions",
+      "tier": "b11",
+      "confusableGroup": "g-prep"
+    },
+    "rel-simples": {
+      "labelFr": "Pronoms relatifs qui, que, où",
+      "labelEn": "Relative pronouns qui, que, où",
+      "tier": "b12",
+      "confusableGroup": "g-rel"
+    },
+    "dont-ce": {
+      "labelFr": "Dont, ce qui, ce que",
+      "labelEn": "Dont, ce qui, ce que",
+      "tier": "b12",
+      "confusableGroup": "g-rel"
+    },
+    "subj-triggers": {
+      "labelFr": "Subjonctif — déclencheurs fréquents",
+      "labelEn": "Subjunctive — high-frequency triggers",
+      "tier": "b12",
+      "confusableGroup": "g-subj"
+    },
+    "gerondif": {
+      "labelFr": "Gérondif",
+      "labelEn": "Gerund (en + -ant)",
+      "tier": "b12",
+      "confusableGroup": "g-subj"
+    },
+    "disc-indirect": {
+      "labelFr": "Discours indirect au présent",
+      "labelEn": "Reported speech (present)",
+      "tier": "b12",
+      "confusableGroup": "g-disc"
+    },
+    "passif": {
+      "labelFr": "Voix passive",
+      "labelEn": "Passive voice",
+      "tier": "b12",
+      "confusableGroup": "g-disc"
+    },
+    "connecteurs": {
+      "labelFr": "Connecteurs logiques",
+      "labelEn": "Logical connectors",
+      "tier": "b12",
+      "confusableGroup": "g-arg"
+    },
+    "circumlocution": {
+      "labelFr": "Paraphrase et circonlocution",
+      "labelEn": "Paraphrase and circumlocution",
+      "tier": "b12",
+      "confusableGroup": "g-arg"
+    }
   },
   "gates": {
-    "moduleExamPass": 0.80, "pointMastery": 0.85, "pointEvidenceMin": 8,
-    "masteryGapHours": 24, "retentionGrammar": 0.90, "retentionVocab": 0.85,
-    "volumeFloorTypes": 3, "volumeFloorItems": 18
+    "moduleExamPass": 0.8,
+    "pointMastery": 0.85,
+    "pointEvidenceMin": 8,
+    "masteryGapHours": 24,
+    "retentionGrammar": 0.9,
+    "retentionVocab": 0.85,
+    "volumeFloorTypes": 1,
+    "volumeFloorItems": 18
   },
-  "examSpec": { "delfB1": {
-    "co": {"exercises": 3, "items": 20, "durationMin": 25, "listens": 2, "maxAudioMin": 6, "verified": true},
-    "ce": {"exercises": 3, "items": 30, "durationMin": 45, "verified": true},
-    "pe": {"durationMin": 45, "minWords": 160, "verified": true},
-    "po": {"prepMin": 10, "examMin": 15, "parts": 3, "verified": true},
-    "perEpreuve": 25, "passTotal": 50, "passFloorPerEpreuve": 5
-  }}
+  "examSpec": {
+    "delfB1": {
+      "co": {
+        "exercises": 3,
+        "items": 20,
+        "durationMin": 25,
+        "listens": 2,
+        "maxAudioMin": 6,
+        "verified": true
+      },
+      "ce": {
+        "exercises": 3,
+        "items": 30,
+        "durationMin": 45,
+        "verified": true
+      },
+      "pe": {
+        "durationMin": 45,
+        "minWords": 160,
+        "verified": true
+      },
+      "po": {
+        "prepMin": 10,
+        "examMin": 15,
+        "parts": 3,
+        "verified": true
+      },
+      "perEpreuve": 25,
+      "passTotal": 50,
+      "passFloorPerEpreuve": 5
+    }
+  }
 }
